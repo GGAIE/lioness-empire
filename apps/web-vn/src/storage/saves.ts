@@ -9,7 +9,7 @@ import {
   initialState,
   visibleSegments,
   evaluate,
-  applyEffects,
+  markRead,
 } from '../../../../packages/narrative-core/engine';
 import { createCampaign } from '../../../../packages/narrative-core/campaign';
 import { reviewedHistoryText } from '../../../../packages/narrative-core/reader-text';
@@ -211,12 +211,16 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   }
   state.contentVersion = story.manifest.version;
   // Imported mid-result saves must be able to honor their already chosen, deferred ledger.
-  let settlementPreview = state;
-  for (const item of story.scenes[state.currentSceneId].settlements ?? []) {
-    if (evaluate(settlementPreview, item.when))
-      settlementPreview = applyEffects(settlementPreview, item.effects);
-  }
   const max = visibleSegments(story, state).length - 1;
+  if (story.scenes[state.currentSceneId].settlements?.length) {
+    const preview = markRead(story, { ...state, currentSegmentIndex: max });
+    if (
+      state.campaign?.politicalPoints === 0 &&
+      preview.currentSceneId !== state.currentSceneId &&
+      preview.currentSceneId === story.manifest.resourceExhaustionEnding?.scene
+    )
+      throw Error('存檔的政治點數不足以結算。');
+  }
   if (state.currentSegmentIndex > max) {
     state.currentSegmentIndex = Math.max(0, max);
     notices.push('段落已縮短，位置移至本場景最後一段。');

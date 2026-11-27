@@ -3,6 +3,7 @@ import { loadContent } from '../../scripts/load-content';
 import { initialState, continueChapter } from '../../packages/narrative-core/engine';
 import {
   chapterDirectory,
+  initialReadingState,
   matchesStoryPassword,
   navigableScenes,
   openDirectorySection,
@@ -30,7 +31,7 @@ it('keeps conditional titles visible while opening only eligible sections withou
     ids = chapterDirectory(story, [], state).flatMap((c) =>
       c.acts.flatMap((a) => a.sections.map((s) => s.id))
     );
-  expect(ids).toHaveLength(230);
+  expect(ids).toHaveLength(265);
   const eligible = navigableScenes(story, state, true);
   expect(eligible.size).toBe(163);
   expect([...eligible].every((id) => ids.includes(id))).toBe(true);
@@ -85,4 +86,34 @@ it('allows free chapter continuation at zero points while the normal entry rules
   expect(next.campaign!.unrest).toBe(100);
   expect(next.campaign!.upkeep).toEqual(before.campaign!.upkeep);
   expect(next.flags).toEqual(before.flags);
+});
+
+it('keeps isolated worldline entries and their prerequisites separate from normal navigation', () => {
+  const normal = initialState(story);
+  const normalSnapshot = structuredClone(normal);
+  for (const route of ['SACRED', 'WORLD'] as const) {
+    const reading = initialReadingState(story, route);
+    const short = route[0];
+    const opposite = route === 'SACRED' ? 'W' : 'S';
+    const chapters = chapterDirectory(story, [], reading, route);
+    expect(chapters.map(({ id }) => id)).toEqual(['EP07', 'EP08', 'EP09']);
+    const act = chapters[2].acts[1];
+    expect(act.sections).toHaveLength(route === 'SACRED' ? 6 : 5);
+    const id = `EP09_ACT02_SC01_${short}`;
+    const opened = openDirectorySection(story, reading, id, true, route);
+    expect(opened.currentSceneId).toBe(id);
+    expect(opened.politicalRoute).toBe(route);
+    expect(opened.campaign!.politicalRoute).toBe(route);
+    expect(opened.campaign!.upkeep).toEqual([]);
+    expect(() => openDirectorySection(story, reading, id, false, route)).toThrow();
+    expect(() => openDirectorySection(story, normal, id, true, route)).toThrow();
+    expect(() =>
+      openDirectorySection(story, reading, `EP09_ACT02_SC01_${opposite}`, true, route)
+    ).toThrow();
+    expect(() =>
+      openDirectorySection(story, reading, `EP09_ACT01_SC04_${short}`, true, route)
+    ).toThrow();
+    expect(() => openDirectorySection(story, reading, 'EP01_ACT01_SC01', true, route)).toThrow();
+  }
+  expect(normal).toEqual(normalSnapshot);
 });

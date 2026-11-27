@@ -7,6 +7,7 @@ import { EndingRuleSchema } from '../packages/narrative-core/schema';
 import { validateStory } from '../packages/narrative-core/validate';
 import { explorationKey } from './exploration-key';
 import {
+  chapterEntryStates,
   independentChapters,
   independentEntryStates,
   verifyChapterBoundaries,
@@ -17,7 +18,6 @@ import {
   advance,
   choose,
   continueChapter,
-  initialState,
   markRead,
   visibleChoices,
   visibleSegments,
@@ -85,7 +85,7 @@ const pending = story.manifest.chapters
     .filter((c) => c.entry)
     .flatMap((c) => {
       if (!separate.has(c.id))
-        return [initialState({ ...story, manifest: { ...story.manifest, start: c.entry! } })];
+        return chapterEntryStates(story, c.entry!);
       return independentEntryStates(story, c.id);
     }),
   seen = new Set<string>();

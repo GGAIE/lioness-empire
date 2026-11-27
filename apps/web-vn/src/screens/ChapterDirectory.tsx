@@ -1,6 +1,12 @@
 import { useState } from 'react';
 import type { GameState, Story } from '../../../../packages/narrative-core/schema';
-import { chapterDirectory, navigableScenes } from '../../../../packages/narrative-core/directory';
+import {
+  chapterDirectory,
+  navigableScenes,
+  readingRoutes,
+  type ReadingRoute,
+  type ReadingSession,
+} from '../../../../packages/narrative-core/directory';
 import type { Meta } from '../storage/saves';
 
 export function ChapterDirectory({
@@ -10,6 +16,9 @@ export function ChapterDirectory({
   started,
   busy,
   unlocked,
+  readingSession,
+  readingStates,
+  onExitReading,
   onRead,
 }: {
   story: Story;
@@ -18,11 +27,35 @@ export function ChapterDirectory({
   started: boolean;
   busy: boolean;
   unlocked: boolean;
-  onRead: (id: string, current: boolean) => void;
+  readingSession?: ReadingSession;
+  readingStates: Record<ReadingSession, GameState>;
+  onExitReading: () => void;
+  onRead: (id: string, current: boolean, route?: ReadingRoute) => void;
 }) {
-  const current = started ? story.scenes[state.currentSceneId] : undefined;
-  const chapters = chapterDirectory(story, [...meta.read, ...state.readSegments], state);
-  const available = navigableScenes(story, state, unlocked);
+  const [filter, setFilter] = useState<ReadingRoute | 'CURRENT'>();
+  const route = unlocked && filter !== 'CURRENT' ? filter : undefined;
+  const showAllRoutes = unlocked && !filter;
+  const readingRoute = readingSession === 'SHARED' ? undefined : readingSession;
+  const currentState = readingSession ? readingStates[readingSession] : state;
+  const current = started ? story.scenes[currentState.currentSceneId] : undefined;
+  const view = route ? readingStates[route] : readingSession === 'SHARED' ? currentState : state;
+  const chapters = chapterDirectory(story, [...meta.read, ...view.readSegments], view, route);
+  const available = navigableScenes(story, view, unlocked, route);
+  const routeViews = showAllRoutes
+    ? (['SACRED', 'WORLD'] as const).map((worldline) => {
+        const saved = readingStates[worldline];
+        return {
+          route: worldline,
+          chapters: chapterDirectory(
+            story,
+            [...meta.read, ...saved.readSegments],
+            saved,
+            worldline
+          ),
+          available: navigableScenes(story, saved, true, worldline),
+        };
+      })
+    : [];
   const [expanded, setExpanded] = useState(
     () => new Set(current ? [current.chapter, `${current.chapter}:${current.act}`] : [])
   );
@@ -39,7 +72,11 @@ export function ChapterDirectory({
       <div className="directory-intro">
         <div>
           <span>STORY CONTENTS</span>
-          <p>依章節、幕與小節閱讀。切換前會保存目前進度，已選路線保持不變。</p>
+          <p>
+            {unlocked
+              ? '直接點選要讀的小節。兩條世界線各自保留本次閱讀進度。'
+              : '依章節、幕與小節閱讀。切換前會保存目前進度，已選路線保持不變。'}
+          </p>
         </div>
         <div className="directory-tools">
           <button
@@ -54,9 +91,49 @@ export function ChapterDirectory({
           <button onClick={() => setExpanded(new Set())}>收合全部</button>
         </div>
       </div>
+      {unlocked && (
+        <div className="directory-worldline">
+          <label>
+            自由閱讀路線
+            <select
+              disabled={busy}
+              value={filter ?? ''}
+              onChange={(event) => {
+                const value = event.target.value;
+                setFilter(
+                  value === 'SACRED' || value === 'WORLD' || value === 'CURRENT' ? value : undefined
+                );
+              }}
+            >
+              <option value="">所有路線</option>
+              {!readingSession && <option value="CURRENT">目前進度</option>}
+              <option value="SACRED">{readingRoutes.SACRED}</option>
+              <option value="WORLD">{readingRoutes.WORLD}</option>
+            </select>
+          </label>
+          {readingSession && (
+            <button disabled={busy} onClick={onExitReading}>
+              回到原進度
+            </button>
+          )}
+        </div>
+      )}
       {chapters.map((chapter) => {
-        const sections = chapter.acts.flatMap((a) => a.sections);
-        const authored = chapter.acts.filter((a) => a.sections.length).length;
+        const acts = chapter.acts.map((act) => {
+          const variants = routeViews.flatMap((item) => {
+            const alternate = item.chapters
+              .find((c) => c.id === chapter.id)
+              ?.acts.find((a) => a.id === act.id);
+            return alternate?.sections.length
+              ? [{ act: alternate, route: item.route, available: item.available }]
+              : [];
+          });
+          return { ...act, groups: variants.length ? variants : [{ act, route, available }] };
+        });
+        const sections = acts.flatMap((act) => act.groups.flatMap((group) => group.act.sections));
+        const authored = acts.filter((act) =>
+          act.groups.some((group) => group.act.sections.length)
+        ).length;
         const count = sections.filter((s) => s.read).length;
         return (
           <article className="directory-chapter" key={chapter.id}>
@@ -83,7 +160,9 @@ export function ChapterDirectory({
                 </span>
               </summary>
               <div className="directory-acts">
-                {chapter.acts.map((act) => {
+                {acts.map((act) => {
+                  const grouped = showAllRoutes && act.groups.some((group) => group.route);
+                  const entries = act.groups.flatMap((group) => group.act.sections);
                   const actKey = `${chapter.id}:${act.id}`;
                   return (
                     <details
@@ -97,15 +176,10 @@ export function ChapterDirectory({
                     >
                       <summary>
                         <div>
-                          <h4>
-                            {act.label} · {act.title}
-                          </h4>
-                          {act.scriptureReference && (
-                            <p className="scripture-reference">{act.scriptureReference}</p>
-                          )}
+                          <h4>{grouped ? act.label : act.label + ' · ' + act.title}</h4>
                           <p>
-                            {act.sections.length
-                              ? `${act.sections.length} 節 · 已讀 ${act.sections.filter((s) => s.read).length} 節`
+                            {entries.length
+                              ? `${entries.length} 節 · 已讀 ${entries.filter((s) => s.read).length} 節`
                               : '尚未開放'}
                           </p>
                         </div>
@@ -113,42 +187,64 @@ export function ChapterDirectory({
                           ⌄
                         </span>
                       </summary>
-                      {act.sections.length ? (
-                        <ol className="directory-sections">
-                          {act.sections.map((section) => {
-                            const isCurrent = !!current && section.sceneIds.includes(current.id);
-                            const unlocked = available.has(section.id);
-                            return (
-                              <li key={section.id}>
-                                <button
-                                  className={isCurrent ? 'is-current' : ''}
-                                  disabled={busy || !unlocked}
-                                  onClick={() => onRead(section.id, isCurrent)}
-                                >
-                                  <span className="directory-section-number">
-                                    {String(section.number).padStart(2, '0')}
-                                  </span>
-                                  <span className="directory-section-title">
-                                    {section.title}
-                                    <small>
-                                      {isCurrent
-                                        ? '閱讀中'
-                                        : section.read
-                                          ? '已讀'
-                                          : unlocked
-                                            ? '尚未閱讀'
-                                            : '請先完成前面的選擇'}
-                                    </small>
-                                  </span>
-                                  <span className="directory-read-action">
-                                    {isCurrent ? '繼續本節' : section.read ? '重讀' : '閱讀'}{' '}
-                                    <span aria-hidden="true">→</span>
-                                  </span>
-                                </button>
-                              </li>
-                            );
-                          })}
-                        </ol>
+                      {entries.length ? (
+                        act.groups.map((group) => (
+                          <div
+                            key={group.route ?? 'current'}
+                            className={grouped ? 'directory-route-group' : undefined}
+                          >
+                            {grouped && group.route && (
+                              <div className="directory-route-heading">
+                                <h5>
+                                  {readingRoutes[group.route]} · {group.act.title}
+                                </h5>
+                              </div>
+                            )}
+                            <ol className="directory-sections">
+                              {group.act.sections.map((section) => {
+                                const isCurrent =
+                                  !!current &&
+                                  group.route === readingRoute &&
+                                  section.sceneIds.includes(current.id);
+                                const unlocked = group.available.has(section.id);
+                                return (
+                                  <li key={section.id}>
+                                    <button
+                                      className={isCurrent ? 'is-current' : ''}
+                                      disabled={busy || !unlocked}
+                                      onClick={() => onRead(section.id, isCurrent, group.route)}
+                                    >
+                                      <span className="directory-section-number">
+                                        {String(section.number).padStart(2, '0')}
+                                      </span>
+                                      <span className="directory-section-title">
+                                        {section.title}
+                                        {section.scriptureReference && (
+                                          <small className="scripture-reference">
+                                            {section.scriptureReference}
+                                          </small>
+                                        )}
+                                        <small>
+                                          {isCurrent
+                                            ? '閱讀中'
+                                            : section.read
+                                              ? '已讀'
+                                              : unlocked
+                                                ? '尚未閱讀'
+                                                : '請先完成前面的選擇'}
+                                        </small>
+                                      </span>
+                                      <span className="directory-read-action">
+                                        {isCurrent ? '繼續本節' : section.read ? '重讀' : '閱讀'}{' '}
+                                        <span aria-hidden="true">→</span>
+                                      </span>
+                                    </button>
+                                  </li>
+                                );
+                              })}
+                            </ol>
+                          </div>
+                        ))
                       ) : (
                         <p className="directory-pending">後續故事，敬請期待。</p>
                       )}

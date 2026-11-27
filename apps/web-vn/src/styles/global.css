@@ -680,7 +680,7 @@ dialog > header button {
 .shell--resource-ending .right-rail,
 .shell--resource-ending .scene-heading,
 .shell--resource-ending .stage-heading,
-.shell--resource-ending .dialogue-controls > button:not(.hide-dialogue) {
+.shell--resource-ending .dialogue-controls > button:not(.hide-dialogue, .ending-reset) {
   display: none;
 }
 .shell--resource-ending .game-frame {
@@ -788,6 +788,44 @@ dialog > header button {
 .directory-tools button {
   font-size: 12px;
   padding: 9px 12px;
+}
+.directory-worldline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.directory-worldline label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--gold);
+}
+.directory-worldline select {
+  min-width: 10rem;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  background: #111d28;
+  color: inherit;
+  font: inherit;
+}
+.directory-worldline button {
+  min-height: 40px;
+}
+.directory-route-heading {
+  padding: 12px 15px 8px;
+}
+.directory-route-heading h5 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: var(--gold);
+}
+.directory-route-group + .directory-route-group {
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
 }
 .directory-chapter {
   border: 1px solid var(--line);
@@ -2271,7 +2309,6 @@ input[type='range'] {
   }
 }
 
-
 .chapter-directory summary .chapter-subtitle,
 .chapter-complete .chapter-subtitle {
   margin: 3px 0 6px;
@@ -2280,13 +2317,23 @@ input[type='range'] {
   letter-spacing: 1px;
 }
 
-.chapter-directory summary .scripture-reference,
-.chapter-complete .scripture-reference {
-  margin: 3px 0 6px;
-  color: #c8af7b;
-  font-size: 12px;
+.chapter-complete h3:has(+ .chapter-subtitle) {
+  margin-bottom: 3px;
 }
 
-.chapter-complete h3:has(+ :is(.chapter-subtitle, .scripture-reference)) {
-  margin-bottom: 3px;
+.scene-heading .scene-act-title {
+  font-size: 11px;
+  letter-spacing: 0.03em;
+}
+
+.scene-heading .scene-scripture-reference {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  letter-spacing: 0.03em;
+}
+
+.directory-section-title .scripture-reference {
+  color: #dcc495;
+  margin-top: 3px;
 }

@@ -56,7 +56,7 @@ function start(route: 'SACRED' | 'WORLD', points = 100, unrest = 30) {
   expect(next.campaign!.politicalPoints).toBe(points);
   expect(next.campaign!.upkeep).toEqual(state.campaign!.upkeep);
   expect(chapterDirectory(story, [], next).find((c) => c.id === 'EP08')!.acts[3].title).toBe(
-    route === 'SACRED' ? '行公義，好憐憫' : '你只可到這裏，不可越過'
+    route === 'SACRED' ? 'Frozen' : 'The Thing'
   );
   return next;
 }

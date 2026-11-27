@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.25.0-ep09-act01.reader-v1",
+  "version": "0.29.0-ep09-act05.reader-v1",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -20,74 +20,74 @@
     {
       "id": "EP01",
       "title": "The Call",
+      "subtitle": "王都的召回令",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep01/chapter.json",
-      "entry": "EP01_ACT01_SC01",
-      "subtitle": "王都的召回令"
+      "entry": "EP01_ACT01_SC01"
     },
     {
       "id": "EP02",
       "title": "The Weight",
+      "subtitle": "王冠照不到的地方",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep02/chapter.json",
-      "entry": "EP02_ACT01_SC01",
-      "subtitle": "王冠照不到的地方"
+      "entry": "EP02_ACT01_SC01"
     },
     {
       "id": "EP03",
       "title": "King and Lionheart",
+      "subtitle": "獅王交出的印戒",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep03/chapter.json",
-      "entry": "EP03_ACT01_SC01",
-      "subtitle": "獅王交出的印戒"
+      "entry": "EP03_ACT01_SC01"
     },
     {
       "id": "EP04",
       "title": "Everybody Wants to Rule the World",
+      "subtitle": "攝政與空席",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep04/chapter.json",
-      "entry": "EP04_ACT01_SC01",
-      "subtitle": "攝政與空席"
+      "entry": "EP04_ACT01_SC01"
     },
     {
       "id": "EP05",
       "title": "Gimme Shelter",
+      "subtitle": "七艘船與一盞燈",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep05/chapter.json",
-      "entry": "EP05_ACT01_SC01",
-      "subtitle": "七艘船與一盞燈"
+      "entry": "EP05_ACT01_SC01"
     },
     {
       "id": "EP06",
       "title": "Which Side Are You On?",
+      "subtitle": "向誰借一雙手",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep06/chapter.json",
-      "entry": "EP06_ACT01_SC01",
-      "subtitle": "向誰借一雙手"
+      "entry": "EP06_ACT01_SC01"
     },
     {
       "id": "EP07",
       "title": "How Much a Dollar Cost",
+      "subtitle": "救援之後的帳",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep07/chapter.json",
-      "entry": "EP07_ACT01_SC01",
-      "subtitle": "救援之後的帳"
+      "entry": "EP07_ACT01_SC01"
     },
     {
       "id": "EP08",
       "title": "People Have the Power",
+      "subtitle": "誰能替人民作主",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep08/chapter.json",
-      "entry": "EP08_ACT01_SC01_S",
-      "subtitle": "誰能替人民作主"
+      "entry": "EP08_ACT01_SC01_S"
     },
     {
       "id": "EP09",
       "title": "Waiting for the End",
+      "subtitle": "裂谷的七面旗",
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/ep09/chapter.json",
-      "entry": "EP09_ACT01_SC01_S",
-      "subtitle": "裂谷的七面旗"
+      "entry": "EP09_ACT01_SC01_S"
     },
     {
       "id": "EP10",
@@ -107,9 +107,9 @@
     {
       "id": "ENDINGS",
       "title": "已寫下的結局",
+      "libraryOnly": true,
       "status": "DRAFT_AVAILABLE",
-      "file": "episodes/endings/chapter.json",
-      "libraryOnly": true
+      "file": "episodes/endings/chapter.json"
     }
   ],
   "flags": {
@@ -1288,6 +1288,414 @@
     "EP09_W_ACT01_COMPLETE": {
       "initial": false,
       "description": "第九章第一幕：依路線分開記錄救濟承諾與籌資選擇。"
+    },
+    "EP09_SACRED_ACT02_AVIDA_ARRIVED": {
+      "initial": false,
+      "description": "第九章第二幕：正義的反攻的固定事件。"
+    },
+    "EP09_SACRED_ACT02_REVENGE_PROMISED": {
+      "initial": false,
+      "description": "第九章第二幕：正義的反攻的固定事件。"
+    },
+    "EP09_SACRED_ACT02_SECOND_TESTIMONY": {
+      "initial": false,
+      "description": "第九章第二幕：正義的反攻的固定事件。"
+    },
+    "EP09_SACRED_ACT02_COUNTEROFFENSIVE": {
+      "initial": false,
+      "description": "第九章第二幕：正義的反攻的固定事件。"
+    },
+    "EP09_SACRED_ACT02_AVIDA_REFERRED_CHURCH": {
+      "initial": false,
+      "description": "第九章第二幕：正義的反攻的固定事件。"
+    },
+    "EP09_S_ACT02_COMPLETE": {
+      "initial": false,
+      "description": "第九章第二幕：正義的反攻的固定事件。"
+    },
+    "EP09_W_SELICA_INTRODUCED": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_SELICA_ASSAULT_REPORTED": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_OLIVIA_PROMISED_REVENGE": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_FINLEY_DIRTY_POLITICIAN_LINE": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_KASINSKI_FACTION_SPLIT": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_SHALIA_ACCEPTED_SURRENDER": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_ROLAND_LAST_STAND": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_HEBE_BEGINS_NOBLE_ABSORPTION": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_W_ACT02_COMPLETE": {
+      "initial": false,
+      "description": "第九章第二幕：落星守望的固定事件。"
+    },
+    "EP09_S3_CHURCH_PAID": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_S3_ALINDA_DELIVERED": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_S_ACT04_SECOND_HALF_UNLOCKED": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_AYLA_COST_PAID": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_INFO_SUCCESS": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_SOURCE_FAILED": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_SUCCESS": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_SELF_SEARCH_FAILED": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_KAZIMIR_FRICTION": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_S_ACT03_COMPLETE": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W_ACT03_COMPLETE": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_AYLA_FAVOR_PROMISED": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_HEBE_LONG_TERM_CONTACT": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_ALINDA_INFORMED": {
+      "initial": false,
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_S3_INVESTIGATION": {
+      "initial": "UNSET",
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_S3_KAZIMIR_TRADE": {
+      "initial": "UNSET",
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_SOURCE": {
+      "initial": "UNSET",
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_FINAL_ACTION": {
+      "initial": "UNSET",
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_W3_NIELS_LOCATION": {
+      "initial": "UNSET",
+      "description": "第九章第三幕的調查、交易與結果。"
+    },
+    "EP09_S_ACT04_COMPLETE": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_L01": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_L02": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_L03": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_L04": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_L05": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W_ACT04_COMPLETE": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_M01": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_M02": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_M03": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_M04": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_M05": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_KARA_JOINT_INVESTIGATION": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_NILS_ILLEGITIMATE_SON_EVIDENCE": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_KAZIMIR_LEVERAGE_DISCOVERED": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_KARA_OLD_SEARCH_DISCOVERED": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_ESCAPE_AFTER_SUCCESSION_INFERRED": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_CHURCH_LEAD_SUSPECTED": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_INTERMEDIARY_REQUEST_PREPARED": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_SCORE_SETTLED": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_SUCCESS": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_RECOVERY": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_PRESSURE_WITHDRAWN": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_KAZIMIR_FRICTION_UNRESOLVED": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_HISTORICAL_LEAD": {
+      "initial": false,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S4_NILS_INTERMEDIARY": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_NIELS_CURRENT_STATUS": {
+      "initial": "UNSET",
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_W4_RAW_DELTA": {
+      "initial": 0,
+      "description": "第九章第四幕的調查、選擇與結果。"
+    },
+    "EP09_S5_HOUSE_HORST_JOINED": {
+      "initial": false,
+      "description": "霍爾斯特家捐款加入奧莉薇雅派系，取得王室其他人事程序的議員職位"
+    },
+    "EP09_S5_GREYBELL_RESTORATION": {
+      "initial": false,
+      "description": "王都北區城內私人舊塔由霍爾斯特家自費整修，奧莉薇雅保有產權"
+    },
+    "EP09_S5_VELLMONT_SOUGHT_KAZIMIR": {
+      "initial": false,
+      "description": "維爾蒙家南南東方往卡拉丁德羅格找卡拉談合作，不預設成功"
+    },
+    "EP09_S5_DUMEL_CHURCH_COOPERATION": {
+      "initial": false,
+      "description": "杜梅爾家最後願與地方聖光會協商"
+    },
+    "EP09_S5_MAVONA_REPORT_RECEIVED": {
+      "initial": false,
+      "description": "地方教會報告第七家悲劇，敏感細節封存"
+    },
+    "EP09_S5_MAVONA_MEMORIAL_HELD": {
+      "initial": false,
+      "description": "議會默哀，固定無數值、無Choice"
+    },
+    "EP09_S5_SEVEN_TERRITORIES_UNIFIED": {
+      "initial": false,
+      "description": "七領地單一政治單位"
+    },
+    "EP09_S5_NOMINATION_SLOTS": {
+      "initial": 0,
+      "description": "唯一地方舉薦名額，非七席"
+    },
+    "EP09_S5_CHURCH_GOVERNANCE_RATIFIED": {
+      "initial": false,
+      "description": "正式議決教會公共職能，王室保主權司法"
+    },
+    "EP09_S5_NILS_LETTER_PREPARED": {
+      "initial": false,
+      "description": "艾琳達私人信已備妥，傳話管道尚未確認可達尼爾斯"
+    },
+    "EP09_S5_EASTERN_REPORT_RECEIVED": {
+      "initial": false,
+      "description": "東線急報收到但未揭露內容、未選支援"
+    },
+    "EP09_S5_LOCAL_NOMINATION_PROCESS": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_S5_P01": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_S5_P02": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_S5_P03": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_S5_P04": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_S_ACT05_COMPLETE": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_RIFT_UNIFIED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_HEBE_FIEF_GRANTED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_HEBE_FIEF_NOMINATION": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_RAVIEN_LORDSHIP_CEDED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_OSKAR_COUNCIL_SEAT": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_RAVIEN_FAMILY_RELOCATION": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_OLIVIA_TOWER_SOLD": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_EAST_REPORT_READ": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_INTERMISSION_READY": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E01": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E02": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E03": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E04": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E05": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E06": {
+      "initial": "UNSET",
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E01_SETTLED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E02_SETTLED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E03_SETTLED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E04_SETTLED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E05_SETTLED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_E06_SETTLED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W5_SCORE_SETTLED": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP09_W_ACT05_COMPLETE": {
+      "initial": false,
+      "description": "第九章第五幕的選擇與章末紀錄。"
     }
   },
   "migrations": {

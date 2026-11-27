@@ -20,7 +20,7 @@ test('continues old fourth-act saves, loads both image editions and lists the No
 }, info) => {
   const story = await loadReaderContent();
   await prepare(page);
-  await page.getByRole('button', { name: /更新日誌 FINLEY2026\.11\.19/ }).click();
+  await page.getByRole('button', { name: /更新日誌/ }).click();
   await expect(page.getByRole('dialog')).toContainText('56 張 CG');
   await expect(page.getByRole('dialog')).toContainText('82 段');
   await page.getByRole('button', { name: '關閉視窗', exact: true }).click();

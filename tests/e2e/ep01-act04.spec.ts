@@ -132,10 +132,10 @@ test('ACT IV starts black, reveals twenty corrected CGs, reads five choices and 
   if (await page.getByRole('button', { name: '關閉通知', exact: true }).isVisible())
     await page.getByRole('button', { name: '關閉通知', exact: true }).click();
   await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-    '第四幕完 · 你們各人的重擔要互相擔當'
+    '第四幕完 · The Intern'
   );
   await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-    'ACT V〈你要聽從生你的父親〉'
+    'ACT V〈The Lion in Winter〉'
   );
   await expect
     .poll(async () => {

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState, type SetStateAction } from 'react';
 import type { GameState, Story } from '../../../packages/narrative-core/schema';
 import {
   advance,
@@ -51,11 +51,16 @@ import { ChapterDirectory } from './screens/ChapterDirectory';
 import { SecretAccess } from './screens/SecretAccess';
 import {
   actName,
-  actScripture,
   actTitle,
+  sceneScripture,
   continueCommittedChoice,
   openDirectorySection,
   matchesStoryPassword,
+  initialReadingState,
+  readingRoutes,
+  sceneOnReadingRoute,
+  type ReadingRoute,
+  type ReadingSession,
 } from '../../../packages/narrative-core/directory';
 import { SaveSlots } from './screens/SaveSlots';
 import { ResourceHud } from './components/ResourceHud';
@@ -146,10 +151,36 @@ function Game({
 }) {
   const [settlement, setSettlement] = useState<SettlementNotice | null>(null);
   const [directoryBusy, setDirectoryBusy] = useState(false);
-  const [state, setState] = useState(() => initialState(story)),
-    [meta, setMeta] = useState(initialMeta),
+  const [campaignState, setCampaignState] = useState(() => initialState(story));
+  const [readingSession, setReadingSession] = useState<ReadingSession>();
+  const readingRoute = readingSession === 'SHARED' ? undefined : readingSession;
+  const [readingStates, setReadingStates] = useState(() => ({
+    SACRED: initialReadingState(story, 'SACRED'),
+    WORLD: initialReadingState(story, 'WORLD'),
+    SHARED: initialState(story),
+  }));
+  const choiceCheckpoints = useRef<Record<ReadingSession, GameState[]>>({
+    SACRED: [],
+    WORLD: [],
+    SHARED: [],
+  });
+  const state = readingSession ? readingStates[readingSession] : campaignState;
+  const setState = useCallback(
+    (update: SetStateAction<GameState>) => {
+      if (!readingSession) {
+        setCampaignState(update);
+        return;
+      }
+      setReadingStates((states) => ({
+        ...states,
+        [readingSession]: typeof update === 'function' ? update(states[readingSession]) : update,
+      }));
+    },
+    [readingSession]
+  );
+  const [meta, setMeta] = useState(initialMeta),
     [settings, setSettings] = useState(initialSettings),
-    [started, setStarted] = useState(false),
+    [playing, setPlaying] = useState(false),
     [panel, setPanel] = useState<Panel>(null),
     [message, setMessage] = useState(startupMessage),
     [records, setRecords] = useState<SaveRecord[]>([]),
@@ -162,6 +193,10 @@ function Game({
       notices: string[];
       original?: SaveRecord;
     } | null>(null);
+  const started = playing || !!readingSession;
+  const campaignReturnRef = useRef<GameState | null>(null);
+  const readingReturnRef = useRef<GameState | null>(null);
+  const specialReturnRef = readingSession ? readingReturnRef : campaignReturnRef;
   const skipKnown = useRef(new Set<string>()),
     metaRef = useRef(meta),
     stateRef = useRef(state),
@@ -217,14 +252,24 @@ function Game({
     segment = segments[state.currentSegmentIndex],
     key = `${nonce}:${segmentKey(story, state)}`,
     last = state.currentSegmentIndex === segments.length - 1;
-  const specialReturnRef = useRef<GameState | null>(null);
   const actLabel = scene.interlude ? '幕間' : actName(Number(scene.act.replace('ACT', '')));
   const actScenes = Object.values(story.scenes).filter(
-    (s) => s.chapter === scene.chapter && s.act === scene.act
+    (s) =>
+      s.chapter === scene.chapter &&
+      s.act === scene.act &&
+      (!readingRoute || sceneOnReadingRoute(s, readingRoute))
   );
+  const movieTitle = actTitle(scene.chapter, scene.act, state.politicalRoute);
+  const scripture = sceneScripture(scene);
   const sceneNumber = scene.sceneNumber ?? actScenes.findIndex((s) => s.id === scene.id) + 1;
   const sceneCount = new Set(actScenes.map((s) => s.sceneNumber ?? s.id)).size;
   const continueLabel = scene.completion?.continueLabel ?? '進入 EP01 第一幕';
+  const checkpoints =
+    settings.storyUnlocked && readingSession ? choiceCheckpoints.current[readingSession] : [];
+  const choiceToReset = checkpoints.findIndex(
+    (checkpoint) => checkpoint.currentSceneId === scene.id
+  );
+  const lastChoiceToReset = checkpoints.length - 1;
   const committedChoice = scene.choices.find((c) =>
     state.decisionLog.includes(`${scene.id}:${c.id}`)
   );
@@ -239,14 +284,8 @@ function Game({
   const nextChapter = story.manifest.chapters.find(
     (entry) => entry.id === completion?.nextChapterId
   );
-  const title =
-    completion?.scope === 'CHAPTER'
-      ? chapter?.title
-      : actTitle(scene.chapter, scene.act, state.politicalRoute);
-  const completionSubtitle =
-    completion?.scope === 'CHAPTER'
-      ? chapter?.subtitle
-      : actScripture(scene.chapter, scene.act, state.politicalRoute)?.reference;
+  const title = completion?.scope === 'CHAPTER' ? chapter?.title : movieTitle;
+  const completionSubtitle = completion?.scope === 'CHAPTER' ? chapter?.subtitle : undefined;
   const completionTitle =
     completion && title && !scene.specialEnding && scene.chapter !== 'PROLOGUE'
       ? `${completion.title.split(' · ')[0]} · ${title}`
@@ -263,7 +302,7 @@ function Game({
       : undefined;
   // Keep the authored navigation wording and resolve its titles by destination.
   const chapterReference = /^(EP\d{2}|第[一二三四五六七八九十]+章)〈[^〉]+〉/;
-  const actReference = /(ACT [IVX]+|第[一二三四五六七八九十0-9]+幕|幕間)〈[^〉]+〉/;
+  const actReference = /(ACT [IVX]+|第[一二三四五六七八九十0-9]+幕|幕間)(?:〈[^〉]+〉|(?=\s+·|$))/;
   const updateTitles = (label: string | undefined) => {
     if (!label) return undefined;
     const chapterLabel = nextChapter
@@ -288,10 +327,6 @@ function Game({
       (completion && `${nextChapter?.title ?? completion.nextChapterId} · 敬請期待`));
   const previewSubtitle =
     nextChapter && nextChapter.id !== scene.chapter ? nextChapter.subtitle : undefined;
-  const previewReference =
-    nextChapter && destinationAct && nextActTitle && previewLabel?.includes(nextActTitle)
-      ? actScripture(nextChapter.id, destinationAct, state.politicalRoute)?.reference
-      : undefined;
   const chapterContinue = last && Boolean(scene.completion?.nextSceneId);
   const storyContinue =
     writer.complete &&
@@ -393,6 +428,7 @@ function Game({
       current.readChapters.length !== marked.readChapters.length
     )
       setState(marked);
+    if (readingSession) return;
     setMeta((m) => {
       const ending =
         last && scene.kind === 'end' && !scene.completion
@@ -409,7 +445,7 @@ function Game({
       const completed = recordRouteCompletion(result, marked, story);
       return JSON.stringify(m) === JSON.stringify(completed) ? m : completed;
     });
-  }, [started, writer.complete, key, scene.kind, story, last]);
+  }, [started, writer.complete, key, scene.kind, story, last, readingSession, setState]);
   async function thumbnail(snapshot: GameState): Promise<string | null> {
     const id = currentCg(story, snapshot),
       a = story.assets.find((a) => a.id === id);
@@ -431,8 +467,8 @@ function Game({
     async (slot: string, snapshot: GameState, generation = loadGeneration.current) => {
       try {
         if (story.scenes[snapshot.currentSceneId].transient) {
-          if (!specialReturnRef.current) return;
-          snapshot = specialReturnRef.current;
+          if (!campaignReturnRef.current) return;
+          snapshot = campaignReturnRef.current;
         }
         const thumb = await thumbnail(snapshot);
         if (slot === 'auto' && generation !== loadGeneration.current) return;
@@ -452,13 +488,13 @@ function Game({
     [story, refreshSaves, notify]
   );
   useEffect(() => {
-    if (!started || pending || scene.transient) return;
+    if (!playing || pending || story.scenes[campaignState.currentSceneId].transient) return;
     const generation = loadGeneration.current;
-    autoSaveTimer.current = setTimeout(() => void store('auto', state, generation), 350);
+    autoSaveTimer.current = setTimeout(() => void store('auto', campaignState, generation), 350);
     return () => {
       if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
     };
-  }, [state, started, pending, store, scene.transient]);
+  }, [campaignState, playing, pending, store, story]);
   useEffect(() => {
     if (
       !started ||
@@ -471,6 +507,11 @@ function Game({
       return;
     const timer = setTimeout(() => {
       const snapshot = specialReturnRef.current;
+      if (readingSession) {
+        if (snapshot) setState(snapshot);
+        endRouteReading();
+        return;
+      }
       loadGeneration.current++;
       if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
       if (snapshot) {
@@ -481,12 +522,24 @@ function Game({
       setMeta((m) => ({ ...m, specialEndings: ['RETURN_TO_TITLE'] }));
       setAuto(false);
       setSkip(false);
-      setStarted(false);
+      setPlaying(false);
       setSettlement(null);
       notify('結局已達成〈回主畫面〉');
     }, 1800);
     return () => clearTimeout(timer);
-  }, [started, scene.specialEnding, last, writer.complete, dialogueHidden, panel, store, notify]);
+  }, [
+    started,
+    scene.specialEnding,
+    last,
+    writer.complete,
+    dialogueHidden,
+    panel,
+    store,
+    notify,
+    readingSession,
+    setState,
+    specialReturnRef,
+  ]);
   useEffect(() => {
     if (started && scene.specialEnding === 'ARCANA_06') {
       specialReturnRef.current = null;
@@ -497,7 +550,7 @@ function Game({
       setSettlement(null);
       setDialogueHidden(false);
     }
-  }, [started, scene.specialEnding]);
+  }, [started, scene.specialEnding, specialReturnRef]);
   const move = useCallback(() => {
     if (panel || pending || settlement || dialogueHidden || !started) return;
     if (!writer.complete) {
@@ -543,17 +596,37 @@ function Game({
     last,
     story,
     settings.storyUnlocked,
+    setState,
     notify,
   ]);
   const select = (id: string) => {
     try {
       const before = stateRef.current;
       const next = choose(story, before, id);
-      if (story.scenes[next.currentSceneId].transient && !scene.transient) {
+      const startedTransient = story.scenes[next.currentSceneId].transient && !scene.transient;
+      if (settings.storyUnlocked) {
+        // Game engine effects return a new state. Retain the complete pre-choice
+        // state so rewinding also undoes any settlements along the abandoned branch.
+        const session = readingSession ?? 'SHARED';
+        if (!readingSession) {
+          choiceCheckpoints.current.SHARED = [before];
+          applyLoaded(next, session);
+          if (startedTransient) {
+            readingReturnRef.current = before;
+            audio.musicRef.current?.pause();
+          }
+          notify('');
+          return;
+        }
+        choiceCheckpoints.current[session].push(before);
+      }
+      if (startedTransient) {
         specialReturnRef.current = before;
-        loadGeneration.current++;
-        if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
-        void store('auto', before);
+        if (!readingSession) {
+          loadGeneration.current++;
+          if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
+          void store('auto', before);
+        }
         audio.musicRef.current?.pause();
         setAuto(false);
       } else if (!story.scenes[next.currentSceneId].transient) {
@@ -615,19 +688,44 @@ function Game({
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
   }, [move]);
-  function applyLoaded(next: GameState) {
-    specialReturnRef.current = null;
-    loadGeneration.current++;
-    if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
+  function resetReader() {
     setAuto(false);
     setSkip(false);
     setDialogueHidden(false);
-    setState(next);
     setNonce((n) => n + 1);
-    setStarted(true);
     setPanel(null);
     setPending(null);
+    setSettlement(null);
+  }
+  function applyLoaded(next: GameState, session?: ReadingSession) {
+    if (session) {
+      readingReturnRef.current = null;
+      setReadingStates((states) => ({ ...states, [session]: next }));
+    } else {
+      campaignReturnRef.current = null;
+      loadGeneration.current++;
+      if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
+      setCampaignState(next);
+      setPlaying(true);
+    }
+    setReadingSession(session);
+    resetReader();
     notify('已載入進度。');
+  }
+  function endRouteReading() {
+    readingReturnRef.current = null;
+    setReadingSession(undefined);
+    resetReader();
+    notify('');
+  }
+  function resetReadingChoice(index: number) {
+    if (!settings.storyUnlocked || !readingSession || index < 0) return;
+    const history = choiceCheckpoints.current[readingSession];
+    const checkpoint = history[index];
+    if (!checkpoint) return;
+    choiceCheckpoints.current[readingSession] = history.slice(0, index);
+    applyLoaded(checkpoint, readingSession);
+    notify('已回到選擇前。');
   }
   function requestLoad(r: SaveRecord) {
     try {
@@ -640,23 +738,35 @@ function Game({
       notify('無法讀取此存檔：' + String(e));
     }
   }
-  async function readSection(id: string, current: boolean) {
+  async function readSection(id: string, current: boolean, route?: ReadingRoute) {
     if (directoryBusy) return;
+    const session = route ?? (readingSession === 'SHARED' ? readingSession : undefined);
+    if (session && !settings.storyUnlocked) return;
     if (current) {
-      applyLoaded(stateRef.current);
+      applyLoaded(stateRef.current, session);
       notify('');
+      return;
+    }
+    if (session) {
+      try {
+        applyLoaded(openDirectorySection(story, readingStates[session], id, true, route), session);
+        notify('');
+        window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+      } catch {
+        notify('請先完成這條世界線前面的小節。');
+      }
       return;
     }
     setDirectoryBusy(true);
     try {
-      const snapshot = specialReturnRef.current ?? stateRef.current;
+      const snapshot = campaignReturnRef.current ?? campaignState;
       const next = openDirectorySection(
         story,
-        started ? snapshot : initialState(story),
+        playing ? snapshot : initialState(story),
         id,
         settings.storyUnlocked
       );
-      if (started) {
+      if (playing) {
         loadGeneration.current++;
         if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
         await backupSave({
@@ -736,13 +846,17 @@ function Game({
   }
   async function returnToTitle() {
     if (directoryBusy) return;
+    if (readingSession && !playing) {
+      endRouteReading();
+      return;
+    }
     setDirectoryBusy(true);
     setAuto(false);
     setSkip(false);
     try {
       loadGeneration.current++;
       if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
-      const snapshot = specialReturnRef.current ?? stateRef.current;
+      const snapshot = campaignReturnRef.current ?? campaignState;
       await saveGame({
         slot: 'auto',
         savedAt: new Date().toISOString(),
@@ -751,8 +865,9 @@ function Game({
         state: snapshot,
       });
       await refreshSaves();
+      if (readingSession) endRouteReading();
       setPanel(null);
-      setStarted(false);
+      setPlaying(false);
       setSettlement(null);
       notify('');
       window.scrollTo({ top: 0, behavior: 'auto' });
@@ -879,7 +994,11 @@ function Game({
                       ? 'RESULT · NO CHOICE'
                       : `${sceneNumber} / ${sceneCount}`}
                   </span>
-                  <h2>{scene.title}</h2>
+                  {movieTitle && <span className="scene-act-title"> · {movieTitle}</span>}
+                  <h2>{scripture?.text ?? scene.title}</h2>
+                  {scripture && (
+                    <span className="scene-scripture-reference">{scripture.reference}</span>
+                  )}
                 </div>
                 <span className="scene-progress">
                   {String(state.currentSegmentIndex + 1).padStart(2, '0')} /{' '}
@@ -893,12 +1012,15 @@ function Game({
                       <p className="committed-choice">已選擇：{committedChoice.text}</p>
                       <button
                         onClick={() => {
-                          applyLoaded(continueCommittedChoice(story, state));
+                          applyLoaded(continueCommittedChoice(story, state), readingSession);
                           notify('');
                         }}
                       >
                         繼續已選擇的路線 <b>↗</b>
                       </button>
+                      {choiceToReset >= 0 && (
+                        <button onClick={() => resetReadingChoice(choiceToReset)}>重新選擇</button>
+                      )}
                     </>
                   ) : (
                     visibleChoices(story, state).map((c, i) => (
@@ -929,19 +1051,10 @@ function Game({
                   </span>
                   <h3>{completionTitle}</h3>
                   {completionSubtitle && (
-                    <p
-                      className={
-                        scene.completion.scope === 'CHAPTER'
-                          ? 'chapter-subtitle'
-                          : 'scripture-reference'
-                      }
-                    >
-                      {completionSubtitle}
-                    </p>
+                    <p className="chapter-subtitle">{completionSubtitle}</p>
                   )}
                   <p>{previewLabel}</p>
                   {previewSubtitle && <p className="chapter-subtitle">{previewSubtitle}</p>}
-                  {previewReference && <p className="scripture-reference">{previewReference}</p>}
                   <small>
                     政治點數 {state.campaign?.politicalPoints ?? '待設定'} · 動盪{' '}
                     {state.campaign?.unrest ?? '待設定'} ·{' '}
@@ -1020,6 +1133,14 @@ function Game({
                     </span>
                   )}
                   <div className="dialogue-controls">
+                    {scene.specialEnding === 'ARCANA_06' && lastChoiceToReset >= 0 && (
+                      <button
+                        className="ending-reset"
+                        onClick={() => resetReadingChoice(lastChoiceToReset)}
+                      >
+                        重置上一個選項
+                      </button>
+                    )}
                     <button
                       aria-pressed={auto}
                       onClick={() => {
@@ -1068,13 +1189,27 @@ function Game({
       </div>
       {started && (
         <nav className="toolbar" aria-label="遊戲選單">
-          <span className="session-label">{started ? 'READING SESSION' : 'YOUR STORY AWAITS'}</span>
+          <span className="session-label">
+            {readingRoute
+              ? `自由閱讀 · ${readingRoutes[readingRoute]}`
+              : readingSession
+                ? '自由閱讀'
+                : 'READING SESSION'}
+          </span>
           <div>
             {controls.map(([p, label]) => (
               <button key={p} onClick={() => open(p)}>
                 {label}
               </button>
             ))}
+            {scene.specialEnding !== 'ARCANA_06' && lastChoiceToReset >= 0 && (
+              <button
+                disabled={directoryBusy}
+                onClick={() => resetReadingChoice(lastChoiceToReset)}
+              >
+                重置上一個選項
+              </button>
+            )}
             <button disabled={directoryBusy} onClick={() => void returnToTitle()}>
               返回標題
             </button>
@@ -1156,13 +1291,17 @@ function Game({
           {panel === 'saves' && (
             <SaveSlots
               records={records}
-              onSave={async (id) => {
-                if (!started) {
-                  notify('請先開始遊戲。');
-                  return;
-                }
-                await store(id, stateRef.current);
-              }}
+              onSave={
+                readingSession
+                  ? undefined
+                  : async (id) => {
+                      if (!started) {
+                        notify('請先開始遊戲。');
+                        return;
+                      }
+                      await store(id, stateRef.current);
+                    }
+              }
               onLoad={requestLoad}
               onExport={download}
               onImport={(file) => void importFile(file)}
@@ -1189,11 +1328,14 @@ function Game({
             <ChapterDirectory
               story={story}
               meta={meta}
-              state={state}
+              state={campaignState}
               started={started}
               busy={directoryBusy}
               unlocked={settings.storyUnlocked}
-              onRead={(id, current) => void readSection(id, current)}
+              readingSession={readingSession}
+              readingStates={readingStates}
+              onExitReading={endRouteReading}
+              onRead={(id, current, route) => void readSection(id, current, route)}
             />
           )}
           {panel === 'access' && (
@@ -1204,7 +1346,10 @@ function Game({
                 setSettings((s) => ({ ...s, storyUnlocked: true }));
                 return true;
               }}
-              onLock={() => setSettings((s) => ({ ...s, storyUnlocked: false }))}
+              onLock={() => {
+                if (readingSession) endRouteReading();
+                setSettings((s) => ({ ...s, storyUnlocked: false }));
+              }}
             />
           )}
           {(panel === 'gallery' || panel === 'endings') && (

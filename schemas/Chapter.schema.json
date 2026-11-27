@@ -483,6 +483,10 @@
               "additionalProperties": false
             }
           },
+          "sumSettlementUnrest": {
+            "type": "boolean",
+            "const": true
+          },
           "conditionalNext": {
             "type": "object",
             "properties": {

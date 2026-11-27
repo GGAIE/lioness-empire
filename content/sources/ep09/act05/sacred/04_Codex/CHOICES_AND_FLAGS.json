@@ -1,0 +1,884 @@
+{
+  "chapter": "EP09",
+  "act": "ACT05",
+  "route": "SACRED",
+  "title_zh": "王國的新席位",
+  "version": "1.0",
+  "gate": {
+    "read_only": [
+      "ROUTE_06=SACRED",
+      "ACT04_NILS_INTERMEDIARY in {SHALIA,TAMARA}"
+    ],
+    "source_act": "ACT04 v1.1",
+    "no_new_route_choice": true
+  },
+  "political_delta_range": [
+    -40,
+    20
+  ],
+  "unrest_delta_range": [
+    -12,
+    36
+  ],
+  "unrest_rules": "依每項政治選擇結算，交全域引擎 clamp 0..100；政治歸零的既有 BAD END 由全域引擎處理",
+  "political_choices": [
+    {
+      "id": "P01",
+      "scene_id": "SC01",
+      "topic": "落單貴族陳情轉介",
+      "once_per_choice": true,
+      "options": [
+        {
+          "code": "A",
+          "label": "王室設統一受理卷號，教會與司法同步回覆",
+          "political_delta": 4,
+          "unrest_delta": 3,
+          "narrative_effect": "王室迅速接住政治責任，但讓更多舊貴族知道可以向王都發聲，地方抱怨略升"
+        },
+        {
+          "code": "B",
+          "label": "按照既定轉介程序低調辦理",
+          "political_delta": 0,
+          "unrest_delta": -2,
+          "narrative_effect": "秩序較安定，王室不搶風頭"
+        },
+        {
+          "code": "C",
+          "label": "先口頭答應快速解決，卷宗卻遲延交接",
+          "political_delta": -8,
+          "unrest_delta": 7,
+          "narrative_effect": "過度模糊承諾導致舊貴族抱怨、王室信用受損"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "scene_id": "SC02",
+      "topic": "霍爾斯特捐款與會籍交換",
+      "once_per_choice": true,
+      "options": [
+        {
+          "code": "A",
+          "label": "將支持案公開記錄，迅速完成王室人事核定",
+          "political_delta": 6,
+          "unrest_delta": 4,
+          "narrative_effect": "政治資源立即入手，捐助與議員安排公開並列也引發利益輸送議論"
+        },
+        {
+          "code": "B",
+          "label": "分案核定並完成必要利益揭露",
+          "political_delta": 1,
+          "unrest_delta": -3,
+          "narrative_effect": "政治收益較慢，但外界對行政程序的疑慮降低"
+        },
+        {
+          "code": "C",
+          "label": "倉促承諾額外影響力，導致人事爭議",
+          "political_delta": -9,
+          "unrest_delta": 8,
+          "narrative_effect": "仍給予議員職位，但越權承諾及審查補件造成政治反噬"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "scene_id": "SC04",
+      "topic": "七領地單一舉薦程序",
+      "once_per_choice": true,
+      "options": [
+        {
+          "code": "A",
+          "label": "教會與商會共同提出一份候選名單，議會嚴格核定",
+          "political_delta": 6,
+          "unrest_delta": 5,
+          "narrative_effect": "協調使王室獲政治支持，但舊貴族不滿和新勢力競爭暫時抬升動亂"
+        },
+        {
+          "code": "B",
+          "label": "成立限期的地方提名會議，單一名額稍後核定",
+          "political_delta": 1,
+          "unrest_delta": -4,
+          "narrative_effect": "短期政治收益不多，地方摩擦較低；當幕仍完成合併與名額制度核定"
+        },
+        {
+          "code": "C",
+          "label": "王室過度插手點名候選人，遭議員反彈",
+          "political_delta": -12,
+          "unrest_delta": 11,
+          "narrative_effect": "不改變單一名額，但王室指定人選被質疑不符合既定程序，最後撤回指定、仍按法定流程"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "scene_id": "SC04",
+      "topic": "議決公告與執行監督",
+      "once_per_choice": true,
+      "options": [
+        {
+          "code": "A",
+          "label": "公布權責、申訴及監督摘要，並承擔解釋責任",
+          "political_delta": 4,
+          "unrest_delta": -1,
+          "narrative_effect": "王室獲得程序信用，地方雖仍有爭議但可依法處理"
+        },
+        {
+          "code": "B",
+          "label": "採低調公告並由教會地方窗口執行",
+          "political_delta": 0,
+          "unrest_delta": -3,
+          "narrative_effect": "降低眼前社會摩擦，王室政治曝光度較低"
+        },
+        {
+          "code": "C",
+          "label": "強勢壓縮議場詢答，雖仍保留司法途徑但引發不滿",
+          "political_delta": -11,
+          "unrest_delta": 10,
+          "narrative_effect": "完成議決，但議員與貴族認為程序粗暴、動亂上升"
+        }
+      ]
+    }
+  ],
+  "flavor_choices": [
+    {
+      "id": "F01",
+      "scene_id": "SC01",
+      "context": "雷蒙談舊帳時",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "先問他有哪些原始帳冊",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "先問地方居民如何繳費",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "提醒他用印不等於收得到稅",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "scene_id": "SC01",
+      "context": "雷蒙第一次陳情結尾",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "安撫他的家族名聲",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "請他不要賣掉原始帳",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "開個稅務笑話",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "scene_id": "SC01",
+      "context": "盧西安談商路時",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "關心驛站是否仍然營運",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "問他還認得多少商人",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "笑說鑰匙不能當地契",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "scene_id": "SC01",
+      "context": "盧西安求助結尾",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "讓他留一份經營提案",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "提醒他不要再靠舊通行費",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "調侃他帶來的鑰匙",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "scene_id": "SC01",
+      "context": "康拉德首次要求恢復莊園",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "先確認醫療站還有多少傷患",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "問祖宅的私人產權資料",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "問他要不要當醫療站站長",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "scene_id": "SC01",
+      "context": "康拉德第一次陳情尾聲",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "再次承諾協助核查",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "提醒不可中斷救濟",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "請他先把權杖放下",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "scene_id": "SC02",
+      "context": "聽完提前站隊的家族",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "讚美阿維達終於站穩",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "想起糧食比封爵有用",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "調侃艾琳達成了商會明星",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "scene_id": "SC02",
+      "context": "雷蒙帶來捐款承諾",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "問他真願放下舊稅權",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "問他是否習慣王都",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "看著捐款單打趣",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "scene_id": "SC02",
+      "context": "初見灰鐘塔",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "強調城內位置便利",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "稱讚塔身仍完整",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "用塔當作新政治地標",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "scene_id": "SC02",
+      "context": "確認灰鐘塔修繕責任",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "提醒不可動私人封存處",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "要他保留塔身舊樣",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "請他先修會漏雨的地方",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "scene_id": "SC02",
+      "context": "盧西安往南方之前",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "提醒卡拉談判很精明",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "祝他飛船一路順利",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "問是否需要介紹信",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "scene_id": "SC02",
+      "context": "康拉德最後談合作時",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "提醒合作不等於認輸",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "把產權問題分開",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "用一點不太合時宜的幽默",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "scene_id": "SC04",
+      "context": "聽到唯一舉薦名額時",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "說明七領地現在是一個單位",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "提醒推薦與任職不同",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "用椅子開玩笑",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F14",
+      "scene_id": "SC04",
+      "context": "舊貴族質疑王室承諾",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "指出當初答應的是陳情處理",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "提及卡辛斯基已伏誅",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "讓貴族先看新的行政辦法",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "scene_id": "SC04",
+      "context": "教會商會對唯一席位交涉",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "先聽醫療與安置需求",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "先聽商路重建需求",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "詢問兩邊是否願意共署",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F16",
+      "scene_id": "SC04",
+      "context": "王室司法與教會權責邊界",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "要求法庭保留最後裁決",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "請地方先做公開摘要",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "抱怨法條比人多",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F17",
+      "scene_id": "SC04",
+      "context": "議會完成合併後",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "讓大家照同一規矩來",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "向米椰爾致意",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "期待自己少收幾封信",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "scene_id": "SC05",
+      "context": "艾琳達猶豫信件開頭",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "安慰她只要誠實",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "提醒對方仍可拒絕",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "提醒不要變成公文",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F19",
+      "scene_id": "SC05",
+      "context": "私人信件內容確認",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "肯定她沒有替父親辯解",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "問她是否想附上回郵方式",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "請她改短一點",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    },
+    {
+      "id": "F20",
+      "scene_id": "SC05",
+      "context": "傳話前最後核對",
+      "effect": "none",
+      "options": [
+        {
+          "code": "A",
+          "label": "祝他安好就足夠",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "B",
+          "label": "留意卡拉仍在查舊卷",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        },
+        {
+          "code": "C",
+          "label": "提醒這不是追捕",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "relationship_delta": 0,
+          "persistent_flags": []
+        }
+      ]
+    }
+  ],
+  "read_only_branch": {
+    "id": "INTERMEDIARY_READ",
+    "scene_id": "SC05",
+    "flag": "ACT04_NILS_INTERMEDIARY",
+    "cases": {
+      "SHALIA": {
+        "cg": "CG05-19"
+      },
+      "TAMARA": {
+        "cg": "CG05-20"
+      }
+    },
+    "sets_no_new_intermediary": true
+  },
+  "fixed_events_once": [
+    {
+      "id": "EP09_SACRED_ACT05_HOUSE_HORST_JOINED",
+      "scene_id": "SC02",
+      "description": "霍爾斯特家捐款加入奧莉薇雅派系，取得王室其他人事程序的議員職位",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_GREYBELL_RESTORATION",
+      "scene_id": "SC02",
+      "description": "王都北區城內私人舊塔由霍爾斯特家自費整修，奧莉薇雅保有產權",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_VELLMONT_SOUGHT_KAZIMIR",
+      "scene_id": "SC02",
+      "description": "維爾蒙家南南東方往卡拉丁德羅格找卡拉談合作，不預設成功",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_DUMEL_CHURCH_COOPERATION",
+      "scene_id": "SC02",
+      "description": "杜梅爾家最後願與地方聖光會協商",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_MAVONA_REPORT_RECEIVED",
+      "scene_id": "SC03",
+      "description": "地方教會報告第七家悲劇，敏感細節封存",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_MAVONA_MEMORIAL_HELD",
+      "scene_id": "SC04",
+      "description": "議會默哀，固定無數值、無Choice",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_SEVEN_TERRITORIES_UNIFIED",
+      "scene_id": "SC04",
+      "description": "七領地單一政治單位",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_NOMINATION_SLOTS",
+      "scene_id": "SC04",
+      "value": 1,
+      "description": "唯一地方舉薦名額，非七席",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_CHURCH_GOVERNANCE_RATIFIED",
+      "scene_id": "SC04",
+      "description": "正式議決教會公共職能，王室保主權司法",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_NILS_LETTER_PREPARED",
+      "scene_id": "SC05",
+      "description": "艾琳達私人信已備妥，傳話管道尚未確認可達尼爾斯",
+      "numerical_effect": null
+    },
+    {
+      "id": "EP09_SACRED_ACT05_EASTERN_REPORT_RECEIVED",
+      "scene_id": "SC06",
+      "description": "東線急報收到但未揭露內容、未選支援",
+      "numerical_effect": null
+    }
+  ],
+  "prohibitions": [
+    "No re-election of Shalia/Tamara intermediary",
+    "No Nils identity, death, heir status or Church refuge confirmation",
+    "No council choice to restore seven old nomination slots",
+    "No Church sovereign ownership",
+    "No sex-violence or self-harm visual depiction",
+    "No new East support decision, no TAROT_ROUTE write",
+    "No extra fixed political bonuses beyond P01-P04",
+    "No Avida requesting the restoration of her fief in ACT02"
+  ],
+  "settlement": {
+    "once_guard_key": "EP09_SACRED_ACT05_Pxx_RESOLVED",
+    "political_choices_only": true,
+    "no_replay_double_count": true,
+    "no_act04_reaward": true,
+    "no_mandatory_zero": true
+  }
+}

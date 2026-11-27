@@ -1,0 +1,636 @@
+[
+  {
+    "id": "CG01",
+    "scene": "SC01",
+    "title_en": "A red circle on the southern map",
+    "branch_condition": "ALL",
+    "cast": "Olivia, Finley",
+    "location": "Capital royal regent office",
+    "target_file": "CG01_SC01.png",
+    "prompt_file": "03_CG/Individual/CG01_SC01_A_red_circle_on_the_southern_map.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG02",
+    "scene": "SC01",
+    "title_en": "A measured decision to visit",
+    "branch_condition": "A3_SUCCESS",
+    "cast": "Olivia, Finley",
+    "location": "Regent office",
+    "target_file": "CG02_SC01.png",
+    "prompt_file": "03_CG/Individual/CG02_SC01_A_measured_decision_to_visit.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG03",
+    "scene": "SC01",
+    "title_en": "No useful lead, but still going",
+    "branch_condition": "A3_INFO_FAIL",
+    "cast": "Olivia, Finley",
+    "location": "Regent office",
+    "target_file": "CG03_SC01.png",
+    "prompt_file": "03_CG/Individual/CG03_SC01_No_useful_lead_but_still_going.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG04",
+    "scene": "SC01",
+    "title_en": "The very same airship route again",
+    "branch_condition": "A3_SELF_SEARCH",
+    "cast": "Olivia, Finley",
+    "location": "Regent office",
+    "target_file": "CG04_SC01.png",
+    "prompt_file": "03_CG/Individual/CG04_SC01_The_very_same_airship_route_again.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG05",
+    "scene": "SC01",
+    "title_en": "A regrettable royal letter",
+    "branch_condition": "A3_PRESSURE",
+    "cast": "Olivia, Finley",
+    "location": "Regent office",
+    "target_file": "CG05_SC01.png",
+    "prompt_file": "03_CG/Individual/CG05_SC01_A_regrettable_royal_letter.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG06",
+    "scene": "SC01",
+    "title_en": "Two trustworthy people at the capital",
+    "branch_condition": "ALL",
+    "cast": "Olivia, Hebe, Tamara, Finley",
+    "location": "Regent office",
+    "target_file": "CG06_SC01.png",
+    "prompt_file": "03_CG/Individual/CG06_SC01_Two_trustworthy_people_at_the_capital.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/HEBE_EP08_WORLD_ACT05_ORIGINAL.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG07",
+    "scene": "SC02",
+    "title_en": "Leaving the capital by airship",
+    "branch_condition": "ALL",
+    "cast": "environment only",
+    "location": "Capital airship port and sky",
+    "target_file": "CG07_SC02.png",
+    "prompt_file": "03_CG/Individual/CG07_SC02_Leaving_the_capital_by_airship.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG08",
+    "scene": "SC02",
+    "title_en": "The cabin and the uncertain clues",
+    "branch_condition": "ALL",
+    "cast": "Olivia, Finley",
+    "location": "Airship cabin",
+    "target_file": "CG08_SC02.png",
+    "prompt_file": "03_CG/Individual/CG08_SC02_The_cabin_and_the_uncertain_clues.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG09",
+    "scene": "SC02",
+    "title_en": "Alinda travels independently",
+    "branch_condition": "ALL",
+    "cast": "Alinda",
+    "location": "Separate airship from Kabagand",
+    "target_file": "CG09_SC02.png",
+    "prompt_file": "03_CG/Individual/CG09_SC02_Alinda_travels_independently.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG10",
+    "scene": "SC02",
+    "title_en": "Turbulence and a teacup",
+    "branch_condition": "ALL",
+    "cast": "Olivia, Finley",
+    "location": "Airship cabin",
+    "target_file": "CG10_SC02.png",
+    "prompt_file": "03_CG/Individual/CG10_SC02_Turbulence_and_a_teacup.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG11",
+    "scene": "SC02",
+    "title_en": "First aerial view of Karadin Drogh",
+    "branch_condition": "ALL",
+    "cast": "environment only",
+    "location": "Sky above distant Karadin Drogh",
+    "target_file": "CG11_SC02.png",
+    "prompt_file": "03_CG/Individual/CG11_SC02_First_aerial_view_of_Karadin_Drogh.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG12",
+    "scene": "SC02",
+    "title_en": "Airship disembarkation at the Ninth territory",
+    "branch_condition": "ALL",
+    "cast": "Olivia, Finley, travelers",
+    "location": "Karadin Drogh airship harbor",
+    "target_file": "CG12_SC02.png",
+    "prompt_file": "03_CG/Individual/CG12_SC02_Airship_disembarkation_at_the_Ninth_territory.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG13",
+    "scene": "SC03",
+    "title_en": "Kara welcomes the royal guest",
+    "branch_condition": "ALL",
+    "cast": "Kara, Olivia, Finley",
+    "location": "Kara family manor entrance",
+    "target_file": "CG13_SC03.png",
+    "prompt_file": "03_CG/Individual/CG13_SC03_Kara_welcomes_the_royal_guest.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG14",
+    "scene": "SC03",
+    "title_en": "Alinda arrives on her own",
+    "branch_condition": "ALL",
+    "cast": "Alinda, Olivia, Kara",
+    "location": "Manor stone courtyard",
+    "target_file": "CG14_SC03.png",
+    "prompt_file": "03_CG/Individual/CG14_SC03_Alinda_arrives_on_her_own.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG15",
+    "scene": "SC03",
+    "title_en": "Three powerful women at tea",
+    "branch_condition": "ALL",
+    "cast": "Kara, Alinda, Olivia, Finley",
+    "location": "Manor private tea room",
+    "target_file": "CG15_SC03.png",
+    "prompt_file": "03_CG/Individual/CG15_SC03_Three_powerful_women_at_tea.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG16",
+    "scene": "SC03",
+    "title_en": "Who is actually asking?",
+    "branch_condition": "M01_ANY",
+    "cast": "Kara, Olivia, Alinda",
+    "location": "Manor private tea room",
+    "target_file": "CG16_SC03.png",
+    "prompt_file": "03_CG/Individual/CG16_SC03_Who_is_actually_asking.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG17",
+    "scene": "SC03",
+    "title_en": "The proper admission",
+    "branch_condition": "M02_GOOD",
+    "cast": "Olivia, Kara, Alinda",
+    "location": "Manor tea room",
+    "target_file": "CG17_SC03.png",
+    "prompt_file": "03_CG/Individual/CG17_SC03_The_proper_admission.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG18",
+    "scene": "SC03",
+    "title_en": "The pressure still lingers",
+    "branch_condition": "M02_PRESSURE_NOT_WITHDRAWN",
+    "cast": "Kara, Olivia, Alinda",
+    "location": "Manor tea room",
+    "target_file": "CG18_SC03.png",
+    "prompt_file": "03_CG/Individual/CG18_SC03_The_pressure_still_lingers.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG19",
+    "scene": "SC03",
+    "title_en": "The old family ledgers arrive",
+    "branch_condition": "ALL",
+    "cast": "Kara, servant, Olivia, Alinda",
+    "location": "Manor tea room",
+    "target_file": "CG19_SC03.png",
+    "prompt_file": "03_CG/Individual/CG19_SC03_The_old_family_ledgers_arrive.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG20",
+    "scene": "SC03",
+    "title_en": "Archive corridor to the past",
+    "branch_condition": "ALL",
+    "cast": "environment only",
+    "location": "Kara family manor archives",
+    "target_file": "CG20_SC03.png",
+    "prompt_file": "03_CG/Individual/CG20_SC03_Archive_corridor_to_the_past.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG21",
+    "scene": "SC04",
+    "title_en": "Old records beneath the manor",
+    "branch_condition": "ALL",
+    "cast": "Kara, Alinda, Olivia, Finley",
+    "location": "Manor old archive room",
+    "target_file": "CG21_SC04.png",
+    "prompt_file": "03_CG/Individual/CG21_SC04_Old_records_beneath_the_manor.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG22",
+    "scene": "SC04",
+    "title_en": "A date before the Great War",
+    "branch_condition": "ALL",
+    "cast": "Kara hands, Alinda hands",
+    "location": "Archive table close-up",
+    "target_file": "CG22_SC04.png",
+    "prompt_file": "03_CG/Individual/CG22_SC04_A_date_before_the_Great_War.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG23",
+    "scene": "SC04",
+    "title_en": "Assessing a stale lead",
+    "branch_condition": "M03_ANY",
+    "cast": "Olivia, Finley, Kara",
+    "location": "Archive room",
+    "target_file": "CG23_SC04.png",
+    "prompt_file": "03_CG/Individual/CG23_SC04_Assessing_a_stale_lead.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG24",
+    "scene": "SC04",
+    "title_en": "Alinda understands why someone might run",
+    "branch_condition": "ALL",
+    "cast": "Alinda, Olivia",
+    "location": "Archive room",
+    "target_file": "CG24_SC04.png",
+    "prompt_file": "03_CG/Individual/CG24_SC04_Alinda_understands_why_someone_might_run.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG25",
+    "scene": "SC04",
+    "title_en": "Kara calmly puts down the cup",
+    "branch_condition": "ALL",
+    "cast": "Kara",
+    "location": "Archive adjoining tea table",
+    "target_file": "CG25_SC04.png",
+    "prompt_file": "03_CG/Individual/CG25_SC04_Kara_calmly_puts_down_the_cup.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG26",
+    "scene": "SC04",
+    "title_en": "A different question emerges",
+    "branch_condition": "ALL",
+    "cast": "Alinda, Olivia, Finley",
+    "location": "Archive room",
+    "target_file": "CG26_SC04.png",
+    "prompt_file": "03_CG/Individual/CG26_SC04_A_different_question_emerges.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG27",
+    "scene": "SC04",
+    "title_en": "The anonymous letter as bait",
+    "branch_condition": "ALL",
+    "cast": "objects only",
+    "location": "Archive table",
+    "target_file": "CG27_SC04.png",
+    "prompt_file": "03_CG/Individual/CG27_SC04_The_anonymous_letter_as_bait.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG28",
+    "scene": "SC04",
+    "title_en": "Kara preserves her family record",
+    "branch_condition": "ALL",
+    "cast": "Kara, Alinda, Olivia",
+    "location": "Archive table",
+    "target_file": "CG28_SC04.png",
+    "prompt_file": "03_CG/Individual/CG28_SC04_Kara_preserves_her_family_record.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG29",
+    "scene": "SC04",
+    "title_en": "The empty archive doorway",
+    "branch_condition": "ALL",
+    "cast": "environment only",
+    "location": "Manor archive corridor",
+    "target_file": "CG29_SC04.png",
+    "prompt_file": "03_CG/Individual/CG29_SC04_The_empty_archive_doorway.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG30",
+    "scene": "SC05",
+    "title_en": "Who benefits from finding Niels?",
+    "branch_condition": "ALL",
+    "cast": "Kara, Olivia, Alinda, Finley",
+    "location": "Manor private evening council room",
+    "target_file": "CG30_SC05.png",
+    "prompt_file": "03_CG/Individual/CG30_SC05_Who_benefits_from_finding_Niels.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG31",
+    "scene": "SC05",
+    "title_en": "Turning to the anonymous messenger",
+    "branch_condition": "M04_GOOD",
+    "cast": "Olivia, Alinda",
+    "location": "Evening council room",
+    "target_file": "CG31_SC05.png",
+    "prompt_file": "03_CG/Individual/CG31_SC05_Turning_to_the_anonymous_messenger.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG32",
+    "scene": "SC05",
+    "title_en": "Suspicion without a basis",
+    "branch_condition": "M04_BAD",
+    "cast": "Kara, Olivia, Alinda",
+    "location": "Evening council room",
+    "target_file": "CG32_SC05.png",
+    "prompt_file": "03_CG/Individual/CG32_SC05_Suspicion_without_a_basis.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG33",
+    "scene": "SC05",
+    "title_en": "A great lord requests clarity",
+    "branch_condition": "ALL",
+    "cast": "Kara",
+    "location": "Evening council room",
+    "target_file": "CG33_SC05.png",
+    "prompt_file": "03_CG/Individual/CG33_SC05_A_great_lord_requests_clarity.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG34",
+    "scene": "SC05",
+    "title_en": "The final decision",
+    "branch_condition": "M05_ANY",
+    "cast": "Olivia, Alinda, Kara",
+    "location": "Evening council room",
+    "target_file": "CG34_SC05.png",
+    "prompt_file": "03_CG/Individual/CG34_SC05_The_final_decision.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG35",
+    "scene": "SC05",
+    "title_en": "Records preserved, relationships intact",
+    "branch_condition": "ACT04_PASS",
+    "cast": "Kara, Alinda, Olivia",
+    "location": "Manor private council room",
+    "target_file": "CG35_SC05.png",
+    "prompt_file": "03_CG/Individual/CG35_SC05_Records_preserved_relationships_intact.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG36",
+    "scene": "SC05",
+    "title_en": "A polite but costly failure",
+    "branch_condition": "ACT04_FAIL",
+    "cast": "Kara, Alinda, Olivia",
+    "location": "Manor hallway outside council room",
+    "target_file": "CG36_SC05.png",
+    "prompt_file": "03_CG/Individual/CG36_SC05_A_polite_but_costly_failure.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG37",
+    "scene": "SC06",
+    "title_en": "Airship home to the capital",
+    "branch_condition": "ALL",
+    "cast": "environment only",
+    "location": "Air over Capital",
+    "target_file": "CG37_SC06.png",
+    "prompt_file": "03_CG/Individual/CG37_SC06_Airship_home_to_the_capital.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG38",
+    "scene": "SC06",
+    "title_en": "The capital in reliable hands",
+    "branch_condition": "ALL",
+    "cast": "Hebe, Tamara, Olivia, Finley",
+    "location": "Capital regent office",
+    "target_file": "CG38_SC06.png",
+    "prompt_file": "03_CG/Individual/CG38_SC06_The_capital_in_reliable_hands.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/HEBE_EP08_WORLD_ACT05_ORIGINAL.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG39",
+    "scene": "SC06",
+    "title_en": "Tamara knows the old scandal",
+    "branch_condition": "ALL",
+    "cast": "Tamara, Olivia, Hebe",
+    "location": "Capital office",
+    "target_file": "CG39_SC06.png",
+    "prompt_file": "03_CG/Individual/CG39_SC06_Tamara_knows_the_old_scandal.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/HEBE_EP08_WORLD_ACT05_ORIGINAL.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG40",
+    "scene": "SC06",
+    "title_en": "Kara in the rain, a memory retold",
+    "branch_condition": "FLASHBACK",
+    "cast": "Kara, Ninth Order guards, exterior only",
+    "location": "Old rebel manor gate in Karadin Drogh",
+    "target_file": "CG40_SC06.png",
+    "prompt_file": "03_CG/Individual/CG40_SC06_Kara_in_the_rain_a_memory_retold.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/KARA_KAZIMIR_CHARACTER_SHEET_v0.1.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG41",
+    "scene": "SC06",
+    "title_en": "Council files return to Olivia",
+    "branch_condition": "ALL",
+    "cast": "Hebe, Olivia, Tamara, Finley",
+    "location": "Capital office",
+    "target_file": "CG41_SC06.png",
+    "prompt_file": "03_CG/Individual/CG41_SC06_Council_files_return_to_Olivia.md",
+    "reference_files": [
+      "04_CHARACTER_REFERENCES/HEBE_EP08_WORLD_ACT05_ORIGINAL.png"
+    ],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": "CG42",
+    "scene": "SC06",
+    "title_en": "Two separate envelopes, two separate futures",
+    "branch_condition": "ALL",
+    "cast": "objects only",
+    "location": "Regent desk at capital",
+    "target_file": "CG42_SC06.png",
+    "prompt_file": "03_CG/Individual/CG42_SC06_Two_separate_envelopes_two_separate_futures.md",
+    "reference_files": [],
+    "generated": false,
+    "dimensions": "1920x1080",
+    "aspect_ratio": "16:9"
+  }
+]

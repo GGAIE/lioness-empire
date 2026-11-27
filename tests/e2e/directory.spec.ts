@@ -11,18 +11,18 @@ test('chapter and act summaries collapse, pending acts are readable as placehold
   await expect(page.locator('.directory-chapter > details[open]')).toHaveCount(0);
   await page.getByRole('button', { name: '展開全部', exact: true }).click();
   await expect(page.locator('.directory-chapter > details[open]')).toHaveCount(13);
-  await expect(page.locator('.directory-act[open]')).toHaveCount(61);
-  await expect(page.locator('.directory-sections li')).toHaveCount(156);
+  await expect(page.locator('.directory-act[open]')).toHaveCount(62);
+  await expect(page.locator('.directory-sections li')).toHaveCount(265);
   const chapter = page
     .locator('.directory-chapter')
     .filter({ has: page.getByRole('heading', { name: 'The Call', exact: true }) });
   await expect(chapter).toContainText('已提供 5 / 5 幕');
   const act = chapter
     .locator('.directory-act')
-    .filter({ has: page.getByRole('heading', { name: '第二幕 · 人心籌算自己的道路', exact: true }) });
+    .filter({ has: page.getByRole('heading', { name: '第二幕 · The Farewell', exact: true }) });
   await expect(act.getByRole('button')).toHaveCount(5);
-  await expect(act.getByRole('button', { name: /學院與王室/ })).toBeDisabled();
-  await expect(act.getByRole('button', { name: /同行者/ })).toBeDisabled();
+  await expect(act.getByRole('button', { name: /豈不先坐下酌量/ })).toBeDisabled();
+  await expect(act.getByRole('button', { name: /兩個人總比一個人好/ })).toBeDisabled();
   await page.getByRole('button', { name: '收合全部', exact: true }).click();
   await expect(page.locator('.chapter-directory details[open]')).toHaveCount(0);
   await chapter.locator(':scope > details > summary').click();
@@ -31,12 +31,12 @@ test('chapter and act summaries collapse, pending acts are readable as placehold
     path: `docs/screenshots/${info.project.name}-chapter-directory.png`,
     fullPage: true,
   });
-  await act.getByRole('button', { name: /不能帶走的研究室/ }).click();
+  await act.getByRole('button', { name: /也不能帶甚麼去/ }).click();
   await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', 'EP01_ACT02_SC02');
   await expect(page.getByTestId('scene-cg')).toHaveAttribute('src', /ACT02_SC02_01_v0.2.png$/);
   await page.getByRole('button', { name: '章節', exact: true }).click();
   const current = page.locator('.directory-sections button.is-current');
-  await expect(current).toContainText('不能帶走的研究室');
+  await expect(current).toContainText('也不能帶甚麼去');
   await expect(current).toContainText('繼續本節');
   await current.click();
   await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', 'EP01_ACT02_SC02');
@@ -53,14 +53,14 @@ test('navigation saves the old position, restores its backup and keeps committed
   await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
   await openActFromDirectory(page, 2);
   await page.getByRole('button', { name: '章節', exact: true }).click();
-  await page.getByRole('button', { name: /王都的研究工作/ }).click();
+  await page.getByRole('button', { name: /要盡力去做/ }).click();
   for (let i = 0; i < story.scenes.EP01_ACT02_SC03.segments.length - 1; i++)
     await page.getByRole('button', { name: '推進對話', exact: true }).click();
   await page.getByRole('button', { name: /先確認父王病況與王室正式授權/ }).click();
   await page.getByRole('button', { name: '推進對話', exact: true }).click();
   const savedText = await page.getByTestId('dialogue-text').textContent();
   await page.getByRole('button', { name: '章節', exact: true }).click();
-  await page.getByRole('button', { name: /不能帶走的研究室/ }).click();
+  await page.getByRole('button', { name: /也不能帶甚麼去/ }).click();
   await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', 'EP01_ACT02_SC02');
   await page.getByRole('button', { name: '存讀檔', exact: true }).click();
   const backup = page.locator('.backup-list p').filter({ hasText: '章節切換前 · 王都的研究工作' });
@@ -75,9 +75,9 @@ test('navigation saves the old position, restores its backup and keeps committed
     'EP01_ACT02_SC03_COMMON'
   );
   await page.getByRole('button', { name: '章節', exact: true }).click();
-  await page.getByRole('button', { name: /不能帶走的研究室/ }).click();
+  await page.getByRole('button', { name: /也不能帶甚麼去/ }).click();
   await page.getByRole('button', { name: '章節', exact: true }).click();
-  await page.getByRole('button', { name: /王都的研究工作/ }).click();
+  await page.getByRole('button', { name: /要盡力去做/ }).click();
   for (let i = 0; i < story.scenes.EP01_ACT02_SC03.segments.length - 1; i++)
     await page.getByRole('button', { name: '推進對話', exact: true }).click();
   await expect(page.locator('.committed-choice')).toContainText('先確認父王病況與王室正式授權');

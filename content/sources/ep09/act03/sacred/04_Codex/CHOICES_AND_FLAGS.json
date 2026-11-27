@@ -1,0 +1,380 @@
+{
+  "main_choice": {
+    "id": "R01",
+    "type": "route",
+    "options": [
+      {
+        "key": "A",
+        "route": "church",
+        "next": "SC02-A"
+      },
+      {
+        "key": "B",
+        "route": "finley",
+        "next": "SC02-B"
+      }
+    ]
+  },
+  "trade_choices": [
+    {
+      "scene_id": "SC05-A",
+      "id": "T_A",
+      "valid": [
+        "A",
+        "B"
+      ],
+      "invalid_retry": [
+        "C"
+      ],
+      "political_delta_once": -10
+    },
+    {
+      "scene_id": "SC04-B",
+      "id": "T_B",
+      "valid": [
+        "A",
+        "B"
+      ],
+      "invalid_retry": [
+        "C"
+      ],
+      "political_delta_once": -10
+    }
+  ],
+  "flavor_choices": [
+    {
+      "id": "F01",
+      "scene_id": "SC01",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "先把信放近一點，我眼睛沒那麼好。",
+          "response": "芬利把信挪到她手邊，順便把墨水瓶拿遠些。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "瓦肯家今年的麻煩也太密集了吧。",
+          "response": "芬利沒有接話，只是又抽出一張附頁。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "先別傳出去，至少等我們查到東西。",
+          "response": "芬利點頭，將收件名單扣在文件底下。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "scene_id": "SC02-A",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "希望這回真的查得到東西。",
+          "response": "米椰爾答應會盡快通知；奧莉薇雅的笑容沒有變。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "芬利，你記得把借調名單抄一份。",
+          "response": "芬利答應，順手記下兩人的回任期限。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "這些文件別再送錯辦公室了。",
+          "response": "芬利點頭，說封口與遞送會由他親自確認。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "scene_id": "SC03-A",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "報告先留著，至少來源有記錄。",
+          "response": "芬利把來源頁折上標籤，說仍可作輔助背景。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "我比較在意那兩位文書官什麼時候回來。",
+          "response": "芬利翻出借調期限，答應今天就寫信追問。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "你幫我看看是不是漏了一整冊。",
+          "response": "芬利真的檢查了封套，確認沒有漏頁。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "scene_id": "SC04-A",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "拜託妳，先幫我約個時間。",
+          "response": "塔馬拉說使節下午就有空，還問要不要她帶路。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "妳那頓飯是在哪吃的？下次我請。",
+          "response": "塔馬拉報出一家小酒館，補上一句『真的沒多貴』。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "以後有瓦肯家的八卦，妳記得先講。",
+          "response": "塔馬拉說『妳工作時不是不愛聽嗎』，奧莉薇雅只好認輸。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "scene_id": "SC05-A",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "第九團打算派多少商隊進來？",
+          "response": "特使展示預估的運輸批次，表示須依實際修路進度調整。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "倉庫由誰出資？",
+          "response": "特使回答設施原則上由第九團出資營運。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "地方居民能不能參與生意？",
+          "response": "特使表示願與地方商會協作，但不得排除原有商人。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "scene_id": "SC06-A",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "辛苦你跑這趟。",
+          "response": "特使致意，表示會將簽收時間記錄清楚。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "請替我向卡拉問好。",
+          "response": "特使點頭，說卡拉也期待交易能順利開始。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "回信別忘了把合約附件帶齊。",
+          "response": "特使核對封套清單，將副本交給芬利。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "scene_id": "SC02-B",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "先把七領地的商路圖帶上。",
+          "response": "芬利拿出已畫好路線的圖，說他其實準備好了。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "你可別讓我白跑那麼遠。",
+          "response": "芬利說至少那邊有好茶，氣得奧莉薇雅笑了。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "幫我提醒一下，我們是去談繼承資料。",
+          "response": "芬利說『我記得，但卡拉不一定只談這件事』。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "scene_id": "SC03-B",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "妳這裡比我想像中熱鬧。",
+          "response": "卡拉指向正在卸貨的商隊，說最近商路又忙起來。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "有沒有茶？一路坐車有點累。",
+          "response": "卡拉讓人送上熱茶，還提醒別燙到。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "我們直接看地圖吧。",
+          "response": "卡拉笑著把椅子讓開，說地圖已經在裡面。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "scene_id": "SC04-B",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "路壞了誰出錢修？",
+          "response": "卡拉拿出維修分攤草案，芬利記下待核條款。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "原有商會有沒有席位？",
+          "response": "卡拉同意地方商會保有議價與參與權。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "運費能降到什麼程度？",
+          "response": "卡拉說要等轉運站成形才算得準，拒絕空口保證。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "scene_id": "SC05-B",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "有消息就照正式管道通知我。",
+          "response": "卡拉點頭，說她也不想來回追文書。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "下次換妳來王都喝茶。",
+          "response": "卡拉答應，還問王都現在有沒有像樣的點心。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "商路做起來，記得讓地方人有好處。",
+          "response": "卡拉收起契約，說生意要做得久，本來就不能只讓一邊賺。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "scene_id": "SC06-C",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "先給她最能核實的那幾頁。",
+          "response": "芬利將來源紀錄放到最前面。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "把仍有疑點的地方標得清楚一點。",
+          "response": "芬利以不同墨色標記尚未核實的部分。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "再補一張來源清單給她。",
+          "response": "芬利多抄一份目錄，供艾琳達日後逐項查證。",
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "scene_id": "SC07-C",
+      "kind": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "有要調的檔案就請芬利幫忙。",
+          "response": "艾琳達點頭，把來源目錄放在封套最上面。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "別急，這些東西可以慢慢看。",
+          "response": "艾琳達說她會安排時間，一份一份核對。",
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "必要的時候，記得先保護相關證人。",
+          "response": "艾琳達答應先安排保密接洽，不會貿然公開。",
+          "next": "CONVERGE"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "C_CHURCH",
+      "route": "church",
+      "delta_political": -40,
+      "once": true
+    },
+    {
+      "event_id": "C_KARA_TRADE",
+      "route": "both",
+      "delta_political": -10,
+      "once": true
+    },
+    {
+      "event_id": "E_DELIVER",
+      "route": "both",
+      "delta_political": 15,
+      "once": true,
+      "unlock": "act04_second_half_unlocked"
+    }
+  ],
+  "relationship_delta_alinda": 0
+}

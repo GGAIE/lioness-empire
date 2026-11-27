@@ -1,0 +1,60 @@
+{
+  "start": {
+    "church": "SC01-A",
+    "finley": "SC01-B"
+  },
+  "join": "SC02",
+  "common": [
+    "SC02",
+    "SC03",
+    "SC04",
+    "SC05",
+    "SC06",
+    "SC07",
+    "SC08",
+    "SC09",
+    "SC10",
+    "SC11",
+    "SC12",
+    "SC13"
+  ],
+  "second_split": {
+    "church": "SC14-A",
+    "finley": "SC14-B"
+  },
+  "end_common": [
+    "SC15",
+    "SC16"
+  ],
+  "intermediary_options": [
+    "SHALIA",
+    "TAMARA"
+  ],
+  "main_outcomes": {
+    "AAAAA": "great_success",
+    "CCCCC": "great_failure",
+    "other": "mixed"
+  },
+  "political_junctures": [
+    {
+      "scene_id": "SC07",
+      "choice_id": "L01"
+    },
+    {
+      "scene_id": "SC08",
+      "choice_id": "L02"
+    },
+    {
+      "scene_id": "SC09",
+      "choice_id": "L03"
+    },
+    {
+      "scene_id": "SC10",
+      "choice_id": "L04"
+    },
+    {
+      "scene_id": "SC11",
+      "choice_id": "L05"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "errors": [],
   "counts": {
-    "dialogue": 9146,
-    "thoughts": 77,
-    "narration": 3804,
+    "dialogue": 10417,
+    "thoughts": 84,
+    "narration": 4211,
     "fixed": 137
   },
   "retainedQuotes": [
@@ -299,6 +299,18 @@
       "sceneId": "EP08_ACT05_SC04_S_FL09_COMMON",
       "segmentId": "L003",
       "text": "她們都站起身。會談沒有走向公開決裂，也沒有通往一份漂亮的新條約。真正重要的差別，藏在她們對「今日已經同意到哪一步」的理解裡。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP09_ACT03_SC04_S_A",
+      "segmentId": "L002",
+      "text": "塔馬拉拿著城門巡防的換班單走進來，話說到一半，就聽見桌邊有人提起「尼爾斯」。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC01_W",
+      "segmentId": "L001",
+      "text": "裂谷的戰報終於不再一天送來三次，但奧莉維亞的桌子並沒有因此變空。第九騎士團領地「卡拉丁・德羅格」被紅筆圈了兩道；旁邊，是艾琳達交來的那封匿名信的抄本。",
       "reason": "NARRATIVE_REFERENCE"
     }
   ]

@@ -112,7 +112,7 @@ for (const [answer, f1] of [
             const buttons = page.getByLabel('劇情選項').getByRole('button');
             await expect(buttons).toHaveCount(n === 6 ? 2 : 3);
             if (n === 6) {
-              await expect(buttons.nth(0)).toContainText('「我知道塔馬拉那邊好像有。」');
+              await expect(buttons.nth(0)).toContainText('「我知道塔瑪拉那邊好像有。」');
               await expect(buttons.nth(1)).toContainText('「裝傻。」');
               if (answer === 'A') {
                 await page.screenshot({
@@ -130,7 +130,7 @@ for (const [answer, f1] of [
     expect(paragraphs).toBeGreaterThan(150);
     expect([choices, cues]).toEqual([6, 25]);
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-      '第三幕〈未曾聽完先回答的，便是他的愚昧和羞辱〉'
+      '第三幕〈Everything Everywhere All at Once〉'
     );
     await expect(page.getByRole('alertdialog')).toHaveCount(0);
     await expect(page.getByRole('button', { name: '查看章末結算提醒', exact: true })).toHaveCount(
@@ -138,7 +138,13 @@ for (const [answer, f1] of [
     );
     await expect(page.getByTestId('background-music')).toHaveJSProperty('paused', false);
     await page.getByRole('button', { name: '鑑賞', exact: true }).click();
-    await expect(page.getByRole('dialog').getByRole('img')).toHaveCount(25);
+    const gallery = page.getByRole('dialog');
+    await gallery.getByLabel('章節', { exact: true }).selectOption('EP04');
+    await gallery.getByLabel('幕', { exact: true }).selectOption('ACT02');
+    await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toHaveText('共 25 張 · 已解鎖 25 張');
+    await expect(gallery.locator('.gallery-grid img')).toHaveCount(24);
+    await gallery.getByRole('button', { name: '下一頁', exact: true }).click();
+    await expect(gallery.locator('.gallery-grid img')).toHaveCount(1);
     await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
     await page.getByRole('button', { name: '存讀檔', exact: true }).click();
     const slot = page

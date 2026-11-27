@@ -218,7 +218,9 @@ export function markRead(story: Story, state: GameState): GameState {
   if (n.currentSegmentIndex === visibleSegments(story, n).length - 1) {
     let pointsSettled = false;
     let deferredPoints = 0;
-    const completion = story.scenes[n.currentSceneId].completionEffects;
+    let deferredUnrest = 0;
+    const scene = story.scenes[n.currentSceneId];
+    const completion = scene.completionEffects;
     if (completion && evaluate(n, completion.when)) {
       pointsSettled ||= completion.effects.some((e) => e.type === 'points');
       if (story.manifest.resourceExhaustionEnding) {
@@ -234,26 +236,33 @@ export function markRead(story: Story, state: GameState): GameState {
     }
     // Each conditional group uses the state at its boundary, preserving the
     // established flag ordering while exhaustion waits for the entire batch.
-    const settlements = story.scenes[n.currentSceneId].settlements ?? [];
-    for (const settlement of settlements)
+    for (const settlement of scene.settlements ?? [])
       if (evaluate(n, settlement.when)) {
+        let effects = settlement.effects;
+        if (scene.sumSettlementUnrest) {
+          deferredUnrest += effects.reduce(
+            (sum, effect) => sum + (effect.type === 'unrest' ? effect.delta : 0),
+            0
+          );
+          effects = effects.filter((effect) => effect.type !== 'unrest');
+        }
         if (story.manifest.resourceExhaustionEnding) {
-          pointsSettled ||= settlement.effects.some((e) => e.type === 'points');
-          deferredPoints += settlement.effects.reduce(
+          pointsSettled ||= effects.some((e) => e.type === 'points');
+          deferredPoints += effects.reduce(
             (sum, e) => sum + (e.type === 'points' ? e.delta : 0),
             0
           );
           n = applyEffects(
             n,
-            settlement.effects.filter((e) => e.type !== 'points')
+            effects.filter((e) => e.type !== 'points')
           );
-        } else n = applyEffects(n, settlement.effects);
+        } else n = applyEffects(n, effects);
       }
+    if (deferredUnrest !== 0)
+      n = applyEffects(n, [{ type: 'unrest', delta: deferredUnrest, clamp: true }]);
     if (pointsSettled && story.manifest.resourceExhaustionEnding)
       n = applySettlement(story, n, [{ type: 'points', delta: deferredPoints }]);
-    for (const [key, value] of Object.entries(
-      story.scenes[n.currentSceneId].completionFlags ?? {}
-    )) {
+    for (const [key, value] of Object.entries(scene.completionFlags ?? {})) {
       if (!Object.hasOwn(n.flags, key) || typeof n.flags[key] !== typeof value)
         throw Error(`Invalid completion flag ${key}`);
       n.flags[key] = value;

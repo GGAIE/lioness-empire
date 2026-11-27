@@ -1,0 +1,67 @@
+{
+  "version": "v1.1",
+  "script_chars": 18456,
+  "scenes": 18,
+  "flavor_groups": 21,
+  "flavor_options": 63,
+  "political_groups": 5,
+  "political_combinations": 243,
+  "junctures": [
+    {
+      "id": "L01",
+      "scene_id": "SC07",
+      "subject": "商隊與轉運帳冊查核"
+    },
+    {
+      "id": "L02",
+      "scene_id": "SC08",
+      "subject": "兩家調查聯絡及善意擔保"
+    },
+    {
+      "id": "L03",
+      "scene_id": "SC09",
+      "subject": "第九團道路與運輸調度"
+    },
+    {
+      "id": "L04",
+      "scene_id": "SC10",
+      "subject": "歷史原件及核查程序"
+    },
+    {
+      "id": "L05",
+      "scene_id": "SC11",
+      "subject": "後續尋人與飛船支援"
+    }
+  ],
+  "best_case": {
+    "selections": "AAAAA",
+    "political_delta": 40,
+    "unrest_delta": 25,
+    "result_scene": "GREAT_SUCCESS"
+  },
+  "worst_case": {
+    "selections": "CCCCC",
+    "political_delta": -45,
+    "unrest_delta": 33,
+    "result_scene": "GREAT_FAILURE"
+  },
+  "neutral_case": {
+    "selections": "BBBBB",
+    "political_delta": 0,
+    "unrest_delta": -8,
+    "result_scene": "MIXED"
+  },
+  "cg_prompts": 36,
+  "cg_rendered": 0,
+  "original_kara_image": "KARA_KAZIMIR_USER_ORIGINAL.jpeg",
+  "checks": {
+    "flavor_effects_empty": true,
+    "political_scene_distinct": true,
+    "flavor_placeholders_resolved": true,
+    "unique_cg_markers": true,
+    "no_success_failure_route": true,
+    "extremes_exact": true,
+    "conditional_success_failure_cg": true,
+    "all_243_combinations": true
+  }
+}

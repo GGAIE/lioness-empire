@@ -101,6 +101,7 @@ export const SceneSchema = z
     settlements: z
       .array(z.object({ when: ConditionSchema, effects: z.array(EffectSchema).min(1) }).strict())
       .optional(),
+    sumSettlementUnrest: z.literal(true).optional(),
     conditionalNext: z
       .object({ when: ConditionSchema, next: z.string().min(1) })
       .strict()
@@ -177,6 +178,16 @@ export const SceneSchema = z
         code: 'custom',
         message: 'Automatic completion cannot precede a player choice',
       });
+    if (s.sumSettlementUnrest) {
+      const unrest = (s.settlements ?? [])
+        .flatMap((settlement) => settlement.effects)
+        .filter((effect) => effect.type === 'unrest');
+      if (!unrest.length || unrest.some((effect) => !effect.clamp))
+        c.addIssue({
+          code: 'custom',
+          message: 'Summed settlement unrest requires clamped unrest effects',
+        });
+    }
     if (s.conditionalNext && !s.next)
       c.addIssue({ code: 'custom', message: 'Conditional next requires a fallback next' });
     if (s.kind === 'choice' && (s.pov !== 'OLIVIA' || s.chapter === 'EP12' || !s.choices.length))

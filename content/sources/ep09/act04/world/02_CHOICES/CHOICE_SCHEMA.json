@@ -1,0 +1,963 @@
+{
+  "main_choices": [
+    {
+      "id": "M01",
+      "scene": "SC03",
+      "title": "說明拜訪立場",
+      "type": "effective",
+      "scores": {
+        "A": 5,
+        "B": 0,
+        "C": -5
+      },
+      "options": {
+        "A": "瓦肯家的事由艾琳達決定。我是陪她來，也想聽聽妳的意見。",
+        "B": "先談談看吧，事情還沒有那麼明朗。",
+        "C": "既然線索指向這裡，希望第九團能配合王室。"
+      }
+    },
+    {
+      "id": "M02",
+      "scene": "SC03",
+      "title": "處理前幕遺留問題",
+      "type": "effective",
+      "scores": {
+        "A": 5,
+        "B": 0,
+        "C": -10
+      },
+      "branch_specific": {
+        "SUCCESS": {
+          "A": "我已將線索交給艾琳達，這趟只是一起核對舊事。",
+          "B": "接下來就由王室統籌吧。",
+          "C": "既然線索在妳這裡，妳應該負責把人找出來。"
+        },
+        "INFO_FAIL": {
+          "A": "我們之前沒能核實消息，想請妳協助核對舊紀錄。",
+          "B": "妳有沒有聽過尼爾斯？先聊聊就好。",
+          "C": "我們確定人就在這裡，請直接提供下落。"
+        },
+        "SELF_FAIL": {
+          "A": "我前次沒找到本人，但帶回一些線索，這次想請妳核實。",
+          "B": "上次主要是來了解領地狀況的。",
+          "C": "我都親自跑兩次了，第九團總該找到人吧。"
+        },
+        "PRESSURE_FAIL": {
+          "A": "之前的要求不妥，我正式撤回；這次只想請妳協助核對舊事。",
+          "B": "前次措辭造成一些誤會，還是先聊聊吧。",
+          "C": "之前的要求依然有效，請妳優先處理。"
+        }
+      },
+      "special_flag": "W09_A4_PRESSURE_WITHDRAWN only if pressure branch and A"
+    },
+    {
+      "id": "M03",
+      "scene": "SC04",
+      "title": "舊紀錄的證據意義",
+      "type": "effective",
+      "scores": {
+        "A": 10,
+        "B": 0,
+        "C": -10
+      },
+      "options": {
+        "A": "先保存這段投靠紀錄，核對時序，不要當成最新下落。",
+        "B": "資料不夠，先留著，之後再查吧。",
+        "C": "既然來過，就讓當地人全面幫忙找出他。"
+      }
+    },
+    {
+      "id": "M04",
+      "scene": "SC05",
+      "title": "真正的調查方向",
+      "type": "effective",
+      "scores": {
+        "A": 10,
+        "B": 0,
+        "C": -10
+      },
+      "options": {
+        "A": "先追查是誰把消息送到艾琳達手裡，而不是繼續找尼爾斯。",
+        "B": "先把資料收好，觀察新消息。",
+        "C": "尼爾斯可能想爭家產，卡拉也可能知道更多，繼續追問她。"
+      }
+    },
+    {
+      "id": "M05",
+      "scene": "SC05",
+      "title": "最後的政治處置",
+      "type": "effective",
+      "scores": {
+        "A": 10,
+        "B": 0,
+        "C": -15
+      },
+      "options": {
+        "A": "艾琳達自己處理家族事；卡拉保存舊紀錄；王室私下追查匿名消息來源。",
+        "B": "先把這件事擱下，等有新的消息再說。",
+        "C": "請各地領主與騎士團協助追查尼爾斯，必要時公布通緝式協查。"
+      },
+      "must_choose_for_act_success": "A"
+    }
+  ],
+  "flavor_choices": [
+    {
+      "id": "F01",
+      "title": "「南方度假」的回應",
+      "scene": "SC01",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "我只是想去看看不同的風景啦。",
+          "reaction": "**芬利：**「看來還要替您排景點。」 **奧莉薇雅：**「景點就是領主館，滿意嗎？」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "我又不是要去玩。",
+          "reaction": "**芬利：**「那就好，省下旅行報銷的爭議。」 **奧莉薇雅：**「你真的很會破壞氣氛。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "先把船票找好比較實在。",
+          "reaction": "**芬利：**「我就知道。」 **奧莉薇雅：**「知道什麼啦？」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F02",
+      "title": "出發前要準備什麼？",
+      "scene": "SC01",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "讓人把飛船上的茶準備好。",
+          "reaction": "**芬利：**「您至少有一項明確的行政需求。」 **奧莉薇雅：**「茶是治理的基本配備。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "資料再多印一份吧。",
+          "reaction": "**芬利：**「副本已封好。」 **奧莉薇雅：**「你連這個都先想到了？」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "別忘了帶外套。",
+          "reaction": "**芬利：**「南方航線高空很冷。」 **奧莉薇雅：**「我只是突然想起來啦。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F03",
+      "title": "怎麼謝謝兩位留守者？",
+      "scene": "SC01",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "回來請妳們吃頓飯。",
+          "reaction": "**塔瑪拉：**「那我要點最貴的。」 **赫碧：**「我負責挑餐廳呀。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "辛苦了，真的謝謝妳們。",
+          "reaction": "**赫碧：**「哎呀，殿下今天好認真。」 **塔瑪拉：**「好啦，快去吧。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "那文件就拜託別再長出來了。",
+          "reaction": "**塔瑪拉：**「文件又不是會繁殖。」 **芬利：**「以數量來看，很難說。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F04",
+      "title": "看著飛船窗外，奧莉薇雅想到什麼？",
+      "scene": "SC02",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "這片山脈真的漂亮。",
+          "reaction": "**芬利：**「政治地圖以外的風景終於入得了您的眼。」 **奧莉薇雅：**「偶爾也要有點品味嘛。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "這趟交通費可不便宜。",
+          "reaction": "**芬利：**「這趟遠行的成本至少要對得起調查目的。」 **奧莉薇雅：**「你又講到那件事了。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "真希望我可以在船上補眠。",
+          "reaction": "**芬利：**「您有充分時間。」 **奧莉薇雅：**「然後你就會在我閉眼時送來新文件，對吧？」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F05",
+      "title": "想先整理哪一份紙？",
+      "scene": "SC02",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "艾琳達收到的匿名信。",
+          "reaction": "**芬利：**「最初的線索。」 **奧莉薇雅：**「雖然連寄件人是誰都不知道。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "上次的人脈紀錄。",
+          "reaction": "**芬利：**「有些名字會重複。」 **奧莉薇雅：**「這才像麻煩的開始。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "卡拉家族的地方介紹。",
+          "reaction": "**芬利：**「您終於願意先了解主人家。」 **奧莉薇雅：**「我又不是第一次拜訪領主。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F06",
+      "title": "對卡拉的預期",
+      "scene": "SC02",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "希望她至少願意請我們喝茶。",
+          "reaction": "**芬利：**「我相信禮數不成問題。」 **奧莉薇雅：**「那還有救。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "希望這次不要再有一封施壓信。",
+          "reaction": "**芬利：**「這取決於您本人。」 **奧莉薇雅：**「……好啦。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "希望艾琳達別太生氣。",
+          "reaction": "**芬利：**「她最不滿的是別人替她作決定。」 **奧莉薇雅：**「你真的不用重複。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F07",
+      "title": "抵達後的第一個念頭",
+      "scene": "SC02",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "先去打聲招呼吧。",
+          "reaction": "**芬利：**「外交上最正確的一句話。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "先把腳踩回地面。",
+          "reaction": "**芬利：**「您的行程並沒有安排在半空中談判。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "先喝點水。",
+          "reaction": "**芬利：**「已經放在車上了。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F08",
+      "title": "對卡拉的第一句寒暄",
+      "scene": "SC03",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "妳的領主館很漂亮。",
+          "reaction": "**卡拉：**「謝謝。打理起來其實很麻煩。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "這裡的駐軍很有紀律。",
+          "reaction": "**卡拉：**「第九團至少得先把自己的門顧好。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "謝謝妳願意接待我們。",
+          "reaction": "**卡拉：**「應有的禮數而已。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F09",
+      "title": "艾琳達剛下船，要先說什麼？",
+      "scene": "SC03",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "辛苦了，要不要先坐一下？",
+          "reaction": "**艾琳達：**「謝謝，我還行。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "船上有暈嗎？",
+          "reaction": "**艾琳達：**「沒有。我比較擔心接下來要談的事。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "妳的信帶了嗎？",
+          "reaction": "**艾琳達：**「帶了。收得比軍令還仔細。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F10",
+      "title": "芬利端著茶時",
+      "scene": "SC03",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "你也坐下吧。",
+          "reaction": "**芬利：**「謝謝，我站著比較方便拿資料。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "這茶還不錯欸。",
+          "reaction": "**卡拉：**「本地常喝的口味。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "現在好像真的很像開會。",
+          "reaction": "**艾琳達：**「我們不是本來就在開會？」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F11",
+      "title": "交接資料前的一句話",
+      "scene": "SC03",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "那我把抄本拿出來。",
+          "reaction": "**卡拉：**「抄本就好，原件仍由持有人保管。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "我們先喝完茶吧。",
+          "reaction": "**艾琳達：**「好啊，總不急這一分鐘。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "芬利，你先幫忙整理一下。",
+          "reaction": "**芬利：**「已按日期排好了。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F12",
+      "title": "對舊檔案的期待",
+      "scene": "SC03",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "希望有個好消息。",
+          "reaction": "**艾琳達：**「我也希望。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "希望至少日期是清楚的。",
+          "reaction": "**芬利：**「這比您想像得重要。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "希望別再有三個同名者。",
+          "reaction": "**卡拉：**「……你們上次到底查了什麼？」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F13",
+      "title": "聽見「大戰以前」",
+      "scene": "SC04",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "那也太久了吧。",
+          "reaction": "**卡拉：**「所以我說要看日期。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "當年登記的人還在嗎？",
+          "reaction": "**卡拉：**「可能有人記得，但不能把回憶當原件。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "有留下離開時的紀錄嗎？",
+          "reaction": "**芬利：**「目前沒有找到可核對的。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F14",
+      "title": "奧莉薇雅對艾琳達的判斷",
+      "scene": "SC04",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "妳還真懂貴族那套。",
+          "reaction": "**艾琳達：**「這種事不想懂也得懂吧。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "妳這樣講讓我有點冷。",
+          "reaction": "**艾琳達：**「我也不喜歡，但這就是現實啊。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "那就別讓第六團出來嚇人吧。",
+          "reaction": "**艾琳達：**「我本來就沒想帶一整隊來。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F15",
+      "title": "聽見卡拉「除掉了」",
+      "scene": "SC04",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "我想喝口水。",
+          "reaction": "**芬利：**「我替您倒。」 **卡拉：**「請便。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "那我們先回到尼爾斯。",
+          "reaction": "**卡拉：**「正好。我也想知道妳們到底要查什麼。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "……我可能真的不想知道。",
+          "reaction": "**卡拉：**「明智的選擇。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F16",
+      "title": "突然看懂線索時",
+      "scene": "SC04",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "我是不是差點被當成尋人工具？",
+          "reaction": "**芬利：**「至少您終於看見工具是拿來做什麼的。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "難怪我一直覺得哪裡不對。",
+          "reaction": "**卡拉：**「直覺可以有，但要拿證據補上。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "這封信還真會挑時間來。",
+          "reaction": "**艾琳達：**「我才剛打完仗耶，真的。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F17",
+      "title": "是否先休息",
+      "scene": "SC04",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "先讓艾琳達休息一下。",
+          "reaction": "**艾琳達：**「我沒事啦，妳才剛長途搭船過來。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "芬利，把紙收好，別弄亂。",
+          "reaction": "**芬利：**「這次您終於在乎資料順序。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "卡拉，茶還能再來一壺嗎？",
+          "reaction": "**卡拉：**「當然。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F18",
+      "title": "收束檔案室的話題",
+      "scene": "SC04",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "先整理一份不帶名字的時間線。",
+          "reaction": "**芬利：**「我來處理。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "這房間真是愈待愈冷。",
+          "reaction": "**卡拉：**「那回會客廳吧。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "艾琳達，妳還好吧？",
+          "reaction": "**艾琳達：**「嗯。我只是在想，父親到底知道多少。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F19",
+      "title": "聽到「替別人找」",
+      "scene": "SC05",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "這感覺很不爽耶。",
+          "reaction": "**艾琳達：**「難得我們想的一樣。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "誰這麼有本事？",
+          "reaction": "**卡拉：**「現在還不知道，別先替某個人戴帽子。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "早知道不自己跑那一趟。",
+          "reaction": "**芬利：**「這句話的歷史價值相當高。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F20",
+      "title": "紙面上要留什麼提醒",
+      "scene": "SC05",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "不要亂猜寄信人。",
+          "reaction": "**芬利：**「已註記『來源未核實』。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "不要把尼爾斯的名字往外傳。",
+          "reaction": "**艾琳達：**「拜託，這很重要。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "別讓旅費白花。",
+          "reaction": "**卡拉：**「殿下這件事倒是念念不忘。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F21",
+      "title": "會談結束前的一句話",
+      "scene": "SC05",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "謝謝妳願意幫忙，卡拉。",
+          "reaction": "**卡拉：**「我只答應我能做的事。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "艾琳達，這次讓妳跑這麼遠了。",
+          "reaction": "**艾琳達：**「我的家務，本來就該我自己跑。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "芬利，記得把茶帳算進出差。",
+          "reaction": "**芬利：**「這倒是第一件可以依法報銷的事。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F22",
+      "title": "離開領主館時",
+      "scene": "SC05",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "下次來真的只喝茶。",
+          "reaction": "**芬利：**「我會先檢查您是否攜帶匿名信。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "我現在只想上船。",
+          "reaction": "**芬利：**「船票已經備好。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "卡拉這個人真的很難猜。",
+          "reaction": "**芬利：**「大領主通常不靠讓人猜透自己來管理領地。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F23",
+      "title": "回到王都先跟誰打招呼？",
+      "scene": "SC06",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "赫碧，辛苦妳啦。",
+          "reaction": "**赫碧：**「哎呀，不會啦。我家也很樂意幫忙。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "塔瑪拉，有沒有誰找麻煩？",
+          "reaction": "**塔瑪拉：**「沒有。妳不在，大家反而很安分。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "芬利，幫我拿杯茶。",
+          "reaction": "**芬利：**「您果然還是先想到茶。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F24",
+      "title": "奧莉薇雅怎麼反應？",
+      "scene": "SC06",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "所以你早就知道？",
+          "reaction": "**塔瑪拉：**「早知道啊，只是你又沒問。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "拜託妳講重點。",
+          "reaction": "**塔瑪拉：**「好啦，妳別急。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "我是不是該跟妳買一份八卦名冊？",
+          "reaction": "**塔瑪拉：**「那個太危險，不能賣。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    },
+    {
+      "id": "F25",
+      "title": "聽完塔瑪拉的八卦",
+      "scene": "SC06",
+      "type": "flavor",
+      "options": {
+        "A": {
+          "text": "妳這次居然很可靠。",
+          "reaction": "**塔瑪拉：**「什麼叫『這次』啊！」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "B": {
+          "text": "下次情報不如先問妳？",
+          "reaction": "**塔瑪拉：**「我知道的可不是每件都能講。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        },
+        "C": {
+          "text": "至少我們把兩件事分清楚了。",
+          "reaction": "**赫碧：**「嗯。卡拉的舊案不是尼爾斯的事情。」",
+          "ps_delta": 0,
+          "turbulence_delta": 0,
+          "flags": [],
+          "changes_future_options": false
+        }
+      },
+      "effect": "dialogue_only",
+      "local_display_only": true
+    }
+  ],
+  "act03_branches": [
+    "SUCCESS",
+    "INFO_FAIL",
+    "SELF_FAIL",
+    "PRESSURE_FAIL"
+  ],
+  "flavor_choices_never_affect_state": true,
+  "note": "Scores are only committed once at SC05; visible UI must hide numerical scores and answer correctness."
+}

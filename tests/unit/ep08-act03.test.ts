@@ -65,7 +65,7 @@ function start(route: 'SACRED' | 'WORLD', points = 100, unrest = 30, alinda = 3)
   const next = continueChapter(story, restoreSave(state, story).state);
   expect(next.currentSceneId).toBe(`EP08_ACT03_SC01_${route[0]}`);
   expect(chapterDirectory(story, [], next).find((c) => c.id === 'EP08')!.acts[2].title).toBe(
-    route === 'SACRED' ? '不可挪移你鄰舍的地界' : '述說給後代聽'
+    route === 'SACRED' ? 'Princess Mononoke' : 'Only the Brave'
   );
   expect(next.campaign!.politicalPoints).toBe(points);
   expect(next.campaign!.upkeep).toEqual(state.campaign!.upkeep);

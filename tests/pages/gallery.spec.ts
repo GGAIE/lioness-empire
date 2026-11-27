@@ -16,9 +16,12 @@ test('categorizes CGs without revealing locked images and preserves earned colle
   await expect(heading.locator('xpath=following-sibling::*[1]')).toHaveText('王都的召回令');
   await chapter.locator('summary').first().click();
   const firstAct = chapter.locator('.directory-act').filter({
-    has: page.getByRole('heading', { name: /凡事都有定期/ }),
+    has: page.getByRole('heading', { name: /The Princess Diaries/ }),
   });
-  await expect(firstAct.locator('.scripture-reference')).toHaveText('傳道書 3:1');
+  await expect(firstAct.locator('summary .scripture-reference')).toHaveCount(0);
+  await firstAct.locator('summary').click();
+  const scene = firstAct.getByRole('button', { name: /好像黎明的光/ });
+  await expect(scene.locator('.scripture-reference')).toHaveText('箴言 4:18');
   await directory.getByRole('button', { name: '關閉視窗', exact: true }).click();
 
   await page.getByRole('button', { name: '鑑賞', exact: true }).click();
@@ -37,9 +40,12 @@ test('categorizes CGs without revealing locked images and preserves earned colle
   await expect(dialog.locator('.gallery-grid a')).toHaveCount(0);
   await expect(dialog.locator('.locked-image')).toHaveCount(24);
   await expect(dialog.getByLabel('幕', { exact: true }).locator('option:checked')).toContainText(
-    '不可挪移你鄰舍的地界 · 申命記 19:14'
+    '第三幕 · Princess Mononoke'
   );
   await dialog.getByLabel('路線', { exact: true }).selectOption('WORLD');
+  await expect(dialog.getByLabel('幕', { exact: true }).locator('option:checked')).toHaveText(
+    '第三幕 · Only the Brave'
+  );
   await expect(dialog.getByRole('status').filter({ hasText: /^共/ })).toHaveText(
     '共 28 張 · 已解鎖 0 張'
   );
@@ -76,6 +82,9 @@ test('categorizes CGs without revealing locked images and preserves earned colle
   await dialog.getByLabel('章節', { exact: true }).selectOption('EP08');
   await dialog.getByLabel('幕', { exact: true }).selectOption('ACT03');
   await dialog.getByLabel('路線', { exact: true }).selectOption('WORLD');
+  await expect(dialog.getByLabel('幕', { exact: true }).locator('option:checked')).toHaveText(
+    '第三幕 · Only the Brave'
+  );
   await dialog.getByLabel('收藏狀態', { exact: true }).selectOption('UNLOCKED');
   await expect(dialog.getByRole('status').filter({ hasText: /^共/ })).toHaveText(
     '共 1 張 · 已解鎖 1 張'

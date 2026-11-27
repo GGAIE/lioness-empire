@@ -162,7 +162,7 @@ test('remembers song/volume without autoplay and keeps manual music across dialo
     .toBeGreaterThan(time);
   await page.getByRole('button', { name: '章節', exact: true }).click();
   await page.getByRole('button', { name: '展開全部', exact: true }).click();
-  await page.getByRole('button', { name: /不能帶走的研究室/ }).click();
+  await page.getByRole('button', { name: /也不能帶甚麼去/ }).click();
   await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', 'EP01_ACT02_SC02');
   await expect(media).toHaveAttribute('src', /the-lioness-motif.mp3$/);
   await expect(media).toHaveJSProperty('paused', false);

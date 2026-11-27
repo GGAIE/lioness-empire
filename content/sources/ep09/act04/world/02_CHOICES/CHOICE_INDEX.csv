@@ -1,0 +1,31 @@
+﻿id,scene,type,A_score,B_score,C_score,special
+M01,SC03,effective,5,0,-5,
+M02,SC03,effective,5,0,-10,W09_A4_PRESSURE_WITHDRAWN only if pressure branch and A
+M03,SC04,effective,10,0,-10,
+M04,SC05,effective,10,0,-10,
+M05,SC05,effective,10,0,-15,A
+F01,SC01,flavor,0,0,0,dialogue only; never change state
+F02,SC01,flavor,0,0,0,dialogue only; never change state
+F03,SC01,flavor,0,0,0,dialogue only; never change state
+F04,SC02,flavor,0,0,0,dialogue only; never change state
+F05,SC02,flavor,0,0,0,dialogue only; never change state
+F06,SC02,flavor,0,0,0,dialogue only; never change state
+F07,SC02,flavor,0,0,0,dialogue only; never change state
+F08,SC03,flavor,0,0,0,dialogue only; never change state
+F09,SC03,flavor,0,0,0,dialogue only; never change state
+F10,SC03,flavor,0,0,0,dialogue only; never change state
+F11,SC03,flavor,0,0,0,dialogue only; never change state
+F12,SC03,flavor,0,0,0,dialogue only; never change state
+F13,SC04,flavor,0,0,0,dialogue only; never change state
+F14,SC04,flavor,0,0,0,dialogue only; never change state
+F15,SC04,flavor,0,0,0,dialogue only; never change state
+F16,SC04,flavor,0,0,0,dialogue only; never change state
+F17,SC04,flavor,0,0,0,dialogue only; never change state
+F18,SC04,flavor,0,0,0,dialogue only; never change state
+F19,SC05,flavor,0,0,0,dialogue only; never change state
+F20,SC05,flavor,0,0,0,dialogue only; never change state
+F21,SC05,flavor,0,0,0,dialogue only; never change state
+F22,SC05,flavor,0,0,0,dialogue only; never change state
+F23,SC06,flavor,0,0,0,dialogue only; never change state
+F24,SC06,flavor,0,0,0,dialogue only; never change state
+F25,SC06,flavor,0,0,0,dialogue only; never change state

@@ -141,7 +141,7 @@ it('preserves Sacred humanitarian aid in every political answer with eight flavo
       expect(story.scenes[state.currentSceneId].completion).toMatchObject({
         scope: 'ACT',
         nextChapterId: 'EP09',
-        pendingLabel: expect.stringContaining('裂谷兩岸'),
+        nextSceneId: 'EP09_ACT02_SC01_S',
       });
     }
 });

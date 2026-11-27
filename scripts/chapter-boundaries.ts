@@ -1,12 +1,19 @@
 import type { Story, Scene, Condition, Effect } from '../packages/narrative-core/schema';
 import {
   initialState,
+  evaluate,
   visibleSegments,
   markRead,
   continueChapter,
   enterPlayerChapter,
 } from '../packages/narrative-core/engine';
 import { openingCost } from '../packages/narrative-core/campaign';
+
+// EP09 reads the existing secretary seal from earlier chapters. The independent
+// verifier must cover both values and may only admit it as a read-only input.
+const externalBooleanInputs: Readonly<Record<string, readonly string[]>> = {
+  EP09: ['FINLEY_SECRETARY_SEAL'],
+};
 
 const effectsOf = (s: Scene): Effect[] => [
   ...s.choices.flatMap((c) => [
@@ -21,6 +28,52 @@ const effectsOf = (s: Scene): Effect[] => [
     value,
   })),
 ];
+
+type GuardedEffects = { when: Condition; effects: Effect[] };
+
+function closingGuard(
+  { when, effects }: GuardedEffects,
+  allEffects: Effect[],
+  accepts: (key: string) => boolean = () => true
+): (Condition & { path: string }) | undefined {
+  if ('all' in when) {
+    for (const part of when.all) {
+      const guard = closingGuard({ when: part, effects }, allEffects, accepts);
+      if (guard) return guard;
+    }
+    return;
+  }
+  if (!('path' in when) || when.op !== 'eq' || !when.path.startsWith('flags.')) return;
+  const key = when.path.slice(6);
+  if (!accepts(key)) return;
+  const closing = effects.filter((e) => e.type === 'flag' && e.key === key).at(-1);
+  if (
+    closing?.type === 'flag' &&
+    closing.value !== when.value &&
+    !allEffects.some((e) => e.type === 'flag' && e.key === key && e.value === when.value)
+  )
+    return when;
+}
+
+export function settlementDebit(scene: Scene): number {
+  const settlements = scene.settlements ?? [];
+  const effects = settlements.flatMap((entry) => entry.effects);
+  const exclusive = new Map<string, number>();
+  let combined = 0;
+  for (const entry of settlements) {
+    const debit = entry.effects.reduce(
+      (sum, effect) => sum + (effect.type === 'points' ? Math.max(0, -effect.delta) : 0),
+      0
+    );
+    if (!debit) continue;
+    const guard = closingGuard(entry, effects);
+    if (guard) {
+      const key = JSON.stringify(guard);
+      exclusive.set(key, Math.max(debit, exclusive.get(key) ?? 0));
+    } else combined += debit;
+  }
+  return combined + [...exclusive.values()].reduce((sum, debit) => sum + debit, 0);
+}
 
 // Chapters can be checked separately when all decisions depend only on
 // their own newly introduced flags, the locked route, and exhaustively seeded
@@ -55,6 +108,15 @@ export function independentChapters(story: Story): Set<string> {
       )
     )
       continue;
+    const inputs = externalBooleanInputs[chapter.id] ?? [];
+    if (
+      inputs.some(
+        (key) =>
+          typeof story.manifest.flags[key]?.initial !== 'boolean' ||
+          scenes.some((scene) => effectsOf(scene).some((e) => e.type === 'flag' && e.key === key))
+      )
+    )
+      continue;
     const ownFlag = (key: string) =>
       key.startsWith(chapter.id + '_') && !!story.manifest.flags[key];
     const ownCondition = (c?: Condition): boolean =>
@@ -66,29 +128,15 @@ export function independentChapters(story: Story): Set<string> {
           : 'not' in c
             ? ownCondition(c.not)
             : c.path === 'politicalRoute' ||
-              (c.path.startsWith('flags.') && ownFlag(c.path.slice(6))));
+              (c.path.startsWith('flags.') &&
+                (ownFlag(c.path.slice(6)) || inputs.includes(c.path.slice(6)))));
     const ownWrite = (e: Effect) => e.type === 'flag' && ownFlag(e.key);
-    const onceWrite = (p: { when: Condition; effects: Effect[] }) => {
+    const chapterEffects = scenes.flatMap(effectsOf);
+    const onceWrite = (p: GuardedEffects) => {
       if (!ownCondition(p.when)) return false;
       if (p.effects.every(ownWrite)) return true;
-      const c = p.when;
-      if (
-        !('path' in c) ||
-        !c.path.startsWith('flags.') ||
-        c.op !== 'eq' ||
-        !ownFlag(c.path.slice(6))
-      )
-        return false;
-      const key = c.path.slice(6);
-      const writes = p.effects.filter((e) => e.type === 'flag' && e.key === key);
-      const lastWrite = writes.at(-1);
       return (
-        !!lastWrite &&
-        lastWrite.type === 'flag' &&
-        lastWrite.value !== c.value &&
-        !scenes.some((s) =>
-          effectsOf(s).some((e) => e.type === 'flag' && e.key === key && e.value === c.value)
-        ) &&
+        !!closingGuard(p, chapterEffects, ownFlag) &&
         p.effects.every(
           (e) =>
             e.type === 'points' ||
@@ -189,6 +237,23 @@ export function independentChapters(story: Story): Set<string> {
   return eligible;
 }
 
+export function chapterEntryStates(story: Story, entry: string) {
+  const initial = initialState({ ...story, manifest: { ...story.manifest, start: entry } });
+  const condition = story.scenes[entry].availableWhen;
+  if (!condition || evaluate(initial, condition)) return [initial];
+
+  // Published entry scenes can require a locked worldline. Seed each route
+  // admitted by the scene, instead of traversing the story with an unset route.
+  const states = (['SACRED', 'WORLD'] as const).flatMap((route) => {
+    const state = initialState({ ...story, manifest: { ...story.manifest, start: entry } });
+    state.politicalRoute = route;
+    if (state.campaign) state.campaign.politicalRoute = route;
+    return evaluate(state, condition) ? [state] : [];
+  });
+  if (!states.length) throw Error('No valid starting state for ' + entry);
+  return states;
+}
+
 export function independentEntryStates(story: Story, chapter: string) {
   // Certified chapters are acyclic. Follow the most expensive possible path,
   // rather than adding the costs of mutually exclusive scenes. Gains are
@@ -202,7 +267,7 @@ export function independentEntryStates(story: Story, chapter: string) {
     if (!s || s.chapter !== chapter) return 0;
     const own =
       debit(s.completionEffects?.effects ?? []) +
-      debit((s.settlements ?? []).flatMap((p) => p.effects)) +
+      settlementDebit(s) +
       Math.max(
         0,
         ...s.choices.map(
@@ -223,6 +288,14 @@ export function independentEntryStates(story: Story, chapter: string) {
   const budget =
     Math.max(0, ...independentEntryScenes(story, chapter).map((s) => bound(s.id))) +
     (story.manifest.resourceExhaustionEnding ? 1 : 0);
+  const inputs = (externalBooleanInputs[chapter] ?? []).reduce<Record<string, boolean>[]>(
+    (combinations, key) =>
+      combinations.flatMap((values) => [
+        { ...values, [key]: false },
+        { ...values, [key]: true },
+      ]),
+    [{}]
+  );
   return independentEntryScenes(story, chapter).flatMap((scene) => {
     const condition = scene.availableWhen;
     const route =
@@ -233,17 +306,19 @@ export function independentEntryStates(story: Story, chapter: string) {
       : ['NONE', 'SACRED', 'WORLD'];
     for (const entryRoute of routes)
       for (let points = 0; points <= budget; points++)
-        for (let unrest = 0; unrest <= 100; unrest++) {
-          const state = initialState({
-            ...story,
-            manifest: { ...story.manifest, start: scene.id },
-          });
-          state.politicalRoute = entryRoute;
-          state.campaign!.politicalRoute = entryRoute;
-          state.campaign!.politicalPoints = points;
-          state.campaign!.unrest = unrest;
-          states.push(state);
-        }
+        for (let unrest = 0; unrest <= 100; unrest++)
+          for (const flags of inputs) {
+            const state = initialState({
+              ...story,
+              manifest: { ...story.manifest, start: scene.id },
+            });
+            state.politicalRoute = entryRoute;
+            state.campaign!.politicalRoute = entryRoute;
+            state.campaign!.politicalPoints = points;
+            state.campaign!.unrest = unrest;
+            Object.assign(state.flags, flags);
+            states.push(state);
+          }
     return states;
   });
 }

@@ -63,7 +63,7 @@ it('continues both old worldlines, charges chapter upkeep once, and exposes the 
     ]);
     expect(openDirectorySection(story, state, id).campaign!.politicalPoints).toBe(50 - cost);
     const act = chapterDirectory(story, [], state).find((c) => c.id === 'EP08')!.acts[0];
-    expect(act.title).toBe(route === 'SACRED' ? '歷史從不騙人' : '不變的事情');
+    expect(act.title).toBe(route === 'SACRED' ? 'The Lives of Others' : 'Dead Poets Society');
     expect(act.sections).toHaveLength(5);
     expect(act.sections[0].id).toBe(id);
     expect(() =>

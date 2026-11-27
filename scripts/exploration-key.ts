@@ -1,4 +1,5 @@
 import type { Story, Condition, GameState } from '../packages/narrative-core/schema';
+import { settlementDebit } from './chapter-boundaries';
 // Keep only values that can still affect executable story flow. Saved player state stays intact.
 export function explorationKey(story: Story, options: { independentChapters?: Set<string> } = {}) {
   const live = new Map<string, Set<string>>(),
@@ -108,7 +109,7 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
     if (!scene) return 0;
     const chain = new Set(visiting).add(id);
     const own =
-      debit(scene.settlements?.flatMap((s) => s.effects) ?? []) +
+      settlementDebit(scene) +
       debit(scene.completionEffects?.effects ?? []) +
       Math.max(
         0,

@@ -1,0 +1,272 @@
+{
+  "script": "01_Script/EP09_SACRED_ACT05_FULL_SCRIPT_v1.0.md",
+  "scriptSha256": "307c04c9e194da3521d069b3a1bb3b5808b1a2994312b0cc0362ca6c9c47003b",
+  "archive": "Lioness_Empire_EP09_Sacred_ACT05_24_CG_1080p.zip",
+  "sourceArchive": "Lioness_Empire_EP09_ACT05_Sacred_Full_Production_v1.0.zip",
+  "images": [
+    {
+      "key": "01",
+      "id": "EP09-ACT05-SACRED-CG01",
+      "path": "assets/cg/ep09/act05/sacred/cg01.png",
+      "original": "LE_CG_EP09_ACT05_SC01_IMG01_v1.0.png",
+      "scene": "SC01",
+      "label": "曾經的七領地｜新的地權",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "5432114ed4261da22b4cc9ffb9dcca5df4fa2f39451712b2d7976d2ee6d5669a"
+    },
+    {
+      "key": "02",
+      "id": "EP09-ACT05-SACRED-CG02",
+      "path": "assets/cg/ep09/act05/sacred/cg02.png",
+      "original": "LE_CG_EP09_ACT05_SC01_IMG02_v1.0.png",
+      "scene": "SC01",
+      "label": "霍爾斯特陳情｜銅金天秤",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9439a379f4e2e378b98b6c7c8098bc77fdb5e0ebb67d70e6964e921defb942b8"
+    },
+    {
+      "key": "03",
+      "id": "EP09-ACT05-SACRED-CG03",
+      "path": "assets/cg/ep09/act05/sacred/cg03.png",
+      "original": "LE_CG_EP09_ACT05_SC01_IMG03_v1.0.png",
+      "scene": "SC01",
+      "label": "維爾蒙陳情｜紅燕銀橋",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "5e13bd1907cc20281d6848859408cea583988b94caf14b5f05fe8bfb24d4ed62"
+    },
+    {
+      "key": "04",
+      "id": "EP09-ACT05-SACRED-CG04",
+      "path": "assets/cg/ep09/act05/sacred/cg04.png",
+      "original": "LE_CG_EP09_ACT05_SC01_IMG04_v1.0.png",
+      "scene": "SC01",
+      "label": "杜梅爾陳情｜白橡斷鏈",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "bce2eb7a5fe55b72b1fa42ea4967fa09c9f4b114fa2e28c614209cf5bdbd0ef6"
+    },
+    {
+      "key": "05",
+      "id": "EP09-ACT05-SACRED-CG05",
+      "path": "assets/cg/ep09/act05/sacred/cg05.png",
+      "original": "LE_CG_EP09_ACT05_SC02_IMG05_v1.0.png",
+      "scene": "SC02",
+      "label": "六面不同的家徽",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "7616df5e2fdc06925d8105b10a1537e74a1f048c851f8c0ef022cd6836923ecd"
+    },
+    {
+      "key": "06",
+      "id": "EP09-ACT05-SACRED-CG06",
+      "path": "assets/cg/ep09/act05/sacred/cg06.png",
+      "original": "LE_CG_EP09_ACT05_SC02_IMG06_v1.0.png",
+      "scene": "SC02",
+      "label": "帶資進組｜捐款與席位",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "43e236104ca4e32b85d18a09e79fcc7e4dff1c1423ccae3917b51c7c5e5d04e3"
+    },
+    {
+      "key": "07",
+      "id": "EP09-ACT05-SACRED-CG07",
+      "path": "assets/cg/ep09/act05/sacred/cg07.png",
+      "original": "LE_CG_EP09_ACT05_SC02_IMG07_v1.0.png",
+      "scene": "SC02",
+      "label": "王都北區私人廢塔",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9b8533e3f5e2e91ce42b40b14aa729e1e6cfed292357cc95fb686ea768c3673f"
+    },
+    {
+      "key": "08",
+      "id": "EP09-ACT05-SACRED-CG08",
+      "path": "assets/cg/ep09/act05/sacred/cg08.png",
+      "original": "LE_CG_EP09_ACT05_SC02_IMG08_v1.0.png",
+      "scene": "SC02",
+      "label": "紅燕乘飛船往南",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d6df912f22109ae672e20021a5adb4f9ef0622b3b8e0a6ddb24bfd3b1b7c992f"
+    },
+    {
+      "key": "09",
+      "id": "EP09-ACT05-SACRED-CG09",
+      "path": "assets/cg/ep09/act05/sacred/cg09.png",
+      "original": "LE_CG_EP09_ACT05_SC02_IMG09_v1.0.png",
+      "scene": "SC02",
+      "label": "杜梅爾放下權杖",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b41c6e2791757e196223be37b1ce258db55201467d3eaf97eaf7de0ccefe17a7"
+    },
+    {
+      "key": "10",
+      "id": "EP09-ACT05-SACRED-CG10",
+      "path": "assets/cg/ep09/act05/sacred/cg10.png",
+      "original": "LE_CG_EP09_ACT05_SC03_IMG10_v1.0.png",
+      "scene": "SC03",
+      "label": "第七份卷宗來訪",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "cc569b3c06abf3cac8126bc57f8d6d6af0ef0b88bc761533d39a95c866511b64"
+    },
+    {
+      "key": "11",
+      "id": "EP09-ACT05-SACRED-CG11",
+      "path": "assets/cg/ep09/act05/sacred/cg11.png",
+      "original": "LE_CG_EP09_ACT05_SC03_IMG11_v1.0.png",
+      "scene": "SC03",
+      "label": "伊麗莎白的封存記錄",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "393aa10472fb863ebcefdac95fdcb8e4453ad3d604456560e8e7750ba315d142"
+    },
+    {
+      "key": "12",
+      "id": "EP09-ACT05-SACRED-CG12",
+      "path": "assets/cg/ep09/act05/sacred/cg12.png",
+      "original": "LE_CG_EP09_ACT05_SC03_IMG12_v1.0.png",
+      "scene": "SC03",
+      "label": "馬佛那家墓園",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "7ce9fe7b7e473a907dd6dafaccb4d5a49c71c9e600aeafe8b7c0f38fed3b4bfa"
+    },
+    {
+      "key": "13",
+      "id": "EP09-ACT05-SACRED-CG13",
+      "path": "assets/cg/ep09/act05/sacred/cg13.png",
+      "original": "LE_CG_EP09_ACT05_SC04_IMG13_v1.0.png",
+      "scene": "SC04",
+      "label": "議事廳開議前",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "0bb185e51dbbdbe0e7c193ebaf4ca2c3f4ca81b30e1fed7e996f5255209ca38a"
+    },
+    {
+      "key": "14",
+      "id": "EP09-ACT05-SACRED-CG14",
+      "path": "assets/cg/ep09/act05/sacred/cg14.png",
+      "original": "LE_CG_EP09_ACT05_SC04_IMG14_v1.0.png",
+      "scene": "SC04",
+      "label": "百合空席與全體默哀",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "81c2ab28afb49a4ca9bedc457d49bab46b13ae79196b2a2dca36ff04f9732c68"
+    },
+    {
+      "key": "15",
+      "id": "EP09-ACT05-SACRED-CG15",
+      "path": "assets/cg/ep09/act05/sacred/cg15.png",
+      "original": "LE_CG_EP09_ACT05_SC04_IMG15_v1.0.png",
+      "scene": "SC04",
+      "label": "七合一政治印記",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "dc0624e49ecf0a86445ad6920cc6aff643a0d60f8c9dcc793ecd043293c92182"
+    },
+    {
+      "key": "16",
+      "id": "EP09-ACT05-SACRED-CG16",
+      "path": "assets/cg/ep09/act05/sacred/cg16.png",
+      "original": "LE_CG_EP09_ACT05_SC04_IMG16_v1.0.png",
+      "scene": "SC04",
+      "label": "教會商會同桌協調",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ccfd65894af69ddb615e2dbe280b2888540e44d3378c56d1b27ed12b6c18f2eb"
+    },
+    {
+      "key": "17",
+      "id": "EP09-ACT05-SACRED-CG17",
+      "path": "assets/cg/ep09/act05/sacred/cg17.png",
+      "original": "LE_CG_EP09_ACT05_SC04_IMG17_v1.0.png",
+      "scene": "SC04",
+      "label": "法理與地方行政分工",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c47846fe7013e98c4b07ba61b684b658f271d7a829ba454d56d46f3c91495b0d"
+    },
+    {
+      "key": "18",
+      "id": "EP09-ACT05-SACRED-CG18",
+      "path": "assets/cg/ep09/act05/sacred/cg18.png",
+      "original": "LE_CG_EP09_ACT05_SC04_IMG18_v1.0.png",
+      "scene": "SC04",
+      "label": "議會核定新秩序",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "65910729cec2ee8ed0ab8c70eb19d809de034f85ba6e1446fcb003f4cf667aef"
+    },
+    {
+      "key": "19",
+      "id": "EP09-ACT05-SACRED-CG19",
+      "path": "assets/cg/ep09/act05/sacred/cg19.png",
+      "original": "LE_CG_EP09_ACT05_SC05_IMG19_v1.0.png",
+      "scene": "SC05",
+      "label": "莎莉雅：善意第三人回報",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "cf660fa552bfbc928a317ac759b5b760b23f1adf73c524618af43d7cc496a129"
+    },
+    {
+      "key": "20",
+      "id": "EP09-ACT05-SACRED-CG20",
+      "path": "assets/cg/ep09/act05/sacred/cg20.png",
+      "original": "LE_CG_EP09_ACT05_SC05_IMG20_v1.0.png",
+      "scene": "SC05",
+      "label": "塔馬拉：善意第三人回報",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "203b928acba47c4676e3c95625f330e1089b15354ea26f3c853348d7569acff3"
+    },
+    {
+      "key": "21",
+      "id": "EP09-ACT05-SACRED-CG21",
+      "path": "assets/cg/ep09/act05/sacred/cg21.png",
+      "original": "LE_CG_EP09_ACT05_SC05_IMG21_v1.0.png",
+      "scene": "SC05",
+      "label": "艾琳達準備私人信件",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f5d841876a94334450488503be39399e2246822af60f9252f443206c0b976e25"
+    },
+    {
+      "key": "22",
+      "id": "EP09-ACT05-SACRED-CG22",
+      "path": "assets/cg/ep09/act05/sacred/cg22.png",
+      "original": "LE_CG_EP09_ACT05_SC06_IMG22_v1.0.png",
+      "scene": "SC06",
+      "label": "兩個不同的卷宗",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ce223440d734bcfccae2516e980a496ca7e02b34897c45bf95ba2f57c8287c08"
+    },
+    {
+      "key": "23",
+      "id": "EP09-ACT05-SACRED-CG23",
+      "path": "assets/cg/ep09/act05/sacred/cg23.png",
+      "original": "LE_CG_EP09_ACT05_SC06_IMG23_v1.0.png",
+      "scene": "SC06",
+      "label": "北區塔整修開工",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "89c8b9f9a1e35d935c56f21f54e22af7e64a71ae2d55c4cbbc2be7da4a1eccb4"
+    },
+    {
+      "key": "24",
+      "id": "EP09-ACT05-SACRED-CG24",
+      "path": "assets/cg/ep09/act05/sacred/cg24.png",
+      "original": "LE_CG_EP09_ACT05_SC06_IMG24_v1.0.png",
+      "scene": "SC06",
+      "label": "東線未拆封軍報",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "2c1ce2372b16c6d39fc10ee75c2fc7701b11b12de55002111ff94568fa64ff0f"
+    }
+  ]
+}

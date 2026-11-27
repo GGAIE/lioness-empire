@@ -1,0 +1,2276 @@
+{
+  "route_gate": {
+    "source": "EP09_SACRED_ACT03",
+    "read_only": "act03_route",
+    "valid": [
+      "church",
+      "finley"
+    ],
+    "does_not_read": [
+      "act03_success",
+      "act03_failure"
+    ],
+    "act03_numerical_effects": "inherit_once_no_reaward"
+  },
+  "choices_flavor": [
+    {
+      "id": "F01",
+      "scene_id": "SC01-A",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「我還以為這次不用親自跑了。」",
+          "response": "芬利把薄薄的教會報告放好：「至少我們知道該去找誰了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「把教會的回信一起帶上。」",
+          "response": "芬利點頭：「有日期和收件紀錄，多少能拿來核對。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「艾琳達有說她現在在哪嗎？」",
+          "response": "芬利答：「她只說會先處理自己的調查，還沒報確切行程。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "scene_id": "SC01-B",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「這麼快又來信，不會是想談生意吧？」",
+          "response": "芬利笑道：「這次信封裡只有檔案目錄，沒有報價。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「她這次到底找到什麼？」",
+          "response": "芬利指著信末：「舊庫房的父親遺物，必須到場才能核對。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「上次飛船才坐完耶。」",
+          "response": "芬利說：「您可以把它當成難得的空中景色。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "scene_id": "SC02",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「米椰爾，救濟公文就拜託了。」",
+          "response": "米椰爾微笑：「我們會照原先的行政安排處理。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「城防還是交給塔馬拉。」",
+          "response": "米椰爾答：「當然，教會不會越過騎士團的指揮。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「公文能不能別再長出新的？」",
+          "response": "米椰爾想了想：「我可以保證替您分類，這件事恐怕保證不了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "scene_id": "SC03",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「飛船上有沒有比較安靜的地方？」",
+          "response": "芬利指向隔壁艙：「有，不過那裡也放著待簽的公文。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「茶杯幫我墊一下，別弄濕資料。」",
+          "response": "芬利默默拿出軟木杯墊：「今天先保護文件。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「你帶止暈藥了嗎？」",
+          "response": "芬利從袋裡拿出小瓶：「為了保護我的耳朵，我帶了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "scene_id": "SC04",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「妳居然比我還早到。」",
+          "response": "艾琳達稍微低頭：「我只是搭了比較早的班次。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「卡拉沒有逼妳先吃飯吧？」",
+          "response": "卡拉抱胸：「我有請她吃，是她只顧著看名冊。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「看來你們已經開始忙了。」",
+          "response": "艾琳達說：「我只先排年份，正式核對有等大家。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "scene_id": "SC04",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「這裡的茶倒是很香。」",
+          "response": "卡拉答：「總算有一位來客先稱讚茶，不是先問卷宗在哪。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「艾琳達，先坐著休息一下啦。」",
+          "response": "艾琳達緊張地說：「我有坐……只是剛剛站起來拿東西。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「芬利，你的筆記本呢？」",
+          "response": "芬利拍了拍衣袋：「連備用墨水都帶了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "scene_id": "SC05",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「他們以前到底有多不合？」",
+          "response": "卡拉回道：「嚴重到對方送來賀禮，都想先數數裡面有沒有藏著欠條。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「妳們兩個倒是一直很好。」",
+          "response": "艾琳達有點彆扭：「我們本來就沒有吵架。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「卡拉，妳先把自己知道的講完。」",
+          "response": "卡拉點頭：「好，這段我比別人熟。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "scene_id": "SC05",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「封蠟看起來還挺完整的。」",
+          "response": "卡拉說：「有些已破，我另外收著，免得年份弄錯。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「妳父親留下這麼多東西？」",
+          "response": "卡拉苦笑：「多到我接任那年差點以為書房才是主戰場。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「先把文書排時間順序吧。」",
+          "response": "芬利拿出早備好的紙條：「我正打算這麼做。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F09",
+      "scene_id": "SC06",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「人怎麼會在換家主時就沒了？」",
+          "response": "芬利答：「怕的是新命令，等到命令下來才走可就太晚了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「卡拉，他們留過告別信嗎？」",
+          "response": "卡拉搖頭：「沒有。走得很乾淨，連一句交代都沒有。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「艾琳達，妳還好嗎？」",
+          "response": "艾琳達握緊手套：「我沒事。請繼續。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "scene_id": "SC06",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「妳到底找了多久？」",
+          "response": "卡拉說：「斷斷續續找了一段時間。那時每一天都有新事務等我處理。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「至少妳把筆記都留下了。」",
+          "response": "卡拉回道：「找不到已經夠煩了，再把筆記丟了，我會更想罵自己。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「我懂妳為什麼想跟艾琳達談和。」",
+          "response": "卡拉看了艾琳達一眼：「朋友歸朋友，兩家總不能永遠當仇人。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "scene_id": "SC07",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「先看交通樞紐那一疊。」",
+          "response": "芬利翻開交接簿：「這裡記的主要是貨，不是所有搭車的人。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「這張草圖是卡拉畫的？」",
+          "response": "卡拉說：「對，越畫越像蜘蛛網，結果還是沒找著人。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「別把每個地點都當成藏身處。」",
+          "response": "芬利點頭：「有些可能只是普通的轉運站。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "scene_id": "SC07",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「那群人總得吃飯吧？」",
+          "response": "卡拉答：「對啊。帶著一票人走，比一個人躲起來麻煩多了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「你確定不是普通商隊？」",
+          "response": "芬利答：「還不確定，所以只列在待查的清單裡。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「先別把那批名字寫成公開報告。」",
+          "response": "艾琳達輕聲說：「嗯。我也不想再讓人因為名字受害。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "scene_id": "SC08",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「至少兩家終於坐在同一張桌子了。」",
+          "response": "卡拉答：「比起我們父親那時候，這確實很稀奇。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「今天能不能不要又多出十份合約？」",
+          "response": "卡拉回道：「那要看殿下今天打算要求多少東西。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「艾琳達，妳別一直站著。」",
+          "response": "艾琳達說：「我有椅子。」卡拉在旁邊笑了一聲。",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F14",
+      "scene_id": "SC09",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「先談領民用得到的運輸。」",
+          "response": "卡拉將路線圖移近：「很好，至少是從同一張圖開始。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「上次商路不是才談過嗎？」",
+          "response": "卡拉笑道：「上次是做生意，這次是調人力，帳不能混。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「舊驛站修得怎麼樣了？」",
+          "response": "卡拉點了點圖上的記號：「能用的先恢復了，剩下的還在等工料。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "scene_id": "SC10",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「原件就留在這裡保管。」",
+          "response": "芬利答：「我只做來源副本，不把原件擅自拿走。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「艾琳達，妳認得這枚印記？」",
+          "response": "艾琳達頷首：「認得，是父親以前使用的私人印記。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「卡拉，至少讓我留一份索引吧。」",
+          "response": "卡拉說：「索引可以留，別把文書的年代抄反就好。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F16",
+      "scene_id": "SC11",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「接應的人也有自己的日子要過。」",
+          "response": "卡拉回道：「是啊。他們可不是為了讓我們查案才活著。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「調查隊別搞得像要打仗。」",
+          "response": "芬利答：「我也不想看到一面騎士團旗幟就把整條街嚇跑。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「至少先確認他們是不是平安。」",
+          "response": "艾琳達點頭：「這比現在爭論爵位重要。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F17",
+      "scene_id": "SC12",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「我們至少能一起看同一批舊帳。」",
+          "response": "卡拉回道：「兩位父親要是看見，大概都會很不習慣。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「後面的資料還要麻煩妳。」",
+          "response": "卡拉答：「我會讓書記把封套與日期都整理清楚。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「你們兩個今晚要記得休息。」",
+          "response": "艾琳達說：「我有休息。」卡拉聽了忍不住笑。",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "scene_id": "SC13",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「今天的風是不是比來的時候平穩？」",
+          "response": "芬利說：「看起來是。您終於能安心看窗外。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「副本記得分開裝。」",
+          "response": "芬利指著行李：「一份隨身、一份封存，我比您還怕弄丟。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「艾琳達，妳有睡嗎？」",
+          "response": "艾琳達說：「有。」停了一下：「兩個鐘頭。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F19",
+      "scene_id": "SC15",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「也可能教會真的完全不知道。」",
+          "response": "芬利說：「對，所以不能先把他們當成藏人的一方。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「這件事可不能傳得整座王都都知道。」",
+          "response": "艾琳達回道：「我不想讓他又因為我的姓氏逃走。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「我們先求對方傳話就好。」",
+          "response": "芬利答：「只要有願意傳話的人，已經很有進展了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F20",
+      "scene_id": "SC15",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「這次是傳話，不是帶人去抓。」",
+          "response": "艾琳達說：「我明白。他就算不想見，也該由他決定。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「別把整個聖光會當嫌疑人。」",
+          "response": "芬利點頭：「我們需要的是橋梁，不是新敵人。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「莎莉雅跟塔馬拉都認識，反而難選。」",
+          "response": "芬利說：「至少不必請陌生人突然替您打聽祕密。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    },
+    {
+      "id": "F21",
+      "scene_id": "SC16",
+      "type": "flavor",
+      "effects": {},
+      "options": [
+        {
+          "key": "A",
+          "label": "「希望他至少過得平安。」",
+          "response": "艾琳達低聲說：「我也是。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "B",
+          "label": "「把卡拉的回信放最上面吧。」",
+          "response": "芬利將封套整理妥當：「這次我會做記號。」",
+          "effects": {},
+          "next": "CONVERGE"
+        },
+        {
+          "key": "C",
+          "label": "「剩下的明天再說吧。」",
+          "response": "芬利點頭：「您今天總該休息了。」",
+          "effects": {},
+          "next": "CONVERGE"
+        }
+      ]
+    }
+  ],
+  "choices_political": [
+    {
+      "id": "L01",
+      "scene_id": "SC07",
+      "subject": "商隊與轉運帳冊查核",
+      "options": [
+        {
+          "key": "A",
+          "political_delta": 7,
+          "unrest_delta": 4,
+          "meaning": "有限、去識別化的貨運索引共享；商人擔心額外行政負擔"
+        },
+        {
+          "key": "B",
+          "political_delta": 0,
+          "unrest_delta": -2,
+          "meaning": "公開統計比對，不額外借調商會資源"
+        },
+        {
+          "key": "C",
+          "political_delta": -8,
+          "unrest_delta": 6,
+          "meaning": "全面索取私人商務帳冊遭拒；政治信用受損"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "scene_id": "SC08",
+      "subject": "兩家調查聯絡及善意擔保",
+      "options": [
+        {
+          "key": "A",
+          "political_delta": 6,
+          "unrest_delta": 3,
+          "meaning": "建立雙家限期保密聯絡席與申訴機制，舊家臣略有疑慮"
+        },
+        {
+          "key": "B",
+          "political_delta": 0,
+          "unrest_delta": -1,
+          "meaning": "私下通信，不擴大調查權限"
+        },
+        {
+          "key": "C",
+          "political_delta": -8,
+          "unrest_delta": 5,
+          "meaning": "強索公開政治表態遭拒，增加地方戒心"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "scene_id": "SC09",
+      "subject": "第九團道路與運輸調度",
+      "options": [
+        {
+          "key": "A",
+          "political_delta": 8,
+          "unrest_delta": 6,
+          "meaning": "三季限額優先調度；行會承運壓力提高"
+        },
+        {
+          "key": "B",
+          "political_delta": 0,
+          "unrest_delta": -1,
+          "meaning": "救濟交通共管，避免額外抽調"
+        },
+        {
+          "key": "C",
+          "political_delta": -7,
+          "unrest_delta": 7,
+          "meaning": "無期限要求遭拒，商路信心下降"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "scene_id": "SC10",
+      "subject": "歷史原件及核查程序",
+      "options": [
+        {
+          "key": "A",
+          "political_delta": 9,
+          "unrest_delta": 5,
+          "meaning": "限期保密史料核查席；保密但地方舊貴族仍有疑慮"
+        },
+        {
+          "key": "B",
+          "political_delta": 0,
+          "unrest_delta": -2,
+          "meaning": "交換保密副本與來源索引，穩定信心"
+        },
+        {
+          "key": "C",
+          "political_delta": -12,
+          "unrest_delta": 7,
+          "meaning": "索取全部原件與證人名單遭拒，地方恐慌"
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "scene_id": "SC11",
+      "subject": "後續尋人與飛船支援",
+      "options": [
+        {
+          "key": "A",
+          "political_delta": 10,
+          "unrest_delta": 7,
+          "meaning": "借調限額貨艙、書記與跨領接洽資源"
+        },
+        {
+          "key": "B",
+          "political_delta": 0,
+          "unrest_delta": -2,
+          "meaning": "自願書信聯繫，減少地方不安"
+        },
+        {
+          "key": "C",
+          "political_delta": -10,
+          "unrest_delta": 8,
+          "meaning": "索取私人地址遭拒，造成額外地方戒備"
+        }
+      ]
+    }
+  ],
+  "choices_intermediary": {
+    "id": "M01",
+    "scene_id": "SC15",
+    "options": [
+      {
+        "key": "A",
+        "set": {
+          "ACT04_NILS_INTERMEDIARY": "SHALIA"
+        },
+        "political_delta": 0,
+        "unrest_delta": 0
+      },
+      {
+        "key": "B",
+        "set": {
+          "ACT04_NILS_INTERMEDIARY": "TAMARA"
+        },
+        "political_delta": 0,
+        "unrest_delta": 0
+      }
+    ]
+  },
+  "events_auto_once": [
+    "ACT04_KARA_JOINT_INVESTIGATION",
+    "ACT04_KARA_OLD_SEARCH_DISCOVERED",
+    "ACT04_NILS_ILLEGITIMATE_SON_EVIDENCE",
+    "ACT04_KAZIMIR_LEVERAGE_DISCOVERED",
+    "ACT04_ESCAPE_AFTER_SUCCESSION_INFERRED",
+    "ACT04_CHURCH_LEAD_SUSPECTED",
+    "ACT04_INTERMEDIARY_REQUEST_PREPARED",
+    "ACT04_COMPLETE"
+  ],
+  "gates": {
+    "start": "act03_route in church|finley",
+    "all_sc04_to_sc16": "mandatory",
+    "ending": "ACT04_NILS_INTERMEDIARY in SHALIA|TAMARA"
+  },
+  "restrictions": [
+    "No Nils appearance",
+    "No Nils current location or death confirmed",
+    "No church shelter confirmed",
+    "Do not replay ACT03 political +15",
+    "Only Olivia has choices",
+    "No relationship delta in flavor",
+    "No duplicate event awards",
+    "Do not treat prior trade as reopened"
+  ],
+  "unrest_rule": "Clamp after each delta to existing engine unrest min/max 0..100; do not apply next-episode threshold early; existing mechanics decide political zero/insufficient resources",
+  "political_delta_sum_range": [
+    -45,
+    40
+  ],
+  "unrest_delta_sum_range": [
+    -8,
+    33
+  ],
+  "test_matrix": [
+    {
+      "selections": "AAAAA",
+      "political_delta": 40,
+      "unrest_delta": 25,
+      "result_scene": "GREAT_SUCCESS"
+    },
+    {
+      "selections": "AAAAB",
+      "political_delta": 30,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AAAAC",
+      "political_delta": 20,
+      "unrest_delta": 26,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AAABA",
+      "political_delta": 31,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AAABB",
+      "political_delta": 21,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AAABC",
+      "political_delta": 11,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AAACA",
+      "political_delta": 19,
+      "unrest_delta": 27,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AAACB",
+      "political_delta": 9,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AAACC",
+      "political_delta": -1,
+      "unrest_delta": 28,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABAA",
+      "political_delta": 32,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABAB",
+      "political_delta": 22,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABAC",
+      "political_delta": 12,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABBA",
+      "political_delta": 23,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABBB",
+      "political_delta": 13,
+      "unrest_delta": 2,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABBC",
+      "political_delta": 3,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABCA",
+      "political_delta": 11,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABCB",
+      "political_delta": 1,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AABCC",
+      "political_delta": -9,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACAA",
+      "political_delta": 25,
+      "unrest_delta": 26,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACAB",
+      "political_delta": 15,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACAC",
+      "political_delta": 5,
+      "unrest_delta": 27,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACBA",
+      "political_delta": 16,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACBB",
+      "political_delta": 6,
+      "unrest_delta": 10,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACBC",
+      "political_delta": -4,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACCA",
+      "political_delta": 4,
+      "unrest_delta": 28,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACCB",
+      "political_delta": -6,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "AACCC",
+      "political_delta": -16,
+      "unrest_delta": 29,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABAAA",
+      "political_delta": 34,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABAAB",
+      "political_delta": 24,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABAAC",
+      "political_delta": 14,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABABA",
+      "political_delta": 25,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABABB",
+      "political_delta": 15,
+      "unrest_delta": 5,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABABC",
+      "political_delta": 5,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABACA",
+      "political_delta": 13,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABACB",
+      "political_delta": 3,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABACC",
+      "political_delta": -7,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBAA",
+      "political_delta": 26,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBAB",
+      "political_delta": 16,
+      "unrest_delta": 5,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBAC",
+      "political_delta": 6,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBBA",
+      "political_delta": 17,
+      "unrest_delta": 7,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBBB",
+      "political_delta": 7,
+      "unrest_delta": -2,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBBC",
+      "political_delta": -3,
+      "unrest_delta": 8,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBCA",
+      "political_delta": 5,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBCB",
+      "political_delta": -5,
+      "unrest_delta": 7,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABBCC",
+      "political_delta": -15,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCAA",
+      "political_delta": 19,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCAB",
+      "political_delta": 9,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCAC",
+      "political_delta": -1,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCBA",
+      "political_delta": 10,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCBB",
+      "political_delta": 0,
+      "unrest_delta": 6,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCBC",
+      "political_delta": -10,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCCA",
+      "political_delta": -2,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCCB",
+      "political_delta": -12,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ABCCC",
+      "political_delta": -22,
+      "unrest_delta": 25,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACAAA",
+      "political_delta": 26,
+      "unrest_delta": 27,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACAAB",
+      "political_delta": 16,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACAAC",
+      "political_delta": 6,
+      "unrest_delta": 28,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACABA",
+      "political_delta": 17,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACABB",
+      "political_delta": 7,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACABC",
+      "political_delta": -3,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACACA",
+      "political_delta": 5,
+      "unrest_delta": 29,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACACB",
+      "political_delta": -5,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACACC",
+      "political_delta": -15,
+      "unrest_delta": 30,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBAA",
+      "political_delta": 18,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBAB",
+      "political_delta": 8,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBAC",
+      "political_delta": -2,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBBA",
+      "political_delta": 9,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBBB",
+      "political_delta": -1,
+      "unrest_delta": 4,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBBC",
+      "political_delta": -11,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBCA",
+      "political_delta": -3,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBCB",
+      "political_delta": -13,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACBCC",
+      "political_delta": -23,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCAA",
+      "political_delta": 11,
+      "unrest_delta": 28,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCAB",
+      "political_delta": 1,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCAC",
+      "political_delta": -9,
+      "unrest_delta": 29,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCBA",
+      "political_delta": 2,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCBB",
+      "political_delta": -8,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCBC",
+      "political_delta": -18,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCCA",
+      "political_delta": -10,
+      "unrest_delta": 30,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCCB",
+      "political_delta": -20,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "ACCCC",
+      "political_delta": -30,
+      "unrest_delta": 31,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAAAA",
+      "political_delta": 33,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAAAB",
+      "political_delta": 23,
+      "unrest_delta": 10,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAAAC",
+      "political_delta": 13,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAABA",
+      "political_delta": 24,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAABB",
+      "political_delta": 14,
+      "unrest_delta": 3,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAABC",
+      "political_delta": 4,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAACA",
+      "political_delta": 12,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAACB",
+      "political_delta": 2,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BAACC",
+      "political_delta": -8,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABAA",
+      "political_delta": 25,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABAB",
+      "political_delta": 15,
+      "unrest_delta": 3,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABAC",
+      "political_delta": 5,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABBA",
+      "political_delta": 16,
+      "unrest_delta": 5,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABBB",
+      "political_delta": 6,
+      "unrest_delta": -4,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABBC",
+      "political_delta": -4,
+      "unrest_delta": 6,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABCA",
+      "political_delta": 4,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABCB",
+      "political_delta": -6,
+      "unrest_delta": 5,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BABCC",
+      "political_delta": -16,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACAA",
+      "political_delta": 18,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACAB",
+      "political_delta": 8,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACAC",
+      "political_delta": -2,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACBA",
+      "political_delta": 9,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACBB",
+      "political_delta": -1,
+      "unrest_delta": 4,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACBC",
+      "political_delta": -11,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACCA",
+      "political_delta": -3,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACCB",
+      "political_delta": -13,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BACCC",
+      "political_delta": -23,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBAAA",
+      "political_delta": 27,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBAAB",
+      "political_delta": 17,
+      "unrest_delta": 6,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBAAC",
+      "political_delta": 7,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBABA",
+      "political_delta": 18,
+      "unrest_delta": 8,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBABB",
+      "political_delta": 8,
+      "unrest_delta": -1,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBABC",
+      "political_delta": -2,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBACA",
+      "political_delta": 6,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBACB",
+      "political_delta": -4,
+      "unrest_delta": 8,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBACC",
+      "political_delta": -14,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBAA",
+      "political_delta": 19,
+      "unrest_delta": 8,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBAB",
+      "political_delta": 9,
+      "unrest_delta": -1,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBAC",
+      "political_delta": -1,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBBA",
+      "political_delta": 10,
+      "unrest_delta": 1,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBBB",
+      "political_delta": 0,
+      "unrest_delta": -8,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBBC",
+      "political_delta": -10,
+      "unrest_delta": 2,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBCA",
+      "political_delta": -2,
+      "unrest_delta": 10,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBCB",
+      "political_delta": -12,
+      "unrest_delta": 1,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBBCC",
+      "political_delta": -22,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCAA",
+      "political_delta": 12,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCAB",
+      "political_delta": 2,
+      "unrest_delta": 7,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCAC",
+      "political_delta": -8,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCBA",
+      "political_delta": 3,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCBB",
+      "political_delta": -7,
+      "unrest_delta": 0,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCBC",
+      "political_delta": -17,
+      "unrest_delta": 10,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCCA",
+      "political_delta": -9,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCCB",
+      "political_delta": -19,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BBCCC",
+      "political_delta": -29,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCAAA",
+      "political_delta": 19,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCAAB",
+      "political_delta": 9,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCAAC",
+      "political_delta": -1,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCABA",
+      "political_delta": 10,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCABB",
+      "political_delta": 0,
+      "unrest_delta": 5,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCABC",
+      "political_delta": -10,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCACA",
+      "political_delta": -2,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCACB",
+      "political_delta": -12,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCACC",
+      "political_delta": -22,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBAA",
+      "political_delta": 11,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBAB",
+      "political_delta": 1,
+      "unrest_delta": 5,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBAC",
+      "political_delta": -9,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBBA",
+      "political_delta": 2,
+      "unrest_delta": 7,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBBB",
+      "political_delta": -8,
+      "unrest_delta": -2,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBBC",
+      "political_delta": -18,
+      "unrest_delta": 8,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBCA",
+      "political_delta": -10,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBCB",
+      "political_delta": -20,
+      "unrest_delta": 7,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCBCC",
+      "political_delta": -30,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCAA",
+      "political_delta": 4,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCAB",
+      "political_delta": -6,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCAC",
+      "political_delta": -16,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCBA",
+      "political_delta": -5,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCBB",
+      "political_delta": -15,
+      "unrest_delta": 6,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCBC",
+      "political_delta": -25,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCCA",
+      "political_delta": -17,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCCB",
+      "political_delta": -27,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "BCCCC",
+      "political_delta": -37,
+      "unrest_delta": 25,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAAAA",
+      "political_delta": 25,
+      "unrest_delta": 27,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAAAB",
+      "political_delta": 15,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAAAC",
+      "political_delta": 5,
+      "unrest_delta": 28,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAABA",
+      "political_delta": 16,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAABB",
+      "political_delta": 6,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAABC",
+      "political_delta": -4,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAACA",
+      "political_delta": 4,
+      "unrest_delta": 29,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAACB",
+      "political_delta": -6,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CAACC",
+      "political_delta": -16,
+      "unrest_delta": 30,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABAA",
+      "political_delta": 17,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABAB",
+      "political_delta": 7,
+      "unrest_delta": 11,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABAC",
+      "political_delta": -3,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABBA",
+      "political_delta": 8,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABBB",
+      "political_delta": -2,
+      "unrest_delta": 4,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABBC",
+      "political_delta": -12,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABCA",
+      "political_delta": -4,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABCB",
+      "political_delta": -14,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CABCC",
+      "political_delta": -24,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACAA",
+      "political_delta": 10,
+      "unrest_delta": 28,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACAB",
+      "political_delta": 0,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACAC",
+      "political_delta": -10,
+      "unrest_delta": 29,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACBA",
+      "political_delta": 1,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACBB",
+      "political_delta": -9,
+      "unrest_delta": 12,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACBC",
+      "political_delta": -19,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACCA",
+      "political_delta": -11,
+      "unrest_delta": 30,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACCB",
+      "political_delta": -21,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CACCC",
+      "political_delta": -31,
+      "unrest_delta": 31,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBAAA",
+      "political_delta": 19,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBAAB",
+      "political_delta": 9,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBAAC",
+      "political_delta": -1,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBABA",
+      "political_delta": 10,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBABB",
+      "political_delta": 0,
+      "unrest_delta": 7,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBABC",
+      "political_delta": -10,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBACA",
+      "political_delta": -2,
+      "unrest_delta": 25,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBACB",
+      "political_delta": -12,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBACC",
+      "political_delta": -22,
+      "unrest_delta": 26,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBAA",
+      "political_delta": 11,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBAB",
+      "political_delta": 1,
+      "unrest_delta": 7,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBAC",
+      "political_delta": -9,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBBA",
+      "political_delta": 2,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBBB",
+      "political_delta": -8,
+      "unrest_delta": 0,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBBC",
+      "political_delta": -18,
+      "unrest_delta": 10,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBCA",
+      "political_delta": -10,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBCB",
+      "political_delta": -20,
+      "unrest_delta": 9,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBBCC",
+      "political_delta": -30,
+      "unrest_delta": 19,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCAA",
+      "political_delta": 4,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCAB",
+      "political_delta": -6,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCAC",
+      "political_delta": -16,
+      "unrest_delta": 25,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCBA",
+      "political_delta": -5,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCBB",
+      "political_delta": -15,
+      "unrest_delta": 8,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCBC",
+      "political_delta": -25,
+      "unrest_delta": 18,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCCA",
+      "political_delta": -17,
+      "unrest_delta": 26,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCCB",
+      "political_delta": -27,
+      "unrest_delta": 17,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CBCCC",
+      "political_delta": -37,
+      "unrest_delta": 27,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCAAA",
+      "political_delta": 11,
+      "unrest_delta": 29,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCAAB",
+      "political_delta": 1,
+      "unrest_delta": 20,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCAAC",
+      "political_delta": -9,
+      "unrest_delta": 30,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCABA",
+      "political_delta": 2,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCABB",
+      "political_delta": -8,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCABC",
+      "political_delta": -18,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCACA",
+      "political_delta": -10,
+      "unrest_delta": 31,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCACB",
+      "political_delta": -20,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCACC",
+      "political_delta": -30,
+      "unrest_delta": 32,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBAA",
+      "political_delta": 3,
+      "unrest_delta": 22,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBAB",
+      "political_delta": -7,
+      "unrest_delta": 13,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBAC",
+      "political_delta": -17,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBBA",
+      "political_delta": -6,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBBB",
+      "political_delta": -16,
+      "unrest_delta": 6,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBBC",
+      "political_delta": -26,
+      "unrest_delta": 16,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBCA",
+      "political_delta": -18,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBCB",
+      "political_delta": -28,
+      "unrest_delta": 15,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCBCC",
+      "political_delta": -38,
+      "unrest_delta": 25,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCAA",
+      "political_delta": -4,
+      "unrest_delta": 30,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCAB",
+      "political_delta": -14,
+      "unrest_delta": 21,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCAC",
+      "political_delta": -24,
+      "unrest_delta": 31,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCBA",
+      "political_delta": -13,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCBB",
+      "political_delta": -23,
+      "unrest_delta": 14,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCBC",
+      "political_delta": -33,
+      "unrest_delta": 24,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCCA",
+      "political_delta": -25,
+      "unrest_delta": 32,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCCB",
+      "political_delta": -35,
+      "unrest_delta": 23,
+      "result_scene": "MIXED"
+    },
+    {
+      "selections": "CCCCC",
+      "political_delta": -45,
+      "unrest_delta": 33,
+      "result_scene": "GREAT_FAILURE"
+    }
+  ],
+  "settlement": {
+    "when": "on_first_choice_confirmation",
+    "once_per_choice_id": true,
+    "replay_guard": "EP09_SACRED_ACT04_L01_L05_SETTLED",
+    "outcome_scene_effects": {},
+    "no_act03_reaward": true
+  }
+}

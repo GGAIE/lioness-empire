@@ -1,5 +1,7 @@
 {
-  "errors": [],
+  "errors": [
+    "Conditional dead-end EP09_ACT04_SC03_W_F10_COMMON"
+  ],
   "warnings": [
     "ARCANA_13: DRAFT — Canon draft, no production award",
     "ARCANA_01: DRAFT — Canon draft, no production award",
@@ -31,12 +33,12 @@
     "ARCANA_08: DRAFT — Canon draft, no production award",
     "ARCANA_14: DRAFT — Canon draft, no production award"
   ],
-  "scenes": 1839,
-  "exploredStates": 2849573,
-  "endStates": 103865,
-  "blockedChoices": 7420,
-  "blockedChapterEntries": 823,
-  "explorationComplete": true,
+  "scenes": 2250,
+  "exploredStates": 1108594,
+  "endStates": 7399,
+  "blockedChoices": 1471,
+  "blockedChapterEntries": 0,
+  "explorationComplete": false,
   "verificationStrategy": "state exploration with certified chapter boundaries and exhaustive resource inputs",
   "chapterBoundaryChecks": {
     "chapters": [

@@ -1,0 +1,297 @@
+{
+  "script": "01_Script/EP09_SACRED_ACT03_FULL_SCRIPT.md",
+  "scriptArchive": "Lioness_Empire_EP09_ACT03_Sacred_Complete_Startup_v1.0.zip",
+  "scriptSha256": "0c3451ff9901f8a169b007fb5b5ea865bd83fea7d878a01b038ad3c97808881e",
+  "archive": "Lioness_Empire_EP09_Sacred_ACT03_CG01-32.zip",
+  "archiveSha256": "06094f8b6728d97bcd67ae799db1a4861f5c2d086e232cd18048c8b57cbfe17b",
+  "images": [
+    {
+      "key": "01",
+      "id": "EP09-ACT03-SACRED-CG01",
+      "path": "assets/cg/ep09/act03/sacred/cg01.png",
+      "file": "03_CG_Output/CG03_01.png",
+      "scene": "SC01",
+      "label": "戰後桌上的來信",
+      "sha256": "d9619d9693f913f998c65758bb59351298ee0024be35e4f2ae3e9c3571ac433d"
+    },
+    {
+      "key": "02",
+      "id": "EP09-ACT03-SACRED-CG02",
+      "path": "assets/cg/ep09/act03/sacred/cg02.png",
+      "file": "03_CG_Output/CG03_02.png",
+      "scene": "SC02-A",
+      "label": "教會接待",
+      "sha256": "f3b2a2e4fb7b8313a8b9395e3ebb528084249802dccf47296c76f4440e4b770a"
+    },
+    {
+      "key": "03",
+      "id": "EP09-ACT03-SACRED-CG03",
+      "path": "assets/cg/ep09/act03/sacred/cg03.png",
+      "file": "03_CG_Output/CG03_03.png",
+      "scene": "SC02-A",
+      "label": "代價清單",
+      "sha256": "77a118c97caeae33d584f5165723518ee06247ed9395edffedbe7abf7927d09a"
+    },
+    {
+      "key": "04",
+      "id": "EP09-ACT03-SACRED-CG04",
+      "path": "assets/cg/ep09/act03/sacred/cg04.png",
+      "file": "03_CG_Output/CG03_04.png",
+      "scene": "SC03-A",
+      "label": "昂貴的報告",
+      "sha256": "a97ec54a9ab47618b70f6f59c99cf55914cd05d6eddb6673d7ac2b7cf8488ac9"
+    },
+    {
+      "key": "05",
+      "id": "EP09-ACT03-SACRED-CG05",
+      "path": "assets/cg/ep09/act03/sacred/cg05.png",
+      "file": "03_CG_Output/CG03_05.png",
+      "scene": "SC03-A",
+      "label": "兩人對看",
+      "sha256": "8e7aaae8fd3ab1faf087ec5be53cef3ec5cbe9a1da9f8b958aad3d7e24911116"
+    },
+    {
+      "key": "06",
+      "id": "EP09-ACT03-SACRED-CG06",
+      "path": "assets/cg/ep09/act03/sacred/cg06.png",
+      "file": "03_CG_Output/CG03_06.png",
+      "scene": "SC04-A",
+      "label": "塔馬拉進門",
+      "sha256": "2eca01ec917262a5a2d1c70f26568a36855c66f03e669aac6526605a1a47bf58"
+    },
+    {
+      "key": "07",
+      "id": "EP09-ACT03-SACRED-CG07",
+      "path": "assets/cg/ep09/act03/sacred/cg07.png",
+      "file": "03_CG_Output/CG03_07.png",
+      "scene": "SC04-A",
+      "label": "八卦比文件快",
+      "sha256": "1ab83655c04bc6992036d9c0b8b466bbd033b164c1fb293342d9fa44f22ec124"
+    },
+    {
+      "key": "08",
+      "id": "EP09-ACT03-SACRED-CG08",
+      "path": "assets/cg/ep09/act03/sacred/cg08.png",
+      "file": "03_CG_Output/CG03_08.png",
+      "scene": "SC05-A",
+      "label": "家族特使登門",
+      "sha256": "6980b7784579d58f821e1f1e6f960ff3676e007a42bcf18ddaba4865b0429b79"
+    },
+    {
+      "key": "09",
+      "id": "EP09-ACT03-SACRED-CG09",
+      "path": "assets/cg/ep09/act03/sacred/cg09.png",
+      "file": "03_CG_Output/CG03_09.png",
+      "scene": "SC05-A",
+      "label": "特使展示商路",
+      "sha256": "d7d48d23c4b0a379b3b91fd0ee15f9fb2dbf4762a5d1cad95351eda833817dc4"
+    },
+    {
+      "key": "10",
+      "id": "EP09-ACT03-SACRED-CG10",
+      "path": "assets/cg/ep09/act03/sacred/cg10.png",
+      "file": "03_CG_Output/CG03_10.png",
+      "scene": "SC06-A",
+      "label": "封蠟交易完成",
+      "sha256": "829d08eb2885a20f8e70befe6ec1700f7b5b1e6048985203e79f9a88b484ccfc"
+    },
+    {
+      "key": "11",
+      "id": "EP09-ACT03-SACRED-CG11",
+      "path": "assets/cg/ep09/act03/sacred/cg11.png",
+      "file": "03_CG_Output/CG03_11.png",
+      "scene": "SC02-B",
+      "label": "芬利的檔案牆",
+      "sha256": "c0fe3877ae7ef756b8d4a63b430a07a5e1d4a5401d45774f082f893fc5de19d8"
+    },
+    {
+      "key": "12",
+      "id": "EP09-ACT03-SACRED-CG12",
+      "path": "assets/cg/ep09/act03/sacred/cg12.png",
+      "file": "03_CG_Output/CG03_12.png",
+      "scene": "SC02-B",
+      "label": "兩人決定出發",
+      "sha256": "9c9423374471b97fad12226f14a8b007f6ebecd04aa704c179cab899be1b6e4f"
+    },
+    {
+      "key": "13",
+      "id": "EP09-ACT03-SACRED-CG13",
+      "path": "assets/cg/ep09/act03/sacred/cg13.png",
+      "file": "03_CG_Output/CG03_13.png",
+      "scene": "SC03-B",
+      "label": "卡拉丁・德洛格外觀",
+      "sha256": "11507d7b895353145a3b91b8e5f3b17883828cd8c445e2aa598a81fe426be9e8"
+    },
+    {
+      "key": "14",
+      "id": "EP09-ACT03-SACRED-CG14",
+      "path": "assets/cg/ep09/act03/sacred/cg14.png",
+      "file": "03_CG_Output/CG03_14.png",
+      "scene": "SC03-B",
+      "label": "卡拉親迎",
+      "sha256": "c00f0866f4ce9dfdfe30caf12a79ea3b88af2afeb6c1cd6d0f1faf5df821e143"
+    },
+    {
+      "key": "15",
+      "id": "EP09-ACT03-SACRED-CG15",
+      "path": "assets/cg/ep09/act03/sacred/cg15.png",
+      "file": "03_CG_Output/CG03_15.png",
+      "scene": "SC04-B",
+      "label": "卡拉指向七領地",
+      "sha256": "2e2f8750ae9f8346a875ed955b31e098812bb6789c47bea16ae856afdeeae51b"
+    },
+    {
+      "key": "16",
+      "id": "EP09-ACT03-SACRED-CG16",
+      "path": "assets/cg/ep09/act03/sacred/cg16.png",
+      "file": "03_CG_Output/CG03_16.png",
+      "scene": "SC04-B",
+      "label": "王室與第九團討價",
+      "sha256": "b5565305b772e9e44478525853b9217b46fbb6c44f1193917d4196fd5426800e"
+    },
+    {
+      "key": "17",
+      "id": "EP09-ACT03-SACRED-CG17",
+      "path": "assets/cg/ep09/act03/sacred/cg17.png",
+      "file": "03_CG_Output/CG03_17.png",
+      "scene": "SC05-B",
+      "label": "卡拉親手交付資料",
+      "sha256": "f67314bc621214326f944eefa74be00b3356fbfde034a33a0b56a8890b0cec07"
+    },
+    {
+      "key": "18",
+      "id": "EP09-ACT03-SACRED-CG18",
+      "path": "assets/cg/ep09/act03/sacred/cg18.png",
+      "file": "03_CG_Output/CG03_18.png",
+      "scene": "SC05-B",
+      "label": "卡拉與奧莉薇雅道別",
+      "sha256": "48d51e61cfa263fbc66f458b35aa4be4498b19e55e135eddaa75bea787ef7d62"
+    },
+    {
+      "key": "19",
+      "id": "EP09-ACT03-SACRED-CG19",
+      "path": "assets/cg/ep09/act03/sacred/cg19.png",
+      "file": "03_CG_Output/CG03_19.png",
+      "scene": "SC06-C",
+      "label": "有來源與沒來源",
+      "sha256": "64d82a3eefc0ba1637a915a4e222080c63a82f9172c889e2c777067e818d7630"
+    },
+    {
+      "key": "20",
+      "id": "EP09-ACT03-SACRED-CG20",
+      "path": "assets/cg/ep09/act03/sacred/cg20.png",
+      "file": "03_CG_Output/CG03_20.png",
+      "scene": "SC07-C",
+      "label": "交付艾琳達",
+      "sha256": "a692adf949c57fe3b655416435c37d5059d7c3d22c3f788fee264d5001f261fb"
+    },
+    {
+      "key": "21",
+      "id": "EP09-ACT03-SACRED-CG21",
+      "path": "assets/cg/ep09/act03/sacred/cg21.png",
+      "file": "03_CG_Output/CG03_21.png",
+      "scene": "SC07-C",
+      "label": "接下來由她決定",
+      "sha256": "1465eeaece6cae7f2856526ac167ced36b565d25b4c72a49ecd15d5047204f43"
+    },
+    {
+      "key": "22",
+      "id": "EP09-ACT03-SACRED-CG22",
+      "path": "assets/cg/ep09/act03/sacred/cg22.png",
+      "file": "03_CG_Output/CG03_22.png",
+      "scene": "SC07-C",
+      "label": "艾琳達離去",
+      "sha256": "e454f619745bcfe155e0891ce99de445902563d7f779750748af8b2c7b712d15"
+    },
+    {
+      "key": "23",
+      "id": "EP09-ACT03-SACRED-CG23",
+      "path": "assets/cg/ep09/act03/sacred/cg23.png",
+      "file": "03_CG_Output/CG03_23.png",
+      "scene": "SC01",
+      "label": "七領地戰後帳冊",
+      "sha256": "f1f436415e2e21d86c30ce73f7732630cdd0330d72b607c2aa421fa18ec803cc"
+    },
+    {
+      "key": "24",
+      "id": "EP09-ACT03-SACRED-CG24",
+      "path": "assets/cg/ep09/act03/sacred/cg24.png",
+      "file": "03_CG_Output/CG03_24.png",
+      "scene": "SC02-A",
+      "label": "米椰爾微笑答覆",
+      "sha256": "9ed491f19ec6614061a0a7bd9d7cbb55080c8a42f9539acb00e3c9ace843a9ef"
+    },
+    {
+      "key": "25",
+      "id": "EP09-ACT03-SACRED-CG25",
+      "path": "assets/cg/ep09/act03/sacred/cg25.png",
+      "file": "03_CG_Output/CG03_25.png",
+      "scene": "SC03-A",
+      "label": "資料全是舊聞",
+      "sha256": "c58bd2e48dbc748c308c61998acad668d12d2e21087958fc7a1a3f2b62b1980e"
+    },
+    {
+      "key": "26",
+      "id": "EP09-ACT03-SACRED-CG26",
+      "path": "assets/cg/ep09/act03/sacred/cg26.png",
+      "file": "03_CG_Output/CG03_26.png",
+      "scene": "SC04-A",
+      "label": "奧莉薇雅沉默",
+      "sha256": "7b0599cdef4bab6d50a103477d3aa5e3812c37a56b7058999f8f86e6199c7039"
+    },
+    {
+      "key": "27",
+      "id": "EP09-ACT03-SACRED-CG27",
+      "path": "assets/cg/ep09/act03/sacred/cg27.png",
+      "file": "03_CG_Output/CG03_27.png",
+      "scene": "SC05-A",
+      "label": "簽字前核對授權",
+      "sha256": "a94f14ffcd1e10cf3c1c9c3c9dc27483f146a2a43b40021ecec9cba513a46da6"
+    },
+    {
+      "key": "28",
+      "id": "EP09-ACT03-SACRED-CG28",
+      "path": "assets/cg/ep09/act03/sacred/cg28.png",
+      "file": "03_CG_Output/CG03_28.png",
+      "scene": "SC02-B",
+      "label": "離開東北塔",
+      "sha256": "76cf55f66427ea2d0214a74c01e0bead908602ee98f59266d87370e69f5d8aca"
+    },
+    {
+      "key": "29",
+      "id": "EP09-ACT03-SACRED-CG29",
+      "path": "assets/cg/ep09/act03/sacred/cg29.png",
+      "file": "03_CG_Output/CG03_29.png",
+      "scene": "SC03-B",
+      "label": "第九團運輸隊",
+      "sha256": "a31247463219e11514a4ebcda4dd7e54321613925b19c1636bb344774e3559b4"
+    },
+    {
+      "key": "30",
+      "id": "EP09-ACT03-SACRED-CG30",
+      "path": "assets/cg/ep09/act03/sacred/cg30.png",
+      "file": "03_CG_Output/CG03_30.png",
+      "scene": "SC04-B",
+      "label": "中央倉儲計畫圖",
+      "sha256": "475929e391f25a082e9d62304b7db544c1b3affb99ba0f717e2b5e1d078f58d7"
+    },
+    {
+      "key": "31",
+      "id": "EP09-ACT03-SACRED-CG31",
+      "path": "assets/cg/ep09/act03/sacred/cg31.png",
+      "file": "03_CG_Output/CG03_31.png",
+      "scene": "SC06-C",
+      "label": "兩種封套同一目的",
+      "sha256": "06fb28c4cb1a38c098deb0e8fa5fba9d23c5da7a789cf6f5956da6a1cb5eb57f"
+    },
+    {
+      "key": "32",
+      "id": "EP09-ACT03-SACRED-CG32",
+      "path": "assets/cg/ep09/act03/sacred/cg32.png",
+      "file": "03_CG_Output/CG03_32.png",
+      "scene": "SC07-C",
+      "label": "新的劇情門檻",
+      "sha256": "a3b37dd11466e4aade8a37163829389a7acda20a97480d0c125da2354c773da3"
+    }
+  ]
+}

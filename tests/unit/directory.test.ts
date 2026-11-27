@@ -5,6 +5,7 @@ import {
   continueCommittedChoice,
   navigableScenes,
   openDirectorySection,
+  sceneScripture,
 } from '../../packages/narrative-core/directory';
 import { choose, initialState } from '../../packages/narrative-core/engine';
 import type { Story } from '../../packages/narrative-core/schema';
@@ -12,11 +13,11 @@ let story: Story;
 beforeAll(async () => {
   story = await loadContent();
 });
-it('groups 13 chapters and 62 acts with 231 authored sections, hiding engine demos and branch internals', () => {
+it('groups 13 chapters and 62 acts with 266 authored sections, hiding engine demos and branch internals', () => {
   const index = chapterDirectory(story);
   expect(index).toHaveLength(13);
   expect(index.flatMap((c) => c.acts)).toHaveLength(62);
-  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(231);
+  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(266);
   expect(index.slice(1, 10).map((chapter) => chapter.title)).toEqual([
     'The Call',
     'The Weight',
@@ -28,8 +29,8 @@ it('groups 13 chapters and 62 acts with 231 authored sections, hiding engine dem
     'People Have the Power',
     'Waiting for the End',
   ]);
-  expect(index[1].acts[4].title).toBe('你要聽從生你的父親');
-  expect(index[2].acts[4].title).toBe('誰願為大，就必作你們的用人');
+  expect(index[1].acts[4].title).toBe('The Lion in Winter');
+  expect(index[2].acts[4].title).toBe('A Separation');
   expect(index[1].acts.map((a) => a.sections.length)).toEqual([5, 5, 5, 5, 5]);
   expect(index[1].acts[1].sections[2].sceneIds).toHaveLength(5);
   expect(
@@ -39,8 +40,14 @@ it('groups 13 chapters and 62 acts with 231 authored sections, hiding engine dem
   expect(index.flatMap((c) => c.acts).every((a) => !/規劃|未命名|劇本待續/.test(a.title))).toBe(
     true
   );
-  expect(index.find((c) => c.id === 'EP08')!.acts[1].title).toBe('房屋因智慧建造，又因聰明立穩');
-  expect(index.find((c) => c.id === 'EP12')!.acts[4].title).toBe('帝國之後');
+  expect(index.find((c) => c.id === 'EP08')!.acts[1].title).toBe('Mr. Smith Goes to Washington');
+  expect(index.find((c) => c.id === 'EP12')!.acts[4].title).toBe('The Tree of Life');
+  expect(index[0].acts[0].title).toBe('The Queen');
+  const publishedScenes = Object.values(story.scenes).filter(
+    (scene) => scene.status !== 'DEMO_ONLY' && scene.chapter !== 'ENDINGS'
+  );
+  expect(publishedScenes.filter((scene) => !sceneScripture(scene))).toEqual([]);
+  expect(index.flatMap((c) => c.acts).flatMap((a) => a.sections).every((s) => s.scriptureReference)).toBe(true);
 });
 it('counts a decision section as read after the selected response and common passage, without requiring every branch', () => {
   const ids = ['EP01_ACT02_SC03', 'EP01_ACT02_SC03_A', 'EP01_ACT02_SC03_COMMON'];

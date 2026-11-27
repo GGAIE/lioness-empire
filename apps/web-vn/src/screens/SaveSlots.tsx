@@ -8,7 +8,7 @@ export function SaveSlots({
   onImport,
 }: {
   records: SaveRecord[];
-  onSave: (id: string) => Promise<void>;
+  onSave?: (id: string) => Promise<void>;
   onLoad: (r: SaveRecord) => void;
   onExport: (r: SaveRecord) => void;
   onImport: (file: File) => void;
@@ -17,7 +17,11 @@ export function SaveSlots({
   return (
     <>
       <div className="save-intro">
-        <p className="muted">存檔保存在這個瀏覽器。更換裝置前可匯出備份。</p>
+        <p className="muted">
+          {onSave
+            ? '存檔保存在這個瀏覽器。更換裝置前可匯出備份。'
+            : '目前正在選讀世界線。回到原進度後即可儲存。'}
+        </p>
         <label className="file-button">
           匯入存檔
           <input
@@ -45,7 +49,7 @@ export function SaveSlots({
               <p>{r?.title ?? '尚無記錄'}</p>
               <small>{r ? new Date(r.savedAt).toLocaleString('zh-TW') : '—'}</small>
               <div className="button-row">
-                {id !== 'auto' && (
+                {onSave && id !== 'auto' && (
                   <button
                     onClick={() => {
                       if (r) setOverwrite(id);
@@ -62,7 +66,7 @@ export function SaveSlots({
                   匯出
                 </button>
               </div>
-              {overwrite === id && (
+              {onSave && overwrite === id && (
                 <div className="confirmation">
                   <p>以目前進度覆寫這個存檔？</p>
                   <button

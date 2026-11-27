@@ -1,0 +1,266 @@
+{
+  "script": "01_SCRIPT/ACT02_FULL_SCRIPT.md",
+  "scriptArchive": "Lioness_Empire_EP09_World_ACT02_Falling_Star_Watch_Startup_v1.1_Original_Characters.zip",
+  "scriptSha256": "1a35d822233c1639d7ce3f5ba02301e363993b0af85609f3fe7541bee71c76f7",
+  "archive": "Lioness_Empire_EP09_World_ACT02_32_CG.zip",
+  "version": "1.1.0",
+  "images": [
+    {
+      "key": "01",
+      "id": "EP09-ACT02-WORLD-CG01",
+      "path": "assets/cg/ep09/act02/world/cg01.png",
+      "file": "CG01.png",
+      "scene": "SC01",
+      "sha256": "c30de2e688ebb1d68171ce3a4bd466acd187a2cd2bd52f33b89314cfac935f7c"
+    },
+    {
+      "key": "02",
+      "id": "EP09-ACT02-WORLD-CG02",
+      "path": "assets/cg/ep09/act02/world/cg02.png",
+      "file": "CG02.png",
+      "scene": "SC01",
+      "sha256": "297345172a34986107aca7449a6460970954469cce1860c978126b5548eb01d6"
+    },
+    {
+      "key": "03",
+      "id": "EP09-ACT02-WORLD-CG03",
+      "path": "assets/cg/ep09/act02/world/cg03.png",
+      "file": "CG03.png",
+      "scene": "SC01",
+      "sha256": "5cea9366c482aa05b377b2a48ce3ecfe2a69007a816856b8a5021d9527b2c82b"
+    },
+    {
+      "key": "04",
+      "id": "EP09-ACT02-WORLD-CG04",
+      "path": "assets/cg/ep09/act02/world/cg04.png",
+      "file": "CG04.png",
+      "scene": "SC01",
+      "sha256": "e6d70bb73bcf91997628d491ff38debb7cef9ea724a8d9d4c375854e4ddc1c20"
+    },
+    {
+      "key": "05",
+      "id": "EP09-ACT02-WORLD-CG05",
+      "path": "assets/cg/ep09/act02/world/cg05.png",
+      "file": "CG05.png",
+      "scene": "SC01",
+      "sha256": "d3ee75c0e0a5cac44ce04ec36c36b48d117e581a0fe8003484ef592f19757ac8"
+    },
+    {
+      "key": "06",
+      "id": "EP09-ACT02-WORLD-CG06",
+      "path": "assets/cg/ep09/act02/world/cg06.png",
+      "file": "CG06.png",
+      "scene": "SC01",
+      "sha256": "c5c81295b47b6b78dbbdb5d6c06685a3ca6c8b2ece5477406811237dc9fcc25a"
+    },
+    {
+      "key": "07",
+      "id": "EP09-ACT02-WORLD-CG07",
+      "path": "assets/cg/ep09/act02/world/cg07.png",
+      "file": "CG07.png",
+      "scene": "SC02",
+      "sha256": "89746b4ae4ae1ff8cb4d75f53ad4b9eb3ff4b3dba754809a0b323fa7346bf189"
+    },
+    {
+      "key": "08",
+      "id": "EP09-ACT02-WORLD-CG08",
+      "path": "assets/cg/ep09/act02/world/cg08.png",
+      "file": "CG08.png",
+      "scene": "SC02",
+      "sha256": "af8a1dd119e80c1a93a383bb093c06bd796ee1bc67669f3cd92c6e63292a88e7"
+    },
+    {
+      "key": "09",
+      "id": "EP09-ACT02-WORLD-CG09",
+      "path": "assets/cg/ep09/act02/world/cg09.png",
+      "file": "CG09.png",
+      "scene": "SC02",
+      "sha256": "a49b3bc79c63d891500d9a1e71a6351cc3321d7db53c1f35ebcf33983a8b76ce"
+    },
+    {
+      "key": "10",
+      "id": "EP09-ACT02-WORLD-CG10",
+      "path": "assets/cg/ep09/act02/world/cg10.png",
+      "file": "CG10.png",
+      "scene": "SC02",
+      "sha256": "59220feb86db4ec78312432eb5d94bb91f4f15d46f24bbbfa230e0551f4fd306"
+    },
+    {
+      "key": "11",
+      "id": "EP09-ACT02-WORLD-CG11",
+      "path": "assets/cg/ep09/act02/world/cg11.png",
+      "file": "CG11.png",
+      "scene": "SC02",
+      "sha256": "72d6e007733012761c0fc6e76e4dda4218913ed65728b8e5ca49ebeee29a290b"
+    },
+    {
+      "key": "12",
+      "id": "EP09-ACT02-WORLD-CG12",
+      "path": "assets/cg/ep09/act02/world/cg12.png",
+      "file": "CG12.png",
+      "scene": "SC02",
+      "sha256": "57dd4e2451ccfd95cf0fa3166326850bc4d2553575ac49219e17da066fcb046b"
+    },
+    {
+      "key": "13",
+      "id": "EP09-ACT02-WORLD-CG13",
+      "path": "assets/cg/ep09/act02/world/cg13.png",
+      "file": "CG13.png",
+      "scene": "SC02",
+      "sha256": "eb5014ec2955b77b6e663d3fa3e2c82c6a2112cafcf584bde1c7871780a50494"
+    },
+    {
+      "key": "14",
+      "id": "EP09-ACT02-WORLD-CG14",
+      "path": "assets/cg/ep09/act02/world/cg14.png",
+      "file": "CG14.png",
+      "scene": "SC02",
+      "sha256": "7a26f7241acc5bfe4727093787c9e134fd1d5cf01777a2e23c3aa5d7b28913b1"
+    },
+    {
+      "key": "15",
+      "id": "EP09-ACT02-WORLD-CG15",
+      "path": "assets/cg/ep09/act02/world/cg15.png",
+      "file": "CG15.png",
+      "scene": "SC03",
+      "sha256": "4db6a7be83f0ffa2f6d2539914d6cf051333597371ae7c26e19ef04fe6a24109"
+    },
+    {
+      "key": "16",
+      "id": "EP09-ACT02-WORLD-CG16",
+      "path": "assets/cg/ep09/act02/world/cg16.png",
+      "file": "CG16.png",
+      "scene": "SC03",
+      "sha256": "ae9d5a633ad76ad8702d537c665561d35d25e1103507791e59ce7635469a8e82"
+    },
+    {
+      "key": "17",
+      "id": "EP09-ACT02-WORLD-CG17",
+      "path": "assets/cg/ep09/act02/world/cg17.png",
+      "file": "CG17.png",
+      "scene": "SC03",
+      "sha256": "fa16900a511756d28a903a59704cbbc85c096257337b7963bf33cdbe7641bda0"
+    },
+    {
+      "key": "18",
+      "id": "EP09-ACT02-WORLD-CG18",
+      "path": "assets/cg/ep09/act02/world/cg18.png",
+      "file": "CG18.png",
+      "scene": "SC03",
+      "sha256": "597f662e1c016bff39a55608c0848cb8649ba1d7e99739110d95ec31d323ed95"
+    },
+    {
+      "key": "19",
+      "id": "EP09-ACT02-WORLD-CG19",
+      "path": "assets/cg/ep09/act02/world/cg19.png",
+      "file": "CG19.png",
+      "scene": "SC03",
+      "sha256": "27b0a5b622bc4aca87293dc02e2ce9b6839baafb09e2e87fd8f8d48624a2851a"
+    },
+    {
+      "key": "20",
+      "id": "EP09-ACT02-WORLD-CG20",
+      "path": "assets/cg/ep09/act02/world/cg20.png",
+      "file": "CG20.png",
+      "scene": "SC03",
+      "sha256": "4e129a351ee5301247743cb3a2b10ef191110f9c7b6f0861709bc8688d638f36"
+    },
+    {
+      "key": "21",
+      "id": "EP09-ACT02-WORLD-CG21",
+      "path": "assets/cg/ep09/act02/world/cg21.png",
+      "file": "CG21.png",
+      "scene": "SC04",
+      "sha256": "56bf4a46a290eb20edaa87aabf8915aa1a2869c75c146cbd45ad811fefb81e34"
+    },
+    {
+      "key": "22",
+      "id": "EP09-ACT02-WORLD-CG22",
+      "path": "assets/cg/ep09/act02/world/cg22.png",
+      "file": "CG22.png",
+      "scene": "SC04",
+      "sha256": "a02e9839a5d92e102523733984077e52864534357455a27597d3e5fe7ef44a02"
+    },
+    {
+      "key": "23",
+      "id": "EP09-ACT02-WORLD-CG23",
+      "path": "assets/cg/ep09/act02/world/cg23.png",
+      "file": "CG23.png",
+      "scene": "SC04",
+      "sha256": "4faa43f7e21eb3c8d775a7a1f7e45fffa948752c40a52a46e728fe73aba9c409"
+    },
+    {
+      "key": "24",
+      "id": "EP09-ACT02-WORLD-CG24",
+      "path": "assets/cg/ep09/act02/world/cg24.png",
+      "file": "CG24.png",
+      "scene": "SC04",
+      "sha256": "32ceee26e4f08e33e0ba493108a237ac250fd5fb9acf6f1bec6bd9a317d73357"
+    },
+    {
+      "key": "25",
+      "id": "EP09-ACT02-WORLD-CG25",
+      "path": "assets/cg/ep09/act02/world/cg25.png",
+      "file": "CG25.png",
+      "scene": "SC04",
+      "sha256": "9d214da9b9a30575a5a2a57da074aa58b141c24d8ba586b6edb0f87e79296dba"
+    },
+    {
+      "key": "26",
+      "id": "EP09-ACT02-WORLD-CG26",
+      "path": "assets/cg/ep09/act02/world/cg26.png",
+      "file": "CG26.png",
+      "scene": "SC05",
+      "sha256": "af5e7583a036023ebd3c616ac8c6eac2de6579ec00a87468b89352c297fbd8f4"
+    },
+    {
+      "key": "27",
+      "id": "EP09-ACT02-WORLD-CG27",
+      "path": "assets/cg/ep09/act02/world/cg27.png",
+      "file": "CG27.png",
+      "scene": "SC05",
+      "sha256": "95709c19fbd78f9fee4e5ed5d6bceb76569ebe8e9d3cb83fd15c012ddb06a65c"
+    },
+    {
+      "key": "28",
+      "id": "EP09-ACT02-WORLD-CG28",
+      "path": "assets/cg/ep09/act02/world/cg28.png",
+      "file": "CG28.png",
+      "scene": "SC05",
+      "sha256": "e23d0a62dbf50c615b42883b10110b25b356ed873e1e15ec95ebc86ca333736c"
+    },
+    {
+      "key": "29",
+      "id": "EP09-ACT02-WORLD-CG29",
+      "path": "assets/cg/ep09/act02/world/cg29.png",
+      "file": "CG29.png",
+      "scene": "SC05",
+      "sha256": "0580a407dd81798c21beff705721cbaa297327b366a6afd4d6df7064c5b34bd0"
+    },
+    {
+      "key": "30",
+      "id": "EP09-ACT02-WORLD-CG30",
+      "path": "assets/cg/ep09/act02/world/cg30.png",
+      "file": "CG30.png",
+      "scene": "SC05",
+      "sha256": "5c09c9621f6cffd491e939488937205620bed126846df25f0ebfddc28f972277"
+    },
+    {
+      "key": "31",
+      "id": "EP09-ACT02-WORLD-CG31",
+      "path": "assets/cg/ep09/act02/world/cg31.png",
+      "file": "CG31.png",
+      "scene": "SC05",
+      "sha256": "d221f9b3cb356082dc1114003b669ac36d94a32cf75d4e4595890c23cff2c8d7"
+    },
+    {
+      "key": "32",
+      "id": "EP09-ACT02-WORLD-CG32",
+      "path": "assets/cg/ep09/act02/world/cg32.png",
+      "file": "CG32.png",
+      "scene": "SC05",
+      "sha256": "3acf77c8fdb1d5f008bc7b6b482d34d8fbb222e2d108846518f26394d29f0987"
+    }
+  ],
+  "archiveSha256": "889ad52359efe1d1deec7196f98e8d396db516d62cbfdb83d6ed19e22b876b74"
+}

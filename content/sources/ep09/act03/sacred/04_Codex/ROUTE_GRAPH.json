@@ -1,0 +1,88 @@
+{
+  "start": "SC01",
+  "branches": {
+    "church": [
+      "SC02-A",
+      "SC03-A",
+      "SC04-A",
+      "SC05-A",
+      "SC06-A"
+    ],
+    "finley": [
+      "SC02-B",
+      "SC03-B",
+      "SC04-B",
+      "SC05-B"
+    ]
+  },
+  "join": [
+    "SC06-C",
+    "SC07-C"
+  ],
+  "scenes": [
+    {
+      "id": "SC01",
+      "title": "未寫完的名字",
+      "route": "COMMON"
+    },
+    {
+      "id": "SC02-A",
+      "title": "白紙黑字的價碼",
+      "route": "CHURCH"
+    },
+    {
+      "id": "SC03-A",
+      "title": "薄得驚人的結論",
+      "route": "CHURCH"
+    },
+    {
+      "id": "SC04-A",
+      "title": "八卦走得比公文快",
+      "route": "CHURCH"
+    },
+    {
+      "id": "SC05-A",
+      "title": "客廳裡的特使",
+      "route": "CHURCH"
+    },
+    {
+      "id": "SC06-A",
+      "title": "封蠟與回信",
+      "route": "CHURCH"
+    },
+    {
+      "id": "SC02-B",
+      "title": "沿著人名查",
+      "route": "FINLEY"
+    },
+    {
+      "id": "SC03-B",
+      "title": "卡拉丁・德洛格",
+      "route": "FINLEY"
+    },
+    {
+      "id": "SC04-B",
+      "title": "七領地的價值",
+      "route": "FINLEY"
+    },
+    {
+      "id": "SC05-B",
+      "title": "親手交付",
+      "route": "FINLEY"
+    },
+    {
+      "id": "SC06-C",
+      "title": "同一份難題",
+      "route": "COMMON"
+    },
+    {
+      "id": "SC07-C",
+      "title": "交給艾琳達",
+      "route": "COMMON"
+    }
+  ],
+  "gates": {
+    "act04_second_half_unlocked": "E_DELIVER successful only",
+    "act04_first_half": "unmodified"
+  }
+}

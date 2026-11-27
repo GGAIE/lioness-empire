@@ -1,6 +1,6 @@
-import type { GameState, Scene, Story } from './schema';
+import type { Condition, GameState, Scene, Story } from './schema';
 import actTitles from './act-titles.json';
-import scriptures from './act-scriptures.json';
+import sceneScriptures from './scene-scriptures.json';
 import {
   clone,
   initialState,
@@ -11,24 +11,58 @@ import {
   nextSceneId,
 } from './engine';
 
+type ScriptureTitle = { text: string; reference: string };
+type ScriptureTitles = Readonly<Record<string, ScriptureTitle | undefined>>;
+
+const movieTitles: Readonly<Partial<Record<string, string>>> = actTitles;
+const sceneVerses: Readonly<Record<string, ScriptureTitles | undefined>> = sceneScriptures.sections;
+
 export const actName = (number: number) =>
   ['第一幕', '第二幕', '第三幕', '第四幕', '第五幕'][number - 1] ?? `第${number}幕`;
-export function actScripture(chapter: string, act: string, route?: string) {
-  const entries: Readonly<Partial<Record<string, { text: string; reference: string }>>> =
-    scriptures.acts;
-  return entries[`${chapter}_${act}_${route}`] ?? entries[`${chapter}_${act}`];
+export function actTitle(chapter: string, act: string, route?: string) {
+  const key = `${chapter}_${act}`;
+  return movieTitles[`${key}_${route}`] ?? movieTitles[key];
 }
 
-export function actTitle(chapter: string, act: string, route?: string) {
-  const scripture = actScripture(chapter, act, route);
-  const titles: Readonly<Partial<Record<string, string>>> = actTitles;
-  return scripture?.text ?? titles[`${chapter}_${act}`];
+export function sceneScripture(scene: Scene) {
+  const number = scene.sceneNumber ?? Number(scene.id.match(/(?:_|-)SC(\d+)/)?.[1]);
+  const key = `${scene.chapter}_${scene.act}_SC${String(number).padStart(2, '0')}`;
+  // Choice responses share their scene heading. Alternate worldlines and
+  // side scenes with the same number retain their own authored title.
+  return sceneVerses[key]?.[scene.title];
+}
+
+export const readingRoutes = { SACRED: '神聖線', WORLD: '世界線' } as const;
+export type ReadingRoute = keyof typeof readingRoutes;
+export type ReadingSession = ReadingRoute | 'SHARED';
+
+export function initialReadingState(story: Story, route: ReadingRoute): GameState {
+  const state = initialState(story);
+  state.politicalRoute = route;
+  if (state.campaign) state.campaign.politicalRoute = route;
+  return state;
+}
+
+function hasReadingRoute(condition: Condition, route: ReadingRoute): boolean {
+  if ('all' in condition) return condition.all.some((part) => hasReadingRoute(part, route));
+  if ('any' in condition) return condition.any.some((part) => hasReadingRoute(part, route));
+  return (
+    'path' in condition &&
+    condition.path === 'politicalRoute' &&
+    condition.op === 'eq' &&
+    condition.value === route
+  );
+}
+
+export function sceneOnReadingRoute(scene: Scene, route: ReadingRoute): boolean {
+  return !!scene.availableWhen && hasReadingRoute(scene.availableWhen, route);
 }
 
 export interface DirectorySection {
   id: string;
   number: number;
   title: string;
+  scriptureReference?: string;
   sceneIds: string[];
   read: boolean;
 }
@@ -37,7 +71,6 @@ export interface DirectoryAct {
   number: number;
   label: string;
   title: string;
-  scriptureReference?: string;
   sections: DirectorySection[];
 }
 export interface DirectoryChapter {
@@ -50,7 +83,8 @@ export interface DirectoryChapter {
 export function chapterDirectory(
   story: Story,
   readKeys: string[] = [],
-  state?: GameState
+  state?: GameState,
+  route?: ReadingRoute
 ): DirectoryChapter[] {
   const read = new Set(readKeys);
   return story.manifest.chapters
@@ -60,6 +94,7 @@ export function chapterDirectory(
       const scenes = Object.values(story.scenes).filter(
         (s) =>
           s.chapter === ch.id &&
+          (!route || sceneOnReadingRoute(s, route)) &&
           (!state ||
             !s.availableWhen ||
             evaluate(state, s.availableWhen) ||
@@ -74,9 +109,7 @@ export function chapterDirectory(
       const acts = actIds.map((id): DirectoryAct => {
         const number = Number(id.replace('ACT', ''));
         const authored = scenes.filter((s) => s.act === id);
-        const title =
-          (ch.id === 'PROLOGUE' ? ch.title : actTitle(ch.id, id, state?.politicalRoute)) ??
-          '未命名篇章';
+        const title = actTitle(ch.id, id, route ?? state?.politicalRoute) ?? '未命名篇章';
         const groups = new Map<number, Scene[]>();
         for (const [index, scene] of authored.entries()) {
           const n = scene.sceneNumber ?? index + 1;
@@ -87,7 +120,6 @@ export function chapterDirectory(
           number,
           label: authored.some((s) => s.interlude) ? '幕間' : actName(number),
           title,
-          scriptureReference: actScripture(ch.id, id, state?.politicalRoute)?.reference,
           sections: [...groups.entries()].map(([number, group]) => {
             const eligible = state
               ? group.filter((s) => !s.availableWhen || evaluate(state, s.availableWhen))
@@ -121,10 +153,12 @@ export function chapterDirectory(
               }
               return true;
             };
+            const scripture = sceneScripture(entry);
             return {
               id: entry.id,
               number,
-              title: entry.title,
+              title: scripture?.text ?? entry.title,
+              scriptureReference: scripture?.reference,
               sceneIds: group.map((s) => s.id),
               read:
                 eligible.length > 0 &&
@@ -145,15 +179,21 @@ export function chapterDirectory(
         subtitle: ch.subtitle,
         acts,
       };
-    });
+    })
+    .filter((chapter) => !route || chapter.acts.some((act) => act.sections.length));
 }
 // Unread prose can be opened directly, but an unresolved decision is a gate.
 // Only the committed branch is traversed; other branch responses stay out of the menu.
 export const matchesStoryPassword = (password: string) => password.trim() === 'best';
-export function navigableScenes(story: Story, state: GameState, unlocked = false): Set<string> {
+export function navigableScenes(
+  story: Story,
+  state: GameState,
+  unlocked = false,
+  route?: ReadingRoute
+): Set<string> {
   if (unlocked)
     return new Set(
-      chapterDirectory(story, [], state).flatMap((c) =>
+      chapterDirectory(story, [], state, route).flatMap((c) =>
         c.acts.flatMap((a) =>
           a.sections
             .filter(
@@ -226,14 +266,18 @@ export function openDirectorySection(
   story: Story,
   state: GameState,
   id: string,
-  unlocked = false
+  unlocked = false,
+  route?: ReadingRoute
 ): GameState {
   if (
     story.manifest.resourceExhaustionEnding &&
     state.flags[story.manifest.resourceExhaustionEnding.flag] === true
   )
     throw Error('這段歷史已經結束，請開始新遊戲或讀取先前存檔。');
-  if (!navigableScenes(story, state, unlocked).has(id)) throw Error('請先完成前一小節的選擇。');
+  if (route && (!unlocked || state.politicalRoute !== route))
+    throw Error('請先開啟對應世界線的自由閱讀。');
+  if (!navigableScenes(story, state, unlocked, route).has(id))
+    throw Error('請先完成前一小節的選擇。');
   let n =
     story.scenes[state.currentSceneId].status === 'DEMO_ONLY' ? initialState(story) : clone(state);
   if (!unlocked) n = enterPlayerChapter(story, n, story.scenes[id].chapter);

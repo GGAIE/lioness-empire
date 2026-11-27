@@ -1,0 +1,406 @@
+[
+  {
+    "cg_id": "CG03-01",
+    "scene_id": "SC01",
+    "route": "COMMON",
+    "title": "戰後桌上的來信",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Olivia and Finley in repaired Northeast Tower study with postwar documents and a sealed inheritance letter, over shoulder revealing seven-domain maps, quiet postwar unease",
+    "description_zh": "東北塔戰後書房，封蠟來信和七領地重建資料。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_01.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-02",
+    "scene_id": "SC02-A",
+    "route": "CHURCH",
+    "title": "教會接待",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Miyer blonde female priestess wearing white and royal blue robe with gold sun sigil, braided blonde bun, gracious but reserved behind a formal reception desk with Olivia and Finley",
+    "description_zh": "米椰爾穿白藍金日輪禮袍，禮貌但保持距離。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/MIYEER_FEMALE_BLONDE_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_02.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-03",
+    "scene_id": "SC02-A",
+    "route": "CHURCH",
+    "title": "代價清單",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. close view of two royal clerks copying files and clerical supply requisitions, sealed legal permits stacked beside crates of grain, Olivia holding official letter",
+    "description_zh": "教會索取的物資、行政案和借調文書官。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_03.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-04",
+    "scene_id": "SC03-A",
+    "route": "CHURCH",
+    "title": "昂貴的報告",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. massive expensive bound church report with wax seal and meticulous genealogy diagram laid on royal desk; Olivia and Finley review it, neat parchment but little revealing evidence",
+    "description_zh": "厚重精美卻只有公開資料的教會報告。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_04.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-05",
+    "scene_id": "SC03-A",
+    "route": "CHURCH",
+    "title": "兩人對看",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Olivia stares with restrained disbelief over thick report, Finley with a stack of mundane records and politely exhausted expression, nuanced comedic character acting",
+    "description_zh": "奧莉薇雅與芬利看完皮毛報告後的無語對看。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_05.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-06",
+    "scene_id": "SC04-A",
+    "route": "CHURCH",
+    "title": "塔馬拉進門",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Tamara knight officer carrying routine guard duty paperwork arrives at Northeast Tower study, hears the name Nils and stops mid-step, Olivia and Finley look up",
+    "description_zh": "塔馬拉帶巡防單突然聽到尼爾斯。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_06.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-07",
+    "scene_id": "SC04-A",
+    "route": "CHURCH",
+    "title": "八卦比文件快",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Tamara casually mentions visiting Kazimir family envoy with cheerful confidence, Olivia visibly stunned beside expensive report, Finley suppresses a dry smile",
+    "description_zh": "塔馬拉提起家族特使正好在她那邊作客。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_07.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-08",
+    "scene_id": "SC05-A",
+    "route": "CHURCH",
+    "title": "家族特使登門",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. adult Kazimir family envoy in sober noble diplomat clothes offers sealed authorization in royal reception room, Tamara introduces him, Olivia and Finley opposite; Kara NOT present",
+    "description_zh": "塔馬拉引見持授權書的家族特使，卡拉不出場。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_08.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-09",
+    "scene_id": "SC05-A",
+    "route": "CHURCH",
+    "title": "特使展示商路",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. envoy traces southern trade corridors and central seven-domain logistics on parchment trade map, Olivia scrutinizes specific warehouse location, Finley notes permit constraints; NO Kara",
+    "description_zh": "特使以商路圖說明中央橋頭堡。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_09.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-10",
+    "scene_id": "SC06-A",
+    "route": "CHURCH",
+    "title": "封蠟交易完成",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. close-up legal trade concession scroll and sealed evidence catalog exchanged between envoy and Olivia, royal supervision clause marked, Tamara observing; NO Kara",
+    "description_zh": "卡拉家族特使完成交易並交出封存目錄。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_10.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-11",
+    "scene_id": "SC02-B",
+    "route": "FINLEY",
+    "title": "芬利的檔案牆",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Finley cross references knightly correspondence and registry cards in royal archive at night, carefully traced route points to ninth knight order crest",
+    "description_zh": "芬利追查騎士團聯絡線索。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_11.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-12",
+    "scene_id": "SC02-B",
+    "route": "FINLEY",
+    "title": "兩人決定出發",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Olivia and Finley beside a map and packed travel satchels, preparing official journey to Karadin Drolog, no royal crown",
+    "description_zh": "奧莉薇雅和芬利決定一同前往第九團領地。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_12.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-13",
+    "scene_id": "SC03-B",
+    "route": "FINLEY",
+    "title": "卡拉丁・德洛格外觀",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. wide daylight establishing shot Karadin Drolog rugged ninth knight order frontier holding with timber stone buildings, horse station, carriage and market wagons",
+    "description_zh": "卡拉丁・德洛格，商路與馬廄。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_13.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-14",
+    "scene_id": "SC03-B",
+    "route": "FINLEY",
+    "title": "卡拉親迎",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Kara Kazimir black long high ponytail amber eyes black gold lamellar armor with red cords and flower patterned dark cape, greets Olivia and Finley at ninth order manor",
+    "description_zh": "卡拉本人迎接，黑金甲冑與紅結繩。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_14.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-15",
+    "scene_id": "SC04-B",
+    "route": "FINLEY",
+    "title": "卡拉指向七領地",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Kara points at seven-domain routes on broad commerce map in ninth order council chamber, Olivia negotiating attentively, Finley annotating roads",
+    "description_zh": "卡拉提出中央轉運橋頭堡計畫。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_15.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-16",
+    "scene_id": "SC04-B",
+    "route": "FINLEY",
+    "title": "王室與第九團討價",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. tight cinematic triangle Olivia Kara and Finley over contracts and road map, measured diplomatic tension, distinguish Kara and Olivia silhouettes",
+    "description_zh": "奧莉薇雅與卡拉交鋒，芬利核算條款。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_16.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-17",
+    "scene_id": "SC05-B",
+    "route": "FINLEY",
+    "title": "卡拉親手交付資料",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Kara carefully opens a dated sealed archive ledger and gives tagged copies to Olivia and Finley in the ninth order study",
+    "description_zh": "卡拉親手交付有登記鏈的封存資料。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_17.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-18",
+    "scene_id": "SC05-B",
+    "route": "FINLEY",
+    "title": "卡拉與奧莉薇雅道別",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Kara on manor threshold watching departing Olivia and Finley, merchants and transport carts beyond, cordial pragmatic farewell",
+    "description_zh": "交易完成後，卡拉親自送別。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_18.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-19",
+    "scene_id": "SC06-C",
+    "route": "COMMON",
+    "title": "有來源與沒來源",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Finley organizes credible primary correspondence and unverified rumors into separate tidy stacks, Olivia examining marginal note on evidence provenance",
+    "description_zh": "共同收束，芬利區分已核資料與傳聞。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_19.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-20",
+    "scene_id": "SC07-C",
+    "route": "COMMON",
+    "title": "交付艾琳達",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Olivia hands sealed inheritance dossier to Alinda in Northeast Tower room, Alinda pale gray-blonde hair in low ponytail navy sixth order armor, solemn humane moment",
+    "description_zh": "奧莉薇雅將尼爾斯情報交給艾琳達。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_20.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-21",
+    "scene_id": "SC07-C",
+    "route": "COMMON",
+    "title": "接下來由她決定",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Alinda studies dossier with quiet determination while Olivia stands nearby and Finley a little behind, emphasis on autonomy and unresolved legal question",
+    "description_zh": "艾琳達接下文件，後續自行處理。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_21.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-22",
+    "scene_id": "SC07-C",
+    "route": "COMMON",
+    "title": "艾琳達離去",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Alinda leaving Northeast Tower with evidence folio under arm, soft evening light, Olivia remains at doorway, open-ended successor story hook",
+    "description_zh": "艾琳達帶著資料離開，留下 ACT04 下半伏筆。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_22.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-23",
+    "scene_id": "SC01",
+    "route": "COMMON",
+    "title": "七領地戰後帳冊",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. still life close shot seven-domain war reconstruction ledgers, repaired road charts and Valken inheritance envelope on desk, no spoilers",
+    "description_zh": "七領地戰後帳冊與繼承函件特寫。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_23.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-24",
+    "scene_id": "SC02-A",
+    "route": "CHURCH",
+    "title": "米椰爾微笑答覆",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. medium portrait of blonde female Miyer polite composed priestess with gold sun insignia, blue white cape and neatly braided crown bun, gently gesturing to procedural forms",
+    "description_zh": "米椰爾公式化而得體的回應。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/MIYEER_FEMALE_BLONDE_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_24.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-25",
+    "scene_id": "SC03-A",
+    "route": "CHURCH",
+    "title": "資料全是舊聞",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. hands turning family register pages and repeated dates, royal archive copy beside identical church parchment demonstrating duplication",
+    "description_zh": "教會與王室檔案內容重複的直觀畫面。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_25.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-26",
+    "scene_id": "SC04-A",
+    "route": "CHURCH",
+    "title": "奧莉薇雅沉默",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Olivia slowly puts down expensive church report as Tamara casually speaks, Finley looking over, deadpan comedic beat with restrained faces",
+    "description_zh": "塔馬拉一句話讓奧莉薇雅放下昂貴報告。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_26.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-27",
+    "scene_id": "SC05-A",
+    "route": "CHURCH",
+    "title": "簽字前核對授權",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. Finley inspecting official sealed envoy mandate and limited concession clauses, envoy holding neat family seal and no military command insignia",
+    "description_zh": "芬利核對家族使節授權與經營期限。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_27.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-28",
+    "scene_id": "SC02-B",
+    "route": "FINLEY",
+    "title": "離開東北塔",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. royal travel carriage with Olivia and Finley leaving Northeast Tower for distant Karadin Drolog, bridges and winding postwar central roads under cloudy sky",
+    "description_zh": "奧莉薇雅與芬利搭車前往卡拉丁・德洛格。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [
+      "02_Characters/KARA_KAZIMIR_USER_REFERENCE.jpeg"
+    ],
+    "expected_path": "03_CG_Output/CG03_28.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-29",
+    "scene_id": "SC03-B",
+    "route": "FINLEY",
+    "title": "第九團運輸隊",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. trade caravans unloading southern cloth, preserved goods and timber at ninth knight order logistics courtyard, no specific unconfirmed geography",
+    "description_zh": "第九團商隊的運輸需求與商業繁忙。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_29.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-30",
+    "scene_id": "SC04-B",
+    "route": "FINLEY",
+    "title": "中央倉儲計畫圖",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. technical fantasy trade blueprint of a modest central transfer hub with covered warehouse, shared market yard and guarded roads, paper map on table",
+    "description_zh": "中央商業橋頭堡的倉庫與轉運區規劃。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_30.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-31",
+    "scene_id": "SC06-C",
+    "route": "COMMON",
+    "title": "兩種封套同一目的",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. evidence packets from Kazimir family on royal desk next to Olivia notebook, neutral no explicit inheritance verdict, Finley arranging documents",
+    "description_zh": "卡拉家族提供的資料回到東北塔。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_31.png",
+    "rendered": false
+  },
+  {
+    "cg_id": "CG03-32",
+    "scene_id": "SC07-C",
+    "route": "COMMON",
+    "title": "新的劇情門檻",
+    "prompt_en": "Premium Japanese anime visual novel event CG, 16:9 widescreen 1920x1080 composition, polished 2D cel-shaded painterly backgrounds, refined cinematic framing, grounded medieval European dark-fantasy political drama, consistent anatomy and hands, mature nuanced character acting, accurate fabrics and readable silhouettes, elegant natural lighting, rich navy gold parchment palette, no game UI, no captions or letters on screen. All characters adult. The regent Olivia: long straight midnight blue-black hair, amber-gold eyes, deep navy and antique gold formal attire, never a crown. Finley Noé Veyre: petite human-appearing administrative aide in restrained navy robes, completely human ears, no horns, wings, scales or tail. No explicit violence, nudity or sexual content. symbolic close-up Alinda gauntleted hand holding sealed dossier against an open corridor and bright distant daylight, no text no UI",
+    "description_zh": "艾琳達手持封套，象徵 ACT04 下半開啟。",
+    "negative_prompt": "NEGATIVE: photo-realism, 3D CGI, chibi, manga speech bubbles, watermarks, typography, subtitles, malformed hands, extra fingers, duplicated bodies, reversed limbs, extra swords, crowns on Olivia, dragon body parts on Finley, modern vehicles, explicit assault, gore. Keep all characters and architecture consistent. For every CHURCH route shot: NEVER depict Kara, never depict a magical projection or remote portrait of Kara.",
+    "reference_images": [],
+    "expected_path": "03_CG_Output/CG03_32.png",
+    "rendered": false
+  }
+]

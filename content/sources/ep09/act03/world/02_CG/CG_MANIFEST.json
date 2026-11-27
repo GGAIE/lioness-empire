@@ -1,0 +1,347 @@
+{
+  "act": "EP09_WORLD_ACT03",
+  "count": 34,
+  "generation_status": "PROMPTS_ONLY",
+  "images": [
+    {
+      "id": "EP09_WORLD_ACT03_CG01",
+      "index": 1,
+      "scene": "SC01",
+      "branch": "COMMON",
+      "title": "War reports and the rainy window",
+      "asset_filename": "EP09_WORLD_ACT03_CG01.png",
+      "references": "Olivia/Finley: use existing approved references",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG02",
+      "index": 2,
+      "scene": "SC01",
+      "branch": "COMMON",
+      "title": "Alinda returns from war",
+      "asset_filename": "EP09_WORLD_ACT03_CG02.png",
+      "references": "Alinda/Olivia: existing approved refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG03",
+      "index": 3,
+      "scene": "SC01",
+      "branch": "COMMON",
+      "title": "An unsigned rumor",
+      "asset_filename": "EP09_WORLD_ACT03_CG03.png",
+      "references": "Hands/props only",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG04",
+      "index": 4,
+      "scene": "SC01",
+      "branch": "COMMON",
+      "title": "The question behind the will",
+      "asset_filename": "EP09_WORLD_ACT03_CG04.png",
+      "references": "Alinda/Olivia/Finley: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG05",
+      "index": 5,
+      "scene": "SC02",
+      "branch": "COMMON",
+      "title": "This cannot be an official inquiry",
+      "asset_filename": "EP09_WORLD_ACT03_CG05.png",
+      "references": "Olivia/Finley: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG06",
+      "index": 6,
+      "scene": "SC02",
+      "branch": "COMMON",
+      "title": "Three networks",
+      "asset_filename": "EP09_WORLD_ACT03_CG06.png",
+      "references": "Props only",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG07",
+      "index": 7,
+      "scene": "SC02",
+      "branch": "COMMON",
+      "title": "Olivia considers the routes",
+      "asset_filename": "EP09_WORLD_ACT03_CG07.png",
+      "references": "Olivia: existing approved ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG08",
+      "index": 8,
+      "scene": "SC03-A",
+      "branch": "AYLA",
+      "title": "Ayla’s salon",
+      "asset_filename": "EP09_WORLD_ACT03_CG08.png",
+      "references": "Ayla/Olivia: use existing approved references",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG09",
+      "index": 9,
+      "scene": "SC03-A",
+      "branch": "AYLA",
+      "title": "The price of sincerity",
+      "asset_filename": "EP09_WORLD_ACT03_CG09.png",
+      "references": "Ayla/Olivia: existing approved refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG10",
+      "index": 10,
+      "scene": "SC03-A",
+      "branch": "AYLA",
+      "title": "Legitimate introduction",
+      "asset_filename": "EP09_WORLD_ACT03_CG10.png",
+      "references": "Ayla/Olivia: existing approved refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG11",
+      "index": 11,
+      "scene": "SC03-A",
+      "branch": "AYLA",
+      "title": "A deal concluded",
+      "asset_filename": "EP09_WORLD_ACT03_CG11.png",
+      "references": "Ayla/Olivia: existing approved refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG12",
+      "index": 12,
+      "scene": "SC03-A",
+      "branch": "AYLA",
+      "title": "Ayla’s noble network montage",
+      "asset_filename": "EP09_WORLD_ACT03_CG12.png",
+      "references": "Non-specific couriers only",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG13",
+      "index": 13,
+      "scene": "SC03-B",
+      "branch": "HEBE",
+      "title": "Hebe’s parlor and green dress",
+      "asset_filename": "EP09_WORLD_ACT03_CG13.png",
+      "references": "Hebe: HEBE_EP08_WORLD_ACT05_ORIGINAL.png; Olivia: existing ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG14",
+      "index": 14,
+      "scene": "SC03-B",
+      "branch": "HEBE",
+      "title": "Recognition of leverage",
+      "asset_filename": "EP09_WORLD_ACT03_CG14.png",
+      "references": "Hebe: original PNG; Olivia: existing ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG15",
+      "index": 15,
+      "scene": "SC03-B",
+      "branch": "HEBE",
+      "title": "The promise of another cup of tea",
+      "asset_filename": "EP09_WORLD_ACT03_CG15.png",
+      "references": "Hebe: original PNG; Olivia: existing ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG16",
+      "index": 16,
+      "scene": "SC03-B",
+      "branch": "HEBE",
+      "title": "Boundaries of a favor",
+      "asset_filename": "EP09_WORLD_ACT03_CG16.png",
+      "references": "Hebe: original PNG; Olivia: existing ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG17",
+      "index": 17,
+      "scene": "SC03-B",
+      "branch": "HEBE",
+      "title": "Merchant contacts on the map",
+      "asset_filename": "EP09_WORLD_ACT03_CG17.png",
+      "references": "Hebe: original PNG",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG18",
+      "index": 18,
+      "scene": "SC03-C",
+      "branch": "FINLEY",
+      "title": "The secretary seal",
+      "asset_filename": "EP09_WORLD_ACT03_CG18.png",
+      "references": "Finley/Olivia: existing approved refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG19",
+      "index": 19,
+      "scene": "SC03-C",
+      "branch": "FINLEY",
+      "title": "Finley meets Hebe",
+      "asset_filename": "EP09_WORLD_ACT03_CG19.png",
+      "references": "Hebe: original PNG; Finley: existing approved ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG20",
+      "index": 20,
+      "scene": "SC03-C",
+      "branch": "FINLEY",
+      "title": "No questions required",
+      "asset_filename": "EP09_WORLD_ACT03_CG20.png",
+      "references": "Hebe: original PNG; Finley: existing approved ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG21",
+      "index": 21,
+      "scene": "SC03-FAIL",
+      "branch": "SOURCE_FAIL",
+      "title": "The blank space",
+      "asset_filename": "EP09_WORLD_ACT03_CG21.png",
+      "references": "Olivia: existing approved ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG22",
+      "index": 22,
+      "scene": "SC04",
+      "branch": "SOURCE_SUCCESS",
+      "title": "The location in Kazimir",
+      "asset_filename": "EP09_WORLD_ACT03_CG22.png",
+      "references": "Olivia/Finley: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG23",
+      "index": 23,
+      "scene": "SC04",
+      "branch": "SOURCE_SUCCESS",
+      "title": "Kara’s border territory vista",
+      "asset_filename": "EP09_WORLD_ACT03_CG23.png",
+      "references": "Environment only; Kara optional but not shown",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG24",
+      "index": 24,
+      "scene": "SC04",
+      "branch": "SOURCE_SUCCESS",
+      "title": "Decision without a verdict",
+      "asset_filename": "EP09_WORLD_ACT03_CG24.png",
+      "references": "Olivia/Finley: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG25",
+      "index": 25,
+      "scene": "SC05-A",
+      "branch": "INFORM",
+      "title": "Returning the information to Alinda",
+      "asset_filename": "EP09_WORLD_ACT03_CG25.png",
+      "references": "Olivia/Alinda: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG26",
+      "index": 26,
+      "scene": "SC05-A",
+      "branch": "INFORM",
+      "title": "Alinda chooses her own course",
+      "asset_filename": "EP09_WORLD_ACT03_CG26.png",
+      "references": "Alinda: existing approved ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG27",
+      "index": 27,
+      "scene": "SC06-A1",
+      "branch": "AYLA_END",
+      "title": "The invoice in another form",
+      "asset_filename": "EP09_WORLD_ACT03_CG27.png",
+      "references": "Olivia/Finley: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG28",
+      "index": 28,
+      "scene": "SC06-A2",
+      "branch": "HEBE_END",
+      "title": "The most expensive free tea",
+      "asset_filename": "EP09_WORLD_ACT03_CG28.png",
+      "references": "Hebe: original PNG; Olivia: existing ref",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG29",
+      "index": 29,
+      "scene": "SC06-A3",
+      "branch": "FINLEY_END",
+      "title": "The seal at work",
+      "asset_filename": "EP09_WORLD_ACT03_CG29.png",
+      "references": "Finley/Olivia: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG30",
+      "index": 30,
+      "scene": "SC05-B",
+      "branch": "SELF_SEARCH",
+      "title": "Confident departure",
+      "asset_filename": "EP09_WORLD_ACT03_CG30.png",
+      "references": "Olivia/Finley: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG31",
+      "index": 31,
+      "scene": "SC05-B",
+      "branch": "SELF_SEARCH",
+      "title": "Three people with the same name",
+      "asset_filename": "EP09_WORLD_ACT03_CG31.png",
+      "references": "Olivia/Finley: existing refs; anonymous innkeeper",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG32",
+      "index": 32,
+      "scene": "SC05-B",
+      "branch": "SELF_SEARCH",
+      "title": "Call for help",
+      "asset_filename": "EP09_WORLD_ACT03_CG32.png",
+      "references": "Olivia/Finley: existing refs",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG33",
+      "index": 33,
+      "scene": "SC05-C",
+      "branch": "PRESSURE",
+      "title": "Kara reads the request",
+      "asset_filename": "EP09_WORLD_ACT03_CG33.png",
+      "references": "Kara: KARA_KAZIMIR_EP09_ACT03_CHARACTER_SHEET_v0.1.png",
+      "generated": false
+    },
+    {
+      "id": "EP09_WORLD_ACT03_CG34",
+      "index": 34,
+      "scene": "SC05-C",
+      "branch": "PRESSURE",
+      "title": "The Ninth Order’s strained trust",
+      "asset_filename": "EP09_WORLD_ACT03_CG34.png",
+      "references": "Kara: KARA_KAZIMIR_EP09_ACT03_CHARACTER_SHEET_v0.1.png",
+      "generated": false
+    }
+  ]
+}

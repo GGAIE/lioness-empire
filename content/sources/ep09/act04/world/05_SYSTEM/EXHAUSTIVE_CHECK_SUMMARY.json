@@ -1,0 +1,15 @@
+{
+  "all_possible_combination_count": 972,
+  "each_branch": 243,
+  "score_min": -50,
+  "score_max": 40,
+  "pass_combo_count_by_branch": {
+    "SUCCESS": 54,
+    "INFO_FAIL": 54,
+    "SELF_FAIL": 54,
+    "PRESSURE_FAIL": 22
+  },
+  "flavor_option_count": 25,
+  "flavor_variants": 75,
+  "main_choice_count": 5
+}

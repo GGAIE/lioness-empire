@@ -2,6 +2,7 @@
 import importlib.util
 import json
 import re
+import runpy
 import hashlib
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -159,6 +160,8 @@ class Act(base.Reader):
   assert self.choice_count==(9 if self.route=='SACRED' else 7),self.choice_count
   assert self.used==set(self.images),(self.route,set(self.images)-self.used)
 def main():
+ chapter=ROOT/'content/episodes/ep09/chapter.json'
+ existing_acts={scene['act'] for scene in read(chapter)['scenes']} if chapter.exists() else set()
  for r in TITLES:Act(r).compile()
  write(ROOT/'content/episodes/ep09/chapter.json',dict(schemaVersion=1,id='EP09',version='1.1.0',status='DRAFT',source='使用者提供神聖線 v1.1、世界線 v1.0 完整劇本及 56 張 CG。',scenes=SCENES))
  p=ROOT/'content/episodes/ep08/chapter.json';pack=read(p)
@@ -174,4 +177,6 @@ def main():
  for ident,name in core.ROLES.values():chars.setdefault(ident,name)
  write(p,chars)
  print(len(SCENES),'nodes',sum(len(s['segments']) for s in SCENES),'segments',len(ASSETS),'CGs')
+ if 'ACT02' in existing_acts:runpy.run_path(str(ROOT/'scripts/import-ep09-act02.py'),run_name='__main__')
+ if 'ACT03' in existing_acts:runpy.run_path(str(ROOT/'scripts/import-ep09-act03.py'),run_name='__main__')
 if __name__=='__main__':main()

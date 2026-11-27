@@ -1,0 +1,315 @@
+{
+  "script": "01_STORY/ACT03_FULL_SCRIPT.md",
+  "scriptArchive": "Lioness_Empire_EP09_World_ACT03_Inheritance_Complete_Startup_v1.0.zip",
+  "scriptSha256": "4c5e70993b21c7a9985b616608c03a7c0f38576076612046db175fb9a8e23e83",
+  "archive": "Lioness_Empire_EP09_World_ACT03_CG01-34_Selected.zip",
+  "archiveSha256": "e96cf3e38dbfa4b56cff7be48fd485e870941bb2c8d66831db2fac769ccfcccc",
+  "images": [
+    {
+      "key": "01",
+      "id": "EP09-ACT03-WORLD-CG01",
+      "path": "assets/cg/ep09/act03/world/cg01.png",
+      "file": "EP09_WORLD_ACT03_CG01.png",
+      "scene": "SC01",
+      "label": "War reports and the rainy window",
+      "sha256": "f0e6e494615df435eb4c2d1ef5511fff1819c2bd6d9d4dd3644000c022bbef5f"
+    },
+    {
+      "key": "02",
+      "id": "EP09-ACT03-WORLD-CG02",
+      "path": "assets/cg/ep09/act03/world/cg02.png",
+      "file": "EP09_WORLD_ACT03_CG02.png",
+      "scene": "SC01",
+      "label": "Alinda returns from war",
+      "sha256": "2bcf8f12a0bd7ad9635a1f2f799ab98e9de64d671fde0cf0e0641aa6560d9fa6"
+    },
+    {
+      "key": "03",
+      "id": "EP09-ACT03-WORLD-CG03",
+      "path": "assets/cg/ep09/act03/world/cg03.png",
+      "file": "EP09_WORLD_ACT03_CG03.png",
+      "scene": "SC01",
+      "label": "An unsigned rumor",
+      "sha256": "9b1074a94950a2a679f8986b14c5dc77c68c6ef247b0da50a6add25cf4d68964"
+    },
+    {
+      "key": "04",
+      "id": "EP09-ACT03-WORLD-CG04",
+      "path": "assets/cg/ep09/act03/world/cg04.png",
+      "file": "EP09_WORLD_ACT03_CG04.png",
+      "scene": "SC01",
+      "label": "The question behind the will",
+      "sha256": "488050a45bf809cc9e9bd8e1a66dd40357a2fd7e677453a879c9ce12d11dfebb"
+    },
+    {
+      "key": "05",
+      "id": "EP09-ACT03-WORLD-CG05",
+      "path": "assets/cg/ep09/act03/world/cg05.png",
+      "file": "EP09_WORLD_ACT03_CG05.png",
+      "scene": "SC02",
+      "label": "This cannot be an official inquiry",
+      "sha256": "b8f90332673d64ce340de0d049a46b53069945f7e9e00fee9e835774e4d5a934"
+    },
+    {
+      "key": "06",
+      "id": "EP09-ACT03-WORLD-CG06",
+      "path": "assets/cg/ep09/act03/world/cg06.png",
+      "file": "EP09_WORLD_ACT03_CG06.png",
+      "scene": "SC02",
+      "label": "Three networks",
+      "sha256": "102b8d654b09f3bf5af58b04efda6db7a6713b9a7db72cfef2f51ac6950e03a1"
+    },
+    {
+      "key": "07",
+      "id": "EP09-ACT03-WORLD-CG07",
+      "path": "assets/cg/ep09/act03/world/cg07.png",
+      "file": "EP09_WORLD_ACT03_CG07.png",
+      "scene": "SC02",
+      "label": "Olivia considers the routes",
+      "sha256": "6462c85cf5ee3078e78118166728fbecac9afd4c7a50d1aae5773ff5e6bea0f5"
+    },
+    {
+      "key": "08",
+      "id": "EP09-ACT03-WORLD-CG08",
+      "path": "assets/cg/ep09/act03/world/cg08.png",
+      "file": "EP09_WORLD_ACT03_CG08.png",
+      "scene": "SC03-A",
+      "label": "Ayla’s salon",
+      "sha256": "52b475a3fb440e3482fce4c6f7c6aebcda0ec3b0873b54cc815c7e2f861a20da"
+    },
+    {
+      "key": "09",
+      "id": "EP09-ACT03-WORLD-CG09",
+      "path": "assets/cg/ep09/act03/world/cg09.png",
+      "file": "EP09_WORLD_ACT03_CG09.png",
+      "scene": "SC03-A",
+      "label": "The price of sincerity",
+      "sha256": "95e72e0bd5b80ca63449d2584d25b07d2f1c77447dac7e3269df198d1e12a217"
+    },
+    {
+      "key": "10",
+      "id": "EP09-ACT03-WORLD-CG10",
+      "path": "assets/cg/ep09/act03/world/cg10.png",
+      "file": "EP09_WORLD_ACT03_CG10.png",
+      "scene": "SC03-A",
+      "label": "Legitimate introduction",
+      "sha256": "b89b61291b373361cf72f1265b7c38e131b2cf194226c2bba98b5d6a1c403431"
+    },
+    {
+      "key": "11",
+      "id": "EP09-ACT03-WORLD-CG11",
+      "path": "assets/cg/ep09/act03/world/cg11.png",
+      "file": "EP09_WORLD_ACT03_CG11.png",
+      "scene": "SC03-A",
+      "label": "A deal concluded",
+      "sha256": "c7805682ed936d4cc2935b987bcc34ad06a266d81b4ababfe8f133c730c17d8c"
+    },
+    {
+      "key": "12",
+      "id": "EP09-ACT03-WORLD-CG12",
+      "path": "assets/cg/ep09/act03/world/cg12.png",
+      "file": "EP09_WORLD_ACT03_CG12.png",
+      "scene": "SC03-A",
+      "label": "Ayla’s noble network montage",
+      "sha256": "4aab030e9901eff8eb88d1bf7fe7dc7cb95a03003b630f883b504eaea6a128dd"
+    },
+    {
+      "key": "13",
+      "id": "EP09-ACT03-WORLD-CG13",
+      "path": "assets/cg/ep09/act03/world/cg13.png",
+      "file": "EP09_WORLD_ACT03_CG13.png",
+      "scene": "SC03-B",
+      "label": "Hebe’s parlor and green dress",
+      "sha256": "359f58f3e4aaac19787c86384370681d97426ba5b4a31a7ad6c74f83e2bcdc85"
+    },
+    {
+      "key": "14",
+      "id": "EP09-ACT03-WORLD-CG14",
+      "path": "assets/cg/ep09/act03/world/cg14.png",
+      "file": "EP09_WORLD_ACT03_CG14.png",
+      "scene": "SC03-B",
+      "label": "Recognition of leverage",
+      "sha256": "c05ffa56e113e04caaedda00fe9993e5a263dc453fb7650eee776275a520b81e"
+    },
+    {
+      "key": "15",
+      "id": "EP09-ACT03-WORLD-CG15",
+      "path": "assets/cg/ep09/act03/world/cg15.png",
+      "file": "EP09_WORLD_ACT03_CG15.png",
+      "scene": "SC03-B",
+      "label": "The promise of another cup of tea",
+      "sha256": "649efb63e9e59c36bc8518c71af25cfa1e7beea6106f4b1777a2ad9439b57f65"
+    },
+    {
+      "key": "16",
+      "id": "EP09-ACT03-WORLD-CG16",
+      "path": "assets/cg/ep09/act03/world/cg16.png",
+      "file": "EP09_WORLD_ACT03_CG16.png",
+      "scene": "SC03-B",
+      "label": "Boundaries of a favor",
+      "sha256": "b4a7c3c1c9c450b43a9ab131226fc970fa779e5ca460e009d731cec7eb23a9c0"
+    },
+    {
+      "key": "17",
+      "id": "EP09-ACT03-WORLD-CG17",
+      "path": "assets/cg/ep09/act03/world/cg17.png",
+      "file": "EP09_WORLD_ACT03_CG17.png",
+      "scene": "SC03-B",
+      "label": "Merchant contacts on the map",
+      "sha256": "ec51a4c8926e89ce89255de6a5f1f668a36ee34f6b73d4e0b2ca7d5e72b904dd"
+    },
+    {
+      "key": "18",
+      "id": "EP09-ACT03-WORLD-CG18",
+      "path": "assets/cg/ep09/act03/world/cg18.png",
+      "file": "EP09_WORLD_ACT03_CG18.png",
+      "scene": "SC03-C",
+      "label": "The secretary seal",
+      "sha256": "72aaab6f13e855ffcdffc44497be3f0a6bb97343e207901fbfd88efb27302084"
+    },
+    {
+      "key": "19",
+      "id": "EP09-ACT03-WORLD-CG19",
+      "path": "assets/cg/ep09/act03/world/cg19.png",
+      "file": "EP09_WORLD_ACT03_CG19.png",
+      "scene": "SC03-C",
+      "label": "Finley meets Hebe",
+      "sha256": "c6eb5c1226b510e3c7f07ab4481d5fd6c903da788e54ab73163c3be1c20b089c"
+    },
+    {
+      "key": "20",
+      "id": "EP09-ACT03-WORLD-CG20",
+      "path": "assets/cg/ep09/act03/world/cg20.png",
+      "file": "EP09_WORLD_ACT03_CG20.png",
+      "scene": "SC03-C",
+      "label": "No questions required",
+      "sha256": "5e5e0fc04f277d670b2c8d2252dd429281adb91e44ae85bb81c796ce38f476f0"
+    },
+    {
+      "key": "21",
+      "id": "EP09-ACT03-WORLD-CG21",
+      "path": "assets/cg/ep09/act03/world/cg21.png",
+      "file": "EP09_WORLD_ACT03_CG21.png",
+      "scene": "SC03-FAIL",
+      "label": "The blank space",
+      "sha256": "645c04075727a86ead63394d81f67e1a60bdf0043f4c43c33e82f5969cb0155c"
+    },
+    {
+      "key": "22",
+      "id": "EP09-ACT03-WORLD-CG22",
+      "path": "assets/cg/ep09/act03/world/cg22.png",
+      "file": "EP09_WORLD_ACT03_CG22.png",
+      "scene": "SC04",
+      "label": "The location in Kazimir",
+      "sha256": "7c4f474a6866a80d3bb6e539256388d8da796482a21604e6b2bb8f1a5fb14134"
+    },
+    {
+      "key": "23",
+      "id": "EP09-ACT03-WORLD-CG23",
+      "path": "assets/cg/ep09/act03/world/cg23.png",
+      "file": "EP09_WORLD_ACT03_CG23.png",
+      "scene": "SC04",
+      "label": "Kara’s border territory vista",
+      "sha256": "74644813c11299cbfeb587792cffd1bbe8c060abd2e334cdf4d6fff54b1111d4"
+    },
+    {
+      "key": "24",
+      "id": "EP09-ACT03-WORLD-CG24",
+      "path": "assets/cg/ep09/act03/world/cg24.png",
+      "file": "EP09_WORLD_ACT03_CG24.png",
+      "scene": "SC04",
+      "label": "Decision without a verdict",
+      "sha256": "3b9b80a1e2955e5dfa41db36b0333dcaf741342f342ed47dcbb665c8348c78ca"
+    },
+    {
+      "key": "25",
+      "id": "EP09-ACT03-WORLD-CG25",
+      "path": "assets/cg/ep09/act03/world/cg25.png",
+      "file": "EP09_WORLD_ACT03_CG25.png",
+      "scene": "SC05-A",
+      "label": "Returning the information to Alinda",
+      "sha256": "f35be5cc07ae6d29cb987a1e89303bd92c071e791cb8caed71aca6beaa6ca221"
+    },
+    {
+      "key": "26",
+      "id": "EP09-ACT03-WORLD-CG26",
+      "path": "assets/cg/ep09/act03/world/cg26.png",
+      "file": "EP09_WORLD_ACT03_CG26.png",
+      "scene": "SC05-A",
+      "label": "Alinda chooses her own course",
+      "sha256": "eca405d87bfb9124d359a74b321fb68c7f540d36c98e806cd85297d43118a3c9"
+    },
+    {
+      "key": "27",
+      "id": "EP09-ACT03-WORLD-CG27",
+      "path": "assets/cg/ep09/act03/world/cg27.png",
+      "file": "EP09_WORLD_ACT03_CG27.png",
+      "scene": "SC06-A1",
+      "label": "The invoice in another form",
+      "sha256": "5cf57bd9598248e5ced1bb7a9e12454e751e41d407158496080363794aa3a6b6"
+    },
+    {
+      "key": "28",
+      "id": "EP09-ACT03-WORLD-CG28",
+      "path": "assets/cg/ep09/act03/world/cg28.png",
+      "file": "EP09_WORLD_ACT03_CG28.png",
+      "scene": "SC06-A2",
+      "label": "The most expensive free tea",
+      "sha256": "f45e032f271887bae006e8c177377e3a47779fc4b77dfbefb44f29ac52f6c2b6"
+    },
+    {
+      "key": "29",
+      "id": "EP09-ACT03-WORLD-CG29",
+      "path": "assets/cg/ep09/act03/world/cg29.png",
+      "file": "EP09_WORLD_ACT03_CG29.png",
+      "scene": "SC06-A3",
+      "label": "The seal at work",
+      "sha256": "e3f853c3f04981084f00d2efbe7f0c78b6c3dd817d281287bf85bce5f31457c9"
+    },
+    {
+      "key": "30",
+      "id": "EP09-ACT03-WORLD-CG30",
+      "path": "assets/cg/ep09/act03/world/cg30.png",
+      "file": "EP09_WORLD_ACT03_CG30.png",
+      "scene": "SC05-B",
+      "label": "Confident departure",
+      "sha256": "8cbb3337070361b15d46636fbd99926930a6e4f0418a7a2f07a3746be85c7633"
+    },
+    {
+      "key": "31",
+      "id": "EP09-ACT03-WORLD-CG31",
+      "path": "assets/cg/ep09/act03/world/cg31.png",
+      "file": "EP09_WORLD_ACT03_CG31.png",
+      "scene": "SC05-B",
+      "label": "Three people with the same name",
+      "sha256": "93cc42c5e1a6c3e07e78007eb8fb5bc6349cb52b05601c4e99485bf245b12c73"
+    },
+    {
+      "key": "32",
+      "id": "EP09-ACT03-WORLD-CG32",
+      "path": "assets/cg/ep09/act03/world/cg32.png",
+      "file": "EP09_WORLD_ACT03_CG32.png",
+      "scene": "SC05-B",
+      "label": "Call for help",
+      "sha256": "fa88c15672ecca93e6149c97fa4324ce2abba68133dff914d95ba141e6fd6be7"
+    },
+    {
+      "key": "33",
+      "id": "EP09-ACT03-WORLD-CG33",
+      "path": "assets/cg/ep09/act03/world/cg33.png",
+      "file": "EP09_WORLD_ACT03_CG33.png",
+      "scene": "SC05-C",
+      "label": "Kara reads the request",
+      "sha256": "071a7023a88d686e21a0d5660e0e4ed522f651292ebdaae210333978fe54eafb"
+    },
+    {
+      "key": "34",
+      "id": "EP09-ACT03-WORLD-CG34",
+      "path": "assets/cg/ep09/act03/world/cg34.png",
+      "file": "EP09_WORLD_ACT03_CG34.png",
+      "scene": "SC05-C",
+      "label": "The Ninth Order’s strained trust",
+      "sha256": "d5e3c3252066dc74f2370cc74f68b3e0559d14ec29a6e40ef3e8b17ca0d6cd90"
+    }
+  ]
+}

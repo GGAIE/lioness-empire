@@ -1,6 +1,7 @@
 import { beforeAll, expect, it } from 'vitest';
 import { loadReaderContent } from '../../scripts/load-content';
 import {
+  chapterEntryStates,
   independentChapters,
   independentEntryStates,
   verifyChapterBoundaries,
@@ -11,6 +12,13 @@ import type { Scene } from '../../packages/narrative-core/schema';
 let story: Awaited<ReturnType<typeof loadReaderContent>>;
 beforeAll(async () => {
   story = await loadReaderContent();
+});
+
+it('starts validation on each allowed route for the seventh chapter', () => {
+  const states = chapterEntryStates(story, 'EP07_ACT01_SC01');
+  expect(states.map((state) => state.politicalRoute)).toEqual(['SACRED', 'WORLD']);
+  expect(states.every((state) => state.campaign?.politicalRoute === state.politicalRoute)).toBe(true);
+  expect(chapterEntryStates(story, 'PRO-SC01').map((state) => state.politicalRoute)).toEqual(['NONE']);
 });
 
 it('seeds up to the maximum acyclic debit path without adding exclusive branches together', () => {

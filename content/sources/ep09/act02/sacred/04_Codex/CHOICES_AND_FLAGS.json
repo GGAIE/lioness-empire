@@ -1,0 +1,202 @@
+{
+  "act": "ACT02",
+  "route": "SACRED",
+  "choices": [
+    {
+      "id": "SC01_C01",
+      "options": [
+        {
+          "key": "A",
+          "label": "防線最近一次遭攻擊是什麼時候？",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "第三團的補給跟得上嗎？",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "先談最壞情況吧。",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    },
+    {
+      "id": "SC02_C01",
+      "options": [
+        {
+          "key": "A",
+          "label": "先確認她們有沒有受傷。",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "安排椅子，讓她們坐下。",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "讓其他人先別圍著看。",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    },
+    {
+      "id": "SC02_C02",
+      "options": [
+        {
+          "key": "A",
+          "label": "妳能活著到這裡，已經很不容易了。",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "先別急，妳慢慢說就好。",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "我聽見了。",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    },
+    {
+      "id": "SC03_C01",
+      "options": [
+        {
+          "key": "A",
+          "label": "確認那位倖存領主的身分。",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "確認證詞是否與先前報告吻合。",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "確認軍事情報是否已有獨立來源。",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    },
+    {
+      "id": "SC03_C02",
+      "options": [
+        {
+          "key": "A",
+          "label": "不要讓殘部把平民當作退路。",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "軍報每天送回東北塔。",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "盡可能保住可用的道路。",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    },
+    {
+      "id": "SC03_C03",
+      "options": [
+        {
+          "key": "A",
+          "label": "照計畫行動，不必為了搶快打亂隊形。",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "優先確認防線和撤退道路。",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "戰果由兩團共同回報。",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    },
+    {
+      "id": "SC06_C01",
+      "options": [
+        {
+          "key": "A",
+          "label": "妳們這幾天休息得還好嗎？",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "先坐吧，別站著談。",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "妳的家人都平安嗎？",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    },
+    {
+      "id": "SC06_C02",
+      "options": [
+        {
+          "key": "A",
+          "label": "信裡寫明妳們目前需要住宿與安置諮詢。",
+          "effects": {}
+        },
+        {
+          "key": "B",
+          "label": "信裡只列身分與請求，其他由教會評估。",
+          "effects": {}
+        },
+        {
+          "key": "C",
+          "label": "請人把教會的接洽地點告訴妳們。",
+          "effects": {}
+        }
+      ],
+      "route_effect": "NONE",
+      "political_points_delta": 0,
+      "converge": true
+    }
+  ],
+  "required_fixed_events": [
+    "AVIDA_REFUGEE_ARRIVAL",
+    "REVENGE_PROMISE",
+    "KABAGOND_SECOND_TESTIMONY",
+    "COUNTEROFFENSIVE_ORDER",
+    "KACZYNSKI_DEFEAT_LAST_WATCH",
+    "AVIDA_CHURCH_REFERRAL"
+  ],
+  "do_not_set": [
+    "TAROT_ROUTE_LOCK",
+    "SHALIA_SACRIFICE"
+  ]
+}

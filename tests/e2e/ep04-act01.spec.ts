@@ -121,10 +121,10 @@ for (const answer of ['A', 'B', 'C'])
       expect([count, choices, cues]).toEqual([118, 5, 25]);
       await expect(page.getByRole('alertdialog')).toHaveCount(0);
       await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-        '第一幕完 · 君王藉我定公平'
+        '第一幕完 · The Favourite'
       );
       await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-        '第二幕〈已過的世代，無人記念〉'
+        '第二幕〈The Fall of the Roman Empire〉'
       );
       await expect(page.getByRole('button', { name: '查看章末結算提醒', exact: true })).toHaveCount(
         0
@@ -134,7 +134,13 @@ for (const answer of ['A', 'B', 'C'])
         '50'
       );
       await page.getByRole('button', { name: '鑑賞', exact: true }).click();
-      await expect(page.getByRole('dialog').getByRole('img')).toHaveCount(25);
+      const gallery = page.getByRole('dialog');
+      await gallery.getByLabel('章節', { exact: true }).selectOption('EP04');
+      await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
+      await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toHaveText('共 25 張 · 已解鎖 25 張');
+      await expect(gallery.locator('.gallery-grid img')).toHaveCount(24);
+      await gallery.getByRole('button', { name: '下一頁', exact: true }).click();
+      await expect(gallery.locator('.gallery-grid img')).toHaveCount(1);
       await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
       await page.getByRole('button', { name: '存讀檔', exact: true }).click();
       const slot = page
