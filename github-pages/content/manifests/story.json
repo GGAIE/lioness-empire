@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.29.0-ep09-act05.reader-v1",
+  "version": "0.32.0-ep10-star-act01.reader-v1",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -90,9 +90,139 @@
       "entry": "EP09_ACT01_SC01_S"
     },
     {
+      "id": "EP_INTERLUDE_EAST_ALARM",
+      "title": "幕間〈東線告急〉",
+      "interludeAfter": "EP09",
+      "status": "DRAFT_AVAILABLE",
+      "file": "episodes/east-alarm/chapter.json",
+      "entry": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_S"
+    },
+    {
       "id": "EP10",
-      "title": "王權的讓位",
-      "status": "NOT_YET_AVAILABLE"
+      "title": "Viva La Vida",
+      "subtitle": "王權的讓位",
+      "entryAfter": "EP_INTERLUDE_EAST_ALARM",
+      "entryWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "gte",
+                "value": 1
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                        "op": "eq",
+                        "value": "DISPATCHED"
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "STAR"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "DISPATCHED"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "readingEntryWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          },
+          {
+            "path": "tarotRoute",
+            "op": "eq",
+            "value": "NONE"
+          }
+        ]
+      },
+      "entryEffects": {
+        "when": {
+          "all": [
+            {
+              "path": "politicalRoute",
+              "op": "eq",
+              "value": "WORLD"
+            },
+            {
+              "path": "tarotRoute",
+              "op": "eq",
+              "value": "NONE"
+            }
+          ]
+        },
+        "effects": [
+          {
+            "type": "reinforce",
+            "value": true
+          }
+        ]
+      },
+      "status": "DRAFT_AVAILABLE",
+      "file": "episodes/ep10/chapter.json",
+      "entry": "EP10_CHARIOT_ACT01_SC01"
     },
     {
       "id": "EP11",
@@ -1696,6 +1826,46 @@
     "EP09_W_ACT05_COMPLETE": {
       "initial": false,
       "description": "第九章第五幕的選擇與章末紀錄。"
+    },
+    "EP_INTERLUDE_EAST_ALARM_EAST_RESCUE": {
+      "initial": "UNSET",
+      "description": "神聖線幕間的第三騎士團增援決定。"
+    },
+    "EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_ASSEMBLY_STARTED": {
+      "initial": false,
+      "description": "世界線幕間中固定發生的動員事件。"
+    },
+    "EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_FORMED": {
+      "initial": false,
+      "description": "世界線幕間中固定發生的動員事件。"
+    },
+    "EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_COMMAND_AUTHORIZED": {
+      "initial": false,
+      "description": "世界線幕間中固定發生的動員事件。"
+    },
+    "EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_DISPATCHED": {
+      "initial": false,
+      "description": "世界線幕間中固定發生的動員事件。"
+    },
+    "EP_INTERLUDE_EAST_ALARM_WORLD_INTERLUDE_COMPLETED": {
+      "initial": false,
+      "description": "世界線幕間中固定發生的動員事件。"
+    },
+    "EP_INTERLUDE_EAST_ALARM_WORLD_EXPEDITION_COMMANDER": {
+      "initial": "UNSET",
+      "description": "世界線志願遠征軍的總指揮。"
+    },
+    "EP10_STAR_AIVIS_TRIUMPH_RETURN": {
+      "initial": false,
+      "description": "確認艾維斯已凱旋回到王都。"
+    },
+    "EP10_STAR_SHALIA_RETURNED": {
+      "initial": false,
+      "description": "確認莎莉雅與第三騎士團已返回王都。"
+    },
+    "EP10_STAR_AIVIS_SUCCESSION_DEFERRED": {
+      "initial": false,
+      "description": "艾維斯暫停競爭王位，保留法定資格。"
     }
   },
   "migrations": {

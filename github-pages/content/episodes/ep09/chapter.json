@@ -65625,10 +65625,12 @@
       "directoryVisibleWhenLocked": true,
       "completion": {
         "title": "第九章完",
-        "nextChapterId": "EP10",
+        "nextChapterId": "EP_INTERLUDE_EAST_ALARM",
         "policy": "NO_SCORING",
         "scope": "CHAPTER",
-        "pendingLabel": "幕間〈東線告急〉 · 敬請期待"
+        "nextSceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_S",
+        "nextLabel": "幕間〈東線告急〉",
+        "continueLabel": "進入幕間"
       },
       "directions": [],
       "source": "sources/ep09/act05/sacred/01_Script/EP09_SACRED_ACT05_FULL_SCRIPT_v1.0.md",
@@ -81969,10 +81971,12 @@
       "directoryVisibleWhenLocked": true,
       "completion": {
         "title": "第九章完",
-        "nextChapterId": "EP10",
+        "nextChapterId": "EP_INTERLUDE_EAST_ALARM",
         "policy": "NO_SCORING",
         "scope": "CHAPTER",
-        "pendingLabel": "幕間〈東線告急〉 · 敬請期待"
+        "nextSceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W",
+        "nextLabel": "幕間〈東線告急〉",
+        "continueLabel": "進入幕間"
       },
       "directions": [],
       "source": "sources/ep09/act05/world/01_STORY/ACT05_FULL_SCRIPT.md",

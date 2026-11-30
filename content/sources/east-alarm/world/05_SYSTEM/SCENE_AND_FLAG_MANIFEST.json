@@ -1,0 +1,501 @@
+{
+  "project": "Lioness Empire",
+  "route": "WORLD",
+  "episode": "EP_INTERLUDE_EAST_ALARM",
+  "episode_id": "EP_INTERLUDE_EAST_ALARM",
+  "type": "INTERLUDE_EP",
+  "title": "東線告急",
+  "version": "1.2",
+  "schema": {
+    "acts": 5,
+    "scenes_per_act": 2,
+    "scenes_total": 10
+  },
+  "acts": [
+    {
+      "act_id": "ACT01",
+      "title": "軍報與回應",
+      "scenes": [
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT01",
+          "act_title": "軍報與回應",
+          "scene_id": "SC01",
+          "scene_key": "ACT01_SC01",
+          "title": "王儲的求援",
+          "location": "王宮・軍事作戰室／深夜",
+          "purpose": "東線軍報送抵王都；艾維斯仍在抵抗，但兵力與補給緊張。",
+          "script_path": "01_STORY/ACT01/ACT01_SC01_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N01",
+            "N02"
+          ],
+          "cg_ids": [
+            "CG01",
+            "CG02"
+          ],
+          "source_v11_scene_key": "ACT01_SC01"
+        },
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT01",
+          "act_title": "軍報與回應",
+          "scene_id": "SC02",
+          "scene_key": "ACT01_SC02",
+          "title": "領主們的來信",
+          "location": "王宮・軍事作戰室／同夜",
+          "purpose": "軍務官呈報各地領主主動提出的援軍意向；奧莉薇雅決定召集代表。",
+          "script_path": "01_STORY/ACT01/ACT01_SC02_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N03",
+            "N04"
+          ],
+          "cg_ids": [
+            "CG03",
+            "CG04"
+          ],
+          "source_v11_scene_key": "ACT01_SC01"
+        }
+      ]
+    },
+    {
+      "act_id": "ACT02",
+      "title": "領主的回應",
+      "scenes": [
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT02",
+          "act_title": "領主的回應",
+          "scene_id": "SC01",
+          "scene_key": "ACT02_SC01",
+          "title": "浮空議事廳",
+          "location": "王都上空・魔法浮空議事廳／翌日上午",
+          "purpose": "艾拉協助建成的浮空議事廳再度啟用；赫碧與奧斯卡帶頭提供糧運和財政支援。",
+          "script_path": "01_STORY/ACT02/ACT02_SC01_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N05",
+            "N06",
+            "N07"
+          ],
+          "cg_ids": [
+            "CG05",
+            "CG06",
+            "CG07",
+            "CG08"
+          ],
+          "source_v11_scene_key": "ACT01_SC02"
+        },
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT02",
+          "act_title": "領主的回應",
+          "scene_id": "SC02",
+          "scene_key": "ACT02_SC02",
+          "title": "承諾化為補給",
+          "location": "王都上空・魔法浮空議事廳／議會後段",
+          "purpose": "各領主提交人員、裝備、飛船與家屬補償條件，整理成後勤時程。",
+          "script_path": "01_STORY/ACT02/ACT02_SC02_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N08",
+            "N09"
+          ],
+          "cg_ids": [
+            "CG09",
+            "CG10"
+          ],
+          "source_v11_scene_key": "ACT01_SC02"
+        }
+      ]
+    },
+    {
+      "act_id": "ACT03",
+      "title": "第三騎士團",
+      "scenes": [
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT03",
+          "act_title": "第三騎士團",
+          "scene_id": "SC01",
+          "scene_key": "ACT03_SC01",
+          "title": "聯軍需要指揮官",
+          "location": "王都軍事會議室與軍港／數日後",
+          "purpose": "來自不同領地的部隊混編；莎莉雅主動提出第三騎士團統一領軍。",
+          "script_path": "01_STORY/ACT03/ACT03_SC01_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N10",
+            "N11",
+            "N12"
+          ],
+          "cg_ids": [
+            "CG11",
+            "CG12",
+            "CG13"
+          ],
+          "source_v11_scene_key": "ACT02_SC01"
+        },
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT03",
+          "act_title": "第三騎士團",
+          "scene_id": "SC02",
+          "scene_key": "ACT03_SC02",
+          "title": "第三團的旗幟",
+          "location": "王都軍港訓練場／出征前整備",
+          "purpose": "依莎莉雅事件 CLEAR 顯示極輕微磨合差分；不論數值，第三團都取得指揮權。",
+          "script_path": "01_STORY/ACT03/ACT03_SC02_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N13",
+            "N14"
+          ],
+          "cg_ids": [
+            "CG14",
+            "CG15",
+            "CG16"
+          ],
+          "source_v11_scene_key": "ACT02_SC01"
+        }
+      ]
+    },
+    {
+      "act_id": "ACT04",
+      "title": "真正需要擔心的人",
+      "scenes": [
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT04",
+          "act_title": "真正需要擔心的人",
+          "scene_id": "SC01",
+          "scene_key": "ACT04_SC01",
+          "title": "王權的盤算",
+          "location": "王宮・攝政辦公室／出征前夜",
+          "purpose": "奧莉薇雅擔心援軍將讓艾維斯帶著軍功返回；芬利分析現有行政與地方領主支持。",
+          "script_path": "01_STORY/ACT04/ACT04_SC01_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N15",
+            "N16"
+          ],
+          "cg_ids": [
+            "CG17",
+            "CG18"
+          ],
+          "source_v11_scene_key": "ACT02_SC02"
+        },
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT04",
+          "act_title": "真正需要擔心的人",
+          "scene_id": "SC02",
+          "scene_key": "ACT04_SC02",
+          "title": "龍女帝的陰影",
+          "location": "王宮・攝政辦公室／同夜",
+          "purpose": "芬利提醒莫里森龍女帝才是眼前最大威脅；塔瑪拉確認王都最低留守。",
+          "script_path": "01_STORY/ACT04/ACT04_SC02_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N17",
+            "N18",
+            "N19"
+          ],
+          "cg_ids": [
+            "CG19",
+            "CG20",
+            "CG21"
+          ],
+          "source_v11_scene_key": "ACT02_SC02"
+        }
+      ]
+    },
+    {
+      "act_id": "ACT05",
+      "title": "志願軍遠征",
+      "scenes": [
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT05",
+          "act_title": "志願軍遠征",
+          "scene_id": "SC01",
+          "scene_key": "ACT05_SC01",
+          "title": "軍港的清晨",
+          "location": "王都軍港／出征日清晨",
+          "purpose": "赫碧的補給與奧斯卡的商路支援到位，遠征軍完成最後點收。",
+          "script_path": "01_STORY/ACT05/ACT05_SC01_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N20"
+          ],
+          "cg_ids": [
+            "CG22",
+            "CG23",
+            "CG24"
+          ],
+          "source_v11_scene_key": "ACT02_SC03"
+        },
+        {
+          "episode_id": "EP_INTERLUDE_EAST_ALARM",
+          "act_id": "ACT05",
+          "act_title": "志願軍遠征",
+          "scene_id": "SC02",
+          "scene_key": "ACT05_SC02",
+          "title": "遠征軍出發",
+          "location": "王都軍港・出征廣場／同日上午",
+          "purpose": "莎莉雅接受最後授權與託付，志願軍飛船固定出發；勝敗保留至 EP10 ACT01。",
+          "script_path": "01_STORY/ACT05/ACT05_SC02_FULL_SCRIPT_EXPANDED.md",
+          "choice_ids": [
+            "N21",
+            "N22"
+          ],
+          "cg_ids": [
+            "CG25",
+            "CG26",
+            "CG27",
+            "CG28"
+          ],
+          "source_v11_scene_key": "ACT02_SC03"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT01",
+      "act_title": "軍報與回應",
+      "scene_id": "SC01",
+      "scene_key": "ACT01_SC01",
+      "title": "王儲的求援",
+      "location": "王宮・軍事作戰室／深夜",
+      "purpose": "東線軍報送抵王都；艾維斯仍在抵抗，但兵力與補給緊張。",
+      "script_path": "01_STORY/ACT01/ACT01_SC01_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N01",
+        "N02"
+      ],
+      "cg_ids": [
+        "CG01",
+        "CG02"
+      ],
+      "source_v11_scene_key": "ACT01_SC01"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT01",
+      "act_title": "軍報與回應",
+      "scene_id": "SC02",
+      "scene_key": "ACT01_SC02",
+      "title": "領主們的來信",
+      "location": "王宮・軍事作戰室／同夜",
+      "purpose": "軍務官呈報各地領主主動提出的援軍意向；奧莉薇雅決定召集代表。",
+      "script_path": "01_STORY/ACT01/ACT01_SC02_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N03",
+        "N04"
+      ],
+      "cg_ids": [
+        "CG03",
+        "CG04"
+      ],
+      "source_v11_scene_key": "ACT01_SC01"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT02",
+      "act_title": "領主的回應",
+      "scene_id": "SC01",
+      "scene_key": "ACT02_SC01",
+      "title": "浮空議事廳",
+      "location": "王都上空・魔法浮空議事廳／翌日上午",
+      "purpose": "艾拉協助建成的浮空議事廳再度啟用；赫碧與奧斯卡帶頭提供糧運和財政支援。",
+      "script_path": "01_STORY/ACT02/ACT02_SC01_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N05",
+        "N06",
+        "N07"
+      ],
+      "cg_ids": [
+        "CG05",
+        "CG06",
+        "CG07",
+        "CG08"
+      ],
+      "source_v11_scene_key": "ACT01_SC02"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT02",
+      "act_title": "領主的回應",
+      "scene_id": "SC02",
+      "scene_key": "ACT02_SC02",
+      "title": "承諾化為補給",
+      "location": "王都上空・魔法浮空議事廳／議會後段",
+      "purpose": "各領主提交人員、裝備、飛船與家屬補償條件，整理成後勤時程。",
+      "script_path": "01_STORY/ACT02/ACT02_SC02_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N08",
+        "N09"
+      ],
+      "cg_ids": [
+        "CG09",
+        "CG10"
+      ],
+      "source_v11_scene_key": "ACT01_SC02"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT03",
+      "act_title": "第三騎士團",
+      "scene_id": "SC01",
+      "scene_key": "ACT03_SC01",
+      "title": "聯軍需要指揮官",
+      "location": "王都軍事會議室與軍港／數日後",
+      "purpose": "來自不同領地的部隊混編；莎莉雅主動提出第三騎士團統一領軍。",
+      "script_path": "01_STORY/ACT03/ACT03_SC01_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N10",
+        "N11",
+        "N12"
+      ],
+      "cg_ids": [
+        "CG11",
+        "CG12",
+        "CG13"
+      ],
+      "source_v11_scene_key": "ACT02_SC01"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT03",
+      "act_title": "第三騎士團",
+      "scene_id": "SC02",
+      "scene_key": "ACT03_SC02",
+      "title": "第三團的旗幟",
+      "location": "王都軍港訓練場／出征前整備",
+      "purpose": "依莎莉雅事件 CLEAR 顯示極輕微磨合差分；不論數值，第三團都取得指揮權。",
+      "script_path": "01_STORY/ACT03/ACT03_SC02_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N13",
+        "N14"
+      ],
+      "cg_ids": [
+        "CG14",
+        "CG15",
+        "CG16"
+      ],
+      "source_v11_scene_key": "ACT02_SC01"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT04",
+      "act_title": "真正需要擔心的人",
+      "scene_id": "SC01",
+      "scene_key": "ACT04_SC01",
+      "title": "王權的盤算",
+      "location": "王宮・攝政辦公室／出征前夜",
+      "purpose": "奧莉薇雅擔心援軍將讓艾維斯帶著軍功返回；芬利分析現有行政與地方領主支持。",
+      "script_path": "01_STORY/ACT04/ACT04_SC01_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N15",
+        "N16"
+      ],
+      "cg_ids": [
+        "CG17",
+        "CG18"
+      ],
+      "source_v11_scene_key": "ACT02_SC02"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT04",
+      "act_title": "真正需要擔心的人",
+      "scene_id": "SC02",
+      "scene_key": "ACT04_SC02",
+      "title": "龍女帝的陰影",
+      "location": "王宮・攝政辦公室／同夜",
+      "purpose": "芬利提醒莫里森龍女帝才是眼前最大威脅；塔瑪拉確認王都最低留守。",
+      "script_path": "01_STORY/ACT04/ACT04_SC02_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N17",
+        "N18",
+        "N19"
+      ],
+      "cg_ids": [
+        "CG19",
+        "CG20",
+        "CG21"
+      ],
+      "source_v11_scene_key": "ACT02_SC02"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT05",
+      "act_title": "志願軍遠征",
+      "scene_id": "SC01",
+      "scene_key": "ACT05_SC01",
+      "title": "軍港的清晨",
+      "location": "王都軍港／出征日清晨",
+      "purpose": "赫碧的補給與奧斯卡的商路支援到位，遠征軍完成最後點收。",
+      "script_path": "01_STORY/ACT05/ACT05_SC01_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N20"
+      ],
+      "cg_ids": [
+        "CG22",
+        "CG23",
+        "CG24"
+      ],
+      "source_v11_scene_key": "ACT02_SC03"
+    },
+    {
+      "episode_id": "EP_INTERLUDE_EAST_ALARM",
+      "act_id": "ACT05",
+      "act_title": "志願軍遠征",
+      "scene_id": "SC02",
+      "scene_key": "ACT05_SC02",
+      "title": "遠征軍出發",
+      "location": "王都軍港・出征廣場／同日上午",
+      "purpose": "莎莉雅接受最後授權與託付，志願軍飛船固定出發；勝敗保留至 EP10 ACT01。",
+      "script_path": "01_STORY/ACT05/ACT05_SC02_FULL_SCRIPT_EXPANDED.md",
+      "choice_ids": [
+        "N21",
+        "N22"
+      ],
+      "cg_ids": [
+        "CG25",
+        "CG26",
+        "CG27",
+        "CG28"
+      ],
+      "source_v11_scene_key": "ACT02_SC03"
+    }
+  ],
+  "episode_order": {
+    "previous": "EP09_WORLD_ACT05_SC06",
+    "next": "EP10_ACT01"
+  },
+  "immutable_story_events": [
+    "VOLUNTEERS_ALWAYS_FORM",
+    "THIRD_KNIGHTS_LEAD",
+    "VOLUNTEERS_ALWAYS_DEPART",
+    "OUTCOME_ONLY_REVEALED_EP10_ACT01"
+  ],
+  "route_gate": {
+    "applies_to": "WORLD_ONLY",
+    "read": "SHALIA_CLEAR",
+    "zero": "TOWER",
+    "positive": "CHARIOT",
+    "evaluation_time": "EP10_ACT01",
+    "missing": "ERROR"
+  },
+  "political_delta_from_interlude_choices": 0,
+  "unrest_delta_from_interlude_choices": 0,
+  "image_count": 28,
+  "image_status": "PROMPTS_ONLY",
+  "character_reference_files": [
+    "HEBE_EP08_OFFICIAL_GREEN_WHITE_GOLD.png",
+    "HEBE_ALTERNATE_BURGUNDY_THREE_VIEW_NOT_CANON.png"
+  ],
+  "fixed_events_at": {
+    "WORLD_VOLUNTEER_ASSEMBLY_STARTED": "ACT01_SC02",
+    "WORLD_VOLUNTEER_FORCE_FORMED": "ACT02_SC02",
+    "WORLD_VOLUNTEER_COMMAND_AUTHORIZED": "ACT03_SC02",
+    "WORLD_VOLUNTEER_FORCE_DISPATCHED": "ACT05_SC02",
+    "WORLD_INTERLUDE_COMPLETED": "ACT05_SC02"
+  }
+}

@@ -392,3 +392,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    if (ROOT / 'content/sources/east-alarm/world/asset-audit.json').exists():
+        import runpy
+        runpy.run_path(str(ROOT / 'scripts/import-east-alarm.py'), run_name='__main__')

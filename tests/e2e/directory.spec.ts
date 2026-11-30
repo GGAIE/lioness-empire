@@ -7,12 +7,12 @@ test('chapter and act summaries collapse, pending acts are readable as placehold
 }, info) => {
   await page.goto('/');
   await page.getByRole('button', { name: '章節目錄', exact: true }).click();
-  await expect(page.locator('.directory-chapter')).toHaveCount(13);
+  await expect(page.locator('.directory-chapter')).toHaveCount(14);
   await expect(page.locator('.directory-chapter > details[open]')).toHaveCount(0);
   await page.getByRole('button', { name: '展開全部', exact: true }).click();
-  await expect(page.locator('.directory-chapter > details[open]')).toHaveCount(13);
-  await expect(page.locator('.directory-act[open]')).toHaveCount(62);
-  await expect(page.locator('.directory-sections li')).toHaveCount(265);
+  await expect(page.locator('.directory-chapter > details[open]')).toHaveCount(14);
+  await expect(page.locator('.directory-act[open]')).toHaveCount(67);
+  await expect(page.locator('.directory-sections li')).toHaveCount(282);
   const chapter = page
     .locator('.directory-chapter')
     .filter({ has: page.getByRole('heading', { name: 'The Call', exact: true }) });

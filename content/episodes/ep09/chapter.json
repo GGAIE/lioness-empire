@@ -65774,9 +65774,11 @@
       "completion": {
         "title": "第九章完",
         "scope": "CHAPTER",
-        "nextChapterId": "EP10",
-        "pendingLabel": "幕間〈東線告急〉 · 敬請期待",
-        "policy": "NO_SCORING"
+        "nextChapterId": "EP_INTERLUDE_EAST_ALARM",
+        "policy": "NO_SCORING",
+        "nextSceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_S",
+        "nextLabel": "幕間〈東線告急〉",
+        "continueLabel": "進入幕間"
       }
     },
     {
@@ -82089,9 +82091,11 @@
       "completion": {
         "title": "第九章完",
         "scope": "CHAPTER",
-        "nextChapterId": "EP10",
-        "pendingLabel": "幕間〈東線告急〉 · 敬請期待",
-        "policy": "NO_SCORING"
+        "nextChapterId": "EP_INTERLUDE_EAST_ALARM",
+        "policy": "NO_SCORING",
+        "nextSceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W",
+        "nextLabel": "幕間〈東線告急〉",
+        "continueLabel": "進入幕間"
       }
     }
   ]

@@ -3,6 +3,7 @@ import type { GameState, Story } from '../../../packages/narrative-core/schema';
 import {
   advance,
   continueChapter,
+  completionTarget,
   choose,
   choiceUnavailableReason,
   currentCg,
@@ -96,7 +97,14 @@ function playerEndNotice(story: Story, state: GameState, unlocked = false): Sett
     (c) => c.id === story.scenes[state.currentSceneId].chapter
   );
   if (chapter)
-    notice.lines[0] = `本章：${chapter.id} ${chapter.title}${chapter.subtitle ? `〈${chapter.subtitle}〉` : ''}`;
+    notice.lines[0] = chapter.interludeAfter
+      ? chapter.title
+      : `本章：${chapter.id} ${chapter.title}${chapter.subtitle ? `〈${chapter.subtitle}〉` : ''}`;
+  const next = story.manifest.chapters.find(
+    (c) => c.id === story.scenes[state.currentSceneId].completion?.nextChapterId
+  );
+  if (next?.interludeAfter && next.interludeAfter === chapter?.id)
+    notice.lines.splice(2, 0, `接續${next.title}時不扣除章初費。`);
   return notice;
 }
 export default function App() {
@@ -281,16 +289,23 @@ function Game({
   );
   const completion = scene.completion;
   const chapter = story.manifest.chapters.find((entry) => entry.id === scene.chapter);
+  const chapterLabel = chapter?.interludeAfter ? chapter.title : scene.chapter;
   const nextChapter = story.manifest.chapters.find(
     (entry) => entry.id === completion?.nextChapterId
   );
-  const title = completion?.scope === 'CHAPTER' ? chapter?.title : movieTitle;
+  const title =
+    completion?.scope === 'CHAPTER'
+      ? chapter?.interludeAfter
+        ? undefined
+        : chapter?.title
+      : movieTitle;
   const completionSubtitle = completion?.scope === 'CHAPTER' ? chapter?.subtitle : undefined;
   const completionTitle =
     completion && title && !scene.specialEnding && scene.chapter !== 'PROLOGUE'
       ? `${completion.title.split(' · ')[0]} · ${title}`
       : completion?.title;
-  const destination = completion?.nextSceneId ? story.scenes[completion.nextSceneId] : undefined;
+  const target = completionTarget(story, state);
+  const destination = target ? story.scenes[target] : undefined;
   const destinationAct =
     destination?.act ??
     (completion?.pendingLabel && completion.nextChapterId === scene.chapter
@@ -308,7 +323,8 @@ function Game({
     const chapterLabel = nextChapter
       ? label.replace(chapterReference, (_, prefix) => `${prefix}〈${nextChapter.title}〉`)
       : label;
-    if (!nextActTitle) return chapterLabel;
+    if (!nextActTitle || (nextChapter?.interludeAfter && nextChapter.id !== scene.chapter))
+      return chapterLabel;
     if (actReference.test(chapterLabel)) {
       return chapterLabel.replace(actReference, (_, prefix) => `${prefix}〈${nextActTitle}〉`);
     }
@@ -318,7 +334,7 @@ function Game({
   };
   const nextLabel = updateTitles(completion?.nextLabel);
   const pendingLabel = updateTitles(completion?.pendingLabel)?.replace('劇本尚未提供', '敬請期待');
-  const previewLabel = completion?.nextSceneId
+  const previewLabel = target
     ? (nextLabel ??
       (scene.chapter === 'PROLOGUE'
         ? `EP01〈${nextChapter?.title}〉· ACT I〈${nextActTitle}〉`
@@ -327,7 +343,7 @@ function Game({
       (completion && `${nextChapter?.title ?? completion.nextChapterId} · 敬請期待`));
   const previewSubtitle =
     nextChapter && nextChapter.id !== scene.chapter ? nextChapter.subtitle : undefined;
-  const chapterContinue = last && Boolean(scene.completion?.nextSceneId);
+  const chapterContinue = last && Boolean(target);
   const storyContinue =
     writer.complete &&
     ((scene.specialEnding === 'ARCANA_06' && last) ||
@@ -988,7 +1004,7 @@ function Game({
                   <span>
                     {scene.status === 'DEMO_ONLY'
                       ? 'DEMO ONLY'
-                      : `${scene.chapter === 'PROLOGUE' ? '序幕' : `${scene.chapter} · ${actLabel}`} · ${scene.playback === 'CUTSCENE' ? '無選項過場' : scene.kind === 'choice' ? (scene.choiceMode === 'DIALOGUE_FLAVOR' ? '對話回應' : '劇情抉擇') : '劇情進行中'}`}{' '}
+                      : `${scene.chapter === 'PROLOGUE' ? '序幕' : `${chapterLabel} · ${actLabel}`} · ${scene.playback === 'CUTSCENE' ? '無選項過場' : scene.kind === 'choice' ? (scene.choiceMode === 'DIALOGUE_FLAVOR' ? '對話回應' : '劇情抉擇') : '劇情進行中'}`}{' '}
                     /{' '}
                     {scene.kind === 'result'
                       ? 'RESULT · NO CHOICE'
@@ -1046,13 +1062,11 @@ function Game({
                   aria-label="章節完成"
                 >
                   <span>
-                    {scene.chapter} /{' '}
+                    {chapterLabel} /{' '}
                     {scene.completion.scope === 'ACT' ? `${scene.act} COMPLETE` : 'COMPLETE'}
                   </span>
                   <h3>{completionTitle}</h3>
-                  {completionSubtitle && (
-                    <p className="chapter-subtitle">{completionSubtitle}</p>
-                  )}
+                  {completionSubtitle && <p className="chapter-subtitle">{completionSubtitle}</p>}
                   <p>{previewLabel}</p>
                   {previewSubtitle && <p className="chapter-subtitle">{previewSubtitle}</p>}
                   <small>

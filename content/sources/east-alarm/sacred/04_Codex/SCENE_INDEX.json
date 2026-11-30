@@ -1,0 +1,119 @@
+[
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT01_SC01",
+    "act": "ACT01",
+    "scene": "SC01",
+    "read_conditions": [],
+    "choices": [
+      "F01",
+      "F02"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT01_SC02",
+    "act": "ACT01",
+    "scene": "SC02",
+    "read_conditions": [],
+    "choices": [
+      "F03"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT02_SC03",
+    "act": "ACT02",
+    "scene": "SC03",
+    "read_conditions": [],
+    "choices": [
+      "F04",
+      "F05"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT02_SC04",
+    "act": "ACT02",
+    "scene": "SC04",
+    "read_conditions": [],
+    "choices": [
+      "F06"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT03_SC05",
+    "act": "ACT03",
+    "scene": "SC05",
+    "read_conditions": [],
+    "choices": [
+      "F07",
+      "F08"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT03_SC06",
+    "act": "ACT03",
+    "scene": "SC06",
+    "read_conditions": [],
+    "choices": [
+      "F09",
+      "F10"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT04_SC07",
+    "act": "ACT04",
+    "scene": "SC07",
+    "read_conditions": [
+      "SHALIA_CLEAR>=1 or SHALIA_CLEAR==0"
+    ],
+    "choices": [
+      "F11",
+      "F12"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT04_SC08",
+    "act": "ACT04",
+    "scene": "SC08",
+    "read_conditions": [],
+    "choices": [
+      "R01 only when SHALIA_CLEAR>=1"
+    ],
+    "writes": [
+      "EAST_RESCUE=DISPATCHED/HELD/NO_OFFER"
+    ]
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC09",
+    "act": "ACT05",
+    "scene": "SC09",
+    "read_conditions": [
+      "EAST_RESCUE in {DISPATCHED,HELD,NO_OFFER}"
+    ],
+    "choices": [
+      "F13-S",
+      "F14-S",
+      "F13-T",
+      "F14-T"
+    ],
+    "writes": []
+  },
+  {
+    "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC10",
+    "act": "ACT05",
+    "scene": "SC10",
+    "read_conditions": [
+      "EAST_RESCUE in {DISPATCHED,HELD,NO_OFFER}"
+    ],
+    "choices": [
+      "F15-S",
+      "F15-T"
+    ],
+    "writes": []
+  }
+]

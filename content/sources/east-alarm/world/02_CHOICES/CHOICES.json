@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 3,
+  "route": "WORLD",
+  "source": "Authoring for this package",
+  "choices": [
+    {
+      "id": "N01",
+      "scene": "ACT01_SC01",
+      "kind": "flavor",
+      "prompt": "對莫里森龍女帝的第一反應",
+      "options": [
+        {
+          "key": "A",
+          "text": "「所以那位龍女帝真的那麼難對付？」",
+          "reply": "塔瑪拉：「妳不會想拿東線的城鎮試試看。」\n奧莉薇雅：「好啦，這種實驗我沒有興趣。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「艾維斯居然還能撐到今天，挺厲害耶。」",
+          "reply": "芬利：「這是比較值得注意的部分。軍報至少證明他沒有放棄指揮。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「你們就不能先讓我喝口茶嗎？」",
+          "reply": "塔瑪拉：「茶可以喝，戰報不會因為妳喝慢一點就變好看。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC01",
+      "act_id": "ACT01",
+      "scene_id": "SC01",
+      "scene_key": "ACT01_SC01",
+      "source_v11_scene_key": "ACT01_SC01"
+    },
+    {
+      "id": "N02",
+      "scene": "ACT01_SC01",
+      "kind": "flavor",
+      "prompt": "直屬兵力不夠用",
+      "options": [
+        {
+          "key": "A",
+          "text": "「那我去借別人的軍隊？」",
+          "reply": "芬利：「在政治語言裡，這叫協調。『借』字還是先收起來。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「我們是不是該把王都全部守軍都派出去？」",
+          "reply": "塔瑪拉：「然後我拿什麼守王都？妳的公文嗎？」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「……原來打贏一場仗也不會自動回血。」",
+          "reply": "芬利：「戰爭並不提供您熟悉的那種結算獎勵。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC01",
+      "act_id": "ACT01",
+      "scene_id": "SC01",
+      "scene_key": "ACT01_SC01",
+      "source_v11_scene_key": "ACT01_SC01"
+    },
+    {
+      "id": "N03",
+      "scene": "ACT01_SC02",
+      "kind": "flavor",
+      "prompt": "聽見領主主動要求出兵",
+      "options": [
+        {
+          "key": "A",
+          "text": "「我居然這麼受歡迎？」",
+          "reply": "芬利：「今天我願意承認這句話有一部分是真的。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「他們是不是想趁機跟我討人情？」",
+          "reply": "塔瑪拉：「就算有，也總比有人等著看東線燒起來好。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「原來之前那些酒會也不是白吃的。」",
+          "reply": "芬利：「至少酒水預算終於獲得了一點政治回報。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC01",
+      "act_id": "ACT01",
+      "scene_id": "SC02",
+      "scene_key": "ACT01_SC02",
+      "source_v11_scene_key": "ACT01_SC01"
+    },
+    {
+      "id": "N04",
+      "scene": "ACT01_SC02",
+      "kind": "flavor",
+      "prompt": "決定召集地方代表",
+      "options": [
+        {
+          "key": "A",
+          "text": "「明天議事廳見，一個都別遲到。」",
+          "reply": "芬利：「我會請人把通知送出去。沒有赴會義務的遠方領主，由代表與通訊參加。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「記得找一個不要開到半夜的時間。」",
+          "reply": "塔瑪拉：「妳真是樂觀。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「艾拉那間浮空議事廳又有工作了。」",
+          "reply": "芬利：「工程款大概不會因此自動減少，但用途確實增加了。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC01",
+      "act_id": "ACT01",
+      "scene_id": "SC02",
+      "scene_key": "ACT01_SC02",
+      "source_v11_scene_key": "ACT01_SC01"
+    },
+    {
+      "id": "N05",
+      "scene": "ACT02_SC01",
+      "kind": "flavor",
+      "prompt": "浮空議事廳再次啟用",
+      "options": [
+        {
+          "key": "A",
+          "text": "「這次終於不是為了分椅子。」",
+          "reply": "奧斯卡：「不過我還是坐得很滿意。」\n奧莉薇雅：「誰在問你啦！」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「艾拉真的很會挑地方做生意。」",
+          "reply": "芬利：「尤其是拿別人的預算做漂亮的事。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「要是議事廳可以自己飛去東線就好了。」",
+          "reply": "赫碧：「殿下，議員們可能會先抗議旅途服務不合規格喔。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC02",
+      "act_id": "ACT02",
+      "scene_id": "SC01",
+      "scene_key": "ACT02_SC01",
+      "source_v11_scene_key": "ACT01_SC02"
+    },
+    {
+      "id": "N06",
+      "scene": "ACT02_SC01",
+      "kind": "flavor",
+      "prompt": "赫碧提出糧運援助",
+      "options": [
+        {
+          "key": "A",
+          "text": "「妳們家才剛接收土地，不會太勉強？」",
+          "reply": "赫碧：「所以我才先算過能拿出多少啊。放心，沒有要把裂谷的人餓著。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「果然找商業家族談戰爭很有用。」",
+          "reply": "赫碧：「也只有在補給跟帳目上有用啦，真的打仗還是得靠騎士團。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「妳會不會把遠征軍也當成生意啊？」",
+          "reply": "赫碧：「會做帳跟亂賺戰爭錢是兩回事耶，殿下。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC02",
+      "act_id": "ACT02",
+      "scene_id": "SC01",
+      "scene_key": "ACT02_SC01",
+      "source_v11_scene_key": "ACT01_SC02"
+    },
+    {
+      "id": "N07",
+      "scene": "ACT02_SC01",
+      "kind": "flavor",
+      "prompt": "奧斯卡出錢出車隊",
+      "options": [
+        {
+          "key": "A",
+          "text": "「新議員上任第一天就要繳會費喔？」",
+          "reply": "奧斯卡：「若能讓王國繼續運作，這筆會費倒也值得。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「你現在真的不想回裂谷了？」",
+          "reply": "奧斯卡：「我都在王都買塔了，殿下，這種時候反悔很不划算。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「芬利，幫他把收據寫大張一點。」",
+          "reply": "芬利：「我會照國庫格式開立，沒有『恭喜買到好位置』這個欄位。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC02",
+      "act_id": "ACT02",
+      "scene_id": "SC01",
+      "scene_key": "ACT02_SC01",
+      "source_v11_scene_key": "ACT01_SC02"
+    },
+    {
+      "id": "N08",
+      "scene": "ACT02_SC02",
+      "kind": "flavor",
+      "prompt": "各領主提出保留條件",
+      "options": [
+        {
+          "key": "A",
+          "text": "「只要肯派人，我都聽得下去。」",
+          "reply": "芬利：「那我就把『肯派人』和『何時能到』分開記錄。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「他們怎麼連家屬補償都先談？」",
+          "reply": "赫碧：「因為出征的人不是只有軍徽，他們家裡還有人在等喔。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「我現在才發現，領主們也有認真工作的時候。」",
+          "reply": "奧斯卡：「殿下，我們平常確實也需要認真工作，才能維持家產。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC02",
+      "act_id": "ACT02",
+      "scene_id": "SC02",
+      "scene_key": "ACT02_SC02",
+      "source_v11_scene_key": "ACT01_SC02"
+    },
+    {
+      "id": "N09",
+      "scene": "ACT02_SC02",
+      "kind": "flavor",
+      "prompt": "將承諾書變成後勤表",
+      "options": [
+        {
+          "key": "A",
+          "text": "「你們兩個根本可以組一間公司。」",
+          "reply": "赫碧：「有這個打算的話，我們會先來找您談稅率。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「我突然覺得芬利的表格很可愛。」",
+          "reply": "芬利：「這可能是您第一次對我的工作說出如此奇怪的讚美。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「好，別有人到時候說忘了送貨。」",
+          "reply": "奧斯卡：「放心，商隊最怕的就是把『忘了』當作經營策略。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC02",
+      "act_id": "ACT02",
+      "scene_id": "SC02",
+      "scene_key": "ACT02_SC02",
+      "source_v11_scene_key": "ACT01_SC02"
+    },
+    {
+      "id": "N10",
+      "scene": "ACT03_SC01",
+      "kind": "flavor",
+      "prompt": "看到各家混合部隊",
+      "options": [
+        {
+          "key": "A",
+          "text": "「至少旗子看起來挺熱鬧的。」",
+          "reply": "塔瑪拉：「旗子不能幫妳打仗。別忘了。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「我是不是該派人先統一制服？」",
+          "reply": "芬利：「在出征之前，我建議優先統一命令，而不是裁縫。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「光是看名冊我都頭痛了。」",
+          "reply": "塔瑪拉：「我也是。但總比到戰場上才發現人數對不上好。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC03",
+      "act_id": "ACT03",
+      "scene_id": "SC01",
+      "scene_key": "ACT03_SC01",
+      "source_v11_scene_key": "ACT02_SC01"
+    },
+    {
+      "id": "N11",
+      "scene": "ACT03_SC01",
+      "kind": "flavor",
+      "prompt": "莎莉雅主動領軍",
+      "options": [
+        {
+          "key": "A",
+          "text": "「妳確定要接這個麻煩？」",
+          "reply": "莎莉雅：「我都來了，不然要叫妳上船吹哨子嗎？」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「我就知道第三團靠得住。」",
+          "reply": "莎莉雅：「先別講得像已經打贏了啦，事情還多得很。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「誰的旗子最大，就讓誰當指揮？」",
+          "reply": "莎莉雅：「妳真的想試這個辦法？那我先把妳的旗子收起來喔。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC03",
+      "act_id": "ACT03",
+      "scene_id": "SC01",
+      "scene_key": "ACT03_SC01",
+      "source_v11_scene_key": "ACT02_SC01"
+    },
+    {
+      "id": "N12",
+      "scene": "ACT03_SC01",
+      "kind": "flavor",
+      "prompt": "莎莉雅提出指揮整合",
+      "options": [
+        {
+          "key": "A",
+          "text": "「我現在才知道行軍也要這麼多行政工作。」",
+          "reply": "莎莉雅：「早就跟妳說過啦！不然大家都是靠喊一聲就出發嗎？」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「指揮系統就照妳的專業走。」",
+          "reply": "塔瑪拉：「終於有句我聽了順耳的。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「芬利，這跟你的學院流程是不是很像？」",
+          "reply": "芬利：「一旦有人把圖表當成敵人，就真的有幾分相似。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC03",
+      "act_id": "ACT03",
+      "scene_id": "SC01",
+      "scene_key": "ACT03_SC01",
+      "source_v11_scene_key": "ACT02_SC01"
+    },
+    {
+      "id": "N13",
+      "scene": "ACT03_SC02",
+      "kind": "flavor",
+      "prompt": "磨合後的反應（共通）",
+      "options": [
+        {
+          "key": "A",
+          "text": "「還好大家願意坐下來談。」",
+          "reply": "莎莉雅：「肯談是好事，但到了東線就得知道什麼時候該停下來執行。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「這樣應該沒問題了吧？」",
+          "reply": "塔瑪拉：「問題一定還有。至少現在有處理問題的人。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「我開始相信這支志願軍了。」",
+          "reply": "芬利：「希望這份信心足夠讓您配合後方的補給規範。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC03",
+      "act_id": "ACT03",
+      "scene_id": "SC02",
+      "scene_key": "ACT03_SC02",
+      "source_v11_scene_key": "ACT02_SC01"
+    },
+    {
+      "id": "N14",
+      "scene": "ACT03_SC02",
+      "kind": "flavor",
+      "prompt": "批准第三團擔任總指揮",
+      "options": [
+        {
+          "key": "A",
+          "text": "「就交給妳了，別讓我後悔。」",
+          "reply": "莎莉雅：「那妳可得記得幫我把後方的事顧好。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「記得讓大家照規矩來。」",
+          "reply": "莎莉雅：「我會啦。真的有人聽不懂，我就再講一次。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「我是不是該給妳一面更大的旗子？」",
+          "reply": "莎莉雅：「拜託不用啦，我現在比較缺會修補給車的人。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC03",
+      "act_id": "ACT03",
+      "scene_id": "SC02",
+      "scene_key": "ACT03_SC02",
+      "source_v11_scene_key": "ACT02_SC01"
+    },
+    {
+      "id": "N15",
+      "scene": "ACT04_SC01",
+      "kind": "flavor",
+      "prompt": "擔心艾維斯回國",
+      "options": [
+        {
+          "key": "A",
+          "text": "「他回來後真的不會跟我搶嗎？」",
+          "reply": "芬利：「會不會競爭是另一回事；能不能立刻取代您現有的治理網絡，則是另一回事。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「我現在可是幫了他一個大忙耶。」",
+          "reply": "芬利：「希望您記得，東線不是一筆只看報酬率的交易。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「感覺我在資助自己的政治對手。」",
+          "reply": "芬利：「也可以說，您正在保護自己統治的國家。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC04",
+      "act_id": "ACT04",
+      "scene_id": "SC01",
+      "scene_key": "ACT04_SC01",
+      "source_v11_scene_key": "ACT02_SC02"
+    },
+    {
+      "id": "N16",
+      "scene": "ACT04_SC01",
+      "kind": "flavor",
+      "prompt": "芬利對王都政治網的判斷",
+      "options": [
+        {
+          "key": "A",
+          "text": "「所以我已經有這麼穩了？」",
+          "reply": "芬利：「目前比較穩。兩個字的差別，請您務必記住。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「赫碧、學院、領主，這些都得繼續維繫。」",
+          "reply": "芬利：「正是。制度能維持，不代表可以從此不管。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「這麼說我是不是不用怕議會了？」",
+          "reply": "芬利：「我建議您把『不用怕』換成『懂得處理』。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC04",
+      "act_id": "ACT04",
+      "scene_id": "SC01",
+      "scene_key": "ACT04_SC01",
+      "source_v11_scene_key": "ACT02_SC02"
+    },
+    {
+      "id": "N17",
+      "scene": "ACT04_SC02",
+      "kind": "flavor",
+      "prompt": "龍女帝的威脅",
+      "options": [
+        {
+          "key": "A",
+          "text": "「你認為龍女帝比艾維斯危險得多？」",
+          "reply": "芬利：「至少目前能直接攻破邊境防線的，是龍女帝的軍隊。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「我原本以為我們已經準備得很好了。」",
+          "reply": "芬利：「準備得很好和保證能贏，從來不是同一件事。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「我突然不太想看下一封軍報了。」",
+          "reply": "芬利：「那恐怕得先拜託前線別繼續寫信了。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC04",
+      "act_id": "ACT04",
+      "scene_id": "SC02",
+      "scene_key": "ACT04_SC02",
+      "source_v11_scene_key": "ACT02_SC02"
+    },
+    {
+      "id": "N18",
+      "scene": "ACT04_SC02",
+      "kind": "flavor",
+      "prompt": "改變政治優先順序",
+      "options": [
+        {
+          "key": "A",
+          "text": "「先讓艾維斯能回來，才有機會吵架。」",
+          "reply": "芬利：「這就是我想表達的意思。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「我會不會想太遠了？」",
+          "reply": "芬利：「政治家常見的副作用。您這次至少發現得不算晚。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「那就把志願軍的事做好吧。」",
+          "reply": "芬利：「我會和後勤人員把該檢查的再檢查一遍。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC04",
+      "act_id": "ACT04",
+      "scene_id": "SC02",
+      "scene_key": "ACT04_SC02",
+      "source_v11_scene_key": "ACT02_SC02"
+    },
+    {
+      "id": "N19",
+      "scene": "ACT04_SC02",
+      "kind": "flavor",
+      "prompt": "塔瑪拉補上留守安排",
+      "options": [
+        {
+          "key": "A",
+          "text": "「王都交給妳，我就放心了。」",
+          "reply": "塔瑪拉：「放心可以，別順便把工作也忘掉。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「如果真有麻煩，妳要第一時間叫醒我。」",
+          "reply": "塔瑪拉：「那妳最好真的能被叫醒喔。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「芬利，把塔瑪拉的要求寫成一份規章。」",
+          "reply": "芬利：「我早就寫好了。只差您願意簽名。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC04",
+      "act_id": "ACT04",
+      "scene_id": "SC02",
+      "scene_key": "ACT04_SC02",
+      "source_v11_scene_key": "ACT02_SC02"
+    },
+    {
+      "id": "N20",
+      "scene": "ACT05_SC01",
+      "kind": "flavor",
+      "prompt": "軍港出征準備",
+      "options": [
+        {
+          "key": "A",
+          "text": "「居然真的湊出這麼多飛船。」",
+          "reply": "赫碧：「有些原本是商船喔，船主可是很在意之後能不能拿回來。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「奧斯卡，你該不會想從這裡抽佣吧？」",
+          "reply": "奧斯卡：「殿下，我做的是明白生意。該收的費用都已經寫進契約了。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「芬利，讓我再看一次最後的名冊。」",
+          "reply": "芬利：「您已經看了三次。不過，第四次也沒有壞處。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC05",
+      "act_id": "ACT05",
+      "scene_id": "SC01",
+      "scene_key": "ACT05_SC01",
+      "source_v11_scene_key": "ACT02_SC03"
+    },
+    {
+      "id": "N21",
+      "scene": "ACT05_SC02",
+      "kind": "flavor",
+      "prompt": "莎莉雅拒絕長篇演說",
+      "options": [
+        {
+          "key": "A",
+          "text": "「那我只講一句。」",
+          "reply": "莎莉雅：「一句可以，拜託不要順便附上三段。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「妳真的連我的演說都不想聽喔？」",
+          "reply": "莎莉雅：「等我回來再聽，行不行？」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「芬利，把我那張演說稿收起來。」",
+          "reply": "芬利：「遵命。這大概是我今天最有成就感的任務。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC05",
+      "act_id": "ACT05",
+      "scene_id": "SC02",
+      "scene_key": "ACT05_SC02",
+      "source_v11_scene_key": "ACT02_SC03"
+    },
+    {
+      "id": "N22",
+      "scene": "ACT05_SC02",
+      "kind": "flavor",
+      "prompt": "出征前最後一句話",
+      "options": [
+        {
+          "key": "A",
+          "text": "「一路平安，記得回來。」",
+          "reply": "莎莉雅：「知道啦。妳也要把王都看好喔。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "B",
+          "text": "「艾維斯那邊，就拜託妳了。」",
+          "reply": "莎莉雅：「我會把能做的都做到。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        },
+        {
+          "key": "C",
+          "text": "「如果前線有狀況，一定要送消息。」",
+          "reply": "莎莉雅：「會的，不過別看到每封信都先自己嚇自己啦。」",
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "flag_changes": {}
+        }
+      ],
+      "return": "scene_next",
+      "route_impact": false,
+      "legacy_scene_id": "SC05",
+      "act_id": "ACT05",
+      "scene_id": "SC02",
+      "scene_key": "ACT05_SC02",
+      "source_v11_scene_key": "ACT02_SC03"
+    }
+  ],
+  "episode_id": "EP_INTERLUDE_EAST_ALARM",
+  "episode_type": "INTERLUDE_EP",
+  "act_count": 2,
+  "version": "1.2",
+  "structural_update": "5 ACT x 2 SC; preserved N01-N22 content and no-impact values"
+}

@@ -34,6 +34,32 @@ export function validateStory(story: Story) {
     )
       errors.push(`${where}: invalid tarot route`);
   };
+  for (const chapter of story.manifest.chapters) {
+    if (
+      chapter.entryAfter &&
+      !story.manifest.chapters.some(
+        (source) => source.id === chapter.entryAfter && source.id !== chapter.id
+      )
+    )
+      errors.push(chapter.id + ': missing chapter prerequisite');
+    if (chapter.entryWhen) check(chapter.entryWhen, chapter.id);
+    if (chapter.readingEntryWhen) check(chapter.readingEntryWhen, chapter.id);
+    if (chapter.entryEffects) {
+      check(chapter.entryEffects.when, chapter.id);
+      for (const effect of chapter.entryEffects.effects)
+        if (
+          effect.type === 'flag' &&
+          (!story.manifest.flags[effect.key] ||
+            typeof story.manifest.flags[effect.key].initial !== typeof effect.value)
+        )
+          errors.push(chapter.id + ': invalid chapter entry effect');
+    }
+    if (
+      chapter.interludeAfter &&
+      !story.plan?.chapters.some((parent) => parent.id === chapter.interludeAfter)
+    )
+      errors.push(chapter.id + ': interlude requires a campaign chapter');
+  }
   for (const scene of Object.values(story.scenes)) {
     for (const item of [
       ...(scene.settlements ?? []),
@@ -92,7 +118,9 @@ export function validateStory(story: Story) {
       story.plan &&
       (scene.status === 'CANON' || scene.status === 'DRAFT') &&
       !scene.planNodeId &&
-      !story.manifest.chapters.find((c) => c.id === scene.chapter)?.libraryOnly
+      !story.manifest.chapters.some(
+        (c) => c.id === scene.chapter && (c.libraryOnly || c.interludeAfter)
+      )
     )
       errors.push(`${scene.id}: Canon scene requires a planning node`);
     if (scene.planNodeId) {

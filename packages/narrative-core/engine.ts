@@ -50,6 +50,16 @@ export function explain(state: GameState, c: Condition): unknown {
   if ('not' in c) return { not: explain(state, c.not), passed: evaluate(state, c) };
   return { ...c, actual: valueAt(state, c.path) ?? null, passed: evaluate(state, c) };
 }
+export function campaignPositionForScene(story: Story, scene: Scene) {
+  const after = story.manifest.chapters.find((c) => c.id === scene.chapter)?.interludeAfter;
+  const chapter = story.plan?.chapters.find((c) => c.id === after);
+  if (after && !chapter) throw Error('找不到幕間所屬的章節規劃。');
+  return {
+    chapter: chapter?.id ?? scene.chapter,
+    act: chapter?.acts.length ?? (scene.interlude ? 5 : Number(scene.act.slice(3))),
+  };
+}
+
 export function initialState(story: Story): GameState {
   return StateSchema.parse({
     ...(story.plan && story.scenes[story.manifest.start].status !== 'DEMO_ONLY'
@@ -57,10 +67,7 @@ export function initialState(story: Story): GameState {
           campaign: {
             ...createCampaign(story.plan),
             mode: 'PLAYER',
-            chapter: story.scenes[story.manifest.start].chapter,
-            act: story.scenes[story.manifest.start].interlude
-              ? 5
-              : Number(story.scenes[story.manifest.start].act.replace('ACT', '')),
+            ...campaignPositionForScene(story, story.scenes[story.manifest.start]),
           },
         }
       : {}),
@@ -112,6 +119,7 @@ export function applyEffects(state: GameState, effects: Effect[]): GameState {
       if (n.tarotRoute !== 'NONE' || n.politicalRoute === 'NONE')
         throw Error('Invalid historical route transition');
       n.tarotRoute = e.value ? (n.politicalRoute === 'SACRED' ? 'STAR' : 'CHARIOT') : 'TOWER';
+      if (n.campaign?.mode === 'PLAYER') n.campaign.tarotRoute = n.tarotRoute;
     }
   }
   return StateSchema.parse(n);
@@ -322,9 +330,46 @@ export function choose(story: Story, state: GameState, id: string): GameState {
   n.currentSegmentIndex = 0;
   return n;
 }
+export function chapterEntryAllowed(
+  story: Story,
+  state: GameState,
+  chapterId: string,
+  freeDirectory = false
+) {
+  const chapter = story.manifest.chapters.find((entry) => entry.id === chapterId);
+  return (
+    !chapter?.entryWhen ||
+    evaluate(state, chapter.entryWhen) ||
+    (freeDirectory && !!chapter.readingEntryWhen && evaluate(state, chapter.readingEntryWhen))
+  );
+}
+export function completionTarget(story: Story, state: GameState) {
+  const completion = story.scenes[state.currentSceneId].completion;
+  if (!completion?.nextSceneId || !chapterEntryAllowed(story, state, completion.nextChapterId))
+    return undefined;
+  const chapter = story.manifest.chapters.find((entry) => entry.id === completion.nextChapterId);
+  const target = story.scenes[completion.nextSceneId];
+  if (chapter?.entryWhen && target?.availableWhen && !evaluate(state, target.availableWhen))
+    return undefined;
+  return completion.nextSceneId;
+}
+export function positionAtScene(story: Story, state: GameState, id: string): GameState {
+  const target = story.scenes[id];
+  const entry =
+    target.chapter !== story.scenes[state.currentSceneId].chapter
+      ? story.manifest.chapters.find((chapter) => chapter.id === target.chapter)?.entryEffects
+      : undefined;
+  const n =
+    entry && evaluate(state, entry.when) ? applyEffects(state, entry.effects) : clone(state);
+  n.currentSceneId = id;
+  n.currentSegmentIndex = 0;
+  if (n.campaign?.mode === 'PLAYER')
+    Object.assign(n.campaign, campaignPositionForScene(story, target));
+  return n;
+}
 export function continueChapter(story: Story, state: GameState, unlocked = false): GameState {
   const scene = story.scenes[state.currentSceneId];
-  const target = scene.completion?.nextSceneId;
+  const target = completionTarget(story, state);
   if (
     scene.kind !== 'end' ||
     state.currentSegmentIndex !== visibleSegments(story, state).length - 1 ||
@@ -342,25 +387,29 @@ export function continueChapter(story: Story, state: GameState, unlocked = false
     n.currentSceneId === story.manifest.resourceExhaustionEnding.scene
   )
     return n;
-  n.currentSceneId = target;
-  n.currentSegmentIndex = 0;
   if (n.campaign?.mode === 'PLAYER') {
-    const chapter = story.plan?.chapters.find((c) => c.id === story.scenes[target].chapter);
-    if (!chapter) throw Error('Missing next chapter plan');
-    if (scene.completion?.scope !== 'ACT' && !n.campaign.completedChapters.includes(scene.chapter))
-      n.campaign.completedChapters.push(scene.chapter);
-    n.campaign.chapter = chapter.id;
-    n.campaign.act = story.scenes[target].interlude
-      ? 5
-      : Number(story.scenes[target].act.replace('ACT', ''));
+    const finished = story.plan?.chapters.find((c) => c.id === scene.chapter);
+    if (
+      scene.completion?.scope !== 'ACT' &&
+      finished &&
+      !n.campaign.completedChapters.includes(finished.id)
+    )
+      n.campaign.completedChapters.push(finished.id);
   }
-  return StateSchema.parse(n);
+  return StateSchema.parse(positionAtScene(story, n, target));
 }
 // Charge a new chapter once; return visits use its existing receipt.
 export function enterPlayerChapter(story: Story, state: GameState, chapterId: string): GameState {
   if (!state.campaign || state.campaign.mode !== 'PLAYER') {
     if ((story.plan?.chapters.find((c) => c.id === chapterId)?.order ?? 0) >= 2)
       throw Error('缺少可結算的玩家數值，請載入具有政治點數與動盪值的存檔。');
+    return state;
+  }
+  const published = story.manifest.chapters.find((c) => c.id === chapterId);
+  if (!chapterEntryAllowed(story, state, chapterId)) throw Error('目前路線的劇情尚未開放。');
+  if (published?.interludeAfter) {
+    if (!state.readChapters.includes(published.interludeAfter))
+      throw Error('請先完成前一章，再進入幕間。');
     return state;
   }
   if (state.campaign.chapter === chapterId) return state;
@@ -375,7 +424,7 @@ export function enterPlayerChapter(story: Story, state: GameState, chapterId: st
     return n;
   }
   const previous = plan.chapters.find((c) => c.order === chapter.order - 1);
-  if (!previous || !n.readChapters.includes(previous.id))
+  if (!previous || !n.readChapters.includes(published?.entryAfter ?? previous.id))
     throw Error('請先完成前一章，再進入新的章節。');
   campaign.chapter = previous.id;
   if (!campaign.completedChapters.includes(previous.id))

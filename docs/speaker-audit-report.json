@@ -1,9 +1,9 @@
 {
   "errors": [],
   "counts": {
-    "dialogue": 10417,
+    "dialogue": 11963,
     "thoughts": 84,
-    "narration": 4211,
+    "narration": 4484,
     "fixed": 137
   },
   "retainedQuotes": [
@@ -311,6 +311,18 @@
       "sceneId": "EP09_ACT04_SC01_W",
       "segmentId": "L001",
       "text": "裂谷的戰報終於不再一天送來三次，但奧莉維亞的桌子並沒有因此變空。第九騎士團領地「卡拉丁・德羅格」被紅筆圈了兩道；旁邊，是艾琳達交來的那封匿名信的抄本。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_S",
+      "segmentId": "L002",
+      "text": "戰爭終於結束。有人活著回到家，卻發現「家」不再像以前那樣等待主人。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC06_W_N30_COMMON",
+      "segmentId": "L007",
+      "text": "軍務官把支援方案的空白欄位依次填上：軍隊、運輸、補給、王都防務底線、財政負擔。沒有一個欄位可以只靠「應該還行吧」帶過。",
       "reason": "NARRATIVE_REFERENCE"
     }
   ]

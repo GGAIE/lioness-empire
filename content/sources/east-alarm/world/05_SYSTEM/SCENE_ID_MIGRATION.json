@@ -1,0 +1,229 @@
+{
+  "from_v11": {
+    "episode": "EP_INTERLUDE_EAST_ALARM",
+    "structure": "2 ACT / 5 SC"
+  },
+  "to_v12": {
+    "episode": "EP_INTERLUDE_EAST_ALARM",
+    "structure": "5 ACT / 10 SC"
+  },
+  "scene_key_split_map": {
+    "ACT01_SC01": [
+      {
+        "new_scene_key": "ACT01_SC01",
+        "first_choice": "N01",
+        "last_choice": "N02",
+        "first_cg": "CG01",
+        "last_cg": "CG02"
+      },
+      {
+        "new_scene_key": "ACT01_SC02",
+        "first_choice": "N03",
+        "last_choice": "N04",
+        "first_cg": "CG03",
+        "last_cg": "CG04"
+      }
+    ],
+    "ACT01_SC02": [
+      {
+        "new_scene_key": "ACT02_SC01",
+        "first_choice": "N05",
+        "last_choice": "N07",
+        "first_cg": "CG05",
+        "last_cg": "CG08"
+      },
+      {
+        "new_scene_key": "ACT02_SC02",
+        "first_choice": "N08",
+        "last_choice": "N09",
+        "first_cg": "CG09",
+        "last_cg": "CG10"
+      }
+    ],
+    "ACT02_SC01": [
+      {
+        "new_scene_key": "ACT03_SC01",
+        "first_choice": "N10",
+        "last_choice": "N12",
+        "first_cg": "CG11",
+        "last_cg": "CG13"
+      },
+      {
+        "new_scene_key": "ACT03_SC02",
+        "first_choice": "N13",
+        "last_choice": "N14",
+        "first_cg": "CG14",
+        "last_cg": "CG16"
+      }
+    ],
+    "ACT02_SC02": [
+      {
+        "new_scene_key": "ACT04_SC01",
+        "first_choice": "N15",
+        "last_choice": "N16",
+        "first_cg": "CG17",
+        "last_cg": "CG18"
+      },
+      {
+        "new_scene_key": "ACT04_SC02",
+        "first_choice": "N17",
+        "last_choice": "N19",
+        "first_cg": "CG19",
+        "last_cg": "CG21"
+      }
+    ],
+    "ACT02_SC03": [
+      {
+        "new_scene_key": "ACT05_SC01",
+        "first_choice": "N20",
+        "last_choice": "N20",
+        "first_cg": "CG22",
+        "last_cg": "CG24"
+      },
+      {
+        "new_scene_key": "ACT05_SC02",
+        "first_choice": "N21",
+        "last_choice": "N22",
+        "first_cg": "CG25",
+        "last_cg": "CG28"
+      }
+    ]
+  },
+  "from_v10_flat_scene_split_map": {
+    "SC01": [
+      {
+        "new_scene_key": "ACT01_SC01",
+        "first_choice": "N01",
+        "last_choice": "N02",
+        "first_cg": "CG01",
+        "last_cg": "CG02"
+      },
+      {
+        "new_scene_key": "ACT01_SC02",
+        "first_choice": "N03",
+        "last_choice": "N04",
+        "first_cg": "CG03",
+        "last_cg": "CG04"
+      }
+    ],
+    "SC02": [
+      {
+        "new_scene_key": "ACT02_SC01",
+        "first_choice": "N05",
+        "last_choice": "N07",
+        "first_cg": "CG05",
+        "last_cg": "CG08"
+      },
+      {
+        "new_scene_key": "ACT02_SC02",
+        "first_choice": "N08",
+        "last_choice": "N09",
+        "first_cg": "CG09",
+        "last_cg": "CG10"
+      }
+    ],
+    "SC03": [
+      {
+        "new_scene_key": "ACT03_SC01",
+        "first_choice": "N10",
+        "last_choice": "N12",
+        "first_cg": "CG11",
+        "last_cg": "CG13"
+      },
+      {
+        "new_scene_key": "ACT03_SC02",
+        "first_choice": "N13",
+        "last_choice": "N14",
+        "first_cg": "CG14",
+        "last_cg": "CG16"
+      }
+    ],
+    "SC04": [
+      {
+        "new_scene_key": "ACT04_SC01",
+        "first_choice": "N15",
+        "last_choice": "N16",
+        "first_cg": "CG17",
+        "last_cg": "CG18"
+      },
+      {
+        "new_scene_key": "ACT04_SC02",
+        "first_choice": "N17",
+        "last_choice": "N19",
+        "first_cg": "CG19",
+        "last_cg": "CG21"
+      }
+    ],
+    "SC05": [
+      {
+        "new_scene_key": "ACT05_SC01",
+        "first_choice": "N20",
+        "last_choice": "N20",
+        "first_cg": "CG22",
+        "last_cg": "CG24"
+      },
+      {
+        "new_scene_key": "ACT05_SC02",
+        "first_choice": "N21",
+        "last_choice": "N22",
+        "first_cg": "CG25",
+        "last_cg": "CG28"
+      }
+    ]
+  },
+  "choices_unchanged": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N09",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N21",
+    "N22"
+  ],
+  "cg_ids_unchanged": [
+    "CG01",
+    "CG02",
+    "CG03",
+    "CG04",
+    "CG05",
+    "CG06",
+    "CG07",
+    "CG08",
+    "CG09",
+    "CG10",
+    "CG11",
+    "CG12",
+    "CG13",
+    "CG14",
+    "CG15",
+    "CG16",
+    "CG17",
+    "CG18",
+    "CG19",
+    "CG20",
+    "CG21",
+    "CG22",
+    "CG23",
+    "CG24",
+    "CG25",
+    "CG26",
+    "CG27",
+    "CG28"
+  ],
+  "migration_rule": "原場景已完整播放時，將對應兩個新 SC 視為已完成；在原場景進度中途的檔案，依最後已播放 CG/選項定位至新 SC，不重播已看內容、不重複寫入固定事件；不得把一對多映射當成簡單字串替換。"
+}

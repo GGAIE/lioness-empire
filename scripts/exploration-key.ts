@@ -19,7 +19,13 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       options.independentChapters?.has(scene.completion.nextChapterId) &&
       scene.completion.nextChapterId !== scene.chapter;
     const set = new Set<string>();
+    const entry =
+      scene.completion?.nextSceneId && !separateEntry
+        ? story.manifest.chapters.find((chapter) => chapter.id === scene.completion?.nextChapterId)
+        : undefined;
     for (const c of [
+      entry?.entryWhen,
+      entry?.entryEffects?.when,
       scene.availableWhen,
       scene.imageWhen,
       scene.conditionalNext?.when,
@@ -79,20 +85,35 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       ].filter(Boolean) as string[]
     );
   }
-  let changed = true;
-  while (changed) {
-    changed = false;
-    for (const [id, next] of edges)
-      for (const to of next)
-        for (const map of [live, reachable, resources, chapters]) {
-          const a = map.get(id)!,
-            b = map.get(to);
-          for (const key of b ?? [])
-            if (!a.has(key)) {
-              a.add(key);
-              changed = true;
-            }
-        }
+  const predecessors = new Map<string, Set<string>>();
+  for (const [scene, next] of edges)
+    for (const target of next) {
+      const incoming = predecessors.get(target) ?? new Set<string>();
+      incoming.add(scene);
+      predecessors.set(target, incoming);
+    }
+
+  // Propagate changes backwards so a long new branch does not require
+  // repeatedly scanning unrelated scenes. Cycles still converge by set union.
+  const maps = [live, reachable, resources, chapters];
+  const pending = [...edges.keys()];
+  const queued = new Set(pending);
+  while (pending.length) {
+    const scene = pending.pop()!;
+    queued.delete(scene);
+    for (const previous of predecessors.get(scene) ?? []) {
+      let changed = false;
+      for (const map of maps) {
+        const before = map.get(previous)!;
+        const size = before.size;
+        for (const key of map.get(scene)!) before.add(key);
+        changed ||= before.size !== size;
+      }
+      if (changed && !queued.has(previous)) {
+        pending.push(previous);
+        queued.add(previous);
+      }
+    }
   }
   // A balance above every remaining possible debit cannot change affordability.
   // Keep exact low balances; use a conservative bound that ignores all future gains.

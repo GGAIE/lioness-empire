@@ -111,7 +111,7 @@ export function Library({
             <option value="ALL">全部章節</option>
             {chapters.map((ch) => (
               <option key={ch.id} value={ch.id}>
-                {ch.id === 'PROLOGUE'
+                {ch.interludeAfter || ch.id === 'PROLOGUE'
                   ? ch.title
                   : `${ch.id} · ${ch.title}${ch.subtitle ? ` · ${ch.subtitle}` : ''}`}
               </option>

@@ -2,6 +2,9 @@ import type { Condition, GameState, Scene, Story } from './schema';
 import actTitles from './act-titles.json';
 import sceneScriptures from './scene-scriptures.json';
 import {
+  chapterEntryAllowed,
+  completionTarget,
+  positionAtScene,
   clone,
   initialState,
   markRead,
@@ -174,7 +177,11 @@ export function chapterDirectory(
       });
       return {
         id: ch.id,
-        number: ch.id === 'PROLOGUE' ? '序' : String(i).padStart(2, '0'),
+        number: ch.interludeAfter
+          ? '幕'
+          : ch.id === 'PROLOGUE'
+            ? '序'
+            : (ch.id.match(/^EP(\d{2})$/)?.[1] ?? String(i).padStart(2, '0')),
         title: ch.title,
         subtitle: ch.subtitle,
         acts,
@@ -198,8 +205,9 @@ export function navigableScenes(
           a.sections
             .filter(
               (s) =>
-                !story.scenes[s.id].availableWhen ||
-                evaluate(state, story.scenes[s.id].availableWhen!)
+                chapterEntryAllowed(story, state, c.id, true) &&
+                (!story.scenes[s.id].availableWhen ||
+                  evaluate(state, story.scenes[s.id].availableWhen!))
             )
             .map((s) => s.id)
         )
@@ -222,26 +230,29 @@ export function navigableScenes(
     } else {
       const next = nextSceneId(story, { ...state, currentSceneId: scene.id });
       if (next) visit(next);
+      const continuation = completionTarget(story, { ...state, currentSceneId: scene.id });
       if (
-        scene.completion?.nextSceneId &&
-        (story.scenes[scene.completion.nextSceneId]?.chapter === scene.chapter ||
+        continuation &&
+        (story.scenes[continuation]?.chapter === scene.chapter ||
           state.readChapters.includes(scene.chapter))
       )
-        visit(scene.completion.nextSceneId);
+        visit(continuation);
     }
   };
   story.manifest.chapters
     .filter((c) => c.status !== 'DEMO_ONLY')
     .forEach((c) => {
-      if (!c.entry) return;
+      if (!c.entry || !chapterEntryAllowed(story, state, c.id)) return;
       const planned = story.plan?.chapters.find((p) => p.id === c.id);
       const previous = story.plan?.chapters.find((p) => p.order === (planned?.order ?? 0) - 1);
       if (
-        !planned ||
-        planned.order <= 1 ||
-        state.campaign?.chapter === c.id ||
-        state.campaign?.upkeep.some((r) => r.chapter === c.id) ||
-        (previous && state.readChapters.includes(previous.id))
+        c.interludeAfter
+          ? state.readChapters.includes(c.interludeAfter)
+          : !planned ||
+            planned.order <= 1 ||
+            state.campaign?.chapter === c.id ||
+            state.campaign?.upkeep.some((r) => r.chapter === c.id) ||
+            (previous && state.readChapters.includes(c.entryAfter ?? previous.id))
       ) {
         const entry = story.scenes[c.entry];
         // Chapters whose opening differs by worldline have two authored roots.
@@ -286,17 +297,7 @@ export function openDirectorySection(
     n.currentSceneId === story.manifest.resourceExhaustionEnding.scene
   )
     return n;
-  n.currentSceneId = id;
-  n.currentSegmentIndex = 0;
-  if (n.campaign) {
-    const chapter = story.plan?.chapters.find((c) => c.id === story.scenes[id].chapter);
-    if (!chapter) throw Error('找不到章節資料。');
-    n.campaign.chapter = chapter.id;
-    n.campaign.act = story.scenes[id].interlude
-      ? 5
-      : Number(story.scenes[id].act.replace('ACT', ''));
-  }
-  return n;
+  return positionAtScene(story, n, id);
 }
 export function continueCommittedChoice(story: Story, state: GameState): GameState {
   const scene = story.scenes[state.currentSceneId];

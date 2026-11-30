@@ -1,0 +1,583 @@
+{
+  "product": "Lioness Empire",
+  "module": "EP09_INTERLUDE_EAST_ALARM_SACRED",
+  "title_zh": "東線告急",
+  "version": "1.1",
+  "structure": {
+    "acts": 5,
+    "scenes": 10,
+    "dialogue_only_choices_per_playthrough": 15,
+    "dialogue_only_choice_variants_defined": 18,
+    "effective_choices": 1,
+    "political_delta": 0,
+    "unrest_delta": 0,
+    "character_clear_delta": 0
+  },
+  "preconditions": [
+    "ROUTE_06 == SACRED",
+    "EP09_SACRED_ACT05 completed",
+    "Eastern dispatch received sealed in EP09 ACT05"
+  ],
+  "inputs_read_only": [
+    "SHALIA_CLEAR",
+    "ACT04_NILS_INTERMEDIARY (retained, not branching here)"
+  ],
+  "permanent_outputs": [
+    "EAST_RESCUE"
+  ],
+  "branch_rule": {
+    "if_SHALIA_CLEAR_equals_0": {
+      "scene_variant": "SC07 no offer",
+      "show_R01": false,
+      "set_EAST_RESCUE": "NO_OFFER"
+    },
+    "if_SHALIA_CLEAR_gte_1": {
+      "scene_variant": "SC07 can offer",
+      "show_R01": true,
+      "choices": [
+        {
+          "choice_id": "R01",
+          "code": "A",
+          "text_zh": "莎莉雅去救他",
+          "set_EAST_RESCUE": "DISPATCHED",
+          "score_delta": 0
+        },
+        {
+          "choice_id": "R01",
+          "code": "B",
+          "text_zh": "放給他死。莎莉雅留守，加強領地防禦",
+          "set_EAST_RESCUE": "HELD",
+          "score_delta": 0
+        }
+      ]
+    }
+  },
+  "ACT05_story_variant": {
+    "DISPATCHED": "SC09/10 Finley institutions and dispatch",
+    "HELD": "SC09/10 Finley Dragon Empress warning and defense",
+    "NO_OFFER": "SC09/10 Finley Dragon Empress warning and defense"
+  },
+  "route_resolution": {
+    "at": "EP10_ACT02_ONLY",
+    "if_EAST_RESCUE": {
+      "DISPATCHED": "STAR",
+      "HELD": "TOWER",
+      "NO_OFFER": "TOWER"
+    },
+    "never_lock_in_interlude": true
+  },
+  "dialogue_only_choices": [
+    {
+      "choice_id": "F01",
+      "branch": "ALL",
+      "topic": "第一眼的反應",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT01_SC01",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「先告訴我，哥哥還活著吧？」",
+          "response_zh": "芬利：「依這份軍報，他仍親自指揮。」奧莉薇雅輕輕呼了一口氣：「那就好……至少現在。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「我先看補給和傷兵那一欄。」",
+          "response_zh": "芬利將軍報攤平：「這裡的數字比形容詞更急。」奧莉薇雅：「那就別跟我講漂亮話了。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「他連求援都寫得這麼像公文喔。」",
+          "response_zh": "芬利：「王儲殿下至少沒把軍報寫成家書。」奧莉薇雅：「……倒也不用這麼公事公辦吧。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F02",
+      "branch": "ALL",
+      "topic": "是否理解急報",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT01_SC01",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「這封信送了多久？」",
+          "response_zh": "芬利：「經過數次轉遞，戰況已不是信上那個瞬間。」奧莉薇雅：「所以我們不能拿它當現在的照片。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「他有說還能撐幾天嗎？」",
+          "response_zh": "芬利：「只給了補給的風險窗口，沒有保證的天數。」奧莉薇雅：「……好，這比寫個假期限誠實。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「連地圖也一起拿來。」",
+          "response_zh": "芬利：「已經在搬了。」奧莉薇雅：「你怎麼每次都比我早一步？」芬利：「習慣。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F03",
+      "branch": "ALL",
+      "topic": "對時差的反應",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT01_SC02",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「先按最壞的情況準備。」",
+          "response_zh": "塔馬拉：「我會先讓王都的防務輪值增加。」芬利：「這不會擅自抽走現有部隊。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「我們至少還有一個晚上，對吧？」",
+          "response_zh": "芬利：「我們有的是一個晚上，未必是前線的一個晚上。」奧莉薇雅：「……這句一點都不好聽。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「這時候真希望軍報會自己飛。」",
+          "response_zh": "塔馬拉：「最好還會自己補軍糧。」奧莉薇雅：「對，順便把仗也打完。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F04",
+      "branch": "ALL",
+      "topic": "對拒絕的反應",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT02_SC03",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「那救濟站至少得繼續開著。」",
+          "response_zh": "米椰爾：「會。這點沒有任何改變。」奧莉薇雅：「好，我不希望前線打輸，後方先餓死人。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「妳這話說得還真乾淨。」",
+          "response_zh": "米椰爾：「因為不說清楚，會讓您以為我們答應了無法履行的事。」奧莉薇雅：「……有道理，但我還是有點不爽。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「聖光會這次突然變成文書官了呢。」",
+          "response_zh": "米椰爾：「有時候救濟就是從文書開始的，殿下。」芬利：「看來教會也學會了我的工作。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F05",
+      "branch": "ALL",
+      "topic": "留下可以合作的底線",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT02_SC03",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「那請保留接收傷員的空間。」",
+          "response_zh": "米椰爾：「我會通知相關醫療站，依原有權限調整床位。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「七領地的重建不能停。」",
+          "response_zh": "米椰爾：「那正是我們不願抽調救濟資源的原因。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「好吧，至少妳沒騙我說有援軍。」",
+          "response_zh": "米椰爾：「我寧願您現在失望，也不願明天讓您等一支不存在的軍隊。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F06",
+      "branch": "ALL",
+      "topic": "籌軍的第一句話",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT02_SC04",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「先從能立即上路的開始算。」",
+          "response_zh": "塔馬拉：「我先列城門與各團現役騎兵。」芬利：「後勤也要一起算，不能只算馬。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「受傷的人一個也別算進去。」",
+          "response_zh": "芬利：「會把傷兵與整補人員明確剔除。」奧莉薇雅：「我不想把『能站起來』寫成『能上戰場』。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「那張名冊最好別嚇到我。」",
+          "response_zh": "芬利：「我可以幫您把封面做漂亮一點。」塔馬拉：「裡面的人數可不會因為封面變多。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F07",
+      "branch": "ALL",
+      "topic": "看見第六團的代價",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT03_SC05",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「先照顧好傷兵。」",
+          "response_zh": "艾琳達：「是。把他們再次派出去只會多出傷亡。」奧莉薇雅點頭：「我沒有要妳硬湊。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「卡辛斯基明明已經結束了……」",
+          "response_zh": "艾琳達：「戰事結束不代表後面的工作也結束。」奧莉薇雅：「我知道，只是沒想到這麼快又要調兵。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「我們現在是打贏仗卻借不到自己的兵？」",
+          "response_zh": "塔馬拉：「要不然妳來幫我守城門？我就把人借出去。」奧莉薇雅：「……好啦，當我沒說。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F08",
+      "branch": "ALL",
+      "topic": "對塔馬拉的防務需求",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT03_SC05",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「王都的輪值不能有空缺。」",
+          "response_zh": "塔馬拉：「這句我喜歡。妳終於想到城門不是會自己關好的。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「能不能改由民兵暫時接手？」",
+          "response_zh": "塔馬拉：「一部分後勤能，但警戒、糧道和重點關卡得有人帶。」芬利：「不能把未訓練人員直接算成正規軍。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「要是連王都都空了，也很難跟哥哥交代。」",
+          "response_zh": "塔馬拉：「要是王都空了，妳可能也沒地方跟他交代。」奧莉薇雅：「這話好傷人喔。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F09",
+      "branch": "ALL",
+      "topic": "對集結延遲的反應",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT03_SC06",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「不能讓他們各自先走嗎？」",
+          "response_zh": "芬利：「分散到達會失去協同，還可能被各個擊破。」奧莉薇雅：「嗯……那也不能只求快。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「糧車不能跑得比人慢太多。」",
+          "response_zh": "塔馬拉：「對啊。空著肚子的人再勇敢，也撐不了幾場仗。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「所以我只能寫封信說『我們努力過了』？」",
+          "response_zh": "芬利：「您可以寫，但它不會變成一支騎兵隊。」奧莉薇雅：「我知道啦！」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F10",
+      "branch": "ALL",
+      "topic": "對學院的期待",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT03_SC06",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「能幫多少就幫多少。」",
+          "response_zh": "芬利：「我會把學院可以承擔的工作列進備援表。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「至少別讓軍報再慢半天。」",
+          "response_zh": "芬利：「已經在調整傳遞優先級。但我不會承諾不存在的即時視野。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「真的沒有一種咒語能把軍團變出來？」",
+          "response_zh": "芬利：「有的話，我會先拿來變出負責善後的官員。」塔馬拉：「那個我先預訂兩百個。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F11",
+      "branch": "ALL",
+      "topic": "詢問第三團地理優勢",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT04_SC07",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「妳那邊真的能比王都快？」",
+          "response_zh": "莎莉雅：「不用繞回王都集合，就能省下一段最耗時間的路。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「敵人往妳領地來怎麼辦？」",
+          "response_zh": "莎莉雅：「那就得留下守備、把路口和村落準備好。這是我必須考慮的。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「怎麼連地圖都在考驗我的算術啊。」",
+          "response_zh": "芬利：「至少地圖不會偽造人數。」莎莉雅：「除非有人畫得太漂亮。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F12",
+      "branch": "ALL",
+      "topic": "王室紛爭",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT04_SC07",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「但他畢竟是我哥。」",
+          "response_zh": "莎莉雅：「嗯。他也是東線現在的統帥。」芬利：「這兩件事都是真的。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「現在不是替誰選邊站的時候。」",
+          "response_zh": "塔馬拉：「希望事後大家也願意這樣想。」莎莉雅：「那就看他們有多健忘了。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「他活著回來，應該會記得謝我吧？」",
+          "response_zh": "莎莉雅：「妳先確定他回得來啦。」奧莉薇雅：「……也是。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F13",
+      "branch": "S",
+      "topic": "如何理解制度",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC09",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「議會應該不會想重新投票吧？」",
+          "response_zh": "芬利：「議員會重新評估利益，但不代表他們會把已經通過的程序當作沒發生。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「聖光會現在也有自己想守的成果。」",
+          "response_zh": "芬利：「正是如此。合作關係不是王儲一到就自動作廢。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「所以我的公文堆終於變成護城河了？」",
+          "response_zh": "芬利：「如果您願意這麼形容，那是很難游過去的一條河。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F14",
+      "branch": "S",
+      "topic": "芬利的提醒",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC09",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「那以後就好好跟他們合作。」",
+          "response_zh": "芬利：「這恐怕是最需要持續做的工作。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「你說的學院，也包括你自己吧？」",
+          "response_zh": "芬利：「當然。學院如果只會回答『是，殿下』，就沒有研究的價值了。」奧莉薇雅：「……我就知道。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「至少你不會把我踢出辦公室吧？」",
+          "response_zh": "芬利：「目前不會。我還有太多文件需要您簽收。」奧莉薇雅：「這算什麼安慰啦。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F13",
+      "branch": "T",
+      "topic": "面對龍女帝",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC09",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「她到底有多危險？」",
+          "response_zh": "芬利：「足以逼得艾維斯將自己能用的時間全部耗在守線上。她的下一步尚不確定，不能當成普通襲擾。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「第三團留守，至少能保護東北領地。」",
+          "response_zh": "芬利：「可以增強那裡的防線。但那和替東線解除壓力，是兩件事。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「你能不能偶爾讓我睡個好覺？」",
+          "response_zh": "芬利：「我可以請人把椅子墊軟。但東線不會因此比較安全。」奧莉薇雅：「……好喔。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F14",
+      "branch": "T",
+      "topic": "當下能做的準備",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC09",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「先讓塔馬拉加強警戒。」",
+          "response_zh": "芬利：「城防輪值會先更新，不動用尚未核實的軍情報表。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「難民和醫療路線先整理好。」",
+          "response_zh": "芬利：「會沿用既有救濟窗口，不把它們改寫成軍事派令。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「至少把最壞的情況寫在紙上。」",
+          "response_zh": "芬利：「已經開始。總比等它發生才問誰有筆好。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F15",
+      "branch": "S",
+      "topic": "送走第三團",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC10",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「替我跟莎莉雅說聲小心。」",
+          "response_zh": "芬利：「會送進聯絡線。」奧莉薇雅：「別寫得像命令喔。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「別讓後送的傷兵沒地方去。」",
+          "response_zh": "芬利：「學院與地方醫療窗口會維持獨立聯繫。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「哥哥回來，帳我再跟他算。」",
+          "response_zh": "芬利：「希望殿下到時候還記得，第一筆帳得先算給第三團。」奧莉薇雅：「……知道啦。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    },
+    {
+      "choice_id": "F15",
+      "branch": "T",
+      "topic": "等待最後一份戰報",
+      "type": "DIALOGUE_ONLY",
+      "scene_id": "EP09_INTERLUDE_SACRED_ACT05_SC10",
+      "options": [
+        {
+          "code": "A",
+          "text_zh": "「有消息第一時間叫醒我。」",
+          "response_zh": "芬利：「即使您剛睡著，也會。」奧莉薇雅：「嗯……好。」",
+          "effects": []
+        },
+        {
+          "code": "B",
+          "text_zh": "「別讓城外的人比我們更晚知道危險。」",
+          "response_zh": "芬利：「會通報已確認的防禦準備，不散播未證實的敗訊。」",
+          "effects": []
+        },
+        {
+          "code": "C",
+          "text_zh": "「我突然覺得那封信好重。」",
+          "response_zh": "芬利：「紙張很輕，殿下。裡面的時間才重。」",
+          "effects": []
+        }
+      ],
+      "writes": []
+    }
+  ],
+  "impl_notes": [
+    "Dialogue options have independent text and a return edge to next fixed line, no flag writes.",
+    "No new CLEAR even for S4, F6: this is a main interlude, not character-event credit.",
+    "R01 absent entirely when SHALIA_CLEAR==0; no disabled/locked reveal.",
+    "EAST_RESCUE is recorded in interlude ACT04; Tarot lock is in EP10 ACT02.",
+    "Shalia offers only if >=1, never a royal forced order; no offer when zero, not refusal.",
+    "Do not route to World/Chariot from this module."
+  ]
+}

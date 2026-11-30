@@ -133,6 +133,8 @@ describe('source-backed chapter architecture', () => {
               'EP07',
               'EP08',
               'EP09',
+              'EP_INTERLUDE_EAST_ALARM',
+              'EP10',
               'ENDINGS',
             ].includes(s.chapter))
       )

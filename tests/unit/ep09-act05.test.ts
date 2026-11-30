@@ -87,7 +87,8 @@ function play(start: GameState, picks: string, flavor = 'A') {
       expect(state.readChapters).toContain('EP09');
       expect(scene.completion).toMatchObject({
         scope: 'CHAPTER',
-        pendingLabel: '幕間〈東線告急〉 · 敬請期待',
+        nextChapterId: 'EP_INTERLUDE_EAST_ALARM',
+        nextLabel: '幕間〈東線告急〉',
       });
       return { state, images, visited, settlement };
     }

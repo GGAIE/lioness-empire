@@ -7,6 +7,7 @@ import {
 } from '../../../../packages/narrative-core/schema';
 import {
   initialState,
+  chapterEntryAllowed,
   visibleSegments,
   evaluate,
   markRead,
@@ -176,6 +177,8 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
     } else if (typeof state.flags[k] !== typeof v.initial) throw Error(`旗標型別不相容：${k}`);
   }
   const restoredScene = story.scenes[state.currentSceneId];
+  if (!chapterEntryAllowed(story, state, restoredScene.chapter))
+    throw Error('存檔世界線與劇情不一致，請載入對應路線的進度。');
   const routeGate = restoredScene.availableWhen;
   if (
     routeGate &&

@@ -1,0 +1,5377 @@
+{
+  "schemaVersion": 1,
+  "id": "EP10",
+  "version": "1.1.0",
+  "status": "DRAFT",
+  "source": "戰車線與星星線第一幕 v1.1 完整劇本及 43 張 CG。",
+  "scenes": [
+    {
+      "id": "EP10_CHARIOT_ACT01_SC01",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "勝利的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "已知東線勝利、典禮安排；不知道艾維斯具體反制方案。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "王都的鐘聲從清晨便沒有停過。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "商人們在店鋪外掛起安度因的旗幟，孩子們拿著木製的長劍在街上追逐，酒館甚至還沒到營業時間，就已經有人開始慶祝。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "東線戰事終於結束了。今天，王都將迎接那些凱旋歸來的將士。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L004",
+          "text": "「哇……還真熱鬧啊。上一次王都這麼開心，是什麼時候的事了？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP10_CHARIOT_ACT01_SC01_CG02"
+        },
+        {
+          "id": "L005",
+          "text": "「如果不算您宣布發放補助的那幾天，應該是很久以前了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L006",
+          "text": "「妳偶爾也可以說一些比較浪漫的話吧？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L007",
+          "text": "「戰爭結束了，國庫終於有機會停止失血。這對我來說已經非常浪漫了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L008",
+          "text": "回應芬利的浪漫定義",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "呵呵，也是呢。",
+          "next": "EP10_CHARIOT_ACT01_SC01_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "原來妳喜歡的是帳本啊。",
+          "next": "EP10_CHARIOT_ACT01_SC01_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "那今天先讓帳本放個假吧。",
+          "next": "EP10_CHARIOT_ACT01_SC01_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_SIGIL",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC01_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "勝利的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "已知東線勝利、典禮安排；不知道艾維斯具體反制方案。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「呵呵，也是呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「至少這次不用再為軍費找新的名目了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC01_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC01_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "勝利的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "已知東線勝利、典禮安排；不知道艾維斯具體反制方案。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「原來妳喜歡的是帳本啊。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「至少帳本不會突然要求我出兵。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC01_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC01_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "勝利的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "已知東線勝利、典禮安排；不知道艾維斯具體反制方案。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「那今天先讓帳本放個假吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「我很樂意，但願它也同意。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC01_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC01_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "勝利的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "已知東線勝利、典禮安排；不知道艾維斯具體反制方案。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "遠處的街道上，幾名工人正在將花環掛上城牆。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L002",
+          "text": "奧莉維亞望著那些忙碌的人們，露出了滿足的笑容。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "「總算可以稍微喘口氣了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "text": "芬利將今日的行程放到桌上。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC01_CG03"
+        },
+        {
+          "id": "L005",
+          "text": "「艾維斯殿下與莎莉亞預計在上午抵達。迎接儀式、公開致詞，以及聖光會的祝福儀式，都已經準備好了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L006",
+          "text": "「傷兵的安排呢？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L007",
+          "text": "「醫療人員已經在城門附近待命了。傷勢比較嚴重的人不必參加後續的儀式。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L008",
+          "text": "「那就好。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L009",
+          "text": "「另外，今天沒有安排任何政務會議。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L010",
+          "text": "「真的假的？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L011",
+          "text": "「如果您願意，我可以現在替您安排幾場。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L012",
+          "text": "「不用了，謝謝。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L013",
+          "text": "奧莉維亞拿起外套，走向門口。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L014",
+          "text": "「走吧，我們去迎接這個國家的英雄。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC02"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC02",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "凱旋的軍隊",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SHALIA",
+        "AIVIS"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開觀察艾維斯反應；CG02客觀演出不視作奧莉薇雅得知私下內容。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "城門緩緩開啟。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "安度因的軍旗出現在道路盡頭，隨後響起的號角聲，幾乎被民眾的歡呼所淹沒。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "花瓣從街道兩旁灑落。有些士兵笑著向人群揮手，有些則拖著疲憊的身軀，努力維持著隊伍的整齊。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L004",
+          "text": "無論如何，他們終於回家了。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L005",
+          "text": "艾維斯騎著戰馬，不時向道路兩旁的民眾致意。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC02_CG02"
+        },
+        {
+          "id": "L006",
+          "text": "莎莉亞伸手拍掉落在肩膀上的花瓣。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L007",
+          "text": "「唉……總算回來了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L008",
+          "text": "「怎麼了？我們英勇的第三騎士團長，難道不享受人民的歡呼嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L009",
+          "text": "「我現在比較想念熱水、床鋪，還有不用半夜爬起來看軍報的生活。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L010",
+          "text": "「哈哈哈，那確實是值得慶祝的事情。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L011",
+          "text": "「還有，我的假期。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L012",
+          "text": "「妳還記得這件事啊？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L013",
+          "text": "「廢話。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L014",
+          "text": "艾維斯下馬，走向前來迎接的奧莉維亞。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC02_CG03"
+        },
+        {
+          "id": "L015",
+          "text": "「歡迎回來，哥哥。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L016",
+          "text": "「看來在我離開的這段時間，妳把這個王國照顧得相當不錯呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L017",
+          "text": "「還好吧，至少沒有把王宮賣掉。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L018",
+          "text": "「是啊，而且王都似乎比我離開的時候還要熱鬧。不少地方也都變得不一樣了呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L019",
+          "text": "「畢竟過了這麼久嘛。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L020",
+          "text": "「看來妳在這段時間做了不少事情。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L021",
+          "text": "「哥哥不也是嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L022",
+          "text": "兩人微笑著望向彼此。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L023",
+          "text": "「喂，你們兩個打算在這裡聊多久啊？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L024",
+          "text": "「哎呀，抱歉。辛苦妳了，莎莉亞。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L025",
+          "text": "「嗯，下次有這種事情，拜託先讓我把假休完。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L026",
+          "text": "回應莎莉亞的休假抱怨",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "呵呵，好啦。",
+          "next": "EP10_CHARIOT_ACT01_SC02_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "妳現在最需要的是一張床吧？",
+          "next": "EP10_CHARIOT_ACT01_SC02_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "先把今天的儀式撐完嘛。",
+          "next": "EP10_CHARIOT_ACT01_SC02_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_SIGIL",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC02_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "凱旋的軍隊",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SHALIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開觀察艾維斯反應；CG02客觀演出不視作奧莉薇雅得知私下內容。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「呵呵，好啦。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「妳最好記得。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC02_CG03",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC02_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC02_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "凱旋的軍隊",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SHALIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開觀察艾維斯反應；CG02客觀演出不視作奧莉薇雅得知私下內容。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「妳現在最需要的是一張床吧？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「還要一扇沒人敲的門。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC02_CG03",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC02_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC02_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "凱旋的軍隊",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SHALIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開觀察艾維斯反應；CG02客觀演出不視作奧莉薇雅得知私下內容。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「先把今天的儀式撐完嘛。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「唉，連回家都要走流程。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC02_CG03",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC02_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC02_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "凱旋的軍隊",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開觀察艾維斯反應；CG02客觀演出不視作奧莉薇雅得知私下內容。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "三人隨著迎接隊伍走向慶典廣場。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC02_CG03",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC03"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC03",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "凱旋大典",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS",
+        "SHALIA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開休整、教會祝福與現行攝政維持；不授新權、不寫教會轉向旗標。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "軍隊在廣場上完成列隊。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "艾維斯走上高台，望著眼前聚集的安度因人民。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "「安度因的人民啊，我們終於回來了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L004",
+          "text": "廣場上響起熱烈的歡呼。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L005",
+          "text": "「這場勝利並不只屬於我，也不只屬於在前線作戰的將士。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L006",
+          "text": "「那些為我們運送糧食、治療傷員，以及在後方維持這個國家運作的人，同樣是這場勝利的功臣。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L007",
+          "text": "艾維斯望向莎莉亞與奧莉維亞。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L008",
+          "text": "「尤其是第三騎士團的英勇援助，以及我妹妹在王都所付出的努力。若沒有她們，我們今天或許無法站在這裡。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L009",
+          "text": "莎莉亞稍微靠向奧莉維亞。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L010",
+          "text": "「妳哥哥還是一樣很會說話呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L011",
+          "text": "「呵呵，這可是他的專長啊。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L012",
+          "text": "「然而，戰爭的結束並不代表所有事情都已經完成。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯",
+          "cg": "EP10_CHARIOT_ACT01_SC03_CG02"
+        },
+        {
+          "id": "L013",
+          "text": "「我們仍須安置傷員、重新整備軍隊，也讓那些長期離開家園的將士們，能夠好好陪伴自己的家人。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L014",
+          "text": "「因此，在接下來的一段時間內，我將優先處理戰後整備事務，也讓自己稍微休息一下。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L015",
+          "text": "艾維斯轉向奧莉維亞。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L016",
+          "text": "「至於王都的政務，看來還得再麻煩妳一陣子了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L017",
+          "text": "「當然沒問題，哥哥就好好休息吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L018",
+          "text": "「畢竟妳已經做得這麼好了，我想也沒有什麼需要急著改變的事情。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L019",
+          "text": "回應艾維斯的稱讚",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "呵呵，能得到哥哥這樣的評價，還真令人高興呢。",
+          "next": "EP10_CHARIOT_ACT01_SC03_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "哥哥就先把自己的事情忙完吧。",
+          "next": "EP10_CHARIOT_ACT01_SC03_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "那今天就先好好享受大家的歡呼吧。",
+          "next": "EP10_CHARIOT_ACT01_SC03_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_SIGIL",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC03_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "凱旋大典",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開休整、教會祝福與現行攝政維持；不授新權、不寫教會轉向旗標。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「呵呵，能得到哥哥這樣的評價，還真令人高興呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「妳的努力值得這樣的評價。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC03_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC03_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC03_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "凱旋大典",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開休整、教會祝福與現行攝政維持；不授新權、不寫教會轉向旗標。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「哥哥就先把自己的事情忙完吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「有妳這句話，我就放心了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC03_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC03_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC03_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "凱旋大典",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開休整、教會祝福與現行攝政維持；不授新權、不寫教會轉向旗標。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「那今天就先好好享受大家的歡呼吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「說得也是。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC03_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC03_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC03_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "凱旋大典",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SHALIA",
+        "MIEL",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "公開休整、教會祝福與現行攝政維持；不授新權、不寫教會轉向旗標。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「等等，那我也可以休息了吧？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L002",
+          "text": "「當然啊。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "text": "「太好了，這大概是我今天聽到最令人感動的一句話。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L004",
+          "text": "聖光會的神職人員走上高台。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC03_CG03"
+        },
+        {
+          "id": "L005",
+          "text": "米椰爾手持聖典，向凱旋歸來的軍隊致以祝福。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "text": "「願聖光引領那些歸來之人，也願祂接納那些未能踏上歸途的靈魂。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "MIEL",
+          "speakerLabel": "米椰爾"
+        },
+        {
+          "id": "L007",
+          "text": "「艾維斯殿下，您以勇氣履行了王室的責任，以智慧守護了安度因的疆土。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "MIEL",
+          "speakerLabel": "米椰爾"
+        },
+        {
+          "id": "L008",
+          "text": "「願聖光繼續指引您的道路，庇佑您履行身為安度因王位繼承者的神聖職責。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "MIEL",
+          "speakerLabel": "米椰爾"
+        },
+        {
+          "id": "L009",
+          "text": "「感謝聖光會的祝福。願我們共同守護安度因未來的和平與繁榮。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L010",
+          "text": "廣場上響起了掌聲。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L011",
+          "text": "奧莉維亞也帶著微笑，與眾人一同鼓掌。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L012",
+          "text": "芬利站在高台下方，望著接受祝福的艾維斯，又將目光移向奧莉維亞。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L013",
+          "text": "奧莉維亞注意到了芬利的視線。她只是稍微笑了一下。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC03_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_CHARIOT_ACT01_SC04"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC04",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "久違的家人",
+      "pov": "AIVIS",
+      "cast": [
+        "AIVIS",
+        "NORELA",
+        "LEONARD"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "僅呈現家庭團聚；玩家所見不自動成為奧莉薇雅資訊。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "凱旋大典結束後，艾維斯終於得以回到王宮。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "當他走進熟悉的庭院時，諾雷拉與三名孩子已經等候多時。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "「歡迎回家。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        },
+        {
+          "id": "L004",
+          "text": "「嗯，我回來了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L005",
+          "text": "兩名年幼的孩子迫不及待地跑向父親。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "text": "艾維斯蹲下身，張開雙手。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L007",
+          "text": "「你知道這段時間，他們問了我多少次你什麼時候回來嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉",
+          "cg": "EP10_CHARIOT_ACT01_SC04_CG02"
+        },
+        {
+          "id": "L008",
+          "text": "「恐怕比軍部催促補給的次數還多吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L009",
+          "text": "「那你最好準備一些像樣的故事。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        },
+        {
+          "id": "L010",
+          "text": "「遵命，夫人。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L011",
+          "text": "孩子們拉著艾維斯的手，七嘴八舌地詢問著前線發生的事情。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L012",
+          "text": "艾維斯笑著答應他們，等晚上吃完飯，再慢慢告訴他們那些故事。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L013",
+          "text": "長子雷昂德站在一旁，努力維持著王室成員應有的端莊。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC04_CG03"
+        },
+        {
+          "id": "L014",
+          "text": "「怎麼了，雷昂德？太久沒見面，就不認識自己的父親了？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L015",
+          "text": "「不是的，父親。我只是……」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "LEONARD",
+          "speakerLabel": "雷昂德"
+        },
+        {
+          "id": "L016",
+          "text": "艾維斯拍了拍他的肩膀。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L017",
+          "text": "「我知道。這段時間你也很努力吧？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L018",
+          "text": "「是的，父親。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "LEONARD",
+          "speakerLabel": "雷昂德"
+        },
+        {
+          "id": "L019",
+          "text": "「很好。不過今天就不用那麼拘謹了，我們又不是在開軍事會議。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L020",
+          "text": "「這句話也請你自己記住。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        },
+        {
+          "id": "L021",
+          "text": "「……是，夫人。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L022",
+          "text": "庭院裡響起了久違的笑聲。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L023",
+          "text": "至少在今天，艾維斯希望自己能夠暫時放下王儲的身分，好好享受與家人相處的時間。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_MOTIF",
+      "next": "EP10_CHARIOT_ACT01_SC05"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC05",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "心照不宣",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "舊中央集權動作與婚事風險已知；艾維斯是否正部署反制仍為推測。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "奧莉維亞將外套掛到一旁，舒服地坐進自己的椅子裡。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC05_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "「呼……總算結束了。今天站得可真夠久的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "text": "「至少接下來一段時間，您不需要再看東線的緊急軍報了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "text": "「嗯，光是這件事就值得開一瓶好酒了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L005",
+          "text": "芬利替奧莉維亞倒了一杯茶。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "text": "「不過，聖光會今天的立場倒是相當明確呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L007",
+          "text": "「這也很正常吧？哥哥本來就是王儲，又打贏了戰爭，我們還跟魔法學派走得這麼近。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L008",
+          "text": "「換作是我，大概也會支持他吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L009",
+          "text": "「那麼，我們是不是可以開始準備攝政權的移交了？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L010",
+          "text": "「別鬧了，如果真的照這樣搞下去，我可能會完蛋的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L011",
+          "text": "「我還以為您相當理解並尊重他們的立場呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L012",
+          "text": "「別鬧了，『理解並尊重』與『同意』是兩件事情吧？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L013",
+          "text": "「呵呵，果然如此。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L014",
+          "text": "「妳又不是不知道，哥哥出征以前就在盤算怎麼處理我的婚事了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP10_CHARIOT_ACT01_SC05_CG02"
+        },
+        {
+          "id": "L015",
+          "text": "「畢竟您是一項相當有價值的外交資產。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L016",
+          "text": "「謝謝喔，妳說得可真好聽。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L017",
+          "text": "「之前是因為父王病了，東邊又在打仗，這些事情才暫時擱著。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L018",
+          "text": "「現在好了，仗打完了，哥哥也回來了。搞不好過幾天，他就會興高采烈地跑來告訴我，他替我找到了一位多麼優秀的丈夫。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L019",
+          "text": "「並且告訴您，這樁婚姻將為安度因帶來數十年的和平與繁榮。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L020",
+          "text": "「對啊！妳看，連妳都知道他會怎麼講。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L021",
+          "text": "「那麼，需要我提前替您準備嫁妝嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L022",
+          "text": "回應芬利的嫁妝玩笑",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "妳要是這麼想嫁，我可以把妳一起送過去。",
+          "next": "EP10_CHARIOT_ACT01_SC05_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "先替哥哥準備一份退貨申請吧。",
+          "next": "EP10_CHARIOT_ACT01_SC05_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "不用了，我可沒打算嫁。",
+          "next": "EP10_CHARIOT_ACT01_SC05_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_LEDGER",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC05_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "心照不宣",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "舊中央集權動作與婚事風險已知；艾維斯是否正部署反制仍為推測。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「妳要是這麼想嫁，我可以把妳一起送過去。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「我想我還是比較適合留在辦公室。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_CHARIOT_ACT01_SC05_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC05_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "心照不宣",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "舊中央集權動作與婚事風險已知；艾維斯是否正部署反制仍為推測。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「先替哥哥準備一份退貨申請吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「恐怕沒有這種王室文書。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_CHARIOT_ACT01_SC05_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC05_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "心照不宣",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "舊中央集權動作與婚事風險已知；艾維斯是否正部署反制仍為推測。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「不用了，我可沒打算嫁。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「那倒是省了一筆支出。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_CHARIOT_ACT01_SC05_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC05_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "心照不宣",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "舊中央集權動作與婚事風險已知；艾維斯是否正部署反制仍為推測。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「……我們還是來談正事吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L002",
+          "text": "奧莉維亞笑著喝了一口茶。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "「反正呢，這一次我是絕對不可能乖乖讓他安排的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "text": "芬利從文件櫃中取出了幾份過去的政務紀錄。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC05_CG03"
+        },
+        {
+          "id": "L005",
+          "text": "「不過，艾維斯殿下恐怕也不只是想處理您的婚事吧？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L006",
+          "text": "「嗯，這才是比較麻煩的地方。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L007",
+          "text": "奧莉維亞拿起其中一份文件。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L008",
+          "text": "「哥哥出征以前，不是一直想搞中央集權嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L009",
+          "text": "「是啊。他利用戰爭所需的緊急權限，限制議會運作，也陸續收回了幾個獨立機構的權限。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L010",
+          "text": "「然後我們把那些東西全部恢復了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L011",
+          "text": "「不只如此，我們還替那些機構找到了相應的人員，讓原本被排除在外的勢力重新取得參與國政的機會。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L012",
+          "text": "「而且哥哥今天回來的時候，居然一句都沒問。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L013",
+          "text": "「他還特別稱讚了您。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L014",
+          "text": "「所以才奇怪啊。我可是把他出征以前辛辛苦苦做的事情，幾乎全部還原了耶。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L015",
+          "text": "「以艾維斯殿下的能力，不太可能到今天才知道這些事情。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L016",
+          "text": "「對吧？他大概早就知道了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L017",
+          "text": "「那麼，您認為他宣布休息，是打算利用這段時間觀察局勢？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L018",
+          "text": "「應該是吧。他現在才剛打完仗，軍隊也需要整備，總不能一回來就跟自己妹妹吵架啊。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L019",
+          "text": "「等他弄清楚目前的政治關係，再著手恢復原本的計畫。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L020",
+          "text": "「嗯，我要是他，大概也會這麼做。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L021",
+          "text": "「那麼，我們得趁這段時間好好鞏固現有的成果了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L022",
+          "text": "「不夠。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L023",
+          "text": "芬利抬起頭。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L024",
+          "text": "「只是鞏固的話，等哥哥當上國王，他還是可以慢慢把這些東西拆掉啊。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L025",
+          "text": "「那您的意思是？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L026",
+          "text": "奧莉維亞將文件放回桌上。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L027",
+          "text": "「既然都做到這個地步了，乾脆把路做絕吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_CHARIOT_ACT01_SC06"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC06",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "最後的拼圖",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "削藩是政治預判，ACT03才取得消息；尚未取得領主與教會支持；艾拉赫碧未到場。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "芬利將幾份政治關係資料攤在桌上。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC06_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "「目前王都內部的布局已經完成了大部分。議會重新運作，各個機構也都有相應的人員。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "text": "「嗯，而且那些人現在都做得挺開心的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "text": "「畢竟有些人可是等了好幾年，才終於坐上現在的位置。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "text": "「所以啊，哥哥要是打算讓一切恢復原狀，妳覺得那些人會乖乖讓出自己的位置嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "text": "「人類在保護自身利益這方面，向來有著令人敬佩的毅力。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L007",
+          "text": "「呵呵，那就讓他們再多一些值得保護的東西吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L008",
+          "text": "「讓各個機構與勢力的利益進一步綁定？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L009",
+          "text": "「對。最好讓哥哥光是想把議會關掉，就得先跟半個王國吵架。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L010",
+          "text": "「聽起來是個相當熱鬧的未來。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L011",
+          "text": "「至少到時候就不需要我一個人跟他吵了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L012",
+          "text": "「這倒也是。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L013",
+          "text": "芬利在資料中翻找了一會兒。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L014",
+          "text": "「不過，魔法學派的布局還沒有全部完成。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L015",
+          "text": "「所以這部分得趕快處理掉。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L016",
+          "text": "「明白了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L017",
+          "text": "奧莉維亞拿起了另一份文件。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC06_CG02"
+        },
+        {
+          "id": "L018",
+          "text": "「再來就是那些分封領主了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L019",
+          "text": "「您認為艾維斯殿下還打算削藩？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L020",
+          "text": "「他連王都裡面那幾個獨立機構都容不下了，妳覺得他會喜歡那些有自己的土地、軍隊，偶爾還會跟中央唱反調的領主嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L021",
+          "text": "「恐怕不太喜歡。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L022",
+          "text": "「之前是因為要打仗，他還得仰賴這些領主的力量。現在戰爭結束了，搞不好接下來就輪到他們了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L023",
+          "text": "「那麼，我們或許應該先跟幾位大領主談談。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L024",
+          "text": "「對，而且不能只是口頭上的承諾。我們得想辦法讓他們相信，維持現在的政治體制，才比較符合他們的利益。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L025",
+          "text": "「接下來是聖光會。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L026",
+          "text": "「啊……還有他們呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L027",
+          "text": "「從米椰爾今天的態度來看，他們顯然還是比較支持艾維斯殿下。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L028",
+          "text": "「這我知道啊。不過我想，他們可能需要重新認識一下現在的安度因。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L029",
+          "text": "「怎麼說？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L030",
+          "text": "「現在是誰在主持國政？誰在協調各個機構？他們如果有事情需要王室協助，又得來找誰？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L031",
+          "text": "「目前來說，都是您。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L032",
+          "text": "「那不就好了嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L033",
+          "text": "「您想讓他們認清，目前究竟是誰掌握著實際權力？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L034",
+          "text": "「嗯，而且聖光會本身不也是個獨立於王室之外的權力體系嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L035",
+          "text": "「呵呵，一個想要中央集權的王儲，最大的政治支持者，恰好是一個不受中央完全控制的宗教組織。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L036",
+          "text": "「對啊，妳不覺得這件事情很有意思嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L037",
+          "text": "「我想他們應該也需要好好考慮一下自己的未來了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L038",
+          "text": "「至於他們私底下比較喜歡誰，那是他們的自由，我才懶得管呢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L039",
+          "text": "窗外傳來了煙火的聲音。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_CHARIOT_ACT01_SC06_CG03"
+        },
+        {
+          "id": "L040",
+          "text": "王都仍然沉浸在戰爭勝利的喜悅之中。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L041",
+          "text": "奧莉維亞伸了個懶腰，望著桌上堆積如山的文件。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L042",
+          "text": "「總之，先幫我把艾拉跟赫碧找來吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L043",
+          "text": "「需要她們協助完成剩下的布局？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L044",
+          "text": "「嗯，我們得跟她們好好商量一下，看看還有什麼事情可以做。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L045",
+          "text": "「畢竟艾維斯殿下不可能一直休息下去。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L046",
+          "text": "「是啊，難得哥哥願意給我們這麼一段時間，可不能浪費了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L047",
+          "text": "「如果一切順利的話，等艾維斯殿下重新開始處理國政，他應該會發現很多事情已經沒有辦法挽回了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L048",
+          "text": "「那就是我要的結果啊。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L049",
+          "text": "「您真的不打算給自己留一條退路？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L050",
+          "text": "「芬利啊，妳是不是搞錯了一件事情？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L051",
+          "text": "「嗯？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L052",
+          "text": "「哥哥回來的那一刻，我們就已經沒有退路了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L053",
+          "text": "「現在要做的，是讓他也沒有辦法走回原來那條路。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L054",
+          "text": "芬利沉默了片刻，隨後露出了微笑。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L055",
+          "text": "「了解了。那麼，我會期待接下來的發展。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L056",
+          "text": "決定明日會議的閒聊收尾",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "啊，對了，明天的會議記得準備一些好吃的東西。",
+          "next": "EP10_CHARIOT_ACT01_SC06_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "明天記得多準備一點茶。",
+          "next": "EP10_CHARIOT_ACT01_SC06_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "希望明天的會議不要太熱鬧。",
+          "next": "EP10_CHARIOT_ACT01_SC06_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_DANCE",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC06_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "最後的拼圖",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "削藩是政治預判，ACT03才取得消息；尚未取得領主與教會支持；艾拉赫碧未到場。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「啊，對了，明天的會議記得準備一些好吃的東西。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「您打算一邊吃東西，一邊討論如何奪取王位嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "text": "「不然呢？難道奪取王位就不能吃東西嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "text": "「……我會準備的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "text": "「呵呵，麻煩妳啦。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC06_CG03",
+      "bgm": "BGM_DANCE",
+      "next": "EP10_CHARIOT_ACT01_SC06_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC06_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "最後的拼圖",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "削藩是政治預判，ACT03才取得消息；尚未取得領主與教會支持；艾拉赫碧未到場。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「明天記得多準備一點茶。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「看來您已經預料到會議會開很久了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "text": "「有艾拉在耶，妳說呢？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "text": "「……我會多準備一些。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC06_CG03",
+      "bgm": "BGM_DANCE",
+      "next": "EP10_CHARIOT_ACT01_SC06_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC06_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "最後的拼圖",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "削藩是政治預判，ACT03才取得消息；尚未取得領主與教會支持；艾拉赫碧未到場。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「希望明天的會議不要太熱鬧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「以您邀請的成員來看，我不敢保證。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "text": "「呵呵，也是啦。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC06_CG03",
+      "bgm": "BGM_DANCE",
+      "next": "EP10_CHARIOT_ACT01_SC06_COMMON"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT01_SC06_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "最後的拼圖",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "削藩是政治預判，ACT03才取得消息；尚未取得領主與教會支持；艾拉赫碧未到場。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "芬利取出一疊空白的信紙。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L002",
+          "text": "窗外的煙火照亮了王都的夜空，而東北塔的辦公室，又一次亮起了燈。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "【FADE OUT】",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_CHARIOT_ACT01_SC06_CG03",
+      "bgm": "BGM_DANCE",
+      "completion": {
+        "title": "第一幕完 · The Leopard",
+        "scope": "ACT",
+        "nextChapterId": "EP10",
+        "policy": "NO_SCORING",
+        "pendingLabel": "第二幕 · 敬請期待"
+      }
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC01",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "王都的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "清晨，王都的鐘聲比平日多響了幾次。街上的商販將布幔掛上窗沿，孩子們追著搬運旗幟的工人跑。城門前的人群愈聚愈多，有人拿著花，有人只是踮起腳尖，望向城外。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "奧莉維亞站在東北塔的窗邊。前幾天，這條街上最常見的還是往返軍務官署的傳令兵。今天，連賣麵包的人都把攤位往路邊挪了挪。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "「你聽，今天的鐘聲還挺好聽的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP10_STAR_ACT01_SC01_CG02"
+        },
+        {
+          "id": "L004",
+          "text": "「因為今天不用靠鐘聲提醒您有新的緊急公文。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "text": "「難得啊。我還以為東北塔的鐘是專門用來催我的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "text": "她把窗戶推開一些，街上的聲音跟著湧進來。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L007",
+          "text": "回應芬利",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "終於能睡個好覺了。",
+          "next": "EP10_STAR_ACT01_SC01_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "今天先不談公文。",
+          "next": "EP10_STAR_ACT01_SC01_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "走吧，去迎接他們。",
+          "next": "EP10_STAR_ACT01_SC01_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_SIGIL",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC01_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "王都的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「終於能睡個好覺了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「如果您願意先把明天的行程忘掉，應該可以。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_STAR_ACT01_SC01_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC01_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "王都的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「今天先不談公文。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「遵命。那我把它們放在您看不見的地方。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_STAR_ACT01_SC01_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC01_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "王都的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「走吧，去迎接他們。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「馬車已經準備好了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_STAR_ACT01_SC01_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC01_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "王都的鐘聲",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "芬利把一份封好的戰報擱在桌上。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC01_CG03"
+        },
+        {
+          "id": "L002",
+          "text": "「正式確認了。艾維斯殿下與第三騎士團都已抵達王都外圍，迎接的人員正在就位。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "text": "「所以我終於可以不用看東線急報了？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "text": "「可以。接下來是軍費、傷兵安置、復員，以及軍費。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "text": "「你剛剛是不是講了兩次軍費？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "text": "「我怕您只高興了一次。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L007",
+          "text": "奧莉維亞笑著拿起外衣。她得去迎接那些終於回家的人。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC01_CG02",
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_STAR_ACT01_SC02"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC02",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "凱旋的軍隊",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SHALIA",
+        "THIRD_ORDER_ADJUTANT"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "城門緩緩敞開。街道兩旁的歡呼聲一下子蓋過了馬蹄聲。遠征軍的旗幟越過城門陰影，陽光落在磨損的甲冑上。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "奧莉維亞站在迎接區，看著隊伍依序入城。這一次，傳回王都的不再只有紙上的名字。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "text": "艾維斯騎在馬上，向街道兩旁的人致意。他看見一名老兵在人群裡舉手，便回了一個軍禮。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC02_CG02"
+        },
+        {
+          "id": "L004",
+          "text": "有人高喊王儲的名字，更多人則呼喊遠征軍的名號。奧莉維亞跟著鼓掌。今天的榮耀屬於那些從東線回來的人。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L005",
+          "text": "第三騎士團的旗幟緊接著出現。莎莉亞轉頭向身旁的騎士交代隊伍的間距，又看了看前方漫長的迎接隊伍。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC02_CG03"
+        },
+        {
+          "id": "L006",
+          "text": "「等一下還有幾道儀式？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L007",
+          "text": "「依照安排，還有公開慶典。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "THIRD_ORDER_ADJUTANT",
+          "speakerLabel": "副官"
+        },
+        {
+          "id": "L008",
+          "text": "「好。至少這次不用穿著盔甲睡在泥地裡。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L009",
+          "text": "她向人群揮手，隨即提醒副官優先安排疲憊的士兵休息。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L010",
+          "text": "隊伍後方，一名拄著拐杖的士兵被家人認了出來。孩子在人群裡喊了一聲，他停下腳步，彎腰接住奔來的孩子。旁邊的同袍替他接過行囊。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC02_CG04"
+        },
+        {
+          "id": "L011",
+          "text": "奧莉維亞望著那個方向，掌聲仍未停止。她知道，接下來的工作會很長；但至少今天，有些人已經回到了家。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_SIGIL",
+      "completionFlags": {
+        "EP10_STAR_AIVIS_TRIUMPH_RETURN": true,
+        "EP10_STAR_SHALIA_RETURNED": true
+      },
+      "next": "EP10_STAR_ACT01_SC03"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC03",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "久違的兄妹",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "艾維斯下馬，把韁繩交給侍從，走向迎接區。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "「辛苦妳了，奧莉維亞。東線收到的每一批援助，我都記得。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L003",
+          "text": "「歡迎回家。你再晚一點，我都快忘記王宮還有另一個人能處理軍務了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "text": "艾維斯笑了起來，向妹妹正式致意。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L005",
+          "text": "「妳將王國照料得如此妥善，我實在不知該如何表達王室深切的感激。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯",
+          "cg": "EP10_STAR_ACT01_SC03_CG02"
+        },
+        {
+          "id": "L006",
+          "text": "「簡單啊，付管理費。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L007",
+          "text": "「如此珍貴的手足之情，豈能以區區金錢衡量？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L008",
+          "text": "「翻譯一下，就是不付錢。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L009",
+          "text": "「妳的翻譯能力還是一樣令人敬佩。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L010",
+          "text": "回應艾維斯",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "至少先付茶錢吧。",
+          "next": "EP10_STAR_ACT01_SC03_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "我可以接受分期。",
+          "next": "EP10_STAR_ACT01_SC03_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "那就先欠著吧。",
+          "next": "EP10_STAR_ACT01_SC03_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_DANCE",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC03_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "久違的兄妹",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「至少先付茶錢吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「這個要求倒是相當合理。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "next": "EP10_STAR_ACT01_SC03_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC03_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "久違的兄妹",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「我可以接受分期。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「妳的寬容實在令人感動。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "next": "EP10_STAR_ACT01_SC03_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC03_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "久違的兄妹",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「那就先欠著吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「我會珍惜這份難得的恩典。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "next": "EP10_STAR_ACT01_SC03_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC03_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "久違的兄妹",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「若殿下希望，我可以替兩位擬一份分期付款的方案。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "cg": "EP10_STAR_ACT01_SC03_CG03"
+        },
+        {
+          "id": "L002",
+          "text": "「芬利，妳也辛苦了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L003",
+          "text": "「謝謝殿下。那麼，這筆款項算是承認了嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "text": "奧莉維亞忍不住笑出聲。艾維斯看了兩人一眼，決定先往慶典會場走。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "next": "EP10_STAR_ACT01_SC04"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC04",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "王國的英雄",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS",
+        "MIEL",
+        "SHALIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "慶典會場已經擠滿軍民。奧莉維亞走上階台，等到歡呼稍歇才開口。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "「今天，我們迎接的不是一份勝利戰報，而是遠征歸來的人。感謝艾維斯殿下、莎莉亞統領，以及每一位在東線承擔責任的人。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "text": "她退到一旁，把位置留給艾維斯。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L004",
+          "text": "「我接受這份榮耀，也代那些無法站在這裡的同袍接受各位的敬意。王都給予我們的支援，使許多人得以返回家鄉。謝謝各位。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯",
+          "cg": "EP10_STAR_ACT01_SC04_CG02"
+        },
+        {
+          "id": "L005",
+          "text": "米椰爾走上前，為歸來者祝禱。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "text": "「願聖光照耀歸途，也照耀仍在等待的人。願我們今日所稱頌的和平，能成為明日供養傷者、照顧家屬的責任。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "MIEL",
+          "speakerLabel": "米椰爾"
+        },
+        {
+          "id": "L007",
+          "text": "會場安靜了片刻。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L008",
+          "text": "莎莉亞接受眾人的致意，隨後指向身後的第三團。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC04_CG03"
+        },
+        {
+          "id": "L009",
+          "text": "「如果各位還有掌聲，麻煩分給後面那群人。他們今天站得比我久，回去還得整理裝備。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉亞"
+        },
+        {
+          "id": "L010",
+          "text": "人群笑了起來，掌聲再度響起。奧莉維亞也笑著拍手。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L011",
+          "text": "慶典結束後，軍務人員開始引導各部隊離場休整。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_SIGIL",
+      "next": "EP10_STAR_ACT01_SC05"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC05",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "久違的家人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "NORELA",
+        "AIVIS",
+        "AIVIS_CHILD",
+        "LEONARD"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "王宮的私人會客室裡，諾雷拉與三名子女早已等候。門一打開，兩名較年幼的孩子便跑了過來。雷昂德站得筆直，似乎正在努力維持應有的禮節。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC05_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "「你總算回來了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        },
+        {
+          "id": "L003",
+          "text": "「嗯。讓妳久等了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L004",
+          "text": "艾維斯俯身接住孩子，原本端正的軍裝被拉得有些凌亂。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC05_CG02"
+        },
+        {
+          "id": "L005",
+          "text": "「你還要出去嗎？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS_CHILD",
+          "speakerLabel": "孩子"
+        },
+        {
+          "id": "L006",
+          "text": "「今天不出去了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L007",
+          "text": "「那你最好先把這身盔甲換掉，不然等等連椅子都要跟著打仗。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        },
+        {
+          "id": "L008",
+          "text": "艾維斯笑著點頭。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L009",
+          "text": "「父親，我這段時間的課業——」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "LEONARD",
+          "speakerLabel": "雷昂德",
+          "cg": "EP10_STAR_ACT01_SC05_CG04"
+        },
+        {
+          "id": "L010",
+          "text": "「等等。你先告訴我，最近過得怎麼樣？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L011",
+          "text": "雷昂德愣了一下。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L012",
+          "text": "「很好……只是有些課比較難。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "LEONARD",
+          "speakerLabel": "雷昂德"
+        },
+        {
+          "id": "L013",
+          "text": "「那就慢慢學。今天不用向我報告。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L014",
+          "text": "雷昂德終於放鬆肩膀。艾維斯拍了拍兒子的肩，望著他的神情若有所思。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L015",
+          "text": "奧莉維亞在旁看著這一家人，忍不住露出笑意。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC05_CG03"
+        },
+        {
+          "id": "L016",
+          "text": "「這段時間，也辛苦妳了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        },
+        {
+          "id": "L017",
+          "text": "「沒事，今天先把他還給妳們。至於明天嘛……就看軍務官署肯不肯放人了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L018",
+          "text": "她向兄長揮了揮手，帶著侍從離開會客室，將剩下的時間留給這一家人。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L019",
+          "text": "向哥哥一家道別",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "今天好好陪家人吧。",
+          "next": "EP10_STAR_ACT01_SC05_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "晚餐可別再談軍務了。",
+          "next": "EP10_STAR_ACT01_SC05_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "我就不打擾你們了。",
+          "next": "EP10_STAR_ACT01_SC05_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_MOTIF",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC05_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "久違的家人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「今天好好陪家人吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「我正有此意。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC05_CG03",
+      "bgm": "BGM_MOTIF",
+      "next": "EP10_STAR_ACT01_SC05_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC05_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "久違的家人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "NORELA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「晚餐可別再談軍務了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「這句話我會記住的。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC05_CG03",
+      "bgm": "BGM_MOTIF",
+      "next": "EP10_STAR_ACT01_SC05_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC05_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "久違的家人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "NORELA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「我就不打擾你們了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「晚點見，奧莉維亞。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "NORELA",
+          "speakerLabel": "諾雷拉"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC05_CG03",
+      "bgm": "BGM_MOTIF",
+      "next": "EP10_STAR_ACT01_SC05_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC05_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "久違的家人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": " ",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC05_CG03",
+      "bgm": "BGM_MOTIF",
+      "next": "EP10_STAR_ACT01_SC06"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC06",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "被拆掉的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "夜裡，東北塔的門被敲響。奧莉維亞抬起頭，看見換下軍裝外甲的艾維斯走進來。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC06_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "「怎麼，才回家幾個時辰就被趕出來了？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "text": "「我只是想在今天結束前，與妳談談王國的近況。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L004",
+          "text": "「好啊，茶還熱著。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L005",
+          "text": "兩人在書桌旁坐下。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC06_CG02"
+        },
+        {
+          "id": "L006",
+          "text": "「東線的消息雖慢，但並沒有完全斷掉。議會的安排、地方領主的變動，還有聖光會的立場，我大致都知道。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L007",
+          "text": "「那我就不用從頭講了，真好。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L008",
+          "text": "「我原先以為，妳至少會保留一部分我留下的安排。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L009",
+          "text": "「有啊。桌子還是同一張。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L010",
+          "text": "艾維斯低頭看了一眼桌面。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L011",
+          "text": "她將幾份可供王儲查閱的資料推過去。艾維斯逐頁翻看，沒有露出意外的表情，只偶爾停下來確認細節。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC06_CG03"
+        },
+        {
+          "id": "L012",
+          "text": "「地方有了新的協調管道，聖光會也願意替妳的治理提供見證。若要恢復原先的中央安排，恐怕得重新談過所有條件。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L013",
+          "text": "「是啊，而且人家也未必想換回去。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L014",
+          "text": "「我並非認同妳所有做法。有些安排日後仍需檢討。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L015",
+          "text": "「那當然。你有意見可以提出來，我也沒說自己不會犯錯。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L016",
+          "text": "艾維斯靠回椅背，長長地吐了一口氣。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC06_CG04"
+        },
+        {
+          "id": "L017",
+          "text": "「妳以令人驚嘆的效率，重新定義了我離開王都前的政治成果。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L018",
+          "text": "「你想說我把你的東西拆光了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L019",
+          "text": "「我本來打算說得比較委婉。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L020",
+          "text": "「不用啦，又沒有外人。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L021",
+          "text": "兩人笑了一陣。艾維斯重新端起茶杯，語氣也慢了下來。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L022",
+          "text": "回應艾維斯對改革的看法",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "至少我把王都照顧好了吧？",
+          "next": "EP10_STAR_ACT01_SC06_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "你要不要先喝口茶？",
+          "next": "EP10_STAR_ACT01_SC06_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "下次我會記得留張桌子。",
+          "next": "EP10_STAR_ACT01_SC06_C",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_LEDGER",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC06_A",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "被拆掉的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「至少我把王都照顧好了吧？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「這一點，我從未否認。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC06_CG04",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_STAR_ACT01_SC06_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC06_B",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "被拆掉的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「你要不要先喝口茶？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「妳的建議很實用。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC06_CG04",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_STAR_ACT01_SC06_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC06_C",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "被拆掉的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "「下次我會記得留張桌子。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L002",
+          "text": "「那我就先謝過妳了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC06_CG04",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_STAR_ACT01_SC06_COMMON"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC06_COMMON",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "被拆掉的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": " ",
+          "kind": "caption",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "cg": "EP10_STAR_ACT01_SC06_CG04",
+      "bgm": "BGM_LEDGER",
+      "next": "EP10_STAR_ACT01_SC07"
+    },
+    {
+      "id": "EP10_STAR_ACT01_SC07",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 7,
+      "title": "暫時休戰",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "AIVIS"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/star/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT01",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "text": "艾維斯把茶杯放下。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC07_CG01"
+        },
+        {
+          "id": "L002",
+          "text": "「關於王位繼承，我想暫時不必再討論了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L003",
+          "text": "奧莉維亞抬起眼睛。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L004",
+          "text": "「我有軍功，也仍有支持我的人。但若要靠這些重新爭取王位，就得讓許多人再次選邊。東線才剛結束，士兵需要休息，家屬需要照顧，國家也需要時間。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L005",
+          "text": "他頓了頓。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "text": "「我不想把這場勝利，變成另一場爭鬥的開端。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L007",
+          "text": "「所以你認輸了？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP10_STAR_ACT01_SC07_CG02"
+        },
+        {
+          "id": "L008",
+          "text": "「我說的是暫時。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L009",
+          "text": "「嗯，這樣就比較像你了。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L010",
+          "text": "「我沒有放棄任何法定資格，也不打算替孩子們作這種決定。只是眼下，我不會與妳爭。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L011",
+          "text": "「我明白。這件事也不用急著告訴所有人。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L012",
+          "text": "艾維斯起身走到窗邊。夜晚的街道仍有零星慶祝的人群，遠處的燈火一盞接一盞。",
+          "kind": "narration",
+          "visual": "SCENE",
+          "cg": "EP10_STAR_ACT01_SC07_CG04"
+        },
+        {
+          "id": "L013",
+          "text": "「雷昂德今天還想向我報告功課。看到他，我倒是想起自己小時候。那時候，每個人都在告訴我將來應該做什麼。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L014",
+          "text": "「現在呢？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L015",
+          "text": "「現在，我想先回家吃幾頓晚飯。至於其他事，等真的需要我再說吧。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L016",
+          "text": "他的肩膀放鬆了些。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L017",
+          "text": "「行啊。不過你剛才說的管理費，我可沒忘。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP10_STAR_ACT01_SC07_CG03"
+        },
+        {
+          "id": "L018",
+          "text": "「妳果然是位極其勤勉的攝政者。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L019",
+          "text": "「謝謝，那就明天再談。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L020",
+          "text": "「明天我休息。」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "AIVIS",
+          "speakerLabel": "艾維斯"
+        },
+        {
+          "id": "L021",
+          "text": "「哇，這麼快就開始享受了？」",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L022",
+          "text": "艾維斯笑著向妹妹道別。門關上後，奧莉維亞回到書桌前，將茶杯往旁邊挪了挪。",
+          "kind": "narration",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L023",
+          "text": "窗外的王都仍然亮著燈。今晚，至少有一件事不用再急著處理了。",
+          "kind": "narration",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "directoryVisibleWhenLocked": true,
+      "bgm": "BGM_MOTIF",
+      "completionFlags": {
+        "EP10_STAR_AIVIS_SUCCESSION_DEFERRED": true
+      },
+      "completion": {
+        "title": "第一幕完 · A Royal Night Out",
+        "scope": "ACT",
+        "nextChapterId": "EP10",
+        "policy": "NO_SCORING",
+        "pendingLabel": "第二幕 · 敬請期待"
+      }
+    }
+  ]
+}

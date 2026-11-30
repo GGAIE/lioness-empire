@@ -1,0 +1,248 @@
+[
+  {
+    "choice_id": "EP10_CHARIOT_ACT01_F01",
+    "short_id": "F01",
+    "scene_id": "EP10_CHARIOT_ACT01_SC01",
+    "cg_id": "EP10_CHARIOT_ACT01_SC01_CG02",
+    "owner": "Olivia",
+    "kind": "FLAVOR_ONLY",
+    "title": "回應芬利的浪漫定義",
+    "options": [
+      {
+        "id": "A",
+        "label": "呵呵，也是呢。",
+        "lines": [
+          "奧莉薇雅：「呵呵，也是呢。」",
+          "芬利：「至少這次不用再為軍費找新的名目了。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "B",
+        "label": "原來妳喜歡的是帳本啊。",
+        "lines": [
+          "奧莉薇雅：「原來妳喜歡的是帳本啊。」",
+          "芬利：「至少帳本不會突然要求我出兵。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "C",
+        "label": "那今天先讓帳本放個假吧。",
+        "lines": [
+          "奧莉薇雅：「那今天先讓帳本放個假吧。」",
+          "芬利：「我很樂意，但願它也同意。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      }
+    ],
+    "persistent_effects": {},
+    "political_score_delta": 0,
+    "turbulence_delta": 0,
+    "clear_delta": {},
+    "flags_set": {},
+    "flags_unset": [],
+    "rejoin": "RESUME_AFTER_CHOICE"
+  },
+  {
+    "choice_id": "EP10_CHARIOT_ACT01_F02",
+    "short_id": "F02",
+    "scene_id": "EP10_CHARIOT_ACT01_SC02",
+    "cg_id": "EP10_CHARIOT_ACT01_SC02_CG03",
+    "owner": "Olivia",
+    "kind": "FLAVOR_ONLY",
+    "title": "回應莎莉雅的休假抱怨",
+    "options": [
+      {
+        "id": "A",
+        "label": "呵呵，好啦。",
+        "lines": [
+          "奧莉薇雅：「呵呵，好啦。」",
+          "莎莉雅：「妳最好記得。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "B",
+        "label": "妳現在最需要的是一張床吧？",
+        "lines": [
+          "奧莉薇雅：「妳現在最需要的是一張床吧？」",
+          "莎莉雅：「還要一扇沒人敲的門。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "C",
+        "label": "先把今天的儀式撐完嘛。",
+        "lines": [
+          "奧莉薇雅：「先把今天的儀式撐完嘛。」",
+          "莎莉雅：「唉，連回家都要走流程。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      }
+    ],
+    "persistent_effects": {},
+    "political_score_delta": 0,
+    "turbulence_delta": 0,
+    "clear_delta": {},
+    "flags_set": {},
+    "flags_unset": [],
+    "rejoin": "RESUME_AFTER_CHOICE"
+  },
+  {
+    "choice_id": "EP10_CHARIOT_ACT01_F03",
+    "short_id": "F03",
+    "scene_id": "EP10_CHARIOT_ACT01_SC03",
+    "cg_id": "EP10_CHARIOT_ACT01_SC03_CG02",
+    "owner": "Olivia",
+    "kind": "FLAVOR_ONLY",
+    "title": "回應艾維斯的稱讚",
+    "options": [
+      {
+        "id": "A",
+        "label": "呵呵，能得到哥哥這樣的評價，還真令人高興呢。",
+        "lines": [
+          "奧莉薇雅：「呵呵，能得到哥哥這樣的評價，還真令人高興呢。」",
+          "艾維斯：「妳的努力值得這樣的評價。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "B",
+        "label": "哥哥就先把自己的事情忙完吧。",
+        "lines": [
+          "奧莉薇雅：「哥哥就先把自己的事情忙完吧。」",
+          "艾維斯：「有妳這句話，我就放心了。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "C",
+        "label": "那今天就先好好享受大家的歡呼吧。",
+        "lines": [
+          "奧莉薇雅：「那今天就先好好享受大家的歡呼吧。」",
+          "艾維斯：「說得也是。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      }
+    ],
+    "persistent_effects": {},
+    "political_score_delta": 0,
+    "turbulence_delta": 0,
+    "clear_delta": {},
+    "flags_set": {},
+    "flags_unset": [],
+    "rejoin": "RESUME_AFTER_CHOICE"
+  },
+  {
+    "choice_id": "EP10_CHARIOT_ACT01_F04",
+    "short_id": "F04",
+    "scene_id": "EP10_CHARIOT_ACT01_SC05",
+    "cg_id": "EP10_CHARIOT_ACT01_SC05_CG02",
+    "owner": "Olivia",
+    "kind": "FLAVOR_ONLY",
+    "title": "回應芬利的嫁妝玩笑",
+    "options": [
+      {
+        "id": "A",
+        "label": "妳要是這麼想嫁，我可以把妳一起送過去。",
+        "lines": [
+          "奧莉薇雅：「妳要是這麼想嫁，我可以把妳一起送過去。」",
+          "芬利：「我想我還是比較適合留在辦公室。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "B",
+        "label": "先替哥哥準備一份退貨申請吧。",
+        "lines": [
+          "奧莉薇雅：「先替哥哥準備一份退貨申請吧。」",
+          "芬利：「恐怕沒有這種王室文書。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "C",
+        "label": "不用了，我可沒打算嫁。",
+        "lines": [
+          "奧莉薇雅：「不用了，我可沒打算嫁。」",
+          "芬利：「那倒是省了一筆支出。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      }
+    ],
+    "persistent_effects": {},
+    "political_score_delta": 0,
+    "turbulence_delta": 0,
+    "clear_delta": {},
+    "flags_set": {},
+    "flags_unset": [],
+    "rejoin": "RESUME_AFTER_CHOICE"
+  },
+  {
+    "choice_id": "EP10_CHARIOT_ACT01_F05",
+    "short_id": "F05",
+    "scene_id": "EP10_CHARIOT_ACT01_SC06",
+    "cg_id": "EP10_CHARIOT_ACT01_SC06_CG03",
+    "owner": "Olivia",
+    "kind": "FLAVOR_ONLY",
+    "title": "決定明日會議的閒聊收尾",
+    "options": [
+      {
+        "id": "A",
+        "label": "啊，對了，明天的會議記得準備一些好吃的東西。",
+        "lines": [
+          "奧莉薇雅：「啊，對了，明天的會議記得準備一些好吃的東西。」",
+          "芬利：「您打算一邊吃東西，一邊討論如何奪取王位嗎？」",
+          "奧莉薇雅：「不然呢？難道奪取王位就不能吃東西嗎？」",
+          "芬利：「……我會準備的。」",
+          "奧莉薇雅：「呵呵，麻煩妳啦。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "B",
+        "label": "明天記得多準備一點茶。",
+        "lines": [
+          "奧莉薇雅：「明天記得多準備一點茶。」",
+          "芬利：「看來您已經預料到會議會開很久了。」",
+          "奧莉薇雅：「有艾拉在耶，妳說呢？」",
+          "芬利：「……我會多準備一些。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      },
+      {
+        "id": "C",
+        "label": "希望明天的會議不要太熱鬧。",
+        "lines": [
+          "奧莉薇雅：「希望明天的會議不要太熱鬧。」",
+          "芬利：「以您邀請的成員來看，我不敢保證。」",
+          "奧莉薇雅：「呵呵，也是啦。」"
+        ],
+        "effects": {},
+        "next": "RESUME_AFTER_CHOICE"
+      }
+    ],
+    "persistent_effects": {},
+    "political_score_delta": 0,
+    "turbulence_delta": 0,
+    "clear_delta": {},
+    "flags_set": {},
+    "flags_unset": [],
+    "rejoin": "RESUME_AFTER_CHOICE"
+  }
+]

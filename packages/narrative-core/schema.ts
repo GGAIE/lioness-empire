@@ -271,6 +271,14 @@ export const ChapterSchema = z
     title: z.string(),
     subtitle: z.string().min(1).optional(),
     libraryOnly: z.boolean().optional(),
+    interludeAfter: z.string().min(1).optional(),
+    entryAfter: z.string().min(1).optional(),
+    entryWhen: ConditionSchema.optional(),
+    readingEntryWhen: ConditionSchema.optional(),
+    entryEffects: z
+      .object({ when: ConditionSchema, effects: z.array(EffectSchema).min(1) })
+      .strict()
+      .optional(),
     status: z.enum(['DEMO_ONLY', 'AVAILABLE', 'DRAFT_AVAILABLE', 'NOT_YET_AVAILABLE']),
     file: z
       .string()

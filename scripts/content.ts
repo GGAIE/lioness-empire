@@ -18,6 +18,7 @@ import {
   advance,
   choose,
   continueChapter,
+  completionTarget,
   markRead,
   visibleChoices,
   visibleSegments,
@@ -84,8 +85,7 @@ report.errors.push(...boundaryReport.errors);
 const pending = story.manifest.chapters
     .filter((c) => c.entry)
     .flatMap((c) => {
-      if (!separate.has(c.id))
-        return chapterEntryStates(story, c.entry!);
+      if (!separate.has(c.id)) return chapterEntryStates(story, c.entry!);
       return independentEntryStates(story, c.id);
     }),
   seen = new Set<string>();
@@ -111,7 +111,7 @@ while (!report.errors.length && pending.length && seen.size < 6000000) {
     const scene = story.scenes[s.currentSceneId];
     if (scene.kind === 'end' && s.currentSegmentIndex === visibleSegments(story, s).length - 1) {
       ends++;
-      if (scene.completion?.nextSceneId) pending.push(continueChapter(story, s));
+      if (completionTarget(story, s)) pending.push(continueChapter(story, s));
       continue;
     }
     if (s.currentSegmentIndex < visibleSegments(story, s).length - 1 || scene.next)

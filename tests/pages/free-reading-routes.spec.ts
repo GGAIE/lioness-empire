@@ -39,12 +39,8 @@ test('opens either worldline directly and restores the untouched normal save', a
 
   await openDirectory(page);
   await expect(route).toHaveValue('');
-  await expect(
-    page.getByRole('heading', { name: /神聖線 · Saving Private Ryan/ })
-  ).toBeVisible();
-  await expect(
-    page.getByRole('heading', { name: /世界線 · The Thin Red Line/ })
-  ).toBeVisible();
+  await expect(page.getByRole('heading', { name: /神聖線 · Saving Private Ryan/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /世界線 · The Thin Red Line/ })).toBeVisible();
   await expect(page.getByRole('button', { name: /將飄流的窮人接到你家中/ })).toBeEnabled();
   await page.getByRole('button', { name: /^01 其實沒有平安 / }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP09_ACT02_SC01_W');
@@ -64,9 +60,7 @@ test('opens either worldline directly and restores the untouched normal save', a
   await route.selectOption('WORLD');
   await expect(page.getByRole('button', { name: /將飄流的窮人接到你家中/ })).toHaveCount(0);
   await route.selectOption('');
-  await expect(
-    page.getByRole('heading', { name: /神聖線 · Saving Private Ryan/ })
-  ).toBeVisible();
+  await expect(page.getByRole('heading', { name: /神聖線 · Saving Private Ryan/ })).toBeVisible();
   await page.getByRole('button', { name: /將飄流的窮人接到你家中/ }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP09_ACT02_SC06_S');
   await openDirectory(page);
@@ -109,6 +103,32 @@ test('opens EP07 from the title without a campaign or a route selection', async 
   await expect(act.getByRole('button', { name: /^01 好像將要破裂凸出來的高牆 / })).toBeEnabled();
   await act.getByRole('button', { name: /^01 不要為明日自誇 / }).click();
   await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', 'EP07_ACT03_SC01_W');
+  await page.getByRole('button', { name: '返回標題' }).click();
+  await expect(page.getByRole('button', { name: '繼續遊戲' })).toBeDisabled();
+});
+
+test('opens Star directly in free reading before any Sacred campaign decision', async ({
+  page,
+}) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: '其他選項', exact: true }).click();
+  await page.getByLabel('劇情密碼').fill('best');
+  await page.getByRole('button', { name: '解鎖劇情' }).click();
+  await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
+  await page.getByRole('button', { name: '章節目錄', exact: true }).click();
+  await page.getByRole('button', { name: '展開全部' }).click();
+  await expect(page.getByRole('combobox', { name: '自由閱讀路線' })).toHaveValue('');
+  const opening = page.getByRole('button', { name: /^01 普天下當向耶和華歡呼 / });
+  await expect(opening).toBeEnabled();
+  await opening.click();
+  await expect(page.locator('.game-frame')).toHaveAttribute(
+    'data-scene-id',
+    'EP10_STAR_ACT01_SC01'
+  );
+  await expect(page.getByRole('navigation', { name: '遊戲選單' })).toContainText(
+    '自由閱讀 · 神聖線'
+  );
+  await expect(page.getByRole('alertdialog')).toHaveCount(0);
   await page.getByRole('button', { name: '返回標題' }).click();
   await expect(page.getByRole('button', { name: '繼續遊戲' })).toBeDisabled();
 });

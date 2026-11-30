@@ -31,7 +31,7 @@ it('keeps conditional titles visible while opening only eligible sections withou
     ids = chapterDirectory(story, [], state).flatMap((c) =>
       c.acts.flatMap((a) => a.sections.map((s) => s.id))
     );
-  expect(ids).toHaveLength(265);
+  expect(ids).toHaveLength(282);
   const eligible = navigableScenes(story, state, true);
   expect(eligible.size).toBe(163);
   expect([...eligible].every((id) => ids.includes(id))).toBe(true);
@@ -96,7 +96,13 @@ it('keeps isolated worldline entries and their prerequisites separate from norma
     const short = route[0];
     const opposite = route === 'SACRED' ? 'W' : 'S';
     const chapters = chapterDirectory(story, [], reading, route);
-    expect(chapters.map(({ id }) => id)).toEqual(['EP07', 'EP08', 'EP09']);
+    expect(chapters.map(({ id }) => id)).toEqual([
+      'EP07',
+      'EP08',
+      'EP09',
+      'EP_INTERLUDE_EAST_ALARM',
+      'EP10',
+    ]);
     const act = chapters[2].acts[1];
     expect(act.sections).toHaveLength(route === 'SACRED' ? 6 : 5);
     const id = `EP09_ACT02_SC01_${short}`;

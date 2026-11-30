@@ -1,0 +1,22 @@
+{
+  "version": "1.2",
+  "source_package": "Lioness_Empire_World_Interlude_EP_East_Alarm_ACT_SC_Startup_v1.1.zip",
+  "structure": {
+    "episode": "EP_INTERLUDE_EAST_ALARM",
+    "act_count": 5,
+    "scene_count": 10
+  },
+  "cg_count": 28,
+  "cg_prompt_english_text_unchanged": true,
+  "generated_cg_images": 0,
+  "flavor_choice_count": 22,
+  "dialogue_reply_variants": 66,
+  "all_choice_texts_unchanged": true,
+  "all_original_dialogue_lines_preserved": true,
+  "all_existing_character_pngs_copied": true,
+  "world_volunteers_always_depart": true,
+  "ep10_route_read": "SHALIA_CLEAR",
+  "results_hidden_until_ep10_act01": true,
+  "source_v11_split_5_to_10": true,
+  "passed": true
+}
