@@ -17,7 +17,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
   test.setTimeout(80_000);
   const story = await loadReaderContent();
   await page.goto('/');
-  await page.getByRole('button', { name: /更新日誌 ALINDA2026\.12\.01/ }).click();
+  await page.getByRole('button', { name: /更新日誌 ALINDA2026\.12\.03/ }).click();
   await expect(page.getByRole('dialog')).toContainText('幕間〈東線告急〉');
   await expect(page.getByRole('dialog')).toContainText('王國的新席位');
   await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
@@ -161,7 +161,11 @@ test('continues both existing worldlines into the interlude, with gallery and ch
       await importPlayerState(page, noClear);
       await expect(notice).toContainText('幕間〈東線告急〉');
       await notice.getByRole('button', { name: '確認結算資訊' }).click();
-      await expect(page.getByRole('button', { name: '進入第十章 →', exact: true })).toHaveCount(0);
+      await page.getByRole('button', { name: '進入第十章 →', exact: true }).click();
+      await expect(notice).toContainText('章初結算通知');
+      await notice.getByRole('button', { name: '確認結算資訊' }).click();
+      await expect(frame).toHaveAttribute('data-scene-id', 'EP10_TOWER_ACT01_COMMON_SC01');
+      await expect(frame.locator('.scene-act-title')).toContainText('Children of Men');
     } else {
       await page.getByRole('button', { name: '進入第十章 →', exact: true }).click();
       await expect(notice).toContainText('章初結算通知');

@@ -501,6 +501,23 @@
         "nextSceneId": {
           "type": "string"
         },
+        "alternateNext": {
+          "type": "object",
+          "properties": {
+            "when": {
+              "$ref": "#/definitions/__schema0"
+            },
+            "next": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "when",
+            "next"
+          ],
+          "additionalProperties": false
+        },
         "pendingLabel": {
           "type": "string"
         },

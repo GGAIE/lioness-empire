@@ -74,10 +74,10 @@ it('reveals Chariot when entering from a completed World interlude, with one cha
   expect(openDirectorySection(story, markRead(story, restored), entry)).toEqual(next);
 });
 
-it('keeps absent route content pending and preserves the existing point exhaustion ending', () => {
+it('hands zero CLEAR to Tower and preserves the existing point exhaustion ending', () => {
   const zero = worldClose(0);
-  expect(completionTarget(story, zero)).toBeUndefined();
-  expect(() => continueChapter(story, zero)).toThrow();
+  expect(completionTarget(story, zero)).toBe('EP10_TOWER_ACT01_COMMON_SC01');
+  expect(continueChapter(story, zero).currentSceneId).toBe('EP10_TOWER_ACT01_COMMON_SC01');
   expect(navigableScenes(story, markRead(story, zero)).has(entry)).toBe(false);
   const tower = { ...worldClose(), tarotRoute: 'TOWER' as const };
   expect(completionTarget(story, tower)).toBeUndefined();

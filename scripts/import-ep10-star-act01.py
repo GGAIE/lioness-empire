@@ -180,3 +180,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    if (ROOT / 'content/sources/ep10/act01/tower/asset-audit.json').exists():
+        import runpy
+        runpy.run_path(str(ROOT / 'scripts/import-ep10-tower-act01.py'), run_name='__main__')

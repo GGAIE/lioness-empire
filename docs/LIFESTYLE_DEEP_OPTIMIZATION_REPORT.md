@@ -1,0 +1,257 @@
+# 《母獅帝國》Lifestyle v2.0｜第二輪深度演出優化
+
+日期：2026-12-02（UTC+8）  
+基準：上一輪生活感 v2.0 已實裝遊戲（原基準 commit `fb81897`），保留原有 283 段修改與其驗收報告。  
+範圍：承接相同的 CG 相容、劇情事實、角色知識、原有分支及玩法不變原則，完整讀取所選的主要場景和重點選項回應，再在原文字段落內演出優化。
+
+## 1. 實際成果
+
+- 本輪新增 **414 段**修訂（296 對白、6 心聲、112 旁白），分布在 49 個邏輯 SC 群組、89 個原有節點。
+- 與上一輪沒有重疊文字 ID，兩輪合計 **697 段**；共涵蓋 317 個實際節點、253 個邏輯 SC 群組。
+- 採「整場情境 → 人物各自的目的、權力關係及知識範圍 → 原有對話往返 → 選項分支的後續回應」檢視；未追求每個原有段落都改寫。
+- 序幕與既有結局、尚無正文的未實作路線保留原樣；部分早已自然的對話如塔瑪拉的慶祝茶宴亦保持原文。
+
+| 章節 | 路線 | 本輪段數 | 修改節點 | 邏輯 SC 群 |
+|---|---|---:|---:|---:|
+| EP01 | COMMON | 36 | 8 | 4 |
+| EP02 | COMMON | 41 | 12 | 4 |
+| EP03 | COMMON | 26 | 3 | 3 |
+| EP04 | COMMON | 49 | 6 | 4 |
+| EP05 | COMMON | 48 | 11 | 4 |
+| EP06 | COMMON | 42 | 7 | 4 |
+| EP07 | SACRED | 16 | 4 | 3 |
+| EP07 | WORLD | 16 | 4 | 3 |
+| EP08 | SACRED | 34 | 11 | 3 |
+| EP08 | WORLD | 16 | 3 | 3 |
+| EP09 | SACRED | 14 | 6 | 3 |
+| EP09 | WORLD | 23 | 4 | 3 |
+| EP_INTERLUDE_EAST_ALARM | SACRED | 5 | 1 | 1 |
+| EP_INTERLUDE_EAST_ALARM | WORLD | 3 | 2 | 2 |
+| EP10 | CHARIOT | 26 | 3 | 2 |
+| EP10 | STAR | 19 | 4 | 3 |
+| **總計** |  | **414** | **89** | **49** |
+
+## 2. 深化方向
+
+### 親情與日常
+- EP01 父女重逢、兄妹談話、芬利返校幫忙：降低旁白替人物評述情緒的密度，讓原有憂慮從短句、互動和接話中自然表現。
+- EP02 莎莉雅的領主人生、塔瑪拉的家族交接、王家晚宴與行前告別：讓責任落在具體的人、田、橋、車與家書，軍政談話與熟人語氣彼此相稱。
+- EP10 星星／戰車兩線的家庭、婚事、政治盤算與暫時休戰：保留各自的世界線因果，把艾維斯的親情語氣與王儲的政治表述分開。
+
+### 政治選擇與交涉
+- EP03–04 的攝政決定、王宮積弊、官員道賀與舊權力互動：保留正式授權的法律內容，在恭維、提問與回答之間增加可察覺的利益與責任差異。
+- EP05–06 的教會救濟、港口商人、學院戰爭與路線前夕：保留財務、人力及歷史資訊，讓米椰爾的信念、芬利的冷靜與奧莉薇雅的試探有各自節奏。歷史段落移除敘事中的「畫面切到／蒙太奇」演出說明，CG 仍在原位。
+- EP07 同一場救災兩種世界線：神聖線保留授權與責任的拉扯，世界線保留學院事故與賠償的交涉；沿著救援選項後的共同節點檢查承諾的口氣。
+- EP08 教會固定窗口協作及奧瑞亞承接契約：保留每個人的自主性與條件邊界。EP09 賽莉卡、瓦肯家私信與東方援軍：沉痛處收起玩笑，政治目的沒有被淡化，也不新增承諾或情報。
+
+## 3. 真實文字示例（本輪）
+
+### `EP02_ACT03_SC02_B/L002`
+
+莎莉雅：地方責任具體化，保留時間與資源限制。
+
+**前：** 「是每件事都合理，卻不可能同時做完。傷兵要回家，農田要人手，橋也要修；誰先得到車和糧，誰就先喘一口氣。」
+
+**後：** 「傷兵想回家，田裡缺人，橋也得修。哪件事都該辦，可車和糧就那麼多；先分給哪邊，那邊才有機會先喘口氣。」
+
+### `EP04_ACT03_SC02/L024`
+
+艾琳達：用符合軍事工作習慣的連續務實提問講出權限不足。
+
+**前：** 「若只是討伐，我做得到。可一旦涉及跨領地追擊、被捕者的處置、物資來源、甚至究竟有哪些人在替他們遮掩路線，那就不是只靠一支騎士團能解決的事。」
+
+**後：** 「討伐我能做。可人跑到別人的領地上，誰准我們追？抓回來的人怎麼處置？他們從哪裡拿到物資，又有誰可能在替他們遮掩行蹤？這些事，光靠第六團解決不了。」
+
+### `EP08_ACT05_SC03_S/L014`
+
+神聖線：保留米椰爾選字的政治意涵，讓旁白更集中。
+
+**前：** 她說「理解」，而不是「授權」。這個選字像一張薄紗，剛好能遮住後面一扇正在緩緩打開的門。
+
+**後：** 奧莉薇雅聽得分明。米椰爾用的是「理解」，並非「授權」。這麼輕的一個詞，卻已把門往前推開了一些。
+
+### `EP09_ACT02_SC02_W_F02_COMMON/L018`
+
+世界線：保持芬利對奧莉薇雅政治手段的質疑和賽莉卡的情緒。
+
+**前：** 「結果您還特地親自跑一趟，握著她的手，溫柔地跟她說，您會替她報仇。」
+
+**後：** 「可是殿下還特意跑這一趟，握著她的手，柔聲向她承諾會替她報仇。」
+
+### `EP10_STAR_ACT01_SC07/L004`
+
+星星線：讓王儲在家人面前坦白表達，法統與戰後考量不變。
+
+**前：** 「我有軍功，也仍有支持我的人。但若要靠這些重新爭取王位，就得讓許多人再次選邊。東線才剛結束，士兵需要休息，家屬需要照顧，國家也需要時間。」
+
+**後：** 「我有這份軍功，也還有人支持我。可若就憑這些去爭王位，又得讓許多人挑一邊站。東線的仗才打完，兵需要歇息，他們的家人需要照料，國家也需要一點時間。」
+
+### `EP_INTERLUDE_EAST_ALARM_ACT01_SC02_W/L006`
+
+修正東方警報的世界線名稱殘留，恢復人物視角。
+
+**前：** 「殿下，您在 World 線這幾年建立的關係，不只是放在宴會名單上好看而已。」
+
+**後：** 「殿下，您這幾年和地方領主建立的關係，可不只是讓宴會名單看起來漂亮而已。」
+
+## 4. 結構與相容性驗收
+
+- PASS：以 v2.0 完整 reader story 為基準，只替換指定的 414 個 text 欄位後與本輪 reader story 深層比對，物件完全一致。場景 IDs、節點順序、完整 17,178 段及 1,707 個選項、各選項文字、effects、條件、政治與動盪數值、CLEAR、角色、聲音、視覺控制及跳轉等資料未改變。
+- PASS：重複執行 reader 編輯層結果不變；原始 chapter 資料與上一輪精確修訂完整保留；validateStory／說話者稽核無錯誤。
+- PASS：開發 public、本機 dist、GitHub Pages 依精確 ID 同步 414 段，未重編其他章節結構或複製美術。
+- PASS：76 張現有 CG 縮圖實際核對，涵蓋本輪所有 112 段旁白的所對應 CG。各圖只做暫存接觸表供檢視，未修改遊戲圖片。未逐張查閱全解析度與所有可見條件分支，未對全數對白圖片做語義核驗；這些為 IMAGE_UNVERIFIED。
+- PASS：來源資產與三份發行/開發拷貝中 6,784 張 raster 檔的路徑、大小與 SHA-256 完全一致；發行包內 1,687 張圖片的雜湊一致。無任何新增、移除、重製、移位或替換 CG。
+- PASS：本輪修正 EP_INTERLUDE_EAST_ALARM_ACT01_SC02_W/L006 的「World 線」；檢索的中英文世界線/路線與畫面轉場用語在正式文字段落不再命中（僅限本次使用的檢索式）。
+
+## 5. 實際測試與發行
+
+- TypeScript `tsc --noEmit`：通過。既有 Vitest 讀者測試固定使用舊版數量，保留正式檔。驗證使用臨時副本僅更新預期筆數（reader 211、dialogue 634、回顧 210），其餘原始斷言與測試不變。全套最終結果：45 個測試檔，345/345 通過。臨時副本僅供驗證，未保留在 repo。
+- Playwright：最終發行版本的 12 項測試（桌面、Pixel 7、iPhone 13 各 4 項）通過。新測試分別載入 EP04、兩條 EP07 分線、世界線 EP09、星星線 EP10 的修訂段落，讀檔位置、政治點數 73、動盪 41、文字及 CG 真實載入均正確；既有自由閱讀直達及原主線進度恢復亦通過。
+- 新 Playwright 測試第一次使用了不屬於 schema 的路線值 UNSET 當作普通路線，匯入被正確拒絕。暫時測試修正為 NONE 後重測通過，未修改遊戲程式或正式測試。
+- 原有回顧文字依既有精確原文規則遷移；非精確匹配可能保留舊字句，但閱讀定位與選擇資料不動。
+- Vite 本機及 Pages 成品建構通過。保留既有非阻斷套件警告；未覆寫頁面 UI、遊戲版本資料及原始程式。當前入口指向新版 `index-pKZhSno7.js`，本機預覽可讀取新版章節。
+- 已重建 `母獅帝國_GitHubPages_上傳包.zip`（966,821,831 bytes），根目錄 index 與所有功能資產完整。未執行 Git commit、push 或遠端發佈。
+
+## 6. 實際修改明細
+
+新增資料：`content/reader/dialogue-polish-v1.5.json`（302 條對白／心聲），`content/reader/immersive-text-v1.json`（112 條旁白），既有所有條目不改。同步 11 個發布章節與產物入口，未改原始劇本及引擎。本報告獨立保存第一輪報告。
+
+完整節點與 segmentId 以下列出；括號 CG 為本輪旁白縮圖核對的對應圖位。
+
+### EP01 · COMMON
+
+- `EP01_ACT01_SC02`：L011（CG EP01-ACT01-CG02-01）, L018, L019
+- `EP01_ACT02_SC01`：L003（CG EP01-ACT02-CG01-01）, L005（CG EP01-ACT02-CG01-02）, L006, L009（CG EP01-ACT02-CG01-02）, L011（CG EP01-ACT02-CG01-02）, L015（CG EP01-ACT02-CG01-03）, L016（CG EP01-ACT02-CG01-03）, L022（CG EP01-ACT02-CG01-03）, L023, L028（CG EP01-ACT02-CG01-03）, L029, L037（CG EP01-ACT02-CG01-04）, L038（CG EP01-ACT02-CG01-04）, L039（CG EP01-ACT02-CG01-04）
+- `EP01_ACT03_SC04`：L006（CG EP01-ACT03-CG04-01）, L008, L011, L014（CG EP01-ACT03-CG04-02）, L017（CG EP01-ACT03-CG04-02）
+- `EP01_ACT03_SC04_A`：L002, L004
+- `EP01_ACT03_SC04_B`：L002
+- `EP01_ACT03_SC04_COMMON`：L007, L009（CG EP01-ACT03-CG04-04）, L010（CG EP01-ACT03-CG04-04）
+- `EP01_ACT05_SC03`：L015（CG EP01-ACT05-CG03-02）, L024, L025, L026, L033
+- `EP01_ACT05_SC03_COMMON`：L002（CG EP01-ACT05-CG03-04）, L003（CG EP01-ACT05-CG03-04）, L004（CG EP01-ACT05-CG03-04）
+
+### EP02 · COMMON
+
+- `EP02_ACT03_SC02`：L007, L009, L010（CG EP02-ACT03-CG02-02）, L011, L015, L016
+- `EP02_ACT03_SC02_A`：L002
+- `EP02_ACT03_SC02_B`：L002, L004
+- `EP02_ACT03_SC02_C`：L002
+- `EP02_ACT03_SC02_COMMON`：L003（CG EP02-ACT03-CG02-04）, L008, L013（CG EP02-ACT03-CG02-05）
+- `EP02_ACT03_SC05`：L001（CG EP02-ACT03-CG05-01）, L003, L004, L006（CG EP02-ACT03-CG05-02）, L008, L010, L017（CG EP02-ACT03-CG05-03）, L018（CG EP02-ACT03-CG05-03）
+- `EP02_ACT04_SC02`：L009, L016（CG EP02-ACT04-CG02-02）, L018, L022, L023, L024（CG EP02-ACT04-CG02-03）, L027, L029
+- `EP02_ACT05_SC02`：L002（CG EP02-ACT05-CG02-06）, L010, L016（CG EP02-ACT05-CG02-07）, L022（CG EP02-ACT05-CG02-08）, L023（CG EP02-ACT05-CG02-08）, L026, L027
+- `EP02_ACT05_SC02_A`：L002
+- `EP02_ACT05_SC02_B`：L002
+- `EP02_ACT05_SC02_C`：L002
+- `EP02_ACT05_SC02_COMMON`：L001, L003
+
+### EP03 · COMMON
+
+- `EP03_ACT01_SC04`：L001（CG EP03-ACT01-CG04-01）, L005, L017（CG EP03-ACT01-CG04-03）, L022（CG EP03-ACT01-CG04-03）, L023, L025, L026, L027, L028, L029, L030, L032（CG EP03-ACT01-CG04-04）, L033
+- `EP03_ACT03_SC03`：L004, L010（CG EP03-ACT03-CG03-03）, L014（CG EP03-ACT03-CG03-03）, L017, L020, L026
+- `EP03_ACT05_SC03`：L002, L003, L004, L008, L028, L032, L033
+
+### EP04 · COMMON
+
+- `EP04_ACT01_SC03`：L001（CG EP04-ACT01-CG03-01）, L003, L004, L005, L006, L007, L008, L009, L011, L012, L014, L015, L016, L019, L023, L024（CG EP04-ACT01-CG03-04）
+- `EP04_ACT01_SC03_COMMON`：L001（CG EP04-ACT01-CG03-05）
+- `EP04_ACT02_SC04`：L006, L010, L013, L021, L024
+- `EP04_ACT03_SC02`：L001（CG EP04-ACT03-CG05）, L002（CG EP04-ACT03-CG05）, L012（CG EP04-ACT03-CG07）, L016, L017（CG EP04-ACT03-CG07）, L018（CG EP04-ACT03-CG06）, L020（CG EP04-ACT03-CG06）, L021, L023（CG EP04-ACT03-CG06）, L024, L026（CG EP04-ACT03-CG08）, L029
+- `EP04_ACT03_SC02_COMMON`：L003（CG EP04-ACT03-CG08）, L006, L007（CG EP04-ACT03-CG08）, L008（CG EP04-ACT03-CG09）
+- `EP04_ACT05_SC04`：L002, L004, L011, L013, L015, L019, L021, L023, L026, L028, L029
+
+### EP05 · COMMON
+
+- `EP05_ACT02_SC01`：L002（CG EP05-ACT02-CG01）, L003, L005, L014, L017, L018（CG EP05-ACT02-CG03）, L019
+- `EP05_ACT03_SC04`：L001（CG EP05-ACT03-CG16）, L005（CG EP05-ACT03-CG16）, L006, L009, L014, L015, L016, L018, L019, L020, L021
+- `EP05_ACT03_SC04_C1_A`：L001
+- `EP05_ACT03_SC04_C1_B`：L001
+- `EP05_ACT03_SC04_C1_COMMON`：L001, L003, L005, L006
+- `EP05_ACT03_SC04_C2_A`：L001, L003, L004
+- `EP05_ACT03_SC04_C2_B`：L001, L004, L005（CG EP05-ACT03-CG19）
+- `EP05_ACT03_SC04_C2_C`：L009, L015（CG EP05-ACT03-CG20）
+- `EP05_ACT03_SC04_C2_COMMON`：L001（CG EP05-ACT03-CG19）
+- `EP05_ACT04_SC02`：L002, L007, L008, L012, L013（CG EP05-ACT04-CG05）, L015, L016, L020, L023, L024
+- `EP05_ACT05_SC03`：L007, L008, L010, L012, L014
+
+### EP06 · COMMON
+
+- `EP06_ACT05_SC05`：L001（CG EP06-ACT05-CG24）, L004, L006, L007（CG EP06-ACT05-CG24）, L009, L011, L012（CG EP06-ACT05-CG25）, L015, L020, L022, L023（CG EP06-ACT05-CG25）, L026
+- `EP06_ACT06_SC04`：L002, L004, L014, L021（CG EP07-INTERLUDE-16）, L023, L029, L032
+- `EP06_ACT06_SC05`：L004, L005, L006, L007, L008, L012（CG EP07-INTERLUDE-21）, L017（CG EP07-INTERLUDE-22）, L019, L023（CG EP07-INTERLUDE-23）, L027
+- `EP06_ACT06_SC06`：L005, L009, L011, L012（CG EP07-INTERLUDE-25）, L016, L017
+- `EP06_ACT06_SC06_FLAVOR_08_A`：L002, L003
+- `EP06_ACT06_SC06_FLAVOR_08_B`：L002
+- `EP06_ACT06_SC06_FLAVOR_08_COMMON`：L003, L008, L011, L018
+
+### EP07 · SACRED
+
+- `EP07_ACT03_SC02_S`：L003, L004, L005, L008（CG EP07-ACT03-SACRED-07）, L009, L010
+- `EP07_ACT03_SC02_S_C02_COMMON`：L003, L004, L005（CG EP07-ACT03-SACRED-09）
+- `EP07_ACT03_SC03_S`：L009（CG EP07-ACT03-SACRED-13）, L010, L011
+- `EP07_ACT04_SC02_S`：L002, L004, L009, L011
+
+### EP07 · WORLD
+
+- `EP07_ACT03_SC04_W`：L001（CG EP07-ACT03-WORLD-16）, L014, L017, L021, L027, L028
+- `EP07_ACT03_SC04_W_W04_COMMON`：L001
+- `EP07_ACT03_SC09_W`：L010, L011, L012, L014
+- `EP07_ACT04_SC05_W`：L004, L005（CG EP07-ACT04-WORLD-19）, L006, L007, L008
+
+### EP08 · SACRED
+
+- `EP08_ACT01_SC05_S`：L001（CG EP08-ACT01-SACRED-13）, L014（CG EP08-ACT01-SACRED-14）, L019（CG EP08-ACT01-SACRED-15）, L025（CG EP08-ACT01-SACRED-16）, L030（CG EP08-ACT01-SACRED-17）, L047（CG EP08-ACT01-SACRED-18）, L048（CG EP08-ACT01-SACRED-18）
+- `EP08_ACT03_SC04_S`：L002（CG EP08-ACT03-SACRED-07）, L003（CG EP08-ACT03-SACRED-07）, L004（CG EP08-ACT03-SACRED-07）, L007, L010, L015（CG EP08-ACT03-SACRED-08）
+- `EP08_ACT05_SC03_S`：L001（CG EP08-ACT05-SACRED-CG09）, L002, L004, L005, L008, L009, L013, L014（CG EP08-ACT05-SACRED-CG13）
+- `EP08_ACT05_SC03_S_FL05_A`：L001
+- `EP08_ACT05_SC03_S_FL05_B`：L001, L002
+- `EP08_ACT05_SC03_S_FL05_C`：L001
+- `EP08_ACT05_SC03_S_FL05_COMMON`：L002, L004, L005
+- `EP08_ACT05_SC03_S_P02_BOUND`：L001, L002
+- `EP08_ACT05_SC03_S_P02_COMMON`：L001（CG EP08-ACT05-SACRED-CG09）
+- `EP08_ACT05_SC03_S_P02_EXPAND`：L001, L003
+- `EP08_ACT05_SC03_S_P02_LIMIT`：L002
+
+### EP08 · WORLD
+
+- `EP08_ACT01_SC04_W`：L002, L003, L004, L009, L012, L013, L014
+- `EP08_ACT02_SC04_W`：L004, L009, L010, L013（CG EP08-ACT02-WORLD-18）, L015, L021, L027
+- `EP08_ACT05_SC03_W`：L006, L008
+
+### EP09 · SACRED
+
+- `EP09_ACT01_SC03_S`：L004, L006
+- `EP09_ACT04_SC05_S`：L001（CG EP09-ACT04-SACRED-CG11）, L002, L005
+- `EP09_ACT05_SC05_S`：L001（CG EP09-ACT05-SACRED-CG19）, L002, L006（CG EP09-ACT05-SACRED-CG20）, L010, L011（CG EP09-ACT05-SACRED-CG21）, L012
+- `EP09_ACT05_SC05_S_F18_A`：L002
+- `EP09_ACT05_SC05_S_F19_B`：L002
+- `EP09_ACT05_SC05_S_F20_COMMON`：L001
+
+### EP09 · WORLD
+
+- `EP09_ACT01_SC03_W`：L005, L008, L011
+- `EP09_ACT02_SC02_W`：L015（CG EP09-ACT02-WORLD-CG11）, L016（CG EP09-ACT02-WORLD-CG11）, L022（CG EP09-ACT02-WORLD-CG11）, L025, L031, L033, L036（CG EP09-ACT02-WORLD-CG11）
+- `EP09_ACT02_SC02_W_F02_COMMON`：L004（CG EP09-ACT02-WORLD-CG12）, L009（CG EP09-ACT02-WORLD-CG12）, L010（CG EP09-ACT02-WORLD-CG12）, L014, L016, L018, L027
+- `EP09_ACT03_SC01_W`：L001（CG EP09-ACT03-WORLD-CG01）, L005（CG EP09-ACT03-WORLD-CG02）, L010, L016, L019, L021
+
+### EP_INTERLUDE_EAST_ALARM · SACRED
+
+- `EP_INTERLUDE_EAST_ALARM_ACT02_SC01_S`：L003, L004, L005, L007, L008
+
+### EP_INTERLUDE_EAST_ALARM · WORLD
+
+- `EP_INTERLUDE_EAST_ALARM_ACT01_SC02_W`：L006
+- `EP_INTERLUDE_EAST_ALARM_ACT04_SC01_W`：L005, L007
+
+### EP10 · CHARIOT
+
+- `EP10_CHARIOT_ACT01_SC04`：L007, L013（CG EP10_CHARIOT_ACT01_SC04_CG03）, L014, L017, L019, L023（CG EP10_CHARIOT_ACT01_SC04_CG03）
+- `EP10_CHARIOT_ACT01_SC05`：L006, L007, L009, L010, L011, L012, L014, L015, L017, L018, L019
+- `EP10_CHARIOT_ACT01_SC05_COMMON`：L009, L011, L014, L015, L017, L018, L019, L021, L024
+
+### EP10 · STAR
+
+- `EP10_STAR_ACT01_SC05`：L001（CG EP10_STAR_ACT01_SC05_CG01）, L014（CG EP10_STAR_ACT01_SC05_CG04）, L017
+- `EP10_STAR_ACT01_SC06`：L003, L008, L011（CG EP10_STAR_ACT01_SC06_CG03）, L013, L015, L019, L021（CG EP10_STAR_ACT01_SC06_CG04）
+- `EP10_STAR_ACT01_SC06_A`：L002
+- `EP10_STAR_ACT01_SC07`：L002, L004, L006, L010, L013, L015, L022（CG EP10_STAR_ACT01_SC07_CG03）, L023（CG EP10_STAR_ACT01_SC07_CG03）
+

@@ -60,6 +60,9 @@ import {
   initialReadingState,
   readingRoutes,
   sceneOnReadingRoute,
+  sceneActTitle,
+  isTowerScene,
+  sceneInCampaignEdition,
   type ReadingRoute,
   type ReadingSession,
 } from '../../../packages/narrative-core/directory';
@@ -165,11 +168,13 @@ function Game({
   const [readingStates, setReadingStates] = useState(() => ({
     SACRED: initialReadingState(story, 'SACRED'),
     WORLD: initialReadingState(story, 'WORLD'),
+    TOWER: initialReadingState(story, 'TOWER'),
     SHARED: initialState(story),
   }));
   const choiceCheckpoints = useRef<Record<ReadingSession, GameState[]>>({
     SACRED: [],
     WORLD: [],
+    TOWER: [],
     SHARED: [],
   });
   const state = readingSession ? readingStates[readingSession] : campaignState;
@@ -265,9 +270,11 @@ function Game({
     (s) =>
       s.chapter === scene.chapter &&
       s.act === scene.act &&
-      (!readingRoute || sceneOnReadingRoute(s, readingRoute))
+      (readingRoute
+        ? sceneOnReadingRoute(s, readingRoute)
+        : sceneInCampaignEdition(story, state, s))
   );
-  const movieTitle = actTitle(scene.chapter, scene.act, state.politicalRoute);
+  const movieTitle = sceneActTitle(scene, state.politicalRoute);
   const scripture = sceneScripture(scene);
   const sceneNumber = scene.sceneNumber ?? actScenes.findIndex((s) => s.id === scene.id) + 1;
   const sceneCount = new Set(actScenes.map((s) => s.sceneNumber ?? s.id)).size;
@@ -311,8 +318,9 @@ function Game({
     (completion?.pendingLabel && completion.nextChapterId === scene.chapter
       ? `ACT${String(Number(scene.act.slice(3)) + 1).padStart(2, '0')}`
       : undefined);
-  const nextActTitle =
-    nextChapter && destinationAct
+  const nextActTitle = destination
+    ? sceneActTitle(destination, state.politicalRoute)
+    : nextChapter && destinationAct && !isTowerScene(scene)
       ? actTitle(nextChapter.id, destinationAct, state.politicalRoute)
       : undefined;
   // Keep the authored navigation wording and resolve its titles by destination.

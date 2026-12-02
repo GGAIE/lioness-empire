@@ -158,6 +158,7 @@ export function Library({
             <option value="COMMON">共同篇章</option>
             <option value="SACRED">神聖線</option>
             <option value="WORLD">世界線</option>
+            <option value="TOWER">高塔線</option>
           </select>
         </label>
         <label>

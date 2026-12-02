@@ -32,7 +32,7 @@ beforeAll(async () => {
   story = await loadReaderContent();
 });
 
-function previousSave(route: ReadingRoute, shalia: number) {
+function previousSave(route: Exclude<ReadingRoute, 'TOWER'>, shalia: number) {
   const entry = chapter + '_ACT01_SC01_' + route[0];
   const previous = Object.values(story.scenes).find(
     (scene) => scene.completion?.nextSceneId === entry
@@ -89,7 +89,7 @@ function play(saved: GameState, answer = 'A', flavor = 'B') {
           ? 'EP10_CHARIOT_ACT01_SC01'
           : state.flags[rescue] === 'DISPATCHED'
             ? 'EP10_STAR_ACT01_SC01'
-            : undefined
+            : 'EP10_TOWER_ACT01_COMMON_SC01'
       );
       const close = markRead(story, state);
       expect(close.readChapters).toContain(chapter);

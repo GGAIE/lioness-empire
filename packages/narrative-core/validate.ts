@@ -105,6 +105,7 @@ export function validateStory(story: Story) {
         return [
           target.next,
           target.completion?.nextSceneId,
+          target.completion?.alternateNext?.next,
           ...target.choices.map((c) => c.next),
         ].some((next) => !!next && returns(next));
       };
@@ -184,6 +185,18 @@ export function validateStory(story: Story) {
         (target.status === 'DEMO_ONLY') !== (scene.status === 'DEMO_ONLY')
       )
         errors.push(`${scene.id}: invalid completion target`);
+    }
+    if (scene.completion?.alternateNext) {
+      const alternative = scene.completion.alternateNext;
+      check(alternative.when, scene.id);
+      const target = story.scenes[alternative.next];
+      if (
+        !scene.completion.nextSceneId ||
+        !target ||
+        target.chapter !== scene.completion.nextChapterId ||
+        (target.status === 'DEMO_ONLY') !== (scene.status === 'DEMO_ONLY')
+      )
+        errors.push(`${scene.id}: invalid alternate completion target`);
     }
     const choices = new Set<string>();
     for (const c of scene.choices) {
@@ -288,6 +301,7 @@ export function validateStory(story: Story) {
     if (s.next) visit(s.next);
     if (s.conditionalNext) visit(s.conditionalNext.next);
     if (s.completion?.nextSceneId) visit(s.completion.nextSceneId);
+    if (s.completion?.alternateNext) visit(s.completion.alternateNext.next);
     s.choices.forEach((c) => visit(c.next));
   };
   story.manifest.chapters.forEach((c) => {

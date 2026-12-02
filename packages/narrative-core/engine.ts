@@ -348,10 +348,17 @@ export function completionTarget(story: Story, state: GameState) {
   if (!completion?.nextSceneId || !chapterEntryAllowed(story, state, completion.nextChapterId))
     return undefined;
   const chapter = story.manifest.chapters.find((entry) => entry.id === completion.nextChapterId);
-  const target = story.scenes[completion.nextSceneId];
-  if (chapter?.entryWhen && target?.availableWhen && !evaluate(state, target.availableWhen))
+  const id =
+    completion.alternateNext && evaluate(state, completion.alternateNext.when)
+      ? completion.alternateNext.next
+      : completion.nextSceneId;
+  const target = story.scenes[id];
+  if (
+    !target ||
+    (chapter?.entryWhen && target.availableWhen && !evaluate(state, target.availableWhen))
+  )
     return undefined;
-  return completion.nextSceneId;
+  return id;
 }
 export function positionAtScene(story: Story, state: GameState, id: string): GameState {
   const target = story.scenes[id];

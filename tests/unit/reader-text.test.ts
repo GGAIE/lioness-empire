@@ -18,12 +18,12 @@ beforeAll(async () => {
 });
 it('preserves the story graph and applies only reviewed text and character name changes', () => {
   const scenes = Object.values(reader.scenes).filter((s) => s.status !== 'DEMO_ONLY');
-  expect(scenes.flatMap((s) => s.segments)).toHaveLength(17178);
-  expect(scenes.flatMap((s) => s.choices)).toHaveLength(1707);
-  expect(readerTextEdits).toHaveLength(47);
+  expect(scenes.flatMap((s) => s.segments)).toHaveLength(17292);
+  expect(scenes.flatMap((s) => s.choices)).toHaveLength(1713);
+  expect(readerTextEdits).toHaveLength(211);
   expect(readerTextEdits.filter((e) => e.choiceId)).toHaveLength(1);
   const reconstructed = structuredClone(reader.scenes);
-  expect(dialoguePolishEdits).toHaveLength(101);
+  expect(dialoguePolishEdits).toHaveLength(634);
   for (const edit of dialoguePolishEdits) {
     const item = reconstructed[edit.sceneId].segments.find((s) => s.id === edit.segmentId)!;
     expect(item.text).toBe(readerNames(edit.to));
@@ -111,7 +111,7 @@ it('refreshes exact old history wording while preserving position, speakers, cho
     history: before.history,
     contentVersion: before.contentVersion,
   }).toEqual(before);
-  expect(restored.notices.join()).toContain('46 段回顧');
+  expect(restored.notices.join()).toContain('210 段回顧');
   expect(reader.scenes.EP03_ACT02_SC04.choices.find((c) => c.id === 'C')?.text).toBe(
     '拿上次的補給問題打趣'
   );

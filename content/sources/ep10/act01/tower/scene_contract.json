@@ -1,0 +1,118 @@
+{
+  "episode": "EP10",
+  "route": "TOWER",
+  "branch": "COMMON",
+  "act": "ACT01",
+  "entry": "existing EP10 Tower entry",
+  "exit": "EP10_TOWER_ACT02_COMMON_SC01",
+  "state_writes": [],
+  "choices": {
+    "C01": {
+      "owner": "OLIVIA",
+      "prompt": "奧莉薇雅如何回答？",
+      "options": [
+        {
+          "id": "C01_1",
+          "label": "我現在還不能給妳確切的答案。",
+          "reply": "奧莉薇雅：「但如果有可靠消息，我會請人通知登記處。」",
+          "effects": [],
+          "next": "local_merge"
+        },
+        {
+          "id": "C01_2",
+          "label": "先讓孩子休息吧。",
+          "reply": "奧莉薇雅：「至於妳丈夫，我們還得等消息。現在不能亂說。」",
+          "effects": [],
+          "next": "local_merge"
+        }
+      ]
+    },
+    "C02": {
+      "owner": "OLIVIA",
+      "prompt": "奧莉薇雅先回應什麼？",
+      "options": [
+        {
+          "id": "C02_1",
+          "label": "繼續確認我哥哥的消息。",
+          "reply": "奧莉薇雅：「其他失聯部隊也一樣，能確認多少就確認多少。」",
+          "effects": [],
+          "next": "local_merge"
+        },
+        {
+          "id": "C02_2",
+          "label": "先把確定與不確定的消息分開。",
+          "reply": "奧莉薇雅：「我哥哥的情況也照這個標準處理。」",
+          "effects": [],
+          "next": "local_merge"
+        }
+      ]
+    },
+    "C03": {
+      "owner": "OLIVIA",
+      "prompt": "奧莉薇雅如何回應塔馬拉？",
+      "options": [
+        {
+          "id": "C03_1",
+          "label": "辛苦妳了，塔馬拉。",
+          "reply": "奧莉薇雅：「我知道這份工作不是光靠一張命令就能完成的。」",
+          "effects": [],
+          "next": "local_merge"
+        },
+        {
+          "id": "C03_2",
+          "label": "妳先照現有的能力處理。",
+          "reply": "奧莉薇雅：「做不到的部分就如實回報，不需要替誰把報告寫漂亮。」",
+          "effects": [],
+          "next": "local_merge"
+        }
+      ]
+    }
+  },
+  "read_only_T": {
+    "T=0": "塔馬拉：「人手原本就不夠，我現在只能靠現有的值勤安排撐著。再多的，我可沒辦法保證。」",
+    "T=1–2": "塔馬拉：「原本願意配合的人還在，不過輪班已經很吃緊了。」",
+    "T=3–4": "塔馬拉：「城防跟安置目前還能分開處理，但再多一批人就很難說了。」",
+    "T=5–6": "塔馬拉：「家族跟民兵那邊還能協調輪值，暫時有餘裕。不過物資可不會自己長出來。」"
+  },
+  "scenes": [
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC01",
+      "title": "城門外的隊伍",
+      "pov": "REFUGEE_THEN_OLIVIA",
+      "cg_ids": [
+        "LE_EP10_TOWER_ACT01_COMMON_SC01_CG01",
+        "LE_EP10_TOWER_ACT01_COMMON_SC01_CG02"
+      ]
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC02",
+      "title": "東線急報",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_EP10_TOWER_ACT01_COMMON_SC02_CG01",
+        "LE_EP10_TOWER_ACT01_COMMON_SC02_CG02"
+      ]
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC03",
+      "title": "無法容納的城市",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_EP10_TOWER_ACT01_COMMON_SC03_CG01",
+        "LE_EP10_TOWER_ACT01_COMMON_SC03_CG02"
+      ]
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC04",
+      "title": "瓦肯的訊息",
+      "pov": "ALINDA_THEN_OLIVIA",
+      "cg_ids": [
+        "LE_EP10_TOWER_ACT01_COMMON_SC04_CG01",
+        "LE_EP10_TOWER_ACT01_COMMON_SC04_CG02",
+        "LE_EP10_TOWER_ACT01_COMMON_SC04_CG03"
+      ]
+    }
+  ],
+  "handover": "reuse existing canonical scene/event if present; no new reward or flag; source required for exact artifact and prior dialogue",
+  "no_route_resolution": true
+}

@@ -13,6 +13,15 @@ export function releaseVersion(date: string): string {
 
 export const releaseLog = [
   {
+    date: '2026-12-03',
+    title: '第十章高塔線第一幕 · Children of Men',
+    changes: [
+      '高塔線〈從東方而來的人們〉新增四場、9 張 CG 與三組無影響對話，並加入獨立自由閱讀與 CG 鑑賞分類。',
+      '神聖線未增援與世界線莎莉雅 CLEAR 為零的進度，從東線告急接續共同開場；保留原世界線與既有章初扣點。塔瑪拉的回報依原 CLEAR 顯示，不寫入數值或結局。',
+      '先前生活感與深度劇情優化亦已包含於本版。',
+    ],
+  },
+  {
     date: '2026-12-01',
     title: '第十章星星線第一幕 · A Royal Night Out',
     changes: [

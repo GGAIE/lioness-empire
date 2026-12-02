@@ -113,6 +113,10 @@ export const SceneSchema = z
         policy: z.literal('NO_SCORING'),
         scope: z.enum(['CHAPTER', 'ACT']).optional(),
         nextSceneId: z.string().optional(),
+        alternateNext: z
+          .object({ when: ConditionSchema, next: z.string().min(1) })
+          .strict()
+          .optional(),
         pendingLabel: z.string().optional(),
         nextLabel: z.string().optional(),
         continueLabel: z.string().optional(),

@@ -7177,7 +7177,10 @@
         "scope": "CHAPTER",
         "policy": "NO_SCORING",
         "nextChapterId": "EP10",
-        "pendingLabel": "第十章〈王權的讓位〉 · 敬請期待"
+        "pendingLabel": "第十章〈王權的讓位〉 · 敬請期待",
+        "nextSceneId": "EP10_TOWER_ACT01_COMMON_SC01",
+        "nextLabel": "第十章〈Viva La Vida〉",
+        "continueLabel": "進入第十章"
       }
     },
     {
@@ -14599,7 +14602,38 @@
         "pendingLabel": "第十章〈王權的讓位〉 · 敬請期待",
         "nextSceneId": "EP10_CHARIOT_ACT01_SC01",
         "nextLabel": "第十章〈Viva La Vida〉",
-        "continueLabel": "進入第十章"
+        "continueLabel": "進入第十章",
+        "alternateNext": {
+          "when": {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          "next": "EP10_TOWER_ACT01_COMMON_SC01"
+        }
       }
     }
   ]

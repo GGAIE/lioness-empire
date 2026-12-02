@@ -3,7 +3,7 @@
   "id": "EP10",
   "version": "1.1.0",
   "status": "DRAFT",
-  "source": "戰車線與星星線第一幕 v1.1 完整劇本及 43 張 CG。",
+  "source": "戰車、星星與高塔線第一幕完整劇本及 52 張 CG。",
   "scenes": [
     {
       "id": "EP10_CHARIOT_ACT01_SC01",
@@ -5371,6 +5371,3010 @@
         "nextChapterId": "EP10",
         "policy": "NO_SCORING",
         "pendingLabel": "第二幕 · 敬請期待"
+      }
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC01",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "城門外的隊伍",
+      "pov": "TOWER_REFUGEE_MOTHER",
+      "cast": [
+        "TOWER_REFUGEE_MOTHER",
+        "TOWER_REFUGEE_CHILD",
+        "TOWER_MILITIA",
+        "TOWER_INJURED_SOLDIER"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "清晨，王都東門。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "城內的麵包店才剛開門，城外的隊伍卻已經排了整整一夜。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "text": "一名婦人牽著孩子，另一隻手抓著裝了半袋衣物的布包。孩子望著城牆上的旗幟。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「媽媽，我們到了嗎？」",
+          "visual": "SCENE",
+          "speaker": "TOWER_REFUGEE_CHILD",
+          "speakerLabel": "孩子"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「到了。再等一下就好。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_REFUGEE_MOTHER",
+          "speakerLabel": "婦人"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「那爸爸知道要來這裡嗎？」",
+          "visual": "SCENE",
+          "speaker": "TOWER_REFUGEE_CHILD",
+          "speakerLabel": "孩子"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "婦人沒有回答，只把孩子的手握緊了一點。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "text": "一輛車在隊伍前方停下。車夫與民兵合力將一名疲憊的傷兵扶下來。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「能自己走嗎？醫療站在那邊。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_MILITIA",
+          "speakerLabel": "民兵"
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「我可以……先讓後面的人過吧。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_INJURED_SOLDIER",
+          "speakerLabel": "傷兵"
+        },
+        {
+          "id": "L011",
+          "kind": "dialogue",
+          "text": "「你站都站不穩了，別逞強。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_MILITIA",
+          "speakerLabel": "民兵"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG01",
+      "next": "EP10_TOWER_ACT01_COMMON_SC01_OLIVIA"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC01_OLIVIA",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "城門外的隊伍",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TOWER_REGISTRAR",
+        "TOWER_REFUGEE_MOTHER"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "稍晚，奧莉薇雅與隨行人員抵達城門內的臨時安置點。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG02"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「這些都是今天到的？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「不全是，殿下。有些昨晚就到了，只是到現在才排到。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_REGISTRAR",
+          "speakerLabel": "登記官"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「昨天交給我的名冊，沒有這麼多人啊。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「我們還在補登記。很多人連原本住在哪裡，都得慢慢問。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_REGISTRAR",
+          "speakerLabel": "登記官"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "text": "附近傳來幾段互相矛盾的談話。有人說王儲死了，有人說他還在東方，也有人只記得村裡的人突然開始收拾行李。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "奧莉薇雅走向那名婦人。孩子手裡捏著一塊已經冷掉的麵包。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「你們是從東方過來的？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「是……我們跟著商隊走了好幾天。殿下，我丈夫留在那裡，您知道他們什麼時候能回來嗎？」",
+          "visual": "SCENE",
+          "speaker": "TOWER_REFUGEE_MOTHER",
+          "speakerLabel": "婦人"
+        },
+        {
+          "id": "L010",
+          "kind": "caption",
+          "text": "奧莉薇雅如何回答？",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "C01_1",
+          "text": "我現在還不能給妳確切的答案。",
+          "next": "EP10_TOWER_ACT01_COMMON_SC01_C01_1",
+          "effects": []
+        },
+        {
+          "id": "C01_2",
+          "text": "先讓孩子休息吧。",
+          "next": "EP10_TOWER_ACT01_COMMON_SC01_C01_2",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG02",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC01_C01_1",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "城門外的隊伍",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「我現在還不能給妳確切的答案。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「但如果有可靠消息，我會請人通知登記處。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC01_MERGE"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC01_C01_2",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "城門外的隊伍",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「先讓孩子休息吧。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「至於妳丈夫，我們還得等消息。現在不能亂說。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC01_MERGE"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC01_MERGE",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "城門外的隊伍",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TOWER_REGISTRAR"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "婦人低下頭，孩子依然望著城門。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "奧莉薇雅對登記官說。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「先讓他們去休息吧。失散家屬的資料另外登記，別跟入城人數混在一起。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「是，殿下。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_REGISTRAR",
+          "speakerLabel": "登記官"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "text": "奧莉薇雅回頭望向還在延伸的隊伍。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「看來得請芬利重新算一次了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "她離開安置點。城內的店鋪依然照常營業，城門外的人卻還在等待。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC02"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC02",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "東線急報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "東北塔，上午。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "芬利將幾份戰報攤在桌上。奧莉薇雅脫下外出的披風，走到地圖前。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「我剛去了一趟東門。你的數字恐怕得改了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「我正打算跟您說同一件事。不過我要改的是另一張表。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「……哪張？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "text": "芬利指向東部的地圖。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「東線已經崩潰了。幾份獨立的回報都指出，原本的防線已經無法維持。索爾馬軍隊還在往西推進。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「我哥哥呢？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「沒有新的可靠消息。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「最後一次呢？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L011",
+          "kind": "dialogue",
+          "text": "「太早了。拿那份消息判斷他現在的位置，跟猜差不多。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L012",
+          "kind": "narration",
+          "text": "芬利將幾枚失去可靠定位的標記移到地圖旁的托盤。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG02"
+        },
+        {
+          "id": "L013",
+          "kind": "dialogue",
+          "text": "「這些部隊都沒了？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L014",
+          "kind": "dialogue",
+          "text": "「不一定。可能撤走了，也可能失去聯絡。我只能確定我們不知道他們在哪裡。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L015",
+          "kind": "dialogue",
+          "text": "「莎莉雅呢？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L016",
+          "kind": "dialogue",
+          "text": "「第三團先前已經出發攔截。目前還沒有新的可信回報。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L017",
+          "kind": "narration",
+          "text": "奧莉薇雅沉默了一會兒。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L018",
+          "kind": "caption",
+          "text": "奧莉薇雅先回應什麼？",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "C02_1",
+          "text": "繼續確認我哥哥的消息。",
+          "next": "EP10_TOWER_ACT01_COMMON_SC02_C02_1",
+          "effects": []
+        },
+        {
+          "id": "C02_2",
+          "text": "先把確定與不確定的消息分開。",
+          "next": "EP10_TOWER_ACT01_COMMON_SC02_C02_2",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG01",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC02_C02_1",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "東線急報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「繼續確認我哥哥的消息。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「其他失聯部隊也一樣，能確認多少就確認多少。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC02_MERGE"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC02_C02_2",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "東線急報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「先把確定與不確定的消息分開。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「我哥哥的情況也照這個標準處理。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC02_MERGE"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC02_MERGE",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "東線急報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「我會繼續核對。沒有來源的消息不會列成確定事項。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「好。也別讓宮裡先替我哥哥辦喪禮，他本人還沒同意呢。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「以王儲殿下的個性，他大概會對這個程序提出異議。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "text": "兩人都沒有笑太久。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「塔馬拉到了嗎？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「正在過來。她今天恐怕也沒有什麼好消息。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「那就一起聽吧。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "text": "地圖上東方大片區域只剩下未能確認的標記。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC03"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC03",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "無法容納的城市",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "王都守備崗位，稍早。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "民兵將飲水送給排隊的居民，另一人拿著名冊來回核對。臨時安置區的毯子已經所剩不多。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "text": "一名民兵坐在木箱旁，匆匆吃完手裡的麵包，便起身接替同僚。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "text": "塔馬拉推門進來，把一疊報告放在桌上。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「先說好，我今天不是來要新工作的。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「放心，我也沒有多的人可以分給妳。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「那妳還真會安慰人。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "text": "她拉開椅子坐下。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「安置點快滿了，城內糧價也開始往上跑。現在連原本住在王都的人都在問，出城要不要另外申請。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉"
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「守備的人手呢？」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L011",
+          "kind": "dialogue",
+          "text": "「人手原本就不夠，我現在只能靠現有的值勤安排撐著。再多的，我可沒辦法保證。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "when": {
+            "path": "clear.tamara",
+            "op": "eq",
+            "value": 0
+          }
+        },
+        {
+          "id": "L012",
+          "kind": "dialogue",
+          "text": "「原本願意配合的人還在，不過輪班已經很吃緊了。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "when": {
+            "all": [
+              {
+                "path": "clear.tamara",
+                "op": "gte",
+                "value": 1
+              },
+              {
+                "path": "clear.tamara",
+                "op": "lte",
+                "value": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "L013",
+          "kind": "dialogue",
+          "text": "「城防跟安置目前還能分開處理，但再多一批人就很難說了。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "when": {
+            "all": [
+              {
+                "path": "clear.tamara",
+                "op": "gte",
+                "value": 3
+              },
+              {
+                "path": "clear.tamara",
+                "op": "lte",
+                "value": 4
+              }
+            ]
+          }
+        },
+        {
+          "id": "L014",
+          "kind": "dialogue",
+          "text": "「家族跟民兵那邊還能協調輪值，暫時有餘裕。不過物資可不會自己長出來。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "when": {
+            "all": [
+              {
+                "path": "clear.tamara",
+                "op": "gte",
+                "value": 5
+              },
+              {
+                "path": "clear.tamara",
+                "op": "lte",
+                "value": 6
+              }
+            ]
+          }
+        },
+        {
+          "id": "L015",
+          "kind": "dialogue",
+          "text": "「而且不是把人填進名冊就算有人值勤。人要吃飯、睡覺，有些人還得回家照顧家人。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉"
+        },
+        {
+          "id": "L016",
+          "kind": "dialogue",
+          "text": "「我知道。妳先別替我答應那些還做不到的事情。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L017",
+          "kind": "dialogue",
+          "text": "「這句我喜歡。麻煩妳也跟其他官員講一遍。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉"
+        },
+        {
+          "id": "L018",
+          "kind": "caption",
+          "text": "奧莉薇雅如何回應塔馬拉？",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [
+        {
+          "id": "C03_1",
+          "text": "辛苦妳了，塔馬拉。",
+          "next": "EP10_TOWER_ACT01_COMMON_SC03_C03_1",
+          "effects": []
+        },
+        {
+          "id": "C03_2",
+          "text": "妳先照現有的能力處理。",
+          "next": "EP10_TOWER_ACT01_COMMON_SC03_C03_2",
+          "effects": []
+        }
+      ],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG01",
+      "choiceMode": "DIALOGUE_FLAVOR"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC03_C03_1",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "無法容納的城市",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「辛苦妳了，塔馬拉。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「我知道這份工作不是光靠一張命令就能完成的。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC03_MERGE"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC03_C03_2",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "無法容納的城市",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「妳先照現有的能力處理。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「做不到的部分就如實回報，不需要替誰把報告寫漂亮。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC03_MERGE"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC03_MERGE",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "無法容納的城市",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「嗯。現有的工作我會繼續處理，下一份報告再送過來。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "芬利將三份不同用途的報告分開。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「軍事、安置、民生。三份表，卻在搶同一批人跟物資。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「那就先把實際缺多少弄清楚。至少別讓我們自己把數字算重複了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "text": "塔馬拉起身，整理披肩。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「我得回去了。外面還有人等著交班。」",
+          "visual": "SCENE",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "門關上後，奧莉薇雅看著桌上那疊尚未處理的報告。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG02",
+      "next": "EP10_TOWER_ACT01_COMMON_SC04"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC04",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "瓦肯的訊息",
+      "pov": "ALINDA",
+      "cast": [
+        "ALINDA",
+        "GERHARD"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "卡巴剛得，瓦肯家族所在之處。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "艾琳達來到父親格哈德面前。遠方傳來人員搬運物資的聲音。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「東方的消息，妳也聽到了吧？」",
+          "visual": "SCENE",
+          "speaker": "GERHARD",
+          "speakerLabel": "格哈德"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「嗯。還有很多地方沒有確切的回報。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「那就先照妳能確認的情況處理。別讓傳聞替妳做決定。」",
+          "visual": "SCENE",
+          "speaker": "GERHARD",
+          "speakerLabel": "格哈德"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "text": "艾琳達點頭。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "格哈德將龍喉探針交付給她。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "text": "艾琳達接下龍喉探針，確認父親的交付。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG02"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「去忙妳的吧。這裡還有事情要處理。」",
+          "visual": "SCENE",
+          "speaker": "GERHARD",
+          "speakerLabel": "格哈德"
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「好。您也別太勉強自己。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L011",
+          "kind": "dialogue",
+          "text": "「知道了。」",
+          "visual": "SCENE",
+          "speaker": "GERHARD",
+          "speakerLabel": "格哈德"
+        },
+        {
+          "id": "L012",
+          "kind": "narration",
+          "text": "艾琳達離開。格哈德仍在世，家族的日常工作仍在繼續。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "directions": [
+        {
+          "beforeSegment": 7,
+          "cue": "SOURCE_REQUIRED",
+          "text": "**交付接口：**若現行格哈德生前交付正文已存在，優先引用該正文替換本段交付演出，不重播、不重複發放道具或 CLEAR。未知原案標 SOURCE_REQUIRED；下文為本次新撰候選過場。"
+        }
+      ],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG01",
+      "next": "EP10_TOWER_ACT01_COMMON_SC04_OLIVIA"
+    },
+    {
+      "id": "EP10_TOWER_ACT01_COMMON_SC04_OLIVIA",
+      "chapter": "EP10",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "瓦肯的訊息",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep10/act01/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP10_ACT01",
+      "availableWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "TOWER"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      },
+                      {
+                        "any": [
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "HELD"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "NO_OFFER"
+                          },
+                          {
+                            "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                            "op": "eq",
+                            "value": "UNSET"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "knowledge": {
+        "knows": [
+          "以劇本當下可確認的東方回報與角色所知為準。"
+        ],
+        "withheld": [
+          "艾維斯及莎莉雅生死尚未確認；龍喉探針交付不等於遺物或事件結算。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "轉回王都，東北塔。稍後。",
+          "visual": "SCENE",
+          "cg": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG03"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "芬利將一份瓦肯方面的例行訊息交給奧莉薇雅。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「卡巴剛得那邊也在確認東方的消息。這是目前收到的回報。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "text": "奧莉薇雅翻閱文件。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「至少還有人在回報。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「是啊。現在連這句話都算好消息了。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "窗外傳來城鐘。街道上仍有人推著貨車，也有人背著行囊往城門走去。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "text": "奧莉薇雅把文件放回桌上。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「下一份東線消息到了，就直接拿給我。不管什麼時候。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅"
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「好。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L011",
+          "kind": "caption",
+          "text": " ",
+          "visual": "BLACK"
+        }
+      ],
+      "choices": [],
+      "directions": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "cg": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG03",
+      "completion": {
+        "title": "第一幕完 · Children of Men",
+        "scope": "ACT",
+        "policy": "NO_SCORING",
+        "nextChapterId": "EP10",
+        "pendingLabel": "第二幕 · 第三騎士團的終末 · 敬請期待"
       }
     }
   ]

@@ -13,6 +13,7 @@ import {
   markRead,
 } from '../../../../packages/narrative-core/engine';
 import { createCampaign } from '../../../../packages/narrative-core/campaign';
+import { sceneInCampaignEdition } from '../../../../packages/narrative-core/directory';
 import { reviewedHistoryText } from '../../../../packages/narrative-core/reader-text';
 import { CoverIdSchema, CoverRouteSchema } from '../engine/covers';
 export const SettingsSchema = z
@@ -177,7 +178,10 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
     } else if (typeof state.flags[k] !== typeof v.initial) throw Error(`旗標型別不相容：${k}`);
   }
   const restoredScene = story.scenes[state.currentSceneId];
-  if (!chapterEntryAllowed(story, state, restoredScene.chapter))
+  if (
+    !chapterEntryAllowed(story, state, restoredScene.chapter) ||
+    !sceneInCampaignEdition(story, state, restoredScene)
+  )
     throw Error('存檔世界線與劇情不一致，請載入對應路線的進度。');
   const routeGate = restoredScene.availableWhen;
   if (

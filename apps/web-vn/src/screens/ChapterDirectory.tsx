@@ -42,7 +42,7 @@ export function ChapterDirectory({
   const chapters = chapterDirectory(story, [...meta.read, ...view.readSegments], view, route);
   const available = navigableScenes(story, view, unlocked, route);
   const routeViews = showAllRoutes
-    ? (['SACRED', 'WORLD'] as const).map((worldline) => {
+    ? (['SACRED', 'WORLD', 'TOWER'] as const).map((worldline) => {
         const saved = readingStates[worldline];
         return {
           route: worldline,
@@ -74,7 +74,7 @@ export function ChapterDirectory({
           <span>STORY CONTENTS</span>
           <p>
             {unlocked
-              ? '直接點選要讀的小節。兩條世界線各自保留本次閱讀進度。'
+              ? '直接點選要讀的小節。各路線獨立保留本次閱讀進度。'
               : '依章節、幕與小節閱讀。切換前會保存目前進度，已選路線保持不變。'}
           </p>
         </div>
@@ -101,7 +101,12 @@ export function ChapterDirectory({
               onChange={(event) => {
                 const value = event.target.value;
                 setFilter(
-                  value === 'SACRED' || value === 'WORLD' || value === 'CURRENT' ? value : undefined
+                  value === 'SACRED' ||
+                    value === 'WORLD' ||
+                    value === 'TOWER' ||
+                    value === 'CURRENT'
+                    ? value
+                    : undefined
                 );
               }}
             >
@@ -109,6 +114,7 @@ export function ChapterDirectory({
               {!readingSession && <option value="CURRENT">目前進度</option>}
               <option value="SACRED">{readingRoutes.SACRED}</option>
               <option value="WORLD">{readingRoutes.WORLD}</option>
+              <option value="TOWER">{readingRoutes.TOWER}</option>
             </select>
           </label>
           {readingSession && (

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.32.0-ep10-star-act01.reader-v1",
+  "version": "0.33.0-ep10-tower-act01.reader-v1",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -181,6 +181,102 @@
                 ]
               }
             ]
+          },
+          {
+            "any": [
+              {
+                "all": [
+                  {
+                    "path": "politicalRoute",
+                    "op": "eq",
+                    "value": "WORLD"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "eq",
+                    "value": 0
+                  },
+                  {
+                    "any": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "TOWER"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "path": "politicalRoute",
+                    "op": "eq",
+                    "value": "SACRED"
+                  },
+                  {
+                    "any": [
+                      {
+                        "all": [
+                          {
+                            "path": "tarotRoute",
+                            "op": "eq",
+                            "value": "NONE"
+                          },
+                          {
+                            "any": [
+                              {
+                                "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                                "op": "eq",
+                                "value": "HELD"
+                              },
+                              {
+                                "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                                "op": "eq",
+                                "value": "NO_OFFER"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "all": [
+                          {
+                            "path": "tarotRoute",
+                            "op": "eq",
+                            "value": "TOWER"
+                          },
+                          {
+                            "any": [
+                              {
+                                "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                                "op": "eq",
+                                "value": "HELD"
+                              },
+                              {
+                                "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                                "op": "eq",
+                                "value": "NO_OFFER"
+                              },
+                              {
+                                "path": "flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE",
+                                "op": "eq",
+                                "value": "UNSET"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -205,6 +301,11 @@
               "path": "politicalRoute",
               "op": "eq",
               "value": "WORLD"
+            },
+            {
+              "path": "clear.shalia",
+              "op": "gte",
+              "value": 1
             },
             {
               "path": "tarotRoute",

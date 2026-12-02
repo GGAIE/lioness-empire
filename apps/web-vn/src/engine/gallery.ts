@@ -1,7 +1,7 @@
 import type { Condition, Story } from '../../../../packages/narrative-core/schema';
-import { actName, actTitle } from '../../../../packages/narrative-core/directory';
+import { actName, actTitle, isTowerScene } from '../../../../packages/narrative-core/directory';
 
-export type GalleryRoute = 'COMMON' | 'SACRED' | 'WORLD';
+export type GalleryRoute = 'COMMON' | 'SACRED' | 'WORLD' | 'TOWER';
 const routes = ['SACRED', 'WORLD'] as const;
 
 // Other flags describe variants within a route, not separate gallery categories.
@@ -30,8 +30,11 @@ export function galleryEntries(story: Story) {
   for (const scene of Object.values(story.scenes)) {
     if (scene.status === 'DEMO_ONLY') continue;
     const permitted = possibleRoutes(scene.availableWhen);
-    const route: GalleryRoute =
-      permitted.size === 1 ? ([...permitted][0] as GalleryRoute) : 'COMMON';
+    const route: GalleryRoute = isTowerScene(scene)
+      ? 'TOWER'
+      : permitted.size === 1
+        ? ([...permitted][0] as GalleryRoute)
+        : 'COMMON';
     const ids = new Set([
       scene.cg,
       ...scene.segments.map((s) => s.cg),

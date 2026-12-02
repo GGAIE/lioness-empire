@@ -1,0 +1,100 @@
+{
+  "archive": "LE_EP10_TOWER_ACT01_9CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_Tower_EP10_ACT01_Full_Startup_v1.0.zip",
+  "sourceChecksums": {
+    "00_README.md": "914dd195abb1d0f6d7205e207aace721e19fa9ceddbdeae763348dd51357a7e4",
+    "01_FULL_SCRIPT_ZH.md": "88673ccd9c36691ec100126111b7afa6fb9ea8fa1aa743c7134bf3122a6ebd45",
+    "02_CG_PROMPTS_EN.md": "17377dc9e0546b1a29aac7d94fc21ce1f70d38511e99150864069c5489838329",
+    "03_CODEX_START.md": "f38b35ab62547cbdf9838def47e8996707bc1f7c7e3abac65d0346b7219a8cf2",
+    "04_QA.md": "1650803ffdeafd19c46fa62ae5287cb36638c2e1785378be30f295a2b8b7b12c",
+    "cg_manifest.csv": "1f3496a0c291bddbe880221e745d70acf4562131de8fd000374d64a4837bd2ba",
+    "scene_contract.json": "33e7a6b5eb4935976dbd19fc2803e73fe44fe78d8830a07b784b390e14fd163a"
+  },
+  "images": [
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG01",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC01",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC01_CG01.png",
+      "label": "東門難民全景",
+      "sha256": "f4ce74fe23a8f0b4bc9e77f9ec35d549331b05c99ad48c2896942a4eb00a90e6",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC01_CG02",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC01",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC01_CG02.png",
+      "label": "安置點問候",
+      "sha256": "daae00e182bab909afbe1decba9183fc1eb17bbd9b7d955ff46e970a842c738d",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG01",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC02",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC02_CG01.png",
+      "label": "東北塔戰報",
+      "sha256": "3086b98575885a907f4a9712a44655596d3a7442fe45c0f65da6ae77e94bc96a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC02_CG02",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC02",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC02_CG02.png",
+      "label": "失聯的標記",
+      "sha256": "92b5a60ba704b068be364bc564dc0e12abe70ac491e52770548bd741b0fed999",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG01",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC03",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC03_CG01.png",
+      "label": "仍在值勤的民兵",
+      "sha256": "18290844cfd30885b683c8191b1d23ecd31dd13a2b0f7c601ed790c2d6599fa6",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC03_CG02",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC03",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC03_CG02.png",
+      "label": "塔馬拉的報告",
+      "sha256": "432515e40a73e72077309370d9e56e7b16c78266116a3024d9192d9f33b96072",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG01",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC04",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG01.png",
+      "label": "瓦肯父女",
+      "sha256": "17091435f2ad5ac133ca10c2e222910ff7e1ff91c43798f251e02b3039a03cbd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG02",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC04",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG02.png",
+      "label": "龍喉探針交付",
+      "sha256": "ab8fd54e39c6610fb5561ce2bf0927fb4aca6d17bb722f1d4c411668da5385dd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG03",
+      "scene": "EP10_TOWER_ACT01_COMMON_SC04",
+      "path": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG03.png",
+      "label": "仍有人回報",
+      "sha256": "440377c758f58bcce2940977712aa18dfb7531c9a5a29135f444d55f211a344c",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "notes": [
+    "九張由使用者補交，含原標 SOURCE_REQUIRED 的兩張格哈德／探針 CG；未重製。",
+    "舊版格哈德正式交付逐字稿未找到，使用此次新撰候選過場，無任何獎勵或旗標寫入。"
+  ]
+}

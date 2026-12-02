@@ -37,7 +37,9 @@ function sacredClose(outcome = 'DISPATCHED') {
       s.id.includes('_ACT05_SC02_S_') &&
       s.completion?.scope === 'CHAPTER' &&
       s.id.includes('_DEFENSE') === false &&
-      (outcome === 'DISPATCHED' ? s.completion?.nextSceneId === entry : !s.completion?.nextSceneId)
+      (outcome === 'DISPATCHED'
+        ? s.completion?.nextSceneId === entry
+        : s.completion?.nextSceneId === 'EP10_TOWER_ACT01_COMMON_SC01')
   )!;
   const state = initialState({ ...story, manifest: { ...story.manifest, start: end.id } });
   state.politicalRoute = state.campaign!.politicalRoute = 'SACRED';
@@ -84,10 +86,10 @@ it('continues a Sacred dispatch save once at the authored fee and preserves the 
   expect(continueChapter(story, save).tarotRoute).toBe('STAR');
 });
 
-it('allows direct free reading and leaves held and no-offer campaign saves at their own conclusion', () => {
+it('allows direct free reading and routes held and no-offer campaign saves to Tower', () => {
   for (const outcome of ['HELD', 'NO_OFFER']) {
     const close = sacredClose(outcome);
-    expect(completionTarget(story, close)).toBeUndefined();
+    expect(completionTarget(story, close)).toBe('EP10_TOWER_ACT01_COMMON_SC01');
     expect(completionTarget(story, { ...close, tarotRoute: 'STAR' })).toBeUndefined();
     expect(navigableScenes(story, markRead(story, close)).has(entry)).toBe(false);
   }

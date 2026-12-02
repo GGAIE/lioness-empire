@@ -32,6 +32,11 @@ const externalClearInputs: Readonly<Partial<Record<string, keyof GameState['clea
   EP10: 'shalia',
 };
 
+function isTamaraTextCondition(c: Condition): boolean {
+  if ('all' in c) return c.all.every(isTamaraTextCondition);
+  return 'path' in c && c.path === 'clear.tamara' && ['eq', 'gte', 'lte'].includes(c.op);
+}
+
 const effectsOf = (s: Scene): Effect[] => [
   ...s.choices.flatMap((c) => [
     ...c.effects,
@@ -112,16 +117,36 @@ export function independentChapters(story: Story): Set<string> {
     )
       continue;
     const local = (id?: string) => !id || story.scenes[id]?.chapter === chapter.id;
+    const permittedEntry = (condition: Condition): boolean => {
+      if (chapter.id === 'EP10') {
+        if ('all' in condition) return condition.all.every(permittedEntry);
+        if ('any' in condition) return condition.any.every(permittedEntry);
+        if (!('path' in condition)) return false;
+        if (condition.path === 'tarotRoute')
+          return (
+            condition.op === 'eq' &&
+            ['NONE', 'STAR', 'CHARIOT', 'TOWER'].includes(String(condition.value))
+          );
+        if (condition.path === 'clear.shalia') return ['eq', 'gte'].includes(condition.op);
+        if (condition.path === 'flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE')
+          return (
+            condition.op === 'eq' &&
+            condition.value !== undefined &&
+            (
+              externalFlagInputs.EP10.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE as readonly FlagValue[]
+            ).includes(condition.value)
+          );
+      }
+      return (
+        'path' in condition &&
+        condition.path === 'politicalRoute' &&
+        condition.op === 'eq' &&
+        ['SACRED', 'WORLD'].includes(String(condition.value))
+      );
+    };
     if (
       independentEntryScenes(story, chapter.id).some(
-        (s) =>
-          s.availableWhen &&
-          !(
-            'path' in s.availableWhen &&
-            s.availableWhen.path === 'politicalRoute' &&
-            s.availableWhen.op === 'eq' &&
-            ['SACRED', 'WORLD'].includes(String(s.availableWhen.value))
-          )
+        (s) => s.availableWhen && !permittedEntry(s.availableWhen)
       )
     )
       continue;
@@ -152,6 +177,8 @@ export function independentChapters(story: Story): Set<string> {
           : 'not' in c
             ? ownCondition(c.not)
             : c.path === 'politicalRoute' ||
+              (['EP10', 'EP_INTERLUDE_EAST_ALARM'].includes(chapter.id) &&
+                c.path === 'tarotRoute') ||
               (!!clearInput && c.path === `clear.${clearInput}`) ||
               (c.path.startsWith('flags.') &&
                 (ownFlag(c.path.slice(6)) || inputs.includes(c.path.slice(6)))));
@@ -190,6 +217,7 @@ export function independentChapters(story: Story): Set<string> {
         s.next,
         s.conditionalNext?.next,
         s.completion?.nextSceneId,
+        s.completion?.alternateNext?.next,
         ...s.choices.map((c) => c.next),
       ].filter((x): x is string => !!x && local(x));
       if (!next.every(acyclic)) return false;
@@ -219,7 +247,14 @@ export function independentChapters(story: Story): Set<string> {
           ownCondition(s.imageWhen) &&
           (s.cgWhen ?? []).every((p) => ownCondition(p.when)) &&
           ownCondition(s.availableWhen) &&
-          s.segments.every((p) => ownCondition(p.when)) &&
+          s.segments.every(
+            (p) =>
+              ownCondition(p.when) ||
+              (chapter.id === 'EP10' &&
+                s.id.startsWith('EP10_TOWER_') &&
+                !!p.when &&
+                isTamaraTextCondition(p.when))
+          ) &&
           local(s.next) &&
           (local(s.completion?.nextSceneId) ||
             (s.completion?.scope === 'CHAPTER' &&
@@ -303,6 +338,7 @@ export function independentEntryStates(story: Story, chapter: string) {
       s.next,
       s.conditionalNext?.next,
       s.completion?.nextSceneId,
+      s.completion?.alternateNext?.next,
       ...s.choices.map((c) => c.next),
     ].filter((id): id is string => !!id);
     const total = own + Math.max(0, ...next.map(bound));
@@ -320,13 +356,16 @@ export function independentEntryStates(story: Story, chapter: string) {
     clearCap === undefined ? [undefined] : Array.from({ length: clearCap + 1 }, (_, i) => i);
   const entry = story.manifest.chapters.find((c) => c.id === chapter);
   const parent = entry?.interludeAfter ?? entry?.entryAfter;
+  const incoming = Object.values(story.scenes).filter(
+    (s) => s.completion?.nextChapterId === chapter
+  );
   return independentEntryScenes(story, chapter).flatMap((scene) => {
     const condition = scene.availableWhen;
-    const route =
-      condition && 'value' in condition ? (condition.value as 'SACRED' | 'WORLD') : 'NONE';
     const states = [];
     const routes: Array<'NONE' | 'SACRED' | 'WORLD'> = condition
-      ? [route]
+      ? 'path' in condition && condition.path === 'politicalRoute'
+        ? [condition.value as 'SACRED' | 'WORLD']
+        : ['SACRED', 'WORLD']
       : ['NONE', 'SACRED', 'WORLD'];
     for (const entryRoute of routes)
       for (let points = 0; points <= budget; points++)
@@ -344,7 +383,20 @@ export function independentEntryStates(story: Story, chapter: string) {
               Object.assign(state.flags, flags);
               if (clearInput && clear !== undefined) state.clear[clearInput] = clear;
               if (parent) state.readChapters.push(parent);
-              if (!chapterEntryAllowed(story, state, chapter)) continue;
+              if (
+                !chapterEntryAllowed(story, state, chapter) ||
+                (condition && !evaluate(state, condition))
+              )
+                continue;
+              if (chapter === 'EP10') {
+                const matching = incoming.find(
+                  (from) =>
+                    from.completion?.nextChapterId === chapter &&
+                    (!from.availableWhen || evaluate(state, from.availableWhen)) &&
+                    completionTarget(story, { ...state, currentSceneId: from.id }) === scene.id
+                );
+                if (!matching) continue;
+              }
               const opening = entry?.entryEffects;
               states.push(
                 opening && evaluate(state, opening.when)
@@ -365,7 +417,14 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
       continue;
     const target = story.scenes[end.nextSceneId];
     const condition = target.availableWhen;
-    const route = condition && 'value' in condition ? condition.value : 'NONE';
+    const route =
+      end.nextChapterId === 'EP10'
+        ? from.id.includes('_SC02_W')
+          ? 'WORLD'
+          : 'SACRED'
+        : condition && 'value' in condition
+          ? condition.value
+          : 'NONE';
     if (!['SACRED', 'WORLD', 'NONE'].includes(String(route)))
       throw Error('Unsupported independent entry');
     const entry = story.manifest.chapters.find((c) => c.id === end.nextChapterId);
@@ -377,50 +436,62 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
         continue;
       }
       for (const entryFlags of flagInputStates(end.nextChapterId))
-        for (const points of new Set([0, Math.max(0, cost - 1), cost, cost + 1, 50])) {
-          const state = initialState({ ...story, manifest: { ...story.manifest, start: from.id } });
-          state.politicalRoute = route as 'SACRED' | 'WORLD' | 'NONE';
-          Object.assign(state.flags, entryFlags);
-          state.campaign!.politicalRoute = state.politicalRoute;
-          state.campaign!.politicalPoints = points;
-          state.campaign!.unrest = unrest;
-          state.currentSegmentIndex = visibleSegments(story, state).length - 1;
-          const read = markRead(story, state);
-          if (!completionTarget(story, read)) continue;
-          checks++;
-          try {
-            const next = continueChapter(story, read);
-            if (points < cost) throw Error('Entry allowed with insufficient points');
-            const receipts = next.campaign!.upkeep.filter((r) => r.chapter === end.nextChapterId);
-            const exhaustion = story.manifest.resourceExhaustionEnding;
-            const depleted = !!exhaustion && cost > 0 && points === cost;
-            const opening = entry?.entryEffects;
-            const afterEntry =
-              !depleted && opening && evaluate(read, opening.when)
-                ? applyEffects(read, opening.effects)
-                : read;
-            const expectedFlags = depleted
-              ? { ...read.flags, [exhaustion!.flag]: true }
-              : afterEntry.flags;
+        for (const shalia of end.nextChapterId === 'EP10' ? [0, 1] : [undefined])
+          for (const points of new Set([0, Math.max(0, cost - 1), cost, cost + 1, 50])) {
+            const state = initialState({
+              ...story,
+              manifest: { ...story.manifest, start: from.id },
+            });
+            state.politicalRoute = route as 'SACRED' | 'WORLD' | 'NONE';
+            Object.assign(state.flags, entryFlags);
+            if (shalia !== undefined) state.clear.shalia = shalia;
             if (
-              next.currentSceneId !== (depleted ? exhaustion!.scene : target.id) ||
-              next.campaign!.politicalPoints !== points - cost ||
-              next.campaign!.unrest !== unrest ||
-              receipts.length !== (interlude ? 0 : 1) ||
-              (!interlude && receipts[0]?.cost !== cost) ||
-              enterPlayerChapter(story, next, end.nextChapterId).campaign!.politicalPoints !==
-                points - cost ||
-              JSON.stringify(next.flags) !== JSON.stringify(expectedFlags) ||
-              next.tarotRoute !== afterEntry.tarotRoute ||
-              next.campaign!.tarotRoute !== afterEntry.campaign!.tarotRoute ||
-              JSON.stringify(next.clear) !== JSON.stringify(afterEntry.clear)
+              end.nextChapterId === 'EP10' &&
+              from.availableWhen &&
+              !evaluate(state, from.availableWhen)
             )
-              throw Error('Entry changed progress or applied the wrong fee');
-          } catch (e) {
-            if (!(points < cost && String(e).includes('點數不足處理尚未定案')))
-              errors.push(`${from.id}: unrest=${unrest}, points=${points}: ${String(e)}`);
+              continue;
+            state.campaign!.politicalRoute = state.politicalRoute;
+            state.campaign!.politicalPoints = points;
+            state.campaign!.unrest = unrest;
+            state.currentSegmentIndex = visibleSegments(story, state).length - 1;
+            const read = markRead(story, state);
+            const destination = completionTarget(story, read);
+            if (!destination) continue;
+            checks++;
+            try {
+              const next = continueChapter(story, read);
+              if (points < cost) throw Error('Entry allowed with insufficient points');
+              const receipts = next.campaign!.upkeep.filter((r) => r.chapter === end.nextChapterId);
+              const exhaustion = story.manifest.resourceExhaustionEnding;
+              const depleted = !!exhaustion && cost > 0 && points === cost;
+              const opening = entry?.entryEffects;
+              const afterEntry =
+                !depleted && opening && evaluate(read, opening.when)
+                  ? applyEffects(read, opening.effects)
+                  : read;
+              const expectedFlags = depleted
+                ? { ...read.flags, [exhaustion!.flag]: true }
+                : afterEntry.flags;
+              if (
+                next.currentSceneId !== (depleted ? exhaustion!.scene : destination) ||
+                next.campaign!.politicalPoints !== points - cost ||
+                next.campaign!.unrest !== unrest ||
+                receipts.length !== (interlude ? 0 : 1) ||
+                (!interlude && receipts[0]?.cost !== cost) ||
+                enterPlayerChapter(story, next, end.nextChapterId).campaign!.politicalPoints !==
+                  points - cost ||
+                JSON.stringify(next.flags) !== JSON.stringify(expectedFlags) ||
+                next.tarotRoute !== afterEntry.tarotRoute ||
+                next.campaign!.tarotRoute !== afterEntry.campaign!.tarotRoute ||
+                JSON.stringify(next.clear) !== JSON.stringify(afterEntry.clear)
+              )
+                throw Error('Entry changed progress or applied the wrong fee');
+            } catch (e) {
+              if (!(points < cost && String(e).includes('點數不足處理尚未定案')))
+                errors.push(`${from.id}: unrest=${unrest}, points=${points}: ${String(e)}`);
+            }
           }
-        }
     }
   }
   return { chapters: [...chapters], checks, errors };
@@ -430,7 +501,7 @@ export function independentEntryScenes(story: Story, chapter: string): Scene[] {
   const incoming = new Set(
     Object.values(story.scenes)
       .filter((s) => s.chapter !== chapter && s.completion?.nextChapterId === chapter)
-      .map((s) => s.completion?.nextSceneId)
+      .flatMap((s) => [s.completion?.nextSceneId, s.completion?.alternateNext?.next])
   );
   return Object.values(story.scenes).filter((s) => s.chapter === chapter && incoming.has(s.id));
 }

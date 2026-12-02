@@ -35,14 +35,27 @@ export function sceneScripture(scene: Scene) {
   return sceneVerses[key]?.[scene.title];
 }
 
-export const readingRoutes = { SACRED: '神聖線', WORLD: '世界線' } as const;
+// Tower's common narrative has an independent free-reading session, not a new political route.
+export const readingRoutes = { SACRED: '神聖線', WORLD: '世界線', TOWER: '高塔線' } as const;
+export const isTowerScene = (scene: Scene) => scene.id.startsWith('EP10_TOWER_');
+export function sceneActTitle(scene: Scene, politicalRoute: string) {
+  return actTitle(scene.chapter, scene.act, isTowerScene(scene) ? 'TOWER' : politicalRoute);
+}
+export function sceneInCampaignEdition(story: Story, state: GameState, scene: Scene): boolean {
+  if (scene.chapter !== 'EP10') return true;
+  const tower = story.scenes.EP10_TOWER_ACT01_COMMON_SC01;
+  const isTower = !!tower?.availableWhen && evaluate(state, tower.availableWhen);
+  return isTowerScene(scene) === isTower;
+}
 export type ReadingRoute = keyof typeof readingRoutes;
 export type ReadingSession = ReadingRoute | 'SHARED';
 
 export function initialReadingState(story: Story, route: ReadingRoute): GameState {
   const state = initialState(story);
-  state.politicalRoute = route;
-  if (state.campaign) state.campaign.politicalRoute = route;
+  const politicalRoute = route === 'TOWER' ? 'SACRED' : route;
+  state.politicalRoute = politicalRoute;
+  if (state.campaign) state.campaign.politicalRoute = politicalRoute;
+  if (route === 'TOWER') state.flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE = 'HELD';
   return state;
 }
 
@@ -58,6 +71,8 @@ function hasReadingRoute(condition: Condition, route: ReadingRoute): boolean {
 }
 
 export function sceneOnReadingRoute(scene: Scene, route: ReadingRoute): boolean {
+  if (route === 'TOWER') return isTowerScene(scene);
+  if (isTowerScene(scene)) return false;
   return !!scene.availableWhen && hasReadingRoute(scene.availableWhen, route);
 }
 
@@ -97,7 +112,9 @@ export function chapterDirectory(
       const scenes = Object.values(story.scenes).filter(
         (s) =>
           s.chapter === ch.id &&
-          (!route || sceneOnReadingRoute(s, route)) &&
+          (route
+            ? sceneOnReadingRoute(s, route)
+            : !state || sceneInCampaignEdition(story, state, s)) &&
           (!state ||
             !s.availableWhen ||
             evaluate(state, s.availableWhen) ||
@@ -112,7 +129,8 @@ export function chapterDirectory(
       const acts = actIds.map((id): DirectoryAct => {
         const number = Number(id.replace('ACT', ''));
         const authored = scenes.filter((s) => s.act === id);
-        const title = actTitle(ch.id, id, route ?? state?.politicalRoute) ?? '未命名篇章';
+        const titleRoute = route ?? (authored.some(isTowerScene) ? 'TOWER' : state?.politicalRoute);
+        const title = actTitle(ch.id, id, titleRoute) ?? '未命名篇章';
         const groups = new Map<number, Scene[]>();
         for (const [index, scene] of authored.entries()) {
           const n = scene.sceneNumber ?? index + 1;
@@ -220,6 +238,7 @@ export function navigableScenes(
       !scene ||
       scene.status === 'DEMO_ONLY' ||
       reached.has(id) ||
+      !sceneInCampaignEdition(story, state, scene) ||
       (scene.availableWhen && !evaluate(state, scene.availableWhen))
     )
       return;
@@ -258,12 +277,15 @@ export function navigableScenes(
         // Chapters whose opening differs by worldline have two authored roots.
         // Use the matching opening rather than exposing another route's text.
         const matching =
-          entry?.availableWhen && !evaluate(state, entry.availableWhen)
+          entry &&
+          (!sceneInCampaignEdition(story, state, entry) ||
+            (entry.availableWhen && !evaluate(state, entry.availableWhen)))
             ? Object.values(story.scenes).find(
                 (s) =>
                   s.chapter === c.id &&
                   s.act === entry.act &&
                   s.sceneNumber === entry.sceneNumber &&
+                  sceneInCampaignEdition(story, state, s) &&
                   s.availableWhen &&
                   evaluate(state, s.availableWhen)
               )
@@ -285,7 +307,13 @@ export function openDirectorySection(
     state.flags[story.manifest.resourceExhaustionEnding.flag] === true
   )
     throw Error('這段歷史已經結束，請開始新遊戲或讀取先前存檔。');
-  if (route && (!unlocked || state.politicalRoute !== route))
+  if (
+    route &&
+    (!unlocked ||
+      (route === 'TOWER'
+        ? !isTowerScene(story.scenes[id]) || state.politicalRoute === 'NONE'
+        : state.politicalRoute !== route))
+  )
     throw Error('請先開啟對應世界線的自由閱讀。');
   if (!navigableScenes(story, state, unlocked, route).has(id))
     throw Error('請先完成前一小節的選擇。');

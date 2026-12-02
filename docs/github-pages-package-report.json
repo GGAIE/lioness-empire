@@ -1,10 +1,10 @@
 {
-  "contentVersion": "0.32.0-ep10-star-act01.reader-v1",
+  "contentVersion": "0.33.0-ep10-tower-act01.reader-v1",
   "mode": "pages",
   "quality": 95,
   "resizing": false,
-  "totalBytes": 965057075,
-  "files": 1721,
+  "totalBytes": 973461858,
+  "files": 1733,
   "assets": [
     {
       "source": "assets/audio/bgm/ledger-of-the-lioness.mp3",
@@ -16659,6 +16659,96 @@
       "bytes": 452806,
       "sourceSha256": "d9d30f6b4041ce7392e5e7d9821bff5299b66a79f276e326bb41d87d0997080b",
       "sha256": "e65eed8f201903ed89eb4c067479059eb0f9cf74a307574ebc881320d689df99",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC01_CG01.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC01_CG01.webp",
+      "originalBytes": 3838128,
+      "bytes": 873324,
+      "sourceSha256": "f4ce74fe23a8f0b4bc9e77f9ec35d549331b05c99ad48c2896942a4eb00a90e6",
+      "sha256": "7a5675b693e8da11b41783ff7ab31862a2f0e5e5176b18b7be4f0e4d03d45bc9",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC01_CG02.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC01_CG02.webp",
+      "originalBytes": 3563763,
+      "bytes": 740334,
+      "sourceSha256": "daae00e182bab909afbe1decba9183fc1eb17bbd9b7d955ff46e970a842c738d",
+      "sha256": "9f0ba83bc511dc867564526641a6313a680d278d76f96d6e920175bc4f5ef599",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC02_CG01.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC02_CG01.webp",
+      "originalBytes": 3092324,
+      "bytes": 606028,
+      "sourceSha256": "3086b98575885a907f4a9712a44655596d3a7442fe45c0f65da6ae77e94bc96a",
+      "sha256": "0a87615a8423ac7a79c4d55aa83e89e0d6c35064ae7a54bb3854e072f1a929e3",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC02_CG02.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC02_CG02.webp",
+      "originalBytes": 2719528,
+      "bytes": 452880,
+      "sourceSha256": "92b5a60ba704b068be364bc564dc0e12abe70ac491e52770548bd741b0fed999",
+      "sha256": "e31c7596f7a867afc88fea9d0fa3c7bb8b720571f76c3a91c7f85c6b00d25cff",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC03_CG01.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC03_CG01.webp",
+      "originalBytes": 3769938,
+      "bytes": 826136,
+      "sourceSha256": "18290844cfd30885b683c8191b1d23ecd31dd13a2b0f7c601ed790c2d6599fa6",
+      "sha256": "bdfd673a16380ddeb57d2dde7e64bcee5a8c06dcdd477a0470cb4b4c18d85a77",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC03_CG02.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC03_CG02.webp",
+      "originalBytes": 3245081,
+      "bytes": 645556,
+      "sourceSha256": "432515e40a73e72077309370d9e56e7b16c78266116a3024d9192d9f33b96072",
+      "sha256": "65aedcad4385977b0cdc257eb2e3af00f054ad5cde8e0953d0d52909382a5d62",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG01.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG01.webp",
+      "originalBytes": 3233384,
+      "bytes": 661178,
+      "sourceSha256": "17091435f2ad5ac133ca10c2e222910ff7e1ff91c43798f251e02b3039a03cbd",
+      "sha256": "57c20a7547a25956c357af7355ad7059dd603fa435c0ca87d38ff40366f14bed",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG02.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG02.webp",
+      "originalBytes": 3247955,
+      "bytes": 640830,
+      "sourceSha256": "ab8fd54e39c6610fb5561ce2bf0927fb4aca6d17bb722f1d4c411668da5385dd",
+      "sha256": "077f2309218514a8f7cfb18268f604077c0ff3025a2e784ce7ad39cab1859865",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG03.png",
+      "output": "assets/cg/ep10/act01/tower/LE_EP10_TOWER_ACT01_COMMON_SC04_CG03.webp",
+      "originalBytes": 3191362,
+      "bytes": 639896,
+      "sourceSha256": "440377c758f58bcce2940977712aa18dfb7531c9a5a29135f444d55f211a344c",
+      "sha256": "5367b4e1aeda9b3ee3644230828a00a14f5c9d09b51480c656fb38b394e08ccd",
       "width": 1920,
       "height": 1080
     },

@@ -29,6 +29,7 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       scene.availableWhen,
       scene.imageWhen,
       scene.conditionalNext?.when,
+      separateEntry ? undefined : scene.completion?.alternateNext?.when,
       scene.completionEffects?.when,
       ...scene.segments.map((s) => s.when),
       ...scene.choices.map((c) => c.when),
@@ -81,6 +82,7 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
         scene.next,
         scene.conditionalNext?.next,
         separateEntry ? undefined : scene.completion?.nextSceneId,
+        separateEntry ? undefined : scene.completion?.alternateNext?.next,
         ...scene.choices.map((c) => c.next),
       ].filter(Boolean) as string[]
     );
@@ -143,7 +145,8 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       ...(edges.get(id) ?? []).map(
         (to) =>
           bound(to, chain, upkeep) +
-          (scene.completion?.nextSceneId === to && scene.completion.nextChapterId !== scene.chapter
+          ((scene.completion?.nextSceneId === to || scene.completion?.alternateNext?.next === to) &&
+          scene.completion?.nextChapterId !== scene.chapter
             ? upkeep
             : 0)
       )
