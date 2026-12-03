@@ -13,11 +13,11 @@ let story: Story;
 beforeAll(async () => {
   story = await loadContent();
 });
-it('groups 14 chapters and 67 acts with 283 authored sections, hiding engine demos and branch internals', () => {
+it('groups 14 chapters and 67 acts with 290 authored sections, hiding engine demos and branch internals', () => {
   const index = chapterDirectory(story);
   expect(index).toHaveLength(14);
   expect(index.flatMap((c) => c.acts)).toHaveLength(67);
-  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(283);
+  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(290);
   expect(index.slice(1, 10).map((chapter) => chapter.title)).toEqual([
     'The Call',
     'The Weight',

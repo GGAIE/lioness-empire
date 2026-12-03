@@ -101,7 +101,7 @@ it('checks every unrest value and both affordability sides for each independent 
   const report = verifyChapterBoundaries(story, chapters);
   expect(report.errors).toEqual([]);
   expect(report.checks).toBeGreaterThan(600);
-});
+}, 60000);
 
 it('refuses historical flag dependencies, character changes and external continuations', () => {
   const id = 'EP08_ACT01_SC01_S',

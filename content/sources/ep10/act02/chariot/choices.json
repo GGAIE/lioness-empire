@@ -1,0 +1,414 @@
+[
+  {
+    "id": "F01",
+    "scene_id": "EP10_CHARIOT_ACT02_SC01",
+    "cg_id": "EP10_CHARIOT_ACT02_SC01_CG02",
+    "title": "回應艾拉遲到",
+    "kind": "flavor",
+    "owner": "OLIVIA",
+    "options": [
+      {
+        "id": "A",
+        "label": "才十二分鐘，今天還算早呢。",
+        "reply_lines": [
+          "艾拉：「哎呀，還是殿下比較體貼。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "B",
+        "label": "妳是不是連早餐都想算進交際費？",
+        "reply_lines": [
+          "艾拉：「呵呵，殿下懂我。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "C",
+        "label": "沒關係，茶還是熱的。",
+        "reply_lines": [
+          "芬利：「我剛換過一壺。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      }
+    ],
+    "flow": "reply_then_join",
+    "persist_selection": false
+  },
+  {
+    "id": "F02",
+    "scene_id": "EP10_CHARIOT_ACT02_SC02",
+    "cg_id": "EP10_CHARIOT_ACT02_SC02_CG03",
+    "title": "回應聯姻介紹",
+    "kind": "flavor",
+    "owner": "OLIVIA",
+    "options": [
+      {
+        "id": "A",
+        "label": "不用了。",
+        "reply_lines": [
+          "艾拉：「我甚至還沒有開始介紹耶。」",
+          "奧莉薇雅：「所以我才要先阻止妳啊。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "B",
+        "label": "妳要不要先介紹給哥哥？",
+        "reply_lines": [
+          "艾拉：「殿下，那可是另一門生意啊。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "C",
+        "label": "我的婚事不接受仲介服務喔。",
+        "reply_lines": [
+          "艾拉：「哎呀，真可惜。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      }
+    ],
+    "flow": "reply_then_join",
+    "persist_selection": false
+  },
+  {
+    "id": "F03",
+    "scene_id": "EP10_CHARIOT_ACT02_SC03",
+    "cg_id": "EP10_CHARIOT_ACT02_SC03_CG02",
+    "title": "回應權勢滔天",
+    "kind": "flavor",
+    "owner": "OLIVIA",
+    "options": [
+      {
+        "id": "A",
+        "label": "那還有辦法再大一點嗎？",
+        "reply_lines": [
+          "艾拉：「呵呵呵……我就知道妳會這麼問。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "B",
+        "label": "妳這樣講，我會不好意思耶。",
+        "reply_lines": [
+          "艾拉：「殿下，妳的表情可完全沒有不好意思喔。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "C",
+        "label": "嗯？才這樣而已嗎？",
+        "reply_lines": [
+          "艾拉：「……芬利，妳平常到底都在教她些什麼啊？」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      }
+    ],
+    "flow": "reply_then_join",
+    "persist_selection": false
+  },
+  {
+    "id": "F04",
+    "scene_id": "EP10_CHARIOT_ACT02_SC04",
+    "cg_id": "EP10_CHARIOT_ACT02_SC04_CG02",
+    "title": "評價赫碧的成長",
+    "kind": "flavor",
+    "owner": "OLIVIA",
+    "options": [
+      {
+        "id": "A",
+        "label": "赫碧，妳這個主意真的挺不錯的。",
+        "reply_lines": [
+          "赫碧：「謝謝殿下，我只是想到家裡剛好有人能幫忙。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "B",
+        "label": "看來以後要請赫碧多教教我們了。",
+        "reply_lines": [
+          "赫碧：「欸？我還沒有那麼厲害啦。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "C",
+        "label": "艾拉，妳可別把赫碧教壞了。",
+        "reply_lines": [
+          "艾拉：「哎呀，殿下，我這是在培養人才耶。」"
+        ],
+        "result_lines": [],
+        "political_cost": 0,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      }
+    ],
+    "flow": "reply_then_join",
+    "persist_selection": false
+  },
+  {
+    "id": "M02-01",
+    "scene_id": "EP10_CHARIOT_ACT02_SC05",
+    "cg_id": "EP10_CHARIOT_ACT02_SC05_CG01",
+    "title": "先堵住哥哥的路",
+    "kind": "political",
+    "owner": "OLIVIA",
+    "options": [
+      {
+        "id": "A",
+        "label": "赫碧，麻煩妳請家裡的人幫忙吧。",
+        "reply_lines": [
+          "赫碧：「好啊，那我等一下就去寫信。」",
+          "艾拉：「哎呀，妳現在可是越來越有我們家族的風範了呢。」",
+          "赫碧：「……妳真的不用一直強調這件事情啦。」",
+          "芬利：「這樣也好，至少不必讓攝政府直接介入。」"
+        ],
+        "result_lines": [
+          "赫碧：「家裡幾位願意幫忙的人已經跟對方談過了。有些原本急著表態的人，現在願意先觀望。」",
+          "芬利：「家族出面負擔了這部分協調工作。聖光會的正式立場沒有改變。」"
+        ],
+        "political_cost": 5,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": true
+      },
+      {
+        "id": "B",
+        "label": "艾拉，妳那邊應該有適合的人選吧？",
+        "reply_lines": [
+          "艾拉：「當然沒問題啊。不過這種事情嘛，多少還是得給人家一些好處。」",
+          "奧莉薇雅：「可以啦，不過妳可不要順便把佣金也算進去。」",
+          "艾拉：「哎呀，殿下真是越來越了解我了呢。」"
+        ],
+        "result_lines": [
+          "艾拉：「我那邊的人已經談妥了。幾個原本急著另找靠山的人，答應先維持現有安排。」",
+          "芬利：「相關人情與協調承諾都已記錄，沒有變更教會立場。」"
+        ],
+        "political_cost": 8,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "C",
+        "label": "直接以攝政府的名義進行交涉。",
+        "reply_lines": [
+          "芬利：「了解，那麼相關的交涉紀錄就會留在攝政府。」",
+          "奧莉薇雅：「嗯，也沒什麼好隱瞞的啦。」",
+          "艾拉：「呵呵，這下王儲殿下可能要提早結束休假了。」"
+        ],
+        "result_lines": [
+          "芬利：「攝政府已完成必要會談。觀望者願意暫時維持合作；相關承諾都記在攝政府名下。」",
+          "奧莉薇雅：「嗯，那後續的責任就由我們來負。」"
+        ],
+        "political_cost": 10,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      }
+    ],
+    "flow": "deduct_then_check_then_record_then_reply_then_join",
+    "persist_selection": true
+  },
+  {
+    "id": "M02-02",
+    "scene_id": "EP10_CHARIOT_ACT02_SC05",
+    "cg_id": "EP10_CHARIOT_ACT02_SC05_CG02",
+    "title": "剩下的二成",
+    "kind": "political",
+    "owner": "OLIVIA",
+    "options": [
+      {
+        "id": "A",
+        "label": "讓芬利利用既有的學派關係完成協調。",
+        "reply_lines": [
+          "奧莉薇雅：「芬利，這些人妳應該都認識吧？」",
+          "芬利：「大部分都認識，有幾個甚至還欠我人情。」",
+          "奧莉薇雅：「那事情不就簡單多了嗎？」",
+          "芬利：「對您來說確實很簡單。」",
+          "奧莉薇雅：「呵呵，麻煩妳啦。」"
+        ],
+        "result_lines": [
+          "芬利：「學派那邊，我已經透過既有聯絡人把剩下的疑慮逐一談清楚了。他們願意繼續合作，協調工作由我和學派承辦人負責。」"
+        ],
+        "political_cost": 5,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": true
+      },
+      {
+        "id": "B",
+        "label": "讓艾拉協調商業資源與學派利益。",
+        "reply_lines": [
+          "艾拉：「如果只是研究經費與商業合作的問題，我倒是有幾個不錯的方案。」",
+          "芬利：「前提是妳不要順便取得他們的研究成果所有權。」",
+          "艾拉：「哎呀，妳怎麼可以這樣懷疑我呢？」",
+          "芬利：「因為我認識妳。」"
+        ],
+        "result_lines": [
+          "艾拉：「研究資源與商業合作的安排都談妥了，雙方願意繼續往來。」",
+          "芬利：「我也核對過承諾範圍，並沒有把學派的研究權限交給商人。」"
+        ],
+        "political_cost": 8,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "C",
+        "label": "由攝政府提供額外的研究資源與行政支持。",
+        "reply_lines": [
+          "奧莉薇雅：「那就再挪一些資源給他們吧。」",
+          "芬利：「您知道嗎？國庫有時候也是需要休息的。」",
+          "奧莉薇雅：「嗯，我會記得慰勞它的。」",
+          "芬利：「……它應該比較希望您不要再碰它。」"
+        ],
+        "result_lines": [
+          "芬利：「額外資源與行政協助已按原有程序安排。學派接受了方案，後續履約由攝政府與承辦機構負責。」",
+          "奧莉薇雅：「好，那也別忘了把這筆承諾記下來。」"
+        ],
+        "political_cost": 10,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      }
+    ],
+    "flow": "deduct_then_check_then_record_then_reply_then_join",
+    "persist_selection": true
+  },
+  {
+    "id": "M02-03",
+    "scene_id": "EP10_CHARIOT_ACT02_SC05",
+    "cg_id": "EP10_CHARIOT_ACT02_SC05_CG03",
+    "title": "把路做絕",
+    "kind": "political",
+    "owner": "OLIVIA",
+    "options": [
+      {
+        "id": "A",
+        "label": "利用現有機構的共同利益，建立長期合作安排。",
+        "reply_lines": [
+          "奧莉薇雅：「既然大家都已經在合作了，那就順便讓他們多做一些事情吧。」",
+          "艾拉：「哎呀，讓原本各自做生意的人，變成彼此都有生意往來的人嗎？」",
+          "奧莉薇雅：「對啊。這樣哥哥想拆掉其中一個，其他人就得先擔心自己的事情了。」",
+          "芬利：「而且不需要額外建立新的政治機構。」",
+          "赫碧：「議會那邊應該也不會有太大的阻力。」",
+          "奧莉薇雅：「那就這麼辦吧。」"
+        ],
+        "result_lines": [
+          "芬利：「現有合作已經排定後續工作。要是有人取消其中一項，其他承辦機構的工作也會受到影響。」",
+          "艾拉：「而且他們現在都有自己的理由，希望合作繼續呢。」"
+        ],
+        "political_cost": 5,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": true
+      },
+      {
+        "id": "B",
+        "label": "推動各機構簽署正式的共同合作協議。",
+        "reply_lines": [
+          "赫碧：「如果是正式協議的話，我可以幫忙確認議會方面的意見。」",
+          "芬利：「各個機構也需要重新確認自己的權利與義務。」",
+          "艾拉：「嗯，雖然麻煩了一點，不過白紙黑字的東西，總比口頭承諾有用嘛。」",
+          "奧莉薇雅：「那就麻煩各位了。」"
+        ],
+        "result_lines": [
+          "赫碧：「合作各方已確認協議，簽署的是現有權限內能執行的工作。」",
+          "芬利：「各方都有履約責任；要變更安排，就必須重新協商。」"
+        ],
+        "political_cost": 10,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      },
+      {
+        "id": "C",
+        "label": "透過議會正式提出制度保障方案。",
+        "reply_lines": [
+          "芬利：「如果要透過議會正式提出方案，恐怕需要更多的協調工作。」",
+          "赫碧：「而且不一定所有人都願意立刻公開表態。」",
+          "奧莉薇雅：「嗯，我知道。不過既然要做，那就做得徹底一點吧。」",
+          "艾拉：「呵呵，這下可是一場大生意了呢。」"
+        ],
+        "result_lines": [
+          "赫碧：「願意支持保障方案的議員已經確認了，提案也已送進議會程序。」",
+          "芬利：「相關機構已同意維持現有合作。正式制度提案尚須依程序審議，不能當作已經通過的法律。」"
+        ],
+        "political_cost": 15,
+        "turbulence_delta": 0,
+        "clear_delta": {},
+        "flag_effects": [],
+        "preferred_cost_path": false
+      }
+    ],
+    "flow": "deduct_then_check_then_record_then_reply_then_join",
+    "persist_selection": true
+  }
+]

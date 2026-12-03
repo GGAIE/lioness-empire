@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.33.0-ep10-tower-act01",
+  "version": "0.34.0-ep10-chariot-act02",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -1967,6 +1967,26 @@
     "EP10_STAR_AIVIS_SUCCESSION_DEFERRED": {
       "initial": false,
       "description": "艾維斯暫停競爭王位，保留法定資格。"
+    },
+    "EP10_CHARIOT_M02_01_PICK": {
+      "initial": "UNSET",
+      "description": "戰車線第二幕已存活完成的政治選擇 M02-01。"
+    },
+    "EP10_CHARIOT_M02_02_PICK": {
+      "initial": "UNSET",
+      "description": "戰車線第二幕已存活完成的政治選擇 M02-02。"
+    },
+    "EP10_CHARIOT_M02_03_PICK": {
+      "initial": "UNSET",
+      "description": "戰車線第二幕已存活完成的政治選擇 M02-03。"
+    },
+    "EP10_CHARIOT_MAGIC_SUPPORT": {
+      "initial": false,
+      "description": "戰車線第二幕實際完成魔法學派協調。"
+    },
+    "EP10_CHARIOT_HEBE_FAMILY_INTERVENTION": {
+      "initial": false,
+      "description": "赫碧已透過家族出面完成協調。"
     }
   },
   "migrations": {

@@ -153,6 +153,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
         gallery.getByLabel('幕', { exact: true }).locator('option[value=ACT01]')
       ).toContainText('The Leopard');
       await gallery.getByLabel('路線', { exact: true }).selectOption('WORLD');
+      await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
       await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toContainText(
         '共 18 張'
       );

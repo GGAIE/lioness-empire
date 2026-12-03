@@ -1,0 +1,39 @@
+{
+  "scope": "EP10_CHARIOT_ACT02",
+  "version": "1.1",
+  "entry": {
+    "route06": "WORLD",
+    "tarotRoute": "CHARIOT",
+    "opening_cost_already_applied": true
+  },
+  "political_choices": [
+    "M02-01",
+    "M02-02",
+    "M02-03"
+  ],
+  "legacy_choice": "M02",
+  "cost_min": 15,
+  "cost_max": 35,
+  "full_ep_cost_min": 80,
+  "full_ep_cost_max": 160,
+  "act02_reward": 0,
+  "act05_reward": 160,
+  "zero_rule": "after_each_debit_if_balance_lte_zero_stop_before_reply_or_success",
+  "bad_end": {
+    "name": "被寫回條約",
+    "cg": null,
+    "last_line": "遊戲結束了，你該回主畫面了。",
+    "use_existing_resolver": true
+  },
+  "effects": {
+    "turbulence_delta": 0,
+    "clear_delta": {},
+    "commit_at": "EP10_CHARIOT_ACT02_SC06_CG03",
+    "candidate_flags": {
+      "CHARIOT_MAGIC_SUPPORT": "all_three_survived_and_coordination_completed",
+      "HEBI_FAMILY_INTERVENTION": "M02-01 A and actual family mediation completed"
+    }
+  },
+  "next_scene": "EP10_CHARIOT_ACT03_SC01",
+  "mapping": "candidate flags only; map to existing repo keys; do not overwrite prior history"
+}

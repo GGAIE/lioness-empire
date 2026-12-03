@@ -1,0 +1,230 @@
+{
+  "archive": "Lioness_Empire_EP10_Chariot_ACT02_21CG_1080p_v1.1.zip",
+  "scriptArchive": "Lioness_Empire_EP10_Chariot_ACT02_Full_Startup_v1.1.zip",
+  "sourceChecksums": {
+    "00_README.md": "8a9b2fa5b52e81fa4f49607567e174464fa9c999a42b42b32716a221f6df7b01",
+    "01_FULL_SCRIPT.md": "2537de0a95f4ba5db45ec732a3159fe561b3cd762c6a4c1e20d3c34e82f37711",
+    "02_CHOICES_AND_FLAGS.md": "caf528db90703cf931d903f431062f0a39bdea393495e75caec48891b9942091",
+    "03_CG_PROMPTS.md": "916fda7ec2562546bc4bb9151287f4ab248f8571df0a898246b72a239e414761",
+    "04_CODEX_START_PROMPT.md": "6db7b0b982eef1626eb8157ed9cc0afc38d6a5f5c07dd99a1ab989f6cf8b4d17",
+    "05_QA_REPORT.md": "fd5f105dd3df04a6c838960ae2ad8562ff97b004b464bbb2daf184b788736947",
+    "06_SOURCE_AND_MIGRATION.md": "0d4ab858123e995b7b46d6ce859343be2896237339d51db4ebfde904230fb971",
+    "cg_manifest.csv": "7b906f4fd656ff135c7619073e82487d9f229878a20c4047d49f72be3a5ff794",
+    "choices.json": "7e6d75e6753263790fab58ac5df89372e179df79c2f056bcb14fdfb707810ee8",
+    "scene_contract.json": "b2c7d6af518ff74736b5becbaf397ef02aaec402b11e5aa135355aba0df50812",
+    "scene_manifest.csv": "0f8fa3ae1c27acbf24c33f0cc48999d9239e30110151c1735340aeab0fd616f5",
+    "scenes.json": "fa323cfeda94bb406c02ba953de428636bc3bc84135d278150a52aad71539bf6"
+  },
+  "images": [
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01_CG01",
+      "scene": "EP10_CHARIOT_ACT02_SC01",
+      "filename": "EP10_CHARIOT_ACT02_SC01_CG01.png",
+      "path": "assets/cg/ep10/act02/chariot/sc01-cg01.png",
+      "label": "東北塔的早餐會議",
+      "sha256": "d2a5910292aec9888ddab2ada817d6998675f6b86d1005e4f0630d286958a275",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01_CG02",
+      "scene": "EP10_CHARIOT_ACT02_SC01",
+      "filename": "EP10_CHARIOT_ACT02_SC01_CG02.png",
+      "path": "assets/cg/ep10/act02/chariot/sc01-cg02.png",
+      "label": "艾拉帶著文件進入會議室",
+      "sha256": "f00c7755802e9cb1a536f1cafc7039f9eb803b768d46a1e0da8e9c13266c557e",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01_CG03",
+      "scene": "EP10_CHARIOT_ACT02_SC01",
+      "filename": "EP10_CHARIOT_ACT02_SC01_CG03.png",
+      "path": "assets/cg/ep10/act02/chariot/sc01-cg03.png",
+      "label": "赫碧抵達，四人正式開始會議",
+      "sha256": "caa4fa793966235b419af1c7ebd7d7bb87a4f292ef76ad3aa7fa596191b6b780",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02_CG01",
+      "scene": "EP10_CHARIOT_ACT02_SC02",
+      "filename": "EP10_CHARIOT_ACT02_SC02_CG01.png",
+      "path": "assets/cg/ep10/act02/chariot/sc02-cg01.png",
+      "label": "芬利展示過去的政治制度",
+      "sha256": "fcdf5b7a53724103e8c8d457e1e070b32effa0ffd7bb0ed67c8e80e4086be5ae",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02_CG02",
+      "scene": "EP10_CHARIOT_ACT02_SC02",
+      "filename": "EP10_CHARIOT_ACT02_SC02_CG02.png",
+      "path": "assets/cg/ep10/act02/chariot/sc02-cg02.png",
+      "label": "艾拉分析戰後的利益關係",
+      "sha256": "64654f8443cd6fd621349d366f17f67620cd737046aa29c2a64078caa8dfc3ac",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02_CG03",
+      "scene": "EP10_CHARIOT_ACT02_SC02",
+      "filename": "EP10_CHARIOT_ACT02_SC02_CG03.png",
+      "path": "assets/cg/ep10/act02/chariot/sc02-cg03.png",
+      "label": "四人確認各自的政治利益",
+      "sha256": "3f6bf76775bdd41ce4a1118ac4c317ed77d15152da77066ce1dbf7615ad6f978",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03_CG01",
+      "scene": "EP10_CHARIOT_ACT02_SC03",
+      "filename": "EP10_CHARIOT_ACT02_SC03_CG01.png",
+      "path": "assets/cg/ep10/act02/chariot/sc03-cg01.png",
+      "label": "芬利展示現有政治關係圖",
+      "sha256": "ee3d78fee380f2549e56491977d7fef1987b8b62f5a0deb32459a5de0104cfbd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03_CG02",
+      "scene": "EP10_CHARIOT_ACT02_SC03",
+      "filename": "EP10_CHARIOT_ACT02_SC03_CG02.png",
+      "path": "assets/cg/ep10/act02/chariot/sc03-cg02.png",
+      "label": "艾拉笑著評價奧莉薇雅的政治實力",
+      "sha256": "1f553e08166255e6fdaf556a9b0ae68a3bb33d4d5c0150cfa4b1dee67ac6aade",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03_CG03",
+      "scene": "EP10_CHARIOT_ACT02_SC03",
+      "filename": "EP10_CHARIOT_ACT02_SC03_CG03.png",
+      "path": "assets/cg/ep10/act02/chariot/sc03-cg03.png",
+      "label": "確認魔法學派剩餘的政治布局",
+      "sha256": "ecf42004143aa034c66057ae00527a7db842bb3d4d747543d9bf39b26b52e952",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04_CG01",
+      "scene": "EP10_CHARIOT_ACT02_SC04",
+      "filename": "EP10_CHARIOT_ACT02_SC04_CG01.png",
+      "path": "assets/cg/ep10/act02/chariot/sc04-cg01.png",
+      "label": "赫碧主動提出自己的想法",
+      "sha256": "4eea0d905087b74a8cbc35225b682ad7aca503efc163ce8489233ab2ed58e5ee",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04_CG02",
+      "scene": "EP10_CHARIOT_ACT02_SC04",
+      "filename": "EP10_CHARIOT_ACT02_SC04_CG02.png",
+      "path": "assets/cg/ep10/act02/chariot/sc04-cg02.png",
+      "label": "艾拉對赫碧的提議感到驚喜",
+      "sha256": "24198ee4a2a55e2b4b0d390b30cb522bd50afa64940cfa8c7abd3a7f97d47b30",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04_CG03",
+      "scene": "EP10_CHARIOT_ACT02_SC04",
+      "filename": "EP10_CHARIOT_ACT02_SC04_CG03.png",
+      "path": "assets/cg/ep10/act02/chariot/sc04-cg03.png",
+      "label": "芬利評估赫碧提議的可行性",
+      "sha256": "929c1dc936373570195bde47c20320a8aa67af796b22e1c4e1bca2c1e20aa77e",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_CG01",
+      "scene": "EP10_CHARIOT_ACT02_SC05",
+      "filename": "EP10_CHARIOT_ACT02_SC05_CG01.png",
+      "path": "assets/cg/ep10/act02/chariot/sc05-cg01.png",
+      "label": "先堵住哥哥的路",
+      "sha256": "6d315c099194c38128665815cb969ad5ed52eaf84bfe2a8f3d082c8ce0c03ea2",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_CG02",
+      "scene": "EP10_CHARIOT_ACT02_SC05",
+      "filename": "EP10_CHARIOT_ACT02_SC05_CG02.png",
+      "path": "assets/cg/ep10/act02/chariot/sc05-cg02.png",
+      "label": "剩下的二成",
+      "sha256": "768c2c6dd08b5d942bfdbf1d1600e5f17396bd948fa20018b25bde9c258e1dbb",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_CG03",
+      "scene": "EP10_CHARIOT_ACT02_SC05",
+      "filename": "EP10_CHARIOT_ACT02_SC05_CG03.png",
+      "path": "assets/cg/ep10/act02/chariot/sc05-cg03.png",
+      "label": "把路做絕",
+      "sha256": "fd41822afcd89f063776450baac1405fa857777912de11a432b0e43003687115",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC06_CG01",
+      "scene": "EP10_CHARIOT_ACT02_SC06",
+      "filename": "EP10_CHARIOT_ACT02_SC06_CG01.png",
+      "path": "assets/cg/ep10/act02/chariot/sc06-cg01.png",
+      "label": "政治協調與工作分配的結果",
+      "sha256": "e9594925ab6d3fd524ec69c12fcee246d9fc26a62ba91483eb78ab97f4f4f22a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC06_CG02",
+      "scene": "EP10_CHARIOT_ACT02_SC06",
+      "filename": "EP10_CHARIOT_ACT02_SC06_CG02.png",
+      "path": "assets/cg/ep10/act02/chariot/sc06-cg02.png",
+      "label": "最後的協調結果送抵東北塔",
+      "sha256": "d922d676e524b3a6a1065b648a0cfe47f9ae024dcb3290a48a76c5ee6b62a822",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC06_CG03",
+      "scene": "EP10_CHARIOT_ACT02_SC06",
+      "filename": "EP10_CHARIOT_ACT02_SC06_CG03.png",
+      "path": "assets/cg/ep10/act02/chariot/sc06-cg03.png",
+      "label": "四人確認魔法學派的政治布局完成",
+      "sha256": "c976448d1fd38f3968f603dff611f7f69dbaed2ab2b5c6b2732b2f6042c03af5",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC07_CG01",
+      "scene": "EP10_CHARIOT_ACT02_SC07",
+      "filename": "EP10_CHARIOT_ACT02_SC07_CG01.png",
+      "path": "assets/cg/ep10/act02/chariot/sc07-cg01.png",
+      "label": "芬利整理各分封領主的資料",
+      "sha256": "695f4015fcc827b88e522104ebf52454cf72aa448e342c959ffce5378e200d98",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC07_CG02",
+      "scene": "EP10_CHARIOT_ACT02_SC07",
+      "filename": "EP10_CHARIOT_ACT02_SC07_CG02.png",
+      "path": "assets/cg/ep10/act02/chariot/sc07-cg02.png",
+      "label": "四人討論領主們可能面臨的削藩危機",
+      "sha256": "1bba5d04a3f98675d76a05844fb05cbc49b90face25dc317b82943c3029c6cd0",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC07_CG03",
+      "scene": "EP10_CHARIOT_ACT02_SC07",
+      "filename": "EP10_CHARIOT_ACT02_SC07_CG03.png",
+      "path": "assets/cg/ep10/act02/chariot/sc07-cg03.png",
+      "label": "四人的會議告一段落",
+      "sha256": "8e749cd0ec1bd6493ccf04814fea14347f553c9dc33ca56913e72fa07e88a023",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

@@ -111,7 +111,7 @@ it('plays the six scenes and each alternative response with the original picture
       state.currentSegmentIndex = visibleSegments(story, state).length - 1;
       if (scene.kind === 'end') {
         expect(scene.completion?.scope).toBe('ACT');
-        expect(completionTarget(story, state)).toBeUndefined();
+        expect(completionTarget(story, state)).toBe('EP10_CHARIOT_ACT02_SC01');
         break;
       }
       if (scene.kind === 'choice') {
@@ -135,7 +135,7 @@ it('plays the six scenes and each alternative response with the original picture
   }
   expect(
     galleryEntries(story).filter((entry) =>
-      entry.locations.some((l) => l.chapter === 'EP10' && l.route === 'WORLD')
+      entry.locations.some((l) => l.chapter === 'EP10' && l.act === 'ACT01' && l.route === 'WORLD')
     )
   ).toHaveLength(18);
 });

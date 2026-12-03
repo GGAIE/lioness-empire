@@ -1,0 +1,1154 @@
+[
+  {
+    "scene_id": "EP10_CHARIOT_ACT02_SC01",
+    "title": "四個人的會議",
+    "pov": "OLIVIA",
+    "location": "東北塔私人會議室",
+    "time": "凱旋翌日",
+    "direction": "BGM：輕快宮廷室內樂。SFX：茶杯、紙張、敲門。",
+    "cg_ids": [
+      "EP10_CHARIOT_ACT02_SC01_CG01",
+      "EP10_CHARIOT_ACT02_SC01_CG02",
+      "EP10_CHARIOT_ACT02_SC01_CG03"
+    ],
+    "choice_ids": [
+      "F01"
+    ],
+    "events": [
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC01_CG01"
+      },
+      {
+        "type": "narration",
+        "text": "隔天上午，東北塔的會議室裡擺滿了茶點。"
+      },
+      {
+        "type": "narration",
+        "text": "奧莉薇雅一邊吃著麵包，一邊翻閱芬利昨晚整理好的資料。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "您昨天不是才說，總算可以稍微喘口氣了嗎？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，所以我今天沒有安排正式的政務會議啊。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "那我們現在是在做什麼？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "跟朋友一起吃早餐。"
+      },
+      {
+        "type": "narration",
+        "text": "芬利低頭望著桌上厚厚一疊政治資料。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "還真是健康的交友活動呢。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC01_CG02"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，兩位早安啊！聽說昨天的凱旋大典辦得相當成功呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "早啊，艾拉。吃過早餐了嗎？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "還沒呢。畢竟我一收到殿下的邀請，就迫不及待地趕過來了啊。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "距離約定時間已經過了十二分鐘。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，芬利，妳這樣是交不到朋友的喔。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "那倒是能省下不少交際費。"
+      },
+      {
+        "type": "choice",
+        "id": "F01"
+      },
+      {
+        "type": "narration",
+        "text": "艾拉笑著將帶來的文件放到桌上。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "昨天的慶典一結束，就有不少商人開始詢問戰後的政策會不會有所變動。我想，殿下應該對這些事情很有興趣吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，妳果然知道我想問什麼。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC01_CG03"
+      },
+      {
+        "type": "narration",
+        "text": "赫碧推開會議室的門。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "抱歉，讓各位久等了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "不會啦，我們也才剛開始吃東西。"
+      },
+      {
+        "type": "narration",
+        "text": "赫碧看了一眼桌上的文件。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "……我還以為今天只是來吃早餐的。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "是啊，是一場可能會決定安度因未來的早餐。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "原來如此。"
+      },
+      {
+        "type": "narration",
+        "text": "赫碧拉開椅子坐下，接過芬利遞來的茶杯。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "好啦，既然人都到齊了，那我們就來談談正事吧。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "關於如何讓艾維斯殿下無法順利繼承王位？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "欸，不要一開始就講得那麼直接嘛。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "呵呵，我喜歡今天的會議主題。"
+      }
+    ],
+    "next_scene_id": "EP10_CHARIOT_ACT02_SC02"
+  },
+  {
+    "scene_id": "EP10_CHARIOT_ACT02_SC02",
+    "title": "如果他成為國王",
+    "pov": "OLIVIA",
+    "location": "東北塔私人會議室",
+    "time": "凱旋翌日",
+    "direction": "BGM：室內樂轉入政治議題，低弦輕節奏。",
+    "cg_ids": [
+      "EP10_CHARIOT_ACT02_SC02_CG01",
+      "EP10_CHARIOT_ACT02_SC02_CG02",
+      "EP10_CHARIOT_ACT02_SC02_CG03"
+    ],
+    "choice_ids": [
+      "F02"
+    ],
+    "events": [
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC02_CG01"
+      },
+      {
+        "type": "narration",
+        "text": "芬利將艾維斯出征以前的政務紀錄攤開。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "首先，我想各位應該都還記得，艾維斯殿下出征以前做過哪些事情。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "當然記得啊。那段時間想辦點事情，可真是麻煩得要命呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "議會有很多事情都無法正常進行。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "是的。當時以戰爭為由暫停的議會事務，以及被收回的獨立機構權限，目前都已經恢復。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "而且有些機構現在的運作狀況，比以前還要好不少喔。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "那是當然的啊，畢竟現在坐在那些位置上的人，可都很珍惜自己的工作呢。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC02_CG02"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "所以呢，如果哥哥真的當上國王，妳們覺得他會怎麼做？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "嗯……如果我是他的話，大概會先確認現在有哪些人，占著那些原本打算收回來的位置吧。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "然後重新調整他們的權限。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "是啊。至於那些不願意配合的人嘛，就想辦法換掉囉。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "這樣一來，恐怕會有不少人反對他。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，不過哥哥應該也知道這件事情，所以他才沒有一回來就急著有所動作。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，看來王儲殿下也需要一點時間，好好認識一下現在的王都呢。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC02_CG03"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "不過，如果艾維斯殿下真的重新推動中央集權，受到影響的應該不只是我們吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "當然。議會、魔法學派、商業組織，甚至是那些分封領主，都可能受到影響。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "換句話說，我們今天坐在這裡，其實是有共同利益的嘛。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "對啊。而且我可不希望哪天醒來，發現哥哥已經替我安排好了一位素未謀面的丈夫。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，如果條件合適的話，我倒是可以幫殿下介紹幾位不錯的——"
+      },
+      {
+        "type": "choice",
+        "id": "F02"
+      },
+      {
+        "type": "narration",
+        "text": "赫碧忍不住笑了出來。"
+      }
+    ],
+    "next_scene_id": "EP10_CHARIOT_ACT02_SC03"
+  },
+  {
+    "scene_id": "EP10_CHARIOT_ACT02_SC03",
+    "title": "已經權勢滔天",
+    "pov": "OLIVIA",
+    "location": "東北塔私人會議室",
+    "time": "凱旋翌日",
+    "direction": "BGM：帶有俏皮節奏的宮廷政治主題。",
+    "cg_ids": [
+      "EP10_CHARIOT_ACT02_SC03_CG01",
+      "EP10_CHARIOT_ACT02_SC03_CG02",
+      "EP10_CHARIOT_ACT02_SC03_CG03"
+    ],
+    "choice_ids": [
+      "F03"
+    ],
+    "events": [
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC03_CG01"
+      },
+      {
+        "type": "narration",
+        "text": "芬利將另一份資料放在桌面中央。"
+      },
+      {
+        "type": "narration",
+        "text": "上面整理著攝政期間重新建立的各項政治關係。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "話說回來，我們現在手上的勢力，應該也不算小了吧？"
+      },
+      {
+        "type": "narration",
+        "text": "艾拉停下了手中的動作。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "不小？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "殿下，妳現在可是權勢滔天耶。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "有這麼誇張嗎？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "王都的議會、各個行政機構、魔法學派，還有商人們需要的各種政治管道……"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "妳知道現在有多少人，每天都在等著東北塔的消息嗎？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "從堆積的公文數量來看，確實不少。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC03_CG02"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "說真的啦，殿下。如果不是因為艾維斯殿下還有王儲的身分，妳們兩個現在誰比較像這個國家的統治者，恐怕還很難說呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "議會裡也有不少人，希望殿下能繼續主持國政。"
+      },
+      {
+        "type": "choice",
+        "id": "F03"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "看來殿下對於權勢滔天這個評價，並不是很滿意。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "沒有啊，我只是覺得既然都做到這個地步了，再努力一下也沒什麼不好吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，我真是越來越喜歡妳了。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC03_CG03"
+      },
+      {
+        "type": "narration",
+        "text": "芬利翻到下一頁。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "目前魔法學派方面的布局，大概已經完成八成左右了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "那剩下的二成呢？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "一些仍在觀望的學派與政治人物。他們並不一定反對您，只是還沒有決定是否要正式支持您。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "這也難怪啦。畢竟有些人還想看看王儲殿下回來之後，能不能給出更好的條件嘛。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "啊……原來是在等著比較價錢啊。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "這種事情，我們通常稱為市場機制。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "妳們商人的用詞還真是方便呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "那麼，在他們等到新的報價以前，我們得先把事情談妥才行啊。"
+      }
+    ],
+    "next_scene_id": "EP10_CHARIOT_ACT02_SC04"
+  },
+  {
+    "scene_id": "EP10_CHARIOT_ACT02_SC04",
+    "title": "赫碧的提議",
+    "pov": "OLIVIA",
+    "location": "東北塔私人會議室",
+    "time": "凱旋翌日",
+    "direction": "BGM：延續政治主題，較溫暖的木管。",
+    "cg_ids": [
+      "EP10_CHARIOT_ACT02_SC04_CG01",
+      "EP10_CHARIOT_ACT02_SC04_CG02",
+      "EP10_CHARIOT_ACT02_SC04_CG03"
+    ],
+    "choice_ids": [
+      "F04"
+    ],
+    "events": [
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC04_CG01"
+      },
+      {
+        "type": "narration",
+        "text": "赫碧思考了一會兒，放下手中的茶杯。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "那個……如果只是希望那些人暫時不要有所行動的話，我想我應該可以幫忙。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "哦？怎麼說？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "我可以請家裡幾個人幫忙。"
+      },
+      {
+        "type": "narration",
+        "text": "艾拉轉過頭望著赫碧。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "家族裡有些人，跟聖光會還有其他家族的關係都不錯。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "如果由他們出面談談，或許能讓那些原本想要支持艾維斯殿下的人，暫時不要急著做出決定。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "也就是利用既有的家族關係，限制對方繼續擴張政治支持。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "嗯，大概就是這個意思。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC04_CG02"
+      },
+      {
+        "type": "narration",
+        "text": "艾拉望著赫碧，露出了相當愉快的笑容。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，赫碧，妳現在講話越來越像我們家的人了耶。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "……這應該算是稱讚吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "當然啊！"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "要不要再考慮一下？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "喂。"
+      },
+      {
+        "type": "choice",
+        "id": "F04"
+      },
+      {
+        "type": "narration",
+        "text": "奧莉薇雅笑著看向赫碧。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "不過，這件事情會不會讓妳家裡的人為難啊？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "如果只是請他們出面協調，應該沒有太大的問題。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "而且，家裡也有不少人希望議會能夠繼續正常運作。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "那就更好辦了嘛。他們也不是單純在幫妳，而是在保護自己的利益。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC04_CG03"
+      },
+      {
+        "type": "narration",
+        "text": "芬利重新確認了桌上的資料。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "這樣的話，我們確實能節省不少政治資源。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "而且還不需要由我親自出面。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "是的。如果攝政府直接介入，反而容易讓那些人察覺我們正在爭取王位。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "由熟悉的家族成員出面，就只是普通的政治協調而已嘛。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯……這個方法好像挺不錯的呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "如果有需要的話，我可以先寫幾封信。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "不過，光靠家族關係還不足以完成所有的事情。魔法學派本身的協調，仍然需要有人負責。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "也是啦。"
+      },
+      {
+        "type": "narration",
+        "text": "奧莉薇雅望向桌上的資料。"
+      },
+      {
+        "type": "narration",
+        "text": "接下來，她必須決定如何完成剩餘的政治布局。"
+      }
+    ],
+    "next_scene_id": "EP10_CHARIOT_ACT02_SC05"
+  },
+  {
+    "scene_id": "EP10_CHARIOT_ACT02_SC05",
+    "title": "剩下的二成",
+    "pov": "OLIVIA",
+    "location": "東北塔私人會議室",
+    "time": "凱旋翌日",
+    "direction": "BGM：政治決策主題；三個選擇點連續執行，每張CG一題。",
+    "cg_ids": [
+      "EP10_CHARIOT_ACT02_SC05_CG01",
+      "EP10_CHARIOT_ACT02_SC05_CG02",
+      "EP10_CHARIOT_ACT02_SC05_CG03"
+    ],
+    "choice_ids": [
+      "M02-01",
+      "M02-02",
+      "M02-03"
+    ],
+    "events": [
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC05_CG01"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "如果只是希望那些人暫時不要有所行動，我想家裡應該有幾個人可以幫忙。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "當然啦，如果殿下不方便讓赫碧出面，我這邊也有一些人可以找。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "或者直接由攝政府出面。不過這樣一來，艾維斯殿下大概很快就會知道我們在做什麼了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯……哥哥難得願意休息，我們還是不要太早打擾他好了。"
+      },
+      {
+        "type": "choice",
+        "id": "M02-01"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "總之，先讓那些人不要急著往哥哥那邊靠。至於剩下的事情，我們再慢慢處理。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "慢慢？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "好啦，盡快。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC05_CG02"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "接下來就是魔法學派本身的問題了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "剩下的那些人到底在等什麼啊？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "有些人對目前的安排還有疑慮，有些人希望取得更多的研究資源，另外也有一些人單純在觀望王儲殿下的態度。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "說穿了，就是還在等著看誰能給出比較好的條件嘛。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "啊……這些人還真是一點都不浪漫呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "政治通常不是一項浪漫的事業。"
+      },
+      {
+        "type": "choice",
+        "id": "M02-02"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "這樣一來，魔法學派的事情應該就差不多了吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "理論上是如此。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，不過還有一件事情得做。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哦？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "我們總不能花了這麼多心力，最後卻讓哥哥一張命令就把這些東西全部拆掉吧？"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC05_CG03"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "現在各個機構都已經恢復運作，也都有人坐在相應的位置上了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "嗯，而且那些人可不會想回到以前的日子呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "所以啊，我們應該讓他們彼此之間再多一些合作關係。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "讓各個機構的利益相互連結？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "對。最好是哥哥想要動其中一個機構，其他人就得跟著站出來反對他。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "這樣的話，即使艾維斯殿下取得王位，也很難單方面恢復原本的制度。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯哼，這就是我想要的。"
+      },
+      {
+        "type": "choice",
+        "id": "M02-03"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "了解了。我會按照您的安排，開始進行後續的協調。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，最好在哥哥正式回來工作以前，就把這些事情辦妥。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，我突然有點期待王儲殿下休假結束的那一天了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "呵呵，我也是。"
+      }
+    ],
+    "next_scene_id": "EP10_CHARIOT_ACT02_SC06"
+  },
+  {
+    "scene_id": "EP10_CHARIOT_ACT02_SC06",
+    "title": "學派的共識",
+    "pov": "OLIVIA",
+    "location": "東北塔私人會議室",
+    "time": "數日後",
+    "direction": "BGM：節奏放鬆，延續同一政治主題。時間跳轉：數日後。",
+    "cg_ids": [
+      "EP10_CHARIOT_ACT02_SC06_CG01",
+      "EP10_CHARIOT_ACT02_SC06_CG02",
+      "EP10_CHARIOT_ACT02_SC06_CG03"
+    ],
+    "choice_ids": [],
+    "events": [
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC06_CG01"
+      },
+      {
+        "type": "narration",
+        "text": "幾天後，相關的回覆陸續送抵東北塔。四人再次坐在同一間會議室裡。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "先來確認一下，這幾天的事情辦得如何吧。"
+      },
+      {
+        "type": "result",
+        "id": "M02-01"
+      },
+      {
+        "type": "result",
+        "id": "M02-02"
+      },
+      {
+        "type": "result",
+        "id": "M02-03"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，看來我們這幾天也沒白忙呢。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC06_CG02"
+      },
+      {
+        "type": "narration",
+        "text": "芬利將整理好的文件放在會議桌上。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "剩餘的學派協調已經完成了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "比我想像中還要順利呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "大部分的人原本就沒有反對我們的理由，只是還不願意太早表態。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "現在嘛，他們也有理由希望這套制度能繼續運作下去了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "這樣就不用擔心議會裡的學派勢力，突然出現太大的變動了吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "至少目前來說，已經形成足夠穩定的共識。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC06_CG03"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "也就是說，哥哥如果打算重新收回學院跟學派的權限，就得先跟這些人談過了？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "是的。而且不只是學派本身，還包括與他們合作的機構。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "還有跟他們做生意的人。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "以及議會裡支持這些安排的人。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，這樣就對了嘛。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，想像一下王儲殿下到時候的表情，我就覺得這筆生意相當值得呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "呵呵，還早呢。"
+      },
+      {
+        "type": "narration",
+        "text": "奧莉薇雅將學派的相關文件推到一旁。"
+      },
+      {
+        "type": "narration",
+        "text": "她已經完成了其中一塊拼圖。"
+      },
+      {
+        "type": "commit",
+        "id": "MAGIC_SUPPORT"
+      }
+    ],
+    "next_scene_id": "EP10_CHARIOT_ACT02_SC07"
+  },
+  {
+    "scene_id": "EP10_CHARIOT_ACT02_SC07",
+    "title": "不只是魔法學派",
+    "pov": "OLIVIA",
+    "location": "東北塔私人會議室",
+    "time": "數日後",
+    "direction": "BGM：輕快政治主題收尾。",
+    "cg_ids": [
+      "EP10_CHARIOT_ACT02_SC07_CG01",
+      "EP10_CHARIOT_ACT02_SC07_CG02",
+      "EP10_CHARIOT_ACT02_SC07_CG03"
+    ],
+    "choice_ids": [],
+    "events": [
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC07_CG01"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "不過，就算我們取得了整個魔法學派的支持，也還不足以決定王位的歸屬。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，我知道。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "聖光會目前還是支持艾維斯殿下吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "是啊，不過在去找他們以前，我想先處理另外一件事情。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "分封領主？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "對。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "呵呵，殿下打算讓那些領主也成為這套制度的受益者？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "與其說是受益者，不如說，他們本來就是最有理由反對中央集權的一群人吧？"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC07_CG02"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "哥哥以前為了打仗，還需要各個領主的軍隊跟資源。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "不過現在戰爭結束了，如果他還打算繼續原本的計畫，妳們覺得他接下來會找誰的麻煩？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，那些手上有土地、有軍隊，而且還有能力拒絕中央要求的人嘛。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "這樣的話，領主們應該會很不高興吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "如果他們確實認為自己的權限可能受到威脅，那就有很大的交涉空間。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "所以我想先找幾個熟悉的人來聊聊。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "莎莉雅、艾琳達，以及卡拉？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "嗯，先問問她們最近有沒有聽到什麼消息吧。"
+      },
+      {
+        "type": "cg",
+        "id": "EP10_CHARIOT_ACT02_SC07_CG03"
+      },
+      {
+        "type": "narration",
+        "text": "艾拉將手中的文件整理好。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "那麼，等領主們的事情處理完，就只剩下聖光會了吧？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "大致上是這樣啦。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "哎呀，殿下還真是一點機會都不打算留給王儲呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "別這麼說嘛。哥哥現在不是正開開心心地跟家人一起休息嗎？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "您是打算讓他在休息結束之後，一次收到所有的壞消息嗎？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "這樣他就不用每天收到一點壞消息了啊。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "艾拉",
+        "text": "呵呵，殿下真是個體貼妹妹的好哥哥……啊，不對，是個體貼哥哥的好妹妹呢。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "赫碧",
+        "text": "……我突然有點同情艾維斯殿下了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "好啦，走吧。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "要去哪裡？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "吃午餐啊，我們都忙了這麼多天了。"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "芬利",
+        "text": "接下來的會議呢？"
+      },
+      {
+        "type": "dialogue",
+        "speaker": "奧莉薇雅",
+        "text": "吃完再說嘛。"
+      },
+      {
+        "type": "fade_out"
+      }
+    ],
+    "next_scene_id": "EP10_CHARIOT_ACT03_SC01"
+  }
+]

@@ -3,7 +3,7 @@
   "id": "EP10",
   "version": "1.1.0",
   "status": "DRAFT",
-  "source": "戰車、星星與高塔線第一幕完整劇本及 52 張 CG。",
+  "source": "戰車、星星與高塔線第一幕及戰車線第二幕完整劇本；共73張CG。",
   "scenes": [
     {
       "id": "EP10_CHARIOT_ACT01_SC01",
@@ -3137,7 +3137,9 @@
         "nextChapterId": "EP10",
         "policy": "NO_SCORING",
         "scope": "ACT",
-        "pendingLabel": "第二幕 · 敬請期待"
+        "nextSceneId": "EP10_CHARIOT_ACT02_SC01",
+        "nextLabel": "第二幕〈Elizabeth〉",
+        "continueLabel": "進入第二幕"
       },
       "directions": [],
       "source": "sources/ep10/act01/chariot/01_FULL_SCRIPT.md",
@@ -8368,6 +8370,5793 @@
       "choices": [],
       "cg": "LE_EP10_TOWER_ACT01_COMMON_SC04_CG03",
       "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 1,
+      "title": "四個人的會議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "choiceMode": "DIALOGUE_FLAVOR",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [
+        {
+          "beforeSegment": 0,
+          "cue": "原稿演出",
+          "text": "BGM：輕快宮廷室內樂。SFX：茶杯、紙張、敲門。"
+        }
+      ],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "隔天上午，東北塔的會議室裡擺滿了茶點。",
+          "cg": "EP10_CHARIOT_ACT02_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅一邊吃著麵包，一邊翻閱芬利昨晚整理好的資料。"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「您昨天不是才說，總算可以稍微喘口氣了嗎？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，所以我今天沒有安排正式的政務會議啊。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那我們現在是在做什麼？」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「跟朋友一起吃早餐。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利低頭望著桌上厚厚一疊政治資料。"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「還真是健康的交友活動呢。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，兩位早安啊！聽說昨天的凱旋大典辦得相當成功呢。」",
+          "cg": "EP10_CHARIOT_ACT02_SC01_CG02"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「早啊，艾拉。吃過早餐了嗎？」"
+        },
+        {
+          "id": "L011",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「還沒呢。畢竟我一收到殿下的邀請，就迫不及待地趕過來了啊。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「距離約定時間已經過了十二分鐘。」"
+        },
+        {
+          "id": "L013",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，芬利，妳這樣是交不到朋友的喔。」"
+        },
+        {
+          "id": "L014",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那倒是能省下不少交際費。」"
+        },
+        {
+          "id": "L015",
+          "kind": "caption",
+          "visual": "SCENE",
+          "text": "回應艾拉遲到"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "才十二分鐘，今天還算早呢。",
+          "next": "EP10_CHARIOT_ACT02_SC01_F01_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "妳是不是連早餐都想算進交際費？",
+          "next": "EP10_CHARIOT_ACT02_SC01_F01_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "沒關係，茶還是熱的。",
+          "next": "EP10_CHARIOT_ACT02_SC01_F01_C",
+          "effects": []
+        }
+      ],
+      "cg": "EP10_CHARIOT_ACT02_SC01_CG01",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01_F01_A",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 1,
+      "title": "四個人的會議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「才十二分鐘，今天還算早呢。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，還是殿下比較體貼。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC01_F01_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC01_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01_F01_B",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 1,
+      "title": "四個人的會議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳是不是連早餐都想算進交際費？」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，殿下懂我。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC01_F01_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC01_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01_F01_C",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 1,
+      "title": "四個人的會議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「沒關係，茶還是熱的。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我剛換過一壺。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC01_F01_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC01_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC01_F01_COMMON",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 1,
+      "title": "四個人的會議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA",
+        "HEBE",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾拉笑著將帶來的文件放到桌上。"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「昨天的慶典一結束，就有不少商人開始詢問戰後的政策會不會有所變動。我想，殿下應該對這些事情很有興趣吧？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，妳果然知道我想問什麼。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧推開會議室的門。",
+          "cg": "EP10_CHARIOT_ACT02_SC01_CG03"
+        },
+        {
+          "id": "L005",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「抱歉，讓各位久等了。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不會啦，我們也才剛開始吃東西。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧看了一眼桌上的文件。"
+        },
+        {
+          "id": "L008",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……我還以為今天只是來吃早餐的。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是啊，是一場可能會決定安度因未來的早餐。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「原來如此。」"
+        },
+        {
+          "id": "L011",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧拉開椅子坐下，接過芬利遞來的茶杯。"
+        },
+        {
+          "id": "L012",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好啦，既然人都到齊了，那我們就來談談正事吧。」"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「關於如何讓艾維斯殿下無法順利繼承王位？」"
+        },
+        {
+          "id": "L014",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「欸，不要一開始就講得那麼直接嘛。」"
+        },
+        {
+          "id": "L015",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，我喜歡今天的會議主題。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC02",
+      "cg": "EP10_CHARIOT_ACT02_SC01_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 2,
+      "title": "如果他成為國王",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ELLA",
+        "HEBE"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "choiceMode": "DIALOGUE_FLAVOR",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [
+        {
+          "beforeSegment": 0,
+          "cue": "原稿演出",
+          "text": "BGM：室內樂轉入政治議題，低弦輕節奏。"
+        }
+      ],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利將艾維斯出征以前的政務紀錄攤開。",
+          "cg": "EP10_CHARIOT_ACT02_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「首先，我想各位應該都還記得，艾維斯殿下出征以前做過哪些事情。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當然記得啊。那段時間想辦點事情，可真是麻煩得要命呢。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「議會有很多事情都無法正常進行。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是的。當時以戰爭為由暫停的議會事務，以及被收回的獨立機構權限，目前都已經恢復。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「而且有些機構現在的運作狀況，比以前還要好不少喔。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那是當然的啊，畢竟現在坐在那些位置上的人，可都很珍惜自己的工作呢。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以呢，如果哥哥真的當上國王，妳們覺得他會怎麼做？」",
+          "cg": "EP10_CHARIOT_ACT02_SC02_CG02"
+        },
+        {
+          "id": "L009",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……如果我是他的話，大概會先確認現在有哪些人，占著那些原本打算收回來的位置吧。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「然後重新調整他們的權限。」"
+        },
+        {
+          "id": "L011",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是啊。至於那些不願意配合的人嘛，就想辦法換掉囉。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣一來，恐怕會有不少人反對他。」"
+        },
+        {
+          "id": "L013",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，不過哥哥應該也知道這件事情，所以他才沒有一回來就急著有所動作。」"
+        },
+        {
+          "id": "L014",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，看來王儲殿下也需要一點時間，好好認識一下現在的王都呢。」"
+        },
+        {
+          "id": "L015",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，如果艾維斯殿下真的重新推動中央集權，受到影響的應該不只是我們吧？」",
+          "cg": "EP10_CHARIOT_ACT02_SC02_CG03"
+        },
+        {
+          "id": "L016",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當然。議會、魔法學派、商業組織，甚至是那些分封領主，都可能受到影響。」"
+        },
+        {
+          "id": "L017",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「換句話說，我們今天坐在這裡，其實是有共同利益的嘛。」"
+        },
+        {
+          "id": "L018",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對啊。而且我可不希望哪天醒來，發現哥哥已經替我安排好了一位素未謀面的丈夫。」"
+        },
+        {
+          "id": "L019",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，如果條件合適的話，我倒是可以幫殿下介紹幾位不錯的——」"
+        },
+        {
+          "id": "L020",
+          "kind": "caption",
+          "visual": "SCENE",
+          "text": "回應聯姻介紹"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "不用了。",
+          "next": "EP10_CHARIOT_ACT02_SC02_F02_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "妳要不要先介紹給哥哥？",
+          "next": "EP10_CHARIOT_ACT02_SC02_F02_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "我的婚事不接受仲介服務喔。",
+          "next": "EP10_CHARIOT_ACT02_SC02_F02_C",
+          "effects": []
+        }
+      ],
+      "cg": "EP10_CHARIOT_ACT02_SC02_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02_F02_A",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 2,
+      "title": "如果他成為國王",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不用了。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我甚至還沒有開始介紹耶。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以我才要先阻止妳啊。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC02_F02_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC02_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02_F02_B",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 2,
+      "title": "如果他成為國王",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳要不要先介紹給哥哥？」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，那可是另一門生意啊。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC02_F02_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC02_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02_F02_C",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 2,
+      "title": "如果他成為國王",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我的婚事不接受仲介服務喔。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，真可惜。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC02_F02_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC02_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC02_F02_COMMON",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 2,
+      "title": "如果他成為國王",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧忍不住笑了出來。"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC03",
+      "cg": "EP10_CHARIOT_ACT02_SC02_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 3,
+      "title": "已經權勢滔天",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA",
+        "FINLEY",
+        "HEBE"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "choiceMode": "DIALOGUE_FLAVOR",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [
+        {
+          "beforeSegment": 0,
+          "cue": "原稿演出",
+          "text": "BGM：帶有俏皮節奏的宮廷政治主題。"
+        }
+      ],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利將另一份資料放在桌面中央。",
+          "cg": "EP10_CHARIOT_ACT02_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "上面整理著攝政期間重新建立的各項政治關係。"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「話說回來，我們現在手上的勢力，應該也不算小了吧？」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾拉停下了手中的動作。"
+        },
+        {
+          "id": "L005",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不小？」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯？」"
+        },
+        {
+          "id": "L007",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，妳現在可是權勢滔天耶。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有這麼誇張嗎？」"
+        },
+        {
+          "id": "L009",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「王都的議會、各個行政機構、魔法學派，還有商人們需要的各種政治管道……」"
+        },
+        {
+          "id": "L010",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳知道現在有多少人，每天都在等著東北塔的消息嗎？」"
+        },
+        {
+          "id": "L011",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「從堆積的公文數量來看，確實不少。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「說真的啦，殿下。如果不是因為艾維斯殿下還有王儲的身分，妳們兩個現在誰比較像這個國家的統治者，恐怕還很難說呢。」",
+          "cg": "EP10_CHARIOT_ACT02_SC03_CG02"
+        },
+        {
+          "id": "L013",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「議會裡也有不少人，希望殿下能繼續主持國政。」"
+        },
+        {
+          "id": "L014",
+          "kind": "caption",
+          "visual": "SCENE",
+          "text": "回應權勢滔天"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "那還有辦法再大一點嗎？",
+          "next": "EP10_CHARIOT_ACT02_SC03_F03_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "妳這樣講，我會不好意思耶。",
+          "next": "EP10_CHARIOT_ACT02_SC03_F03_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "嗯？才這樣而已嗎？",
+          "next": "EP10_CHARIOT_ACT02_SC03_F03_C",
+          "effects": []
+        }
+      ],
+      "cg": "EP10_CHARIOT_ACT02_SC03_CG01",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03_F03_A",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 3,
+      "title": "已經權勢滔天",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那還有辦法再大一點嗎？」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵呵……我就知道妳會這麼問。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC03_F03_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03_F03_B",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 3,
+      "title": "已經權勢滔天",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳這樣講，我會不好意思耶。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，妳的表情可完全沒有不好意思喔。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC03_F03_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03_F03_C",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 3,
+      "title": "已經權勢滔天",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯？才這樣而已嗎？」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……芬利，妳平常到底都在教她些什麼啊？」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC03_F03_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC03_F03_COMMON",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 3,
+      "title": "已經權勢滔天",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看來殿下對於權勢滔天這個評價，並不是很滿意。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「沒有啊，我只是覺得既然都做到這個地步了，再努力一下也沒什麼不好吧？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，我真是越來越喜歡妳了。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利翻到下一頁。",
+          "cg": "EP10_CHARIOT_ACT02_SC03_CG03"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「目前魔法學派方面的布局，大概已經完成八成左右了。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那剩下的二成呢？」"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「一些仍在觀望的學派與政治人物。他們並不一定反對您，只是還沒有決定是否要正式支持您。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這也難怪啦。畢竟有些人還想看看王儲殿下回來之後，能不能給出更好的條件嘛。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「啊……原來是在等著比較價錢啊。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這種事情，我們通常稱為市場機制。」"
+        },
+        {
+          "id": "L011",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳們商人的用詞還真是方便呢。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那麼，在他們等到新的報價以前，我們得先把事情談妥才行啊。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC04",
+      "cg": "EP10_CHARIOT_ACT02_SC03_CG02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 4,
+      "title": "赫碧的提議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "choiceMode": "DIALOGUE_FLAVOR",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [
+        {
+          "beforeSegment": 0,
+          "cue": "原稿演出",
+          "text": "BGM：延續政治主題，較溫暖的木管。"
+        }
+      ],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧思考了一會兒，放下手中的茶杯。",
+          "cg": "EP10_CHARIOT_ACT02_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那個……如果只是希望那些人暫時不要有所行動的話，我想我應該可以幫忙。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哦？怎麼說？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我可以請家裡幾個人幫忙。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾拉轉過頭望著赫碧。"
+        },
+        {
+          "id": "L006",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「家族裡有些人，跟聖光會還有其他家族的關係都不錯。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果由他們出面談談，或許能讓那些原本想要支持艾維斯殿下的人，暫時不要急著做出決定。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「也就是利用既有的家族關係，限制對方繼續擴張政治支持。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，大概就是這個意思。」"
+        },
+        {
+          "id": "L010",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾拉望著赫碧，露出了相當愉快的笑容。",
+          "cg": "EP10_CHARIOT_ACT02_SC04_CG02"
+        },
+        {
+          "id": "L011",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，赫碧，妳現在講話越來越像我們家的人了耶。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……這應該算是稱讚吧？」"
+        },
+        {
+          "id": "L013",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當然啊！」"
+        },
+        {
+          "id": "L014",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「要不要再考慮一下？」"
+        },
+        {
+          "id": "L015",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「喂。」"
+        },
+        {
+          "id": "L016",
+          "kind": "caption",
+          "visual": "SCENE",
+          "text": "評價赫碧的成長"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "赫碧，妳這個主意真的挺不錯的。",
+          "next": "EP10_CHARIOT_ACT02_SC04_F04_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "看來以後要請赫碧多教教我們了。",
+          "next": "EP10_CHARIOT_ACT02_SC04_F04_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "艾拉，妳可別把赫碧教壞了。",
+          "next": "EP10_CHARIOT_ACT02_SC04_F04_C",
+          "effects": []
+        }
+      ],
+      "cg": "EP10_CHARIOT_ACT02_SC04_CG01",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04_F04_A",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 4,
+      "title": "赫碧的提議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「赫碧，妳這個主意真的挺不錯的。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「謝謝殿下，我只是想到家裡剛好有人能幫忙。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC04_F04_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC04_CG02",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04_F04_B",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 4,
+      "title": "赫碧的提議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看來以後要請赫碧多教教我們了。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「欸？我還沒有那麼厲害啦。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC04_F04_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC04_CG02",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04_F04_C",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 4,
+      "title": "赫碧的提議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「艾拉，妳可別把赫碧教壞了。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，殿下，我這是在培養人才耶。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC04_F04_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC04_CG02",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC04_F04_COMMON",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 4,
+      "title": "赫碧的提議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "ELLA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅笑著看向赫碧。"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，這件事情會不會讓妳家裡的人為難啊？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果只是請他們出面協調，應該沒有太大的問題。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「而且，家裡也有不少人希望議會能夠繼續正常運作。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就更好辦了嘛。他們也不是單純在幫妳，而是在保護自己的利益。」"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利重新確認了桌上的資料。",
+          "cg": "EP10_CHARIOT_ACT02_SC04_CG03"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣的話，我們確實能節省不少政治資源。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「而且還不需要由我親自出面。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是的。如果攝政府直接介入，反而容易讓那些人察覺我們正在爭取王位。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「由熟悉的家族成員出面，就只是普通的政治協調而已嘛。」"
+        },
+        {
+          "id": "L011",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……這個方法好像挺不錯的呢。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果有需要的話，我可以先寫幾封信。」"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，光靠家族關係還不足以完成所有的事情。魔法學派本身的協調，仍然需要有人負責。」"
+        },
+        {
+          "id": "L014",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「也是啦。」"
+        },
+        {
+          "id": "L015",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅望向桌上的資料。"
+        },
+        {
+          "id": "L016",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "接下來，她必須決定如何完成剩餘的政治布局。"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05",
+      "cg": "EP10_CHARIOT_ACT02_SC04_CG02",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "ELLA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "choiceMode": "STORY",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [
+        {
+          "beforeSegment": 0,
+          "cue": "原稿演出",
+          "text": "BGM：政治決策主題；三個選擇點連續執行，每張CG一題。"
+        }
+      ],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果只是希望那些人暫時不要有所行動，我想家裡應該有幾個人可以幫忙。」",
+          "cg": "EP10_CHARIOT_ACT02_SC05_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當然啦，如果殿下不方便讓赫碧出面，我這邊也有一些人可以找。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「或者直接由攝政府出面。不過這樣一來，艾維斯殿下大概很快就會知道我們在做什麼了。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……哥哥難得願意休息，我們還是不要太早打擾他好了。」"
+        },
+        {
+          "id": "L005",
+          "kind": "caption",
+          "visual": "SCENE",
+          "text": "先堵住哥哥的路"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "赫碧，麻煩妳請家裡的人幫忙吧。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_01_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        },
+        {
+          "id": "B",
+          "text": "艾拉，妳那邊應該有適合的人選吧？",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_01_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -8
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        },
+        {
+          "id": "C",
+          "text": "直接以攝政府的名義進行交涉。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_01_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        }
+      ],
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_01_A",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "ELLA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_01_PICK": "A"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「赫碧，麻煩妳請家裡的人幫忙吧。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好啊，那我等一下就去寫信。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，妳現在可是越來越有我們家族的風範了呢。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……妳真的不用一直強調這件事情啦。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣也好，至少不必讓攝政府直接介入。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_01_B",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_01_PICK": "B"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「艾拉，妳那邊應該有適合的人選吧？」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當然沒問題啊。不過這種事情嘛，多少還是得給人家一些好處。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「可以啦，不過妳可不要順便把佣金也算進去。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，殿下真是越來越了解我了呢。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_01_C",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_01_PICK": "C"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              },
+              {
+                "all": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "NONE"
+                  },
+                  {
+                    "path": "clear.shalia",
+                    "op": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「直接以攝政府的名義進行交涉。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「了解，那麼相關的交涉紀錄就會留在攝政府。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，也沒什麼好隱瞞的啦。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，這下王儲殿下可能要提早結束休假了。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "choiceMode": "STORY",
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「總之，先讓那些人不要急著往哥哥那邊靠。至於剩下的事情，我們再慢慢處理。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「慢慢？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好啦，盡快。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「接下來就是魔法學派本身的問題了。」",
+          "cg": "EP10_CHARIOT_ACT02_SC05_CG02"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「剩下的那些人到底在等什麼啊？」"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有些人對目前的安排還有疑慮，有些人希望取得更多的研究資源，另外也有一些人單純在觀望王儲殿下的態度。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「說穿了，就是還在等著看誰能給出比較好的條件嘛。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「啊……這些人還真是一點都不浪漫呢。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「政治通常不是一項浪漫的事業。」"
+        },
+        {
+          "id": "L010",
+          "kind": "caption",
+          "visual": "SCENE",
+          "text": "剩下的二成"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "讓芬利利用既有的學派關係完成協調。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_02_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        },
+        {
+          "id": "B",
+          "text": "讓艾拉協調商業資源與學派利益。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_02_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -8
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        },
+        {
+          "id": "C",
+          "text": "由攝政府提供額外的研究資源與行政支持。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_02_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        }
+      ],
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_02_A",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_02_PICK": "A"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「芬利，這些人妳應該都認識吧？」"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「大部分都認識，有幾個甚至還欠我人情。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那事情不就簡單多了嗎？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對您來說確實很簡單。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，麻煩妳啦。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_02_B",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_02_PICK": "B"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「讓艾拉協調商業資源與學派利益。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果只是研究經費與商業合作的問題，我倒是有幾個不錯的方案。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「前提是妳不要順便取得他們的研究成果所有權。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，妳怎麼可以這樣懷疑我呢？」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「因為我認識妳。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_02_C",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_02_PICK": "C"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就再挪一些資源給他們吧。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「您知道嗎？國庫有時候也是需要休息的。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，我會記得慰勞它的。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……它應該比較希望您不要再碰它。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "choiceMode": "STORY",
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣一來，魔法學派的事情應該就差不多了吧？」"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「理論上是如此。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，不過還有一件事情得做。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哦？」"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們總不能花了這麼多心力，最後卻讓哥哥一張命令就把這些東西全部拆掉吧？」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「現在各個機構都已經恢復運作，也都有人坐在相應的位置上了。」",
+          "cg": "EP10_CHARIOT_ACT02_SC05_CG03"
+        },
+        {
+          "id": "L007",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，而且那些人可不會想回到以前的日子呢。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以啊，我們應該讓他們彼此之間再多一些合作關係。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「讓各個機構的利益相互連結？」"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對。最好是哥哥想要動其中一個機構，其他人就得跟著站出來反對他。」"
+        },
+        {
+          "id": "L011",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣的話，即使艾維斯殿下取得王位，也很難單方面恢復原本的制度。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯哼，這就是我想要的。」"
+        },
+        {
+          "id": "L013",
+          "kind": "caption",
+          "visual": "SCENE",
+          "text": "把路做絕"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "利用現有機構的共同利益，建立長期合作安排。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        },
+        {
+          "id": "B",
+          "text": "推動各機構簽署正式的共同合作協議。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_03_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        },
+        {
+          "id": "C",
+          "text": "透過議會正式提出制度保障方案。",
+          "next": "EP10_CHARIOT_ACT02_SC05_M02_03_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -15
+            }
+          ],
+          "pointCostPolicy": "ALLOW_EXHAUSTION"
+        }
+      ],
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG02",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_03_A",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA",
+        "FINLEY",
+        "HEBE"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_03_PICK": "A"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「既然大家都已經在合作了，那就順便讓他們多做一些事情吧。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，讓原本各自做生意的人，變成彼此都有生意往來的人嗎？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對啊。這樣哥哥想拆掉其中一個，其他人就得先擔心自己的事情了。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「而且不需要額外建立新的政治機構。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「議會那邊應該也不會有太大的阻力。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就這麼辦吧。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_03_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_03_B",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_03_PICK": "B"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「推動各機構簽署正式的共同合作協議。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果是正式協議的話，我可以幫忙確認議會方面的意見。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「各個機構也需要重新確認自己的權利與義務。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，雖然麻煩了一點，不過白紙黑字的東西，總比口頭承諾有用嘛。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就麻煩各位了。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_03_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_03_C",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "HEBE",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP10_CHARIOT_M02_03_PICK": "C"
+      },
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「透過議會正式提出制度保障方案。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果要透過議會正式提出方案，恐怕需要更多的協調工作。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「而且不一定所有人都願意立刻公開表態。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，我知道。不過既然要做，那就做得徹底一點吧。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，這下可是一場大生意了呢。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC05_M02_03_COMMON",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC05_M02_03_COMMON",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 5,
+      "title": "剩下的二成",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                "op": "eq",
+                "value": "B"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                "op": "eq",
+                "value": "C"
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "directions": [],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「了解了。我會按照您的安排，開始進行後續的協調。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，最好在哥哥正式回來工作以前，就把這些事情辦妥。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，我突然有點期待王儲殿下休假結束的那一天了。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，我也是。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC06",
+      "cg": "EP10_CHARIOT_ACT02_SC05_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC06",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 6,
+      "title": "學派的共識",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "HEBE",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "any": [
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                    "op": "eq",
+                    "value": "A"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                    "op": "eq",
+                    "value": "B"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                    "op": "eq",
+                    "value": "C"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                    "op": "eq",
+                    "value": "A"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                    "op": "eq",
+                    "value": "B"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                    "op": "eq",
+                    "value": "C"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                    "op": "eq",
+                    "value": "A"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                    "op": "eq",
+                    "value": "B"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                    "op": "eq",
+                    "value": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "completionEffects": {
+        "when": {
+          "all": [
+            {
+              "all": [
+                {
+                  "any": [
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                      "op": "eq",
+                      "value": "A"
+                    },
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                      "op": "eq",
+                      "value": "B"
+                    },
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                      "op": "eq",
+                      "value": "C"
+                    }
+                  ]
+                },
+                {
+                  "any": [
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                      "op": "eq",
+                      "value": "A"
+                    },
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                      "op": "eq",
+                      "value": "B"
+                    },
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                      "op": "eq",
+                      "value": "C"
+                    }
+                  ]
+                },
+                {
+                  "any": [
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                      "op": "eq",
+                      "value": "A"
+                    },
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                      "op": "eq",
+                      "value": "B"
+                    },
+                    {
+                      "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                      "op": "eq",
+                      "value": "C"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "path": "flags.EP10_CHARIOT_MAGIC_SUPPORT",
+              "op": "eq",
+              "value": false
+            }
+          ]
+        },
+        "effects": [
+          {
+            "type": "flag",
+            "key": "EP10_CHARIOT_MAGIC_SUPPORT",
+            "value": true
+          }
+        ]
+      },
+      "settlements": [
+        {
+          "when": {
+            "all": [
+              {
+                "all": [
+                  {
+                    "any": [
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                        "op": "eq",
+                        "value": "A"
+                      },
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                        "op": "eq",
+                        "value": "B"
+                      },
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                        "op": "eq",
+                        "value": "C"
+                      }
+                    ]
+                  },
+                  {
+                    "any": [
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                        "op": "eq",
+                        "value": "A"
+                      },
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                        "op": "eq",
+                        "value": "B"
+                      },
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                        "op": "eq",
+                        "value": "C"
+                      }
+                    ]
+                  },
+                  {
+                    "any": [
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                        "op": "eq",
+                        "value": "A"
+                      },
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                        "op": "eq",
+                        "value": "B"
+                      },
+                      {
+                        "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                        "op": "eq",
+                        "value": "C"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                "op": "eq",
+                "value": "A"
+              },
+              {
+                "path": "flags.EP10_CHARIOT_HEBE_FAMILY_INTERVENTION",
+                "op": "eq",
+                "value": false
+              }
+            ]
+          },
+          "effects": [
+            {
+              "type": "flag",
+              "key": "EP10_CHARIOT_HEBE_FAMILY_INTERVENTION",
+              "value": true
+            }
+          ]
+        }
+      ],
+      "directions": [
+        {
+          "beforeSegment": 0,
+          "cue": "原稿演出",
+          "text": "BGM：節奏放鬆，延續同一政治主題。時間跳轉：數日後。"
+        }
+      ],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "幾天後，相關的回覆陸續送抵東北塔。四人再次坐在同一間會議室裡。",
+          "cg": "EP10_CHARIOT_ACT02_SC06_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先來確認一下，這幾天的事情辦得如何吧。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「家裡幾位願意幫忙的人已經跟對方談過了。有些原本急著表態的人，現在願意先觀望。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_01_PICK",
+            "op": "eq",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「家族出面負擔了這部分協調工作。聖光會的正式立場沒有改變。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_01_PICK",
+            "op": "eq",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L005",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我那邊的人已經談妥了。幾個原本急著另找靠山的人，答應先維持現有安排。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_01_PICK",
+            "op": "eq",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「相關人情與協調承諾都已記錄，沒有變更教會立場。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_01_PICK",
+            "op": "eq",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「攝政府已完成必要會談。觀望者願意暫時維持合作；相關承諾都記在攝政府名下。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_01_PICK",
+            "op": "eq",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，那後續的責任就由我們來負。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_01_PICK",
+            "op": "eq",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L009",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「學派那邊，我已經透過既有聯絡人把剩下的疑慮逐一談清楚了。他們願意繼續合作，協調工作由我和學派承辦人負責。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_02_PICK",
+            "op": "eq",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L010",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「研究資源與商業合作的安排都談妥了，雙方願意繼續往來。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_02_PICK",
+            "op": "eq",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L011",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我也核對過承諾範圍，並沒有把學派的研究權限交給商人。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_02_PICK",
+            "op": "eq",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L012",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「額外資源與行政協助已按原有程序安排。學派接受了方案，後續履約由攝政府與承辦機構負責。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_02_PICK",
+            "op": "eq",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L013",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好，那也別忘了把這筆承諾記下來。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_02_PICK",
+            "op": "eq",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L014",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「現有合作已經排定後續工作。要是有人取消其中一項，其他承辦機構的工作也會受到影響。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_03_PICK",
+            "op": "eq",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L015",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「而且他們現在都有自己的理由，希望合作繼續呢。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_03_PICK",
+            "op": "eq",
+            "value": "A"
+          }
+        },
+        {
+          "id": "L016",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「合作各方已確認協議，簽署的是現有權限內能執行的工作。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_03_PICK",
+            "op": "eq",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L017",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「各方都有履約責任；要變更安排，就必須重新協商。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_03_PICK",
+            "op": "eq",
+            "value": "B"
+          }
+        },
+        {
+          "id": "L018",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「願意支持保障方案的議員已經確認了，提案也已送進議會程序。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_03_PICK",
+            "op": "eq",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L019",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「相關機構已同意維持現有合作。正式制度提案尚須依程序審議，不能當作已經通過的法律。」",
+          "when": {
+            "path": "flags.EP10_CHARIOT_M02_03_PICK",
+            "op": "eq",
+            "value": "C"
+          }
+        },
+        {
+          "id": "L020",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，看來我們這幾天也沒白忙呢。」"
+        },
+        {
+          "id": "L021",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利將整理好的文件放在會議桌上。",
+          "cg": "EP10_CHARIOT_ACT02_SC06_CG02"
+        },
+        {
+          "id": "L022",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「剩餘的學派協調已經完成了。」"
+        },
+        {
+          "id": "L023",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「比我想像中還要順利呢。」"
+        },
+        {
+          "id": "L024",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「大部分的人原本就沒有反對我們的理由，只是還不願意太早表態。」"
+        },
+        {
+          "id": "L025",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「現在嘛，他們也有理由希望這套制度能繼續運作下去了。」"
+        },
+        {
+          "id": "L026",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣就不用擔心議會裡的學派勢力，突然出現太大的變動了吧？」"
+        },
+        {
+          "id": "L027",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「至少目前來說，已經形成足夠穩定的共識。」"
+        },
+        {
+          "id": "L028",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「也就是說，哥哥如果打算重新收回學院跟學派的權限，就得先跟這些人談過了？」",
+          "cg": "EP10_CHARIOT_ACT02_SC06_CG03"
+        },
+        {
+          "id": "L029",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是的。而且不只是學派本身，還包括與他們合作的機構。」"
+        },
+        {
+          "id": "L030",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「還有跟他們做生意的人。」"
+        },
+        {
+          "id": "L031",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「以及議會裡支持這些安排的人。」"
+        },
+        {
+          "id": "L032",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，這樣就對了嘛。」"
+        },
+        {
+          "id": "L033",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，想像一下王儲殿下到時候的表情，我就覺得這筆生意相當值得呢。」"
+        },
+        {
+          "id": "L034",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，還早呢。」"
+        },
+        {
+          "id": "L035",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅將學派的相關文件推到一旁。"
+        },
+        {
+          "id": "L036",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她已經完成了其中一塊拼圖。"
+        }
+      ],
+      "choices": [],
+      "next": "EP10_CHARIOT_ACT02_SC07",
+      "cg": "EP10_CHARIOT_ACT02_SC06_CG01",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP10_CHARIOT_ACT02_SC07",
+      "chapter": "EP10",
+      "act": "ACT02",
+      "sceneNumber": 7,
+      "title": "不只是魔法學派",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "HEBE",
+        "ELLA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "any": [
+                  {
+                    "path": "tarotRoute",
+                    "op": "eq",
+                    "value": "CHARIOT"
+                  },
+                  {
+                    "all": [
+                      {
+                        "path": "tarotRoute",
+                        "op": "eq",
+                        "value": "NONE"
+                      },
+                      {
+                        "path": "clear.shalia",
+                        "op": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "any": [
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                    "op": "eq",
+                    "value": "A"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                    "op": "eq",
+                    "value": "B"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_01_PICK",
+                    "op": "eq",
+                    "value": "C"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                    "op": "eq",
+                    "value": "A"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                    "op": "eq",
+                    "value": "B"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_02_PICK",
+                    "op": "eq",
+                    "value": "C"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                    "op": "eq",
+                    "value": "A"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                    "op": "eq",
+                    "value": "B"
+                  },
+                  {
+                    "path": "flags.EP10_CHARIOT_M02_03_PICK",
+                    "op": "eq",
+                    "value": "C"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "path": "flags.EP10_CHARIOT_MAGIC_SUPPORT",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "第二幕完 · Elizabeth",
+        "nextChapterId": "EP10",
+        "policy": "NO_SCORING",
+        "scope": "ACT",
+        "pendingLabel": "第三幕 · 敬請期待"
+      },
+      "directions": [
+        {
+          "beforeSegment": 0,
+          "cue": "原稿演出",
+          "text": "BGM：輕快政治主題收尾。"
+        }
+      ],
+      "source": "sources/ep10/act02/chariot/01_FULL_SCRIPT.md",
+      "version": "1.1.0",
+      "planNodeId": "EP10_ACT02",
+      "knowledge": {
+        "knows": [
+          "本場已知政治協調與已選前情。"
+        ],
+        "withheld": [
+          "尚未取得全國王位支持、教會公開支持、正式削藩計畫或新法令。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，就算我們取得了整個魔法學派的支持，也還不足以決定王位的歸屬。」",
+          "cg": "EP10_CHARIOT_ACT02_SC07_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，我知道。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「聖光會目前還是支持艾維斯殿下吧？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是啊，不過在去找他們以前，我想先處理另外一件事情。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「分封領主？」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，殿下打算讓那些領主也成為這套制度的受益者？」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「與其說是受益者，不如說，他們本來就是最有理由反對中央集權的一群人吧？」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哥哥以前為了打仗，還需要各個領主的軍隊跟資源。」",
+          "cg": "EP10_CHARIOT_ACT02_SC07_CG02"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過現在戰爭結束了，如果他還打算繼續原本的計畫，妳們覺得他接下來會找誰的麻煩？」"
+        },
+        {
+          "id": "L011",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，那些手上有土地、有軍隊，而且還有能力拒絕中央要求的人嘛。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣的話，領主們應該會很不高興吧？」"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果他們確實認為自己的權限可能受到威脅，那就有很大的交涉空間。」"
+        },
+        {
+          "id": "L014",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以我想先找幾個熟悉的人來聊聊。」"
+        },
+        {
+          "id": "L015",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「莎莉雅、艾琳達，以及卡拉？」"
+        },
+        {
+          "id": "L016",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，先問問她們最近有沒有聽到什麼消息吧。」"
+        },
+        {
+          "id": "L017",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾拉將手中的文件整理好。",
+          "cg": "EP10_CHARIOT_ACT02_SC07_CG03"
+        },
+        {
+          "id": "L018",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那麼，等領主們的事情處理完，就只剩下聖光會了吧？」"
+        },
+        {
+          "id": "L019",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「大致上是這樣啦。」"
+        },
+        {
+          "id": "L020",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，殿下還真是一點機會都不打算留給王儲呢。」"
+        },
+        {
+          "id": "L021",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「別這麼說嘛。哥哥現在不是正開開心心地跟家人一起休息嗎？」"
+        },
+        {
+          "id": "L022",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「您是打算讓他在休息結束之後，一次收到所有的壞消息嗎？」"
+        },
+        {
+          "id": "L023",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣他就不用每天收到一點壞消息了啊。」"
+        },
+        {
+          "id": "L024",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，殿下真是個體貼妹妹的好哥哥……啊，不對，是個體貼哥哥的好妹妹呢。」"
+        },
+        {
+          "id": "L025",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……我突然有點同情艾維斯殿下了。」"
+        },
+        {
+          "id": "L026",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好啦，走吧。」"
+        },
+        {
+          "id": "L027",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「要去哪裡？」"
+        },
+        {
+          "id": "L028",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「吃午餐啊，我們都忙了這麼多天了。」"
+        },
+        {
+          "id": "L029",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「接下來的會議呢？」"
+        },
+        {
+          "id": "L030",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「吃完再說嘛。」"
+        },
+        {
+          "id": "L031",
+          "kind": "caption",
+          "visual": "BLACK",
+          "text": " "
+        }
+      ],
+      "choices": [],
+      "cg": "EP10_CHARIOT_ACT02_SC07_CG01",
+      "bgm": "BGM_DANCE",
       "presentation": {
         "fit": "contain",
         "focusX": 50,

@@ -1,10 +1,10 @@
 {
-  "contentVersion": "0.33.0-ep10-tower-act01.reader-v1",
+  "contentVersion": "0.34.0-ep10-chariot-act02.reader-v1",
   "mode": "pages",
   "quality": 95,
   "resizing": false,
-  "totalBytes": 973461858,
-  "files": 1733,
+  "totalBytes": 988391434,
+  "files": 1755,
   "assets": [
     {
       "source": "assets/audio/bgm/ledger-of-the-lioness.mp3",
@@ -16749,6 +16749,216 @@
       "bytes": 639896,
       "sourceSha256": "440377c758f58bcce2940977712aa18dfb7531c9a5a29135f444d55f211a344c",
       "sha256": "5367b4e1aeda9b3ee3644230828a00a14f5c9d09b51480c656fb38b394e08ccd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc01-cg01.png",
+      "output": "assets/cg/ep10/act02/chariot/sc01-cg01.webp",
+      "originalBytes": 3051169,
+      "bytes": 627768,
+      "sourceSha256": "d2a5910292aec9888ddab2ada817d6998675f6b86d1005e4f0630d286958a275",
+      "sha256": "5432d4e84176f9ad9de71e7b9ccef2d30dbbc4e9831c512f2d86f2b22c6e9de2",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc01-cg02.png",
+      "output": "assets/cg/ep10/act02/chariot/sc01-cg02.webp",
+      "originalBytes": 3187539,
+      "bytes": 644132,
+      "sourceSha256": "f00c7755802e9cb1a536f1cafc7039f9eb803b768d46a1e0da8e9c13266c557e",
+      "sha256": "193dc253edc3ddd3fa45146466a556330c62c61dddacc5b832936f7c23992bd0",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc01-cg03.png",
+      "output": "assets/cg/ep10/act02/chariot/sc01-cg03.webp",
+      "originalBytes": 3370212,
+      "bytes": 688494,
+      "sourceSha256": "caa4fa793966235b419af1c7ebd7d7bb87a4f292ef76ad3aa7fa596191b6b780",
+      "sha256": "6d62e0c1ee6c95af1ec52927cf9a4bab4098a5494ced80f129c6360630984b9d",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc02-cg01.png",
+      "output": "assets/cg/ep10/act02/chariot/sc02-cg01.webp",
+      "originalBytes": 3704652,
+      "bytes": 786028,
+      "sourceSha256": "fcdf5b7a53724103e8c8d457e1e070b32effa0ffd7bb0ed67c8e80e4086be5ae",
+      "sha256": "67461ae1cc2b42db377b6db264b5c72fe4ac44c5959132b3ca43fcba8ad677cb",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc02-cg02.png",
+      "output": "assets/cg/ep10/act02/chariot/sc02-cg02.webp",
+      "originalBytes": 3099444,
+      "bytes": 578286,
+      "sourceSha256": "64654f8443cd6fd621349d366f17f67620cd737046aa29c2a64078caa8dfc3ac",
+      "sha256": "9097d8c7ab87aaa15909014a4db103b113dfd76bee383004328c9db9c0fb6fbd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc02-cg03.png",
+      "output": "assets/cg/ep10/act02/chariot/sc02-cg03.webp",
+      "originalBytes": 3331098,
+      "bytes": 672564,
+      "sourceSha256": "3f6bf76775bdd41ce4a1118ac4c317ed77d15152da77066ce1dbf7615ad6f978",
+      "sha256": "a57c0c31c08982998e72cb4280215b413c998bc80ba3e453a3fe850eaa78600f",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc03-cg01.png",
+      "output": "assets/cg/ep10/act02/chariot/sc03-cg01.webp",
+      "originalBytes": 3286858,
+      "bytes": 645552,
+      "sourceSha256": "ee3d78fee380f2549e56491977d7fef1987b8b62f5a0deb32459a5de0104cfbd",
+      "sha256": "7becb689b056a7e8d9abe103f1bd60fdb5cfdc3ce73a96bce9d31516f3f52ee8",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc03-cg02.png",
+      "output": "assets/cg/ep10/act02/chariot/sc03-cg02.webp",
+      "originalBytes": 3386804,
+      "bytes": 684400,
+      "sourceSha256": "1f553e08166255e6fdaf556a9b0ae68a3bb33d4d5c0150cfa4b1dee67ac6aade",
+      "sha256": "5f33a6885b46b320bb1532f0acac50f11689f0d108b9b5e47732fa7271d46c8c",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc03-cg03.png",
+      "output": "assets/cg/ep10/act02/chariot/sc03-cg03.webp",
+      "originalBytes": 2986668,
+      "bytes": 538532,
+      "sourceSha256": "ecf42004143aa034c66057ae00527a7db842bb3d4d747543d9bf39b26b52e952",
+      "sha256": "6c04a745ddac00daa822cd2174a9f27b1eaac84ba83eac3b34f04b5e05e20fc4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc04-cg01.png",
+      "output": "assets/cg/ep10/act02/chariot/sc04-cg01.webp",
+      "originalBytes": 3078145,
+      "bytes": 571344,
+      "sourceSha256": "4eea0d905087b74a8cbc35225b682ad7aca503efc163ce8489233ab2ed58e5ee",
+      "sha256": "0217ca8342ba545488bcd10680f8b07489a0a2fd7129b4799c4f8de485232730",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc04-cg02.png",
+      "output": "assets/cg/ep10/act02/chariot/sc04-cg02.webp",
+      "originalBytes": 3292597,
+      "bytes": 648428,
+      "sourceSha256": "24198ee4a2a55e2b4b0d390b30cb522bd50afa64940cfa8c7abd3a7f97d47b30",
+      "sha256": "2b9c637758a2abfee03469dab05d115820dbf5647e0e20469f26de099e466e48",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc04-cg03.png",
+      "output": "assets/cg/ep10/act02/chariot/sc04-cg03.webp",
+      "originalBytes": 3244992,
+      "bytes": 649992,
+      "sourceSha256": "929c1dc936373570195bde47c20320a8aa67af796b22e1c4e1bca2c1e20aa77e",
+      "sha256": "a243a222cded57d8637eafa0c9514339c5c732aef27fd372fc3f36417f9861c3",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc05-cg01.png",
+      "output": "assets/cg/ep10/act02/chariot/sc05-cg01.webp",
+      "originalBytes": 3312188,
+      "bytes": 683960,
+      "sourceSha256": "6d315c099194c38128665815cb969ad5ed52eaf84bfe2a8f3d082c8ce0c03ea2",
+      "sha256": "a99f9f35a7323ba5f383a7b8fa9e5882602cae97f5c4bc5533467c8d353a21d2",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc05-cg02.png",
+      "output": "assets/cg/ep10/act02/chariot/sc05-cg02.webp",
+      "originalBytes": 3119741,
+      "bytes": 590690,
+      "sourceSha256": "768c2c6dd08b5d942bfdbf1d1600e5f17396bd948fa20018b25bde9c258e1dbb",
+      "sha256": "6ef02b1288d2c4eed3f2ca45cf9ef9db077d09cbd8aa15d280f81ebdbf3903b9",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc05-cg03.png",
+      "output": "assets/cg/ep10/act02/chariot/sc05-cg03.webp",
+      "originalBytes": 3397728,
+      "bytes": 708308,
+      "sourceSha256": "fd41822afcd89f063776450baac1405fa857777912de11a432b0e43003687115",
+      "sha256": "ef1d85fef90490cff80965179ce1c61a85e186ed07c28b290386d47348dc80a3",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc06-cg01.png",
+      "output": "assets/cg/ep10/act02/chariot/sc06-cg01.webp",
+      "originalBytes": 3458622,
+      "bytes": 732966,
+      "sourceSha256": "e9594925ab6d3fd524ec69c12fcee246d9fc26a62ba91483eb78ab97f4f4f22a",
+      "sha256": "fbe2e9d5939d7118d366d2c9c0c266a2069fa98c6e6879466a92de9a5789e63a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc06-cg02.png",
+      "output": "assets/cg/ep10/act02/chariot/sc06-cg02.webp",
+      "originalBytes": 3204973,
+      "bytes": 635854,
+      "sourceSha256": "d922d676e524b3a6a1065b648a0cfe47f9ae024dcb3290a48a76c5ee6b62a822",
+      "sha256": "71f7673e1665497c9725b35a53b9e02ad2902c2c791940b35bf0eff8e513554a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc06-cg03.png",
+      "output": "assets/cg/ep10/act02/chariot/sc06-cg03.webp",
+      "originalBytes": 3471614,
+      "bytes": 736348,
+      "sourceSha256": "c976448d1fd38f3968f603dff611f7f69dbaed2ab2b5c6b2732b2f6042c03af5",
+      "sha256": "eb48b8a0b4ee83eeeed462be7146cdface4ced75d871c582c8576880a3604cef",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc07-cg01.png",
+      "output": "assets/cg/ep10/act02/chariot/sc07-cg01.webp",
+      "originalBytes": 2930143,
+      "bytes": 548564,
+      "sourceSha256": "695f4015fcc827b88e522104ebf52454cf72aa448e342c959ffce5378e200d98",
+      "sha256": "d599de4e1e5272b7f8b44c8a53d8956ded360cfa3b580c0812e6b6cf4bd2517e",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc07-cg02.png",
+      "output": "assets/cg/ep10/act02/chariot/sc07-cg02.webp",
+      "originalBytes": 3759941,
+      "bytes": 816984,
+      "sourceSha256": "1bba5d04a3f98675d76a05844fb05cbc49b90face25dc317b82943c3029c6cd0",
+      "sha256": "b122f496cbf8d6195962121bdfca79638ea77bf15c93c5b2ebafbcd968f578ef",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "source": "assets/cg/ep10/act02/chariot/sc07-cg03.png",
+      "output": "assets/cg/ep10/act02/chariot/sc07-cg03.webp",
+      "originalBytes": 3538982,
+      "bytes": 784840,
+      "sourceSha256": "8e749cd0ec1bd6493ccf04814fea14347f553c9dc33ca56913e72fa07e88a023",
+      "sha256": "a9e965ee127d7fe286d70c57f40260c871c2b7bba12e59995f129f901b938b3d",
       "width": 1920,
       "height": 1080
     },
