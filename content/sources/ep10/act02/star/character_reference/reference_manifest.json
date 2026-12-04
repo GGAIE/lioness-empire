@@ -1,0 +1,23 @@
+{
+  "character": "Miyer",
+  "display_zh": "米耶爾",
+  "status": "USER_SUPPLIED_REFERENCE",
+  "image_expected": "LE_REF_MIYER_TURNAROUND_v1.0.png",
+  "image_included": true,
+  "image_path": "character_reference/LE_REF_MIYER_TURNAROUND_v1.0.png",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "sha256": "5f1d81c877bf9b87facd61330f23e409a427092a44594d221a76625a77e3738b",
+  "source": "User attachment supplied for this ACT02 repack; JPEG decoded to PNG without resizing or retouching.",
+  "prompt": "MIYER_TURNAROUND_PROMPT_EN.md",
+  "blocked_cg_ids": [],
+  "required_for_cg_ids": [
+    "EP10_STAR_ACT02_SC03_CG01",
+    "EP10_STAR_ACT02_SC03_CG02",
+    "EP10_STAR_ACT02_SC03_CG04",
+    "EP10_STAR_ACT02_SC03_CG03"
+  ],
+  "note": "Use this visual reference for ACT02. No new character rank or narrative canon inferred; other characters still require their own established references."
+}

@@ -14,8 +14,9 @@ export function validateStory(story: Story) {
     if ('all' in c) return c.all.forEach((x) => check(x, where));
     if ('any' in c) return c.any.forEach((x) => check(x, where));
     if ('not' in c) return check(c.not, where);
-    const flag = c.path.startsWith('flags.') ? story.manifest.flags[c.path.slice(6)] : undefined;
-    if (c.path.startsWith('flags.') && !flag) errors.push(`${where}: undeclared flag ${c.path}`);
+    const flagPath = /^(?:flags|historicalFlags)\.(.+)$/.exec(c.path);
+    const flag = flagPath ? story.manifest.flags[flagPath[1]] : undefined;
+    if (flagPath && !flag) errors.push(`${where}: undeclared flag ${c.path}`);
     const type = flag ? typeof flag.initial : c.path.includes('Route') ? 'string' : 'number';
     if (c.op !== 'exists' && typeof c.value !== type)
       errors.push(`${where}: condition type mismatch ${c.path}`);

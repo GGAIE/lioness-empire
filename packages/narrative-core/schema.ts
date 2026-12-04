@@ -18,7 +18,7 @@ export const ConditionSchema: z.ZodType<Condition> = z.lazy(() =>
           path: z
             .string()
             .regex(
-              /^(politicalRoute|tarotRoute|politicalScore|clear\.(alinda|finley|tamara|shalia)|flags\.[A-Z][A-Z0-9_]*)$/
+              /^(politicalRoute|tarotRoute|politicalScore|clear\.(alinda|finley|tamara|shalia)|(?:flags|historicalFlags)\.[A-Z][A-Z0-9_]*)$/
             ),
           op: z.enum(['eq', 'ne', 'gt', 'gte', 'lt', 'lte', 'exists']),
           value: Scalar.optional(),
@@ -90,6 +90,8 @@ export const SceneSchema = z
     choiceMode: z.enum(['STORY', 'DIALOGUE_FLAVOR']).optional(),
     completionFlags: z.record(z.string().regex(/^[A-Z][A-Z0-9_]*$/), Scalar).optional(),
     availableWhen: ConditionSchema.optional(),
+    // An authored act entry can finalize its already selected political origin.
+    entryTarot: z.enum(['STAR', 'CHARIOT', 'TOWER']).optional(),
     directoryVisibleWhenLocked: z.boolean().optional(),
     interlude: z.boolean().optional(),
     transient: z.boolean().optional(),
@@ -227,6 +229,8 @@ export const StateSchema = z
       })
       .strict(),
     flags: z.record(z.string(), Scalar),
+    // Read-only legacy provenance, not an additional story flag or score.
+    unverifiedHistoryFlags: z.array(z.string()).optional(),
     decisionLog: z.array(z.string()),
     readSegments: z.array(z.string()),
     readChapters: z.array(z.string()),

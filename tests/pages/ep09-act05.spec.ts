@@ -184,6 +184,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
       await expect(
         gallery.getByLabel('幕', { exact: true }).locator('option[value=ACT01]')
       ).toContainText('A Royal Night Out');
+      await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
       await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toContainText(
         '共 25 張'
       );

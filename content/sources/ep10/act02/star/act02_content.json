@@ -1,0 +1,1500 @@
+{
+  "version": "1.1",
+  "status": "AUTHOR_APPROVED_DIRECTION_NEW_DIALOGUE_DRAFT",
+  "route_gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "entry": "EP10_STAR_ACT02_SC01",
+  "exit": "EP10_STAR_ACT03_SC01",
+  "scenes": [
+    {
+      "scene_id": "EP10_STAR_ACT02_SC01",
+      "title": "盛大的宴會",
+      "location": "王宮大宴會廳",
+      "bgm_cue": "室內弦樂、輕快舞曲",
+      "pov": "Olivia",
+      "characters": [
+        "Olivia",
+        "Finley",
+        "Aivis",
+        "nobles"
+      ],
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC01_CG01",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "王宮的廚房從午後就沒停過。最後一批酒送進大廳時，樂師已經奏完第一支曲子。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "東線的旗幟懸在高窗之間，原本空著的宴會席位，如今也有了主人。有人忙著找熟人，有人端著杯子在廳裡繞了好幾圈。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "真難得啊，今天的王宮聞起來不是墨水跟藥草的味道。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "是烤肉、葡萄酒，以及尚未遞交的請願書。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "最後一樣就不能晚點再提嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "我也希望如此。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC01_CG02",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利稍微往右挪了一步，讓出一名正在尋找攝政的領主的視線。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "左邊那位是來祝賀勝利的，右邊那位想申請補助。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那正前方那位呢？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "打算先祝賀，再申請補助。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "至少還知道先後順序嘛。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC01_CG03",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "過去總是聚在王儲身邊的幾個圈子，今天分散在大廳各處。新面孔與老面孔互相介紹，有人談道路，有人問糧價，也有人單純想知道前線的消息。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾維斯站在人群中央，正聽一位老軍官說話。他偶爾笑著點頭，沒有急著往議事席的方向走。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "哥哥看起來玩得挺開心的。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "殿下也可以試試看。前提是別讓人找到您。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC01_CG04",
+          "condition": "COMMON"
+        },
+        {
+          "type": "choice",
+          "choice_id": "C02_01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利向側廳的方向看了一眼。塔馬拉正拿著一個薄薄的文件夾，莎莉雅則試圖把手上的餐盤挪到離她更遠的地方。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……好吧，趁她們還沒把整張桌子搬過來。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她把杯子交給侍者，向側廳走去。"
+        }
+      ],
+      "next": "EP10_STAR_ACT02_SC02"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC02",
+      "title": "軍功的價值",
+      "location": "宴會側廳",
+      "bgm_cue": "室內樂遠聲、沉穩弦樂",
+      "pov": "Olivia",
+      "characters": [
+        "Olivia",
+        "Aivis",
+        "Shalia",
+        "Tamara"
+      ],
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC02_CG01",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "莎莉雅剛切下一塊肉，塔馬拉就把文件放到了桌上。"
+        },
+        {
+          "type": "line",
+          "speaker": "莎莉雅",
+          "text": "我以為今天是慶功宴耶。"
+        },
+        {
+          "type": "line",
+          "speaker": "塔馬拉",
+          "text": "是啊，所以我特地等妳吃到一半才來。"
+        },
+        {
+          "type": "line",
+          "speaker": "莎莉雅",
+          "text": "……妳人真好。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "兩位若有意討論用餐禮節，我們或許可以先把軍務挪到明天。"
+        },
+        {
+          "type": "line",
+          "speaker": "塔馬拉",
+          "text": "明天也要吃飯啊。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好啦，既然大家都在，就先說說到底欠了什麼。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC02_CG02",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "莎莉雅",
+          "text": "第三團有些人已經回家了，有些還在等醫師確認能不能走。家裡少了一份收入，光靠慶功的賞錢撐不了多久。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "復員名冊已經開始核對。真正困難的是各地回報速度不同，不能讓先送到王都的文件拿走所有資源。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以除了正式補償，還得有人把地方的情況帶回來。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她看向莎莉雅。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC02_CG05",
+          "condition": "COMMON"
+        },
+        {
+          "type": "clear_variant",
+          "character": "S",
+          "variants_ref": "S"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC02_CG03",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "塔馬拉",
+          "text": "還有王都。留守的人不會出現在凱旋隊伍裡，可是這幾個月的輪值、巡查跟物資護送，一樣都沒少。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "這部分我沒有異議。只看軍功名冊，確實不夠。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那麼，第二團能不能先把需要的人手整理出來？"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC02_CG06",
+          "condition": "COMMON"
+        },
+        {
+          "type": "clear_variant",
+          "character": "T",
+          "variants_ref": "T"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC02_CG04",
+          "condition": "COMMON"
+        },
+        {
+          "type": "choice",
+          "choice_id": "P02_01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "莎莉雅總算重新拿起刀叉。"
+        },
+        {
+          "type": "line",
+          "speaker": "莎莉雅",
+          "text": "那我可以把飯吃完了嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "塔馬拉",
+          "text": "可以。我又不是來搶妳的肉。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我倒覺得妳拿文件的時機挺有天分。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她留下承辦人核對後續，沒有再要求任何人當場效忠。"
+        }
+      ],
+      "next": "EP10_STAR_ACT02_SC03"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC03",
+      "title": "神所見證的勝利",
+      "location": "宴會側廳及相鄰接待區",
+      "bgm_cue": "低聲合唱、柔和弦樂",
+      "pov": "Olivia",
+      "characters": [
+        "Olivia",
+        "Miyer",
+        "clergy",
+        "families"
+      ],
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC03_CG01",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "回到廊道時，奧莉薇雅聽見有人在身後叫她。"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "願聖光護佑今日歸來的人，也照亮仍在等待的人。殿下，容我再次祝賀這場勝利。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "謝謝。米耶爾，你特地走到這裡，應該不只是來祝賀的吧？"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "您總是如此敏銳。地方的救濟所近來接到不少新的請求。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC03_CG02",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "有些人回到了故鄉，卻暫時無法重新工作。有些家庭等著原本應該回來的人，最後只收到消息。地方教會會盡力照顧他們。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "但糧食、藥物跟人手都要花錢。"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "聖光的恩典無窮，凡人的糧倉卻有其極限。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "原來如此。聖光會的預算快用完了。"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "……殿下的理解，一如既往地精確。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC03_CG04",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "我們希望與王室確認哪些救濟工作能夠共同負擔。不必改變地方原有的職責，只要讓物資真正到達需要的人手中。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "教會可以提供名冊與見證，王室也得知道資源送到了哪裡。這不代表其他官署要交出自己的權限。"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "當然。救濟不是接管。"
+        },
+        {
+          "type": "choice",
+          "choice_id": "P02_02"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC03_CG03",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "相鄰的接待區裡，一名神職人員正替一位手臂纏著繃帶的軍人確認聯絡方式。他的家人把一張折得很小的紙遞了過去。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅看了一會兒，才將視線移回米耶爾。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那就照剛才談的方向辦。回報的時候，別只告訴我收到了多少份文件。"
+        },
+        {
+          "type": "line",
+          "speaker": "米耶爾",
+          "text": "我明白。願每一份記錄的背後，都有真正獲得照顧的人。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "對，就是這樣。"
+        }
+      ],
+      "next": "EP10_STAR_ACT02_SC04"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC04",
+      "title": "新舊貴族",
+      "location": "王宮宴會廳及安靜側廊",
+      "bgm_cue": "室內樂、低音提琴",
+      "pov": "Olivia",
+      "characters": [
+        "Olivia",
+        "Finley",
+        "Alinda",
+        "nobles"
+      ],
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC04_CG01",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "大廳裡的樂曲換了。奧莉薇雅才回到人群，便有幾位地方代表上前致意。"
+        },
+        {
+          "type": "line",
+          "speaker": "領主代表",
+          "text": "殿下，難得大家都到了王都，之前那幾件地方事務……"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我就知道。先說好，今晚沒有重新分配議席的活動喔。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "領主代表笑了笑，將話題轉向先前已經提出的請求。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利將文件打開到早已做過記號的幾頁。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC04_CG02",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "霍爾斯特加入之後的安排照既有決議處理。灰鐘舊塔的事項也按原紀錄回查。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "杜梅爾呢？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "沿用原先確認的合作，不在這裡追加義務。至於維爾蒙，我得看當時留下的結果，不能把談過當成談成。"
+        },
+        {
+          "type": "history_variant",
+          "key": "VILMONT_OUTCOME",
+          "cases": {
+            "CONFIRMED": [
+              "芬利｜既有紀錄確認合作成立；後續只核對原本承諾的進度。"
+            ],
+            "NOT_CONFIRMED": [
+              "芬利｜原本的合作沒有確認成立，今晚不把它寫成既定成果。"
+            ],
+            "UNKNOWN": [
+              "芬利｜這部分先留在原卷宗，等承辦人核對。"
+            ]
+          }
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "七領地那邊也別被拆成七個名額。當時談好的是一個政治單位、一個地方舉薦名額。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "已經記在原紀錄裡。馬沃納的卷宗仍然封存，宴會不適合談那些內容。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "很好。今天至少有一件事不必重談。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC04_CG03",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她經過一處較安靜的紀念角落，停下腳步。今晚有些席位依舊空著。她沒有要求侍者把那裡布置得更加熱鬧。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "轉過身時，艾琳達正從側廊走來，向她行禮。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "殿下，晚安。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "晚安。卡巴剛得最近怎麼樣？宴會這麼吵，我們到旁邊說吧。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC04_CG06",
+          "condition": "COMMON"
+        },
+        {
+          "type": "clear_variant",
+          "character": "A",
+          "variants_ref": "A"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達離開後，芬利示意另一批領主正在等候。奧莉薇雅整理了一下袖口，回到宴會廳。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC04_CG04",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "領主代表",
+          "text": "我們自然願意遵循議會的安排。不過地方接下來的幾件事，是否能請殿下先過目？"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "另一名領主補上一句，希望自己的請求也能一起處理。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "可以聽，但別把今晚的談話當成正式王命。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC04_CG05",
+          "condition": "COMMON"
+        },
+        {
+          "type": "choice",
+          "choice_id": "P02_03"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "等最後一位領主離開，奧莉薇雅才發現自己原來的那杯酒已經被侍者收走了。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "需要再拿一杯嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "先不用，我怕端著杯子又有人過來。"
+        }
+      ],
+      "next": "EP10_STAR_ACT02_SC05"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC05",
+      "title": "勝利者的算盤",
+      "location": "宴會廳與王宮陽台",
+      "bgm_cue": "輕快室內樂、夜風",
+      "pov": "Olivia",
+      "characters": [
+        "Olivia",
+        "Aivis",
+        "nobles"
+      ],
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC05_CG01",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "另一側的艾維斯似乎終於有時間享用晚餐。只是他才拿起杯子，一位熟悉的領主便上前攀談。"
+        },
+        {
+          "type": "line",
+          "speaker": "領主",
+          "text": "殿下，若是戰後幾項地方安排能由您出面協調……"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "您所提的問題，確實值得妥善處理。不過這類民政安排已有相應的承辦途徑。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC05_CG02",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅隔著人群看見艾維斯轉過頭。他朝她露出了一個相當熟悉的笑容。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……不會吧。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC05_CG03",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "關於這方面的事務，我相信攝政殿下能給您更妥善的答覆。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……你倒是適應得很快嘛。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "這正是我對妳卓越治理能力的充分信任。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "不要把推工作講得那麼好聽。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "領主有些尷尬地笑了。奧莉薇雅請他按照原本的官署窗口提交資料，並沒有追加任何承諾。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾維斯待領主離去，才拿起自己的杯子。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "妳看，這不就處理得很好嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我現在有點理解，為什麼你這麼快就想休息了。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC05_CG04",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "兩人暫時離開宴會廳，在陽台吹了一會兒風。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "以前這樣的宴會，我得記住每一張臉、每一項請求。今天倒是能好好吃完一頓飯。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你的人脈還是你的人脈，別把所有事情都丟給我啊。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "軍務與家族責任，我自然會處理。民政既有能運作的安排，何必讓兩套命令同時下達？"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "他望向廳內，沒有再談繼承。"
+        },
+        {
+          "type": "choice",
+          "choice_id": "C02_02"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾維斯笑了出來。大廳裡有人向他們招手，樂師也準備奏起今晚最後一支曲子。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "走吧，至少最後一杯酒還來得及。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "這次你付錢。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "兩人一起回到燈火之中。"
+        }
+      ],
+      "next": "EP10_STAR_ACT02_SC06"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC06",
+      "title": "尚未結束的事情",
+      "location": "東北塔夜間書房",
+      "bgm_cue": "夜風、稀疏鋼琴與低弦",
+      "pov": "Olivia",
+      "characters": [
+        "Olivia",
+        "Finley",
+        "Shalia",
+        "Tamara"
+      ],
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC06_CG01",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "宴會結束時，王都只剩零星的馬車聲。奧莉薇雅推開東北塔書房的門，打算把今天真正結束在這裡。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利已經在等她。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……你看起來不像是來跟我道晚安的。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "晚安，殿下。還有一件小事。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "通常你說小事，我就該先找張椅子坐下。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC06_CG02",
+          "condition": "COMMON"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利將一份封存的私人信件紀錄放在桌上。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "先前那封信的聯絡管道，需要再確認一次。現在的資料不足以判斷收信者是否已親自收到。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我們只是在找能夠傳信的人，不是在搜捕誰。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC06_CG03",
+          "condition": "INTERMEDIARY_SHALIA"
+        },
+        {
+          "type": "conditional_lines",
+          "condition": "INTERMEDIARY_SHALIA",
+          "lines": [
+            "莎莉雅｜教會跟地方的聯絡人已經知道要循哪個管道傳話。至於信有沒有到本人手上，我還不能保證。",
+            "奧莉薇雅｜不用催，也不要讓人去追查他的下落。",
+            "莎莉雅｜知道啦，有可靠消息我再來。"
+          ]
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC06_CG04",
+          "condition": "INTERMEDIARY_TAMARA"
+        },
+        {
+          "type": "conditional_lines",
+          "condition": "INTERMEDIARY_TAMARA",
+          "lines": [
+            "塔馬拉｜民間的聯絡管道已經在確認了。不是軍務搜查，也沒叫第二團去找人。",
+            "奧莉薇雅｜好，不要給對方壓力。能傳話就先傳話。",
+            "塔馬拉｜嗯，有可信的回覆再說。"
+          ]
+        },
+        {
+          "type": "conditional_lines",
+          "condition": "INTERMEDIARY_UNKNOWN",
+          "lines": [
+            "芬利｜聯絡人的原紀錄還沒核對清楚，我先不替任何人下結論。",
+            "奧莉薇雅｜那就等原件確認，不要另外派人。"
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利將私人信件收回原來的卷宗，另外拿出一份與皇家魔法學院有關的文件。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "還有？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "明天的議程。魔法學派在國王議會的代表問題。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你為什麼要今天拿給我？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "避免您對明天抱持不切實際的期待。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT02_SC06_CG05",
+          "condition": "COMMON"
+        },
+        {
+          "type": "clear_variant",
+          "character": "F",
+          "variants_ref": "F"
+        },
+        {
+          "type": "conditional_lines",
+          "condition": "SEAL_TRUE",
+          "lines": [
+            "芬利｜至於已有的王室授權，仍依原來的效力處理。明天我會按既有安排回報。"
+          ]
+        },
+        {
+          "type": "conditional_lines",
+          "condition": "SEAL_FALSE",
+          "lines": [
+            "芬利｜至於需要代表王室作成的安排，明天得先確認授權。"
+          ]
+        },
+        {
+          "type": "conditional_lines",
+          "condition": "SEAL_UNKNOWN",
+          "lines": [
+            "芬利｜授權紀錄也得先核對，免得明天有人拿著不同的版本來找您。"
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅走到窗邊。今天的燈火比往常亮，卻不是每一扇窗戶都還亮著。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "今天的宴會，算是成功吧？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "如果您問的是有多少人向您敬酒，那確實相當成功。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "聽起來還有下半句。"
+        },
+        {
+          "type": "clear_summary",
+          "rules_ref": "character_clear_check.json",
+          "placement": "SC06-EX",
+          "reuse_cg": "EP10_STAR_ACT02_SC06_CG05"
+        },
+        {
+          "type": "choice",
+          "choice_id": "C02_03"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她將學派卷宗放在桌面最上方，把私人信件留在原本的封存位置。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "外頭的宴會燈火一盞一盞熄了。今天的勝利已經被記下，明天的工作卻還在等著。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好啦，明天再來看看，那些椅子到底有多難安排。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "遵命。"
+        }
+      ],
+      "next": "EP10_STAR_ACT03_SC01"
+    }
+  ],
+  "choices": [
+    {
+      "id": "C02_01",
+      "scene_id": "EP10_STAR_ACT02_SC01",
+      "owner": "Olivia",
+      "type": "COSMETIC",
+      "prompt": "奧莉薇雅如何回應芬利？",
+      "options": [
+        {
+          "id": "C02_01_A",
+          "label": "我今天真的只是來吃飯的。",
+          "response": [
+            {
+              "speaker": "芬利",
+              "text": "您可以試著向他們解釋。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "算了，光想就累。"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        },
+        {
+          "id": "C02_01_B",
+          "label": "你有沒有幫他們安排抽號碼牌？",
+          "response": [
+            {
+              "speaker": "芬利",
+              "text": "如果您同意，我明天可以做一套。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "我開玩笑的啦。"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        },
+        {
+          "id": "C02_01_C",
+          "label": "至少今晚不用坐在辦公桌前。",
+          "response": [
+            {
+              "speaker": "芬利",
+              "text": "側廳已經準備了文件。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "你就不能晚點告訴我嗎？"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        }
+      ],
+      "merge": "next_node",
+      "preview_only": false
+    },
+    {
+      "id": "P02_01",
+      "scene_id": "EP10_STAR_ACT02_SC02",
+      "owner": "Olivia",
+      "type": "POLITICAL_DRAFT",
+      "prompt": "如何安排戰後軍事資源？",
+      "options": [
+        {
+          "id": "P02_01_A",
+          "label": "優先核定傷兵照護與復員補償。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "先核對傷兵跟復員的人，急需的部分優先送審。留守部隊的名冊也別漏掉。"
+            },
+            {
+              "speaker": "艾維斯",
+              "text": "我會讓軍務人員交出對應資料。"
+            },
+            {
+              "speaker": "塔馬拉",
+              "text": "那就得從其他尚未核定的項目排出空間，我把衝突列給妳。"
+            },
+            {
+              "speaker": "莎莉雅",
+              "text": "至少最急的幾家不用再白跑一趟。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "文書把急需案件移到待核定清單前列；其他請求須等資源核對，並非補償已全數發放。"
+            }
+          ],
+          "narrative_effect": "參戰及急需家庭優先；王室承擔調度成本，其他待核項目可能延期",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        },
+        {
+          "id": "P02_01_B",
+          "label": "按照既有軍務程序分期處理。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "照既有程序分期辦，先把每一批期限跟承辦人講清楚。"
+            },
+            {
+              "speaker": "莎莉雅",
+              "text": "那最急的家庭呢？"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "另外列出緊急個案，不能讓他們跟普通案件一起等。"
+            },
+            {
+              "speaker": "塔馬拉",
+              "text": "我會讓窗口把期程分開。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "軍務人員將清單分批標記，仍有家庭必須等下一批正式核定。"
+            }
+          ],
+          "narrative_effect": "程序穩定；部分受益者等待，急案另核對",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        },
+        {
+          "id": "P02_01_C",
+          "label": "先確認軍功與補償承諾，稍後核銷。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "先確認名冊與應受補償的資格，核銷等財務核對完再辦。不要把未核准的金額當成已發的錢。"
+            },
+            {
+              "speaker": "艾維斯",
+              "text": "至少要讓每個人知道下一次能問誰。"
+            },
+            {
+              "speaker": "莎莉雅",
+              "text": "那時間別拖得太久啊。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "軍功與請求獲登錄，實際給付仍留待核定；王室背上日後回應的義務。"
+            }
+          ],
+          "narrative_effect": "保留短期調度空間；履約壓力及等待成本留到後續",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        }
+      ],
+      "merge": "next_node",
+      "preview_only": true
+    },
+    {
+      "id": "P02_02",
+      "scene_id": "EP10_STAR_ACT02_SC03",
+      "owner": "Olivia",
+      "type": "POLITICAL_DRAFT",
+      "prompt": "如何安排戰後救濟？",
+      "options": [
+        {
+          "id": "P02_02_A",
+          "label": "由王室與聖光會共同確認救濟計畫。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "共同核對名冊、物資跟地方承辦窗口，再把需要王室承擔的部分送審。"
+            },
+            {
+              "speaker": "米耶爾",
+              "text": "如此，我們便能讓見證與實際援助彼此相符。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "雙方將救濟所的缺口列入共同待辦，王室須核對可用資源，尚未發放。"
+            }
+          ],
+          "narrative_effect": "共同執行與見證；王室承擔資源，教會承擔地方回報",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        },
+        {
+          "id": "P02_02_B",
+          "label": "延續既有地方救濟程序。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "先照現有程序運作，缺口個別送上來。不要讓新安排反而卡住原來能做的事。"
+            },
+            {
+              "speaker": "米耶爾",
+              "text": "那麼，我會請各地教會把緊急需求另外列出。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "既有接待與救濟繼續進行，新增需求須逐件處理。"
+            }
+          ],
+          "narrative_effect": "不擴張合作；地方承辦者與新增家庭負擔等待",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        },
+        {
+          "id": "P02_02_C",
+          "label": "先承諾擴大救濟，後續討論配套。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "我願意推動擴大救濟。不過先別對外宣布額度，資源和責任還得核對。"
+            },
+            {
+              "speaker": "米耶爾",
+              "text": "承諾既已提出，我們便會等待相應的安排。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "救濟擴充被列為待辦，未形成已核准的發放名冊。"
+            }
+          ],
+          "narrative_effect": "短期提出政策意向；王室未來履約壓力增加",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        }
+      ],
+      "merge": "next_node",
+      "preview_only": true
+    },
+    {
+      "id": "P02_03",
+      "scene_id": "EP10_STAR_ACT02_SC04",
+      "owner": "Olivia",
+      "type": "POLITICAL_DRAFT",
+      "prompt": "如何處理領主的新請求？",
+      "options": [
+        {
+          "id": "P02_03_A",
+          "label": "按照已核定的制度記錄各方進展。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "請各位把原本已核定的事情跟新增請求分開，承辦人逐項核對。"
+            },
+            {
+              "speaker": "領主代表",
+              "text": "那我們就照原先的窗口送件。"
+            },
+            {
+              "speaker": "芬利",
+              "text": "我會請文書把兩類記錄分開。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "已核定的安排保留，新請求另行登錄；承辦人新增核對工作。"
+            }
+          ],
+          "narrative_effect": "行政資源投入；程序可信度提高，不改席次",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        },
+        {
+          "id": "P02_03_B",
+          "label": "今晚只接受意見，暫不增加承諾。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "今晚我先聽各位的意見，正式安排等官署確認。"
+            },
+            {
+              "speaker": "領主代表",
+              "text": "明白，那我們等承辦人通知。"
+            },
+            {
+              "speaker": "芬利",
+              "text": "至少不會多出一份被誤認為王命的宴會紀錄。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "部分請求仍未排定處置時間，領主須等待後續回覆。"
+            }
+          ],
+          "narrative_effect": "保留彈性；地方等待，不變更已核定安排",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        },
+        {
+          "id": "P02_03_C",
+          "label": "先口頭允諾協助，細節日後討論。",
+          "response": [
+            {
+              "speaker": "奧莉薇雅",
+              "text": "這些事情我願意協助推進，細節之後再找承辦人談。"
+            },
+            {
+              "speaker": "領主代表",
+              "text": "有殿下這句話，我們就安心多了。"
+            },
+            {
+              "speaker": "芬利",
+              "text": "我會把這些記為待辦，不是已核准的承諾。"
+            },
+            {
+              "speaker": "旁白",
+              "text": "領主帶著期待離去，王室必須回應這些尚未釐清的請求。"
+            }
+          ],
+          "narrative_effect": "短期獲得期待；新增履約壓力，不預設資源或新權限",
+          "effects": {
+            "political_delta": null,
+            "unrest_delta": null,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "PENDING_APPROVAL"
+        }
+      ],
+      "merge": "next_node",
+      "preview_only": true
+    },
+    {
+      "id": "C02_02",
+      "scene_id": "EP10_STAR_ACT02_SC05",
+      "owner": "Olivia",
+      "type": "COSMETIC",
+      "prompt": "如何回應艾維斯？",
+      "options": [
+        {
+          "id": "C02_02_A",
+          "label": "你欠我的管理費又增加了。",
+          "response": [
+            {
+              "speaker": "艾維斯",
+              "text": "我會將此列入值得長期研究的財政問題。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "翻譯：不打算付。"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        },
+        {
+          "id": "C02_02_B",
+          "label": "我現在開始後悔了。",
+          "response": [
+            {
+              "speaker": "艾維斯",
+              "text": "很遺憾，妳的工作成果已經獲得廣泛肯定。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "你還真會安慰人。"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        },
+        {
+          "id": "C02_02_C",
+          "label": "你以前是不是也這樣欺負別人？",
+          "response": [
+            {
+              "speaker": "艾維斯",
+              "text": "適當的職責分配，是治理不可或缺的一環。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "所以答案是有。"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        }
+      ],
+      "merge": "next_node",
+      "preview_only": false
+    },
+    {
+      "id": "C02_03",
+      "scene_id": "EP10_STAR_ACT02_SC06",
+      "owner": "Olivia",
+      "type": "COSMETIC",
+      "prompt": "如何回應明日的議程？",
+      "options": [
+        {
+          "id": "C02_03_A",
+          "label": "我可以假裝沒看到嗎？",
+          "response": [
+            {
+              "speaker": "芬利",
+              "text": "當然可以。我會把它放在您明天第一眼就能看到的地方。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "真貼心啊。"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        },
+        {
+          "id": "C02_03_B",
+          "label": "至少讓我先喝杯茶吧。",
+          "response": [
+            {
+              "speaker": "芬利",
+              "text": "已經準備好了。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "總算有件讓人高興的事。"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        },
+        {
+          "id": "C02_03_C",
+          "label": "我應該跟艾維斯一起退休的。",
+          "response": [
+            {
+              "speaker": "芬利",
+              "text": "您目前還沒有辦理這項業務的資格。"
+            },
+            {
+              "speaker": "奧莉薇雅",
+              "text": "你們連退休都要管啊？"
+            }
+          ],
+          "narrative_effect": "純對話",
+          "effects": {
+            "political_delta": 0,
+            "unrest_delta": 0,
+            "clear_delta": 0,
+            "permanent_flags": []
+          },
+          "calibration_status": "NOT_REQUIRED"
+        }
+      ],
+      "merge": "next_node",
+      "preview_only": false
+    }
+  ],
+  "clear_rules": "character_clear_check.json",
+  "guards": {
+    "ending_resolution": false,
+    "award_clear": false,
+    "change_seal": false,
+    "resolve_nils": false,
+    "political_effects_pending": true,
+    "no_crown": true
+  }
+}

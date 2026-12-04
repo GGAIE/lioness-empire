@@ -233,4 +233,8 @@ def main():
           sum(len(n['choices']) for n in b.nodes),'options',len(b.shots),'CG')
 
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    main()
+    if (ROOT/'content/sources/ep10/act02/star/approved-balance.json').exists():
+        import runpy
+        runpy.run_path(str(ROOT/'scripts/import-ep10-star-act02.py'),run_name='__main__')

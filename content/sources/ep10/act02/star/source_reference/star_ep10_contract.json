@@ -1,0 +1,329 @@
+{
+  "version": "1.0",
+  "scope": "EP10_STAR_ONLY",
+  "gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "status": "planning_contract",
+  "secretary_seal_flag": "FINLEY_SECRETARY_SEAL",
+  "intermediary_flag": "ACT04_NILS_INTERMEDIARY",
+  "choices": {
+    "ACT01": [],
+    "ACT02": "DRAFT_UNCALIBRATED",
+    "ACT03": {
+      "has_seal": "AUTO_EXISTING_SEAL",
+      "no_seal": {
+        "A": "AUTO_NEW_SEAL",
+        "B": "JOINT_PENDING",
+        "C": "ROYAL_ONLY"
+      },
+      "joint_success_rule": null,
+      "political_deltas": null,
+      "clear_once_event": "MAP_EXISTING_EVENT_ID"
+    },
+    "ACT04": [],
+    "ACT05": "NO_NILS_FINAL_SETTLEMENT"
+  },
+  "guards": {
+    "ep11_coronation": true,
+    "ep10_crowned": false,
+    "ep10_ending_resolver": false,
+    "nils_pending_ep11": true,
+    "gerhard_probe_before_death": true,
+    "nils_personal_culpability": null
+  },
+  "scenes": [
+    {
+      "scene_id": "EP10_STAR_ACT01_SC01",
+      "act": "ACT01",
+      "scene": "SC01",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT01_SC02",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT01_SC02",
+      "act": "ACT01",
+      "scene": "SC02",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT01_SC03",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT01_SC03",
+      "act": "ACT01",
+      "scene": "SC03",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT01_SC04",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT01_SC04",
+      "act": "ACT01",
+      "scene": "SC04",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT01_SC05",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT01_SC05",
+      "act": "ACT01",
+      "scene": "SC05",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT01_SC06",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT01_SC06",
+      "act": "ACT01",
+      "scene": "SC06",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT01_SC07",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT01_SC07",
+      "act": "ACT01",
+      "scene": "SC07",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT02_SC01",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC01",
+      "act": "ACT02",
+      "scene": "SC01",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT02_SC02",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC02",
+      "act": "ACT02",
+      "scene": "SC02",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT02_SC03",
+      "choice": "POLITICAL_DRAFT"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC03",
+      "act": "ACT02",
+      "scene": "SC03",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT02_SC04",
+      "choice": "POLITICAL_DRAFT"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC04",
+      "act": "ACT02",
+      "scene": "SC04",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT02_SC05",
+      "choice": "POLITICAL_DRAFT"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC05",
+      "act": "ACT02",
+      "scene": "SC05",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT02_SC06",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT02_SC06",
+      "act": "ACT02",
+      "scene": "SC06",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT03_SC01",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC01",
+      "act": "ACT03",
+      "scene": "SC01",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT03_SC02",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC02",
+      "act": "ACT03",
+      "scene": "SC02",
+      "branch": "COMMON",
+      "next": "SEAL_GATE",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC03A",
+      "act": "ACT03",
+      "scene": "SC03A",
+      "branch": "SEAL_AUTO",
+      "next": "EP10_STAR_ACT03_SC08",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC03B",
+      "act": "ACT03",
+      "scene": "SC03B",
+      "branch": "NO_SEAL",
+      "next": "CHOICE_GATE",
+      "choice": "SEAL_OFFER"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC04B",
+      "act": "ACT03",
+      "scene": "SC04B",
+      "branch": "JOINT",
+      "next": "EP10_STAR_ACT03_SC05B",
+      "choice": "JOINT_DRAFT"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC05B",
+      "act": "ACT03",
+      "scene": "SC05B",
+      "branch": "JOINT",
+      "next": "EP10_STAR_ACT03_SC06B",
+      "choice": "JOINT_DRAFT"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC06B",
+      "act": "ACT03",
+      "scene": "SC06B",
+      "branch": "JOINT",
+      "next": "EP10_STAR_ACT03_SC07B",
+      "choice": "JOINT_DRAFT"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC07B",
+      "act": "ACT03",
+      "scene": "SC07B",
+      "branch": "JOINT",
+      "next": "EP10_STAR_ACT03_SC08",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC08",
+      "act": "ACT03",
+      "scene": "SC08",
+      "branch": "MERGE",
+      "next": "EP10_STAR_ACT04_SC01",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC01",
+      "act": "ACT04",
+      "scene": "SC01",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT04_SC02",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC02",
+      "act": "ACT04",
+      "scene": "SC02",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT04_SC03",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC03",
+      "act": "ACT04",
+      "scene": "SC03",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT04_SC04",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC04",
+      "act": "ACT04",
+      "scene": "SC04",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC01",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC01",
+      "act": "ACT05",
+      "scene": "SC01",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC02",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC02",
+      "act": "ACT05",
+      "scene": "SC02",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC03",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC03",
+      "act": "ACT05",
+      "scene": "SC03",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC04",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC04",
+      "act": "ACT05",
+      "scene": "SC04",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC05",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC05",
+      "act": "ACT05",
+      "scene": "SC05",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC06",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC06",
+      "act": "ACT05",
+      "scene": "SC06",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC07",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC07",
+      "act": "ACT05",
+      "scene": "SC07",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC08",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC08",
+      "act": "ACT05",
+      "scene": "SC08",
+      "branch": "COMMON",
+      "next": "EP10_STAR_ACT05_SC09",
+      "choice": "NONE"
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC09",
+      "act": "ACT05",
+      "scene": "SC09",
+      "branch": "COMMON",
+      "next": "EP11_HANDOFF",
+      "choice": "NONE"
+    }
+  ],
+  "gate_edges": {
+    "SEAL_GATE": {
+      "true": "EP10_STAR_ACT03_SC03A",
+      "false": "EP10_STAR_ACT03_SC03B"
+    },
+    "CHOICE_GATE": {
+      "A": "EP10_STAR_ACT03_SC03A",
+      "B": "EP10_STAR_ACT03_SC04B",
+      "C": "EP10_STAR_ACT03_SC08"
+    }
+  }
+}

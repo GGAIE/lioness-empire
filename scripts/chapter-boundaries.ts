@@ -32,6 +32,18 @@ const externalClearInputs: Readonly<Partial<Record<string, keyof GameState['clea
   EP10: 'shalia',
 };
 
+function isStarAdvisoryCondition(c: Condition): boolean {
+  if ('all' in c) return c.all.every(isStarAdvisoryCondition);
+  if ('any' in c) return c.any.every(isStarAdvisoryCondition);
+  if ('not' in c) return isStarAdvisoryCondition(c.not);
+  return (
+    c.op === 'eq' &&
+    /^(clear\.(alinda|finley|tamara|shalia)|historicalFlags\.FINLEY_SECRETARY_SEAL|flags\.EP09_S4_NILS_INTERMEDIARY)$/.test(
+      c.path
+    )
+  );
+}
+
 function isTamaraTextCondition(c: Condition): boolean {
   if ('all' in c) return c.all.every(isTamaraTextCondition);
   return 'path' in c && c.path === 'clear.tamara' && ['eq', 'gte', 'lte'].includes(c.op);
@@ -239,6 +251,10 @@ export function independentChapters(story: Story): Set<string> {
       scenes.every(
         (s) =>
           !s.specialEnding &&
+          (!s.entryTarot ||
+            (chapter.id === 'EP10' &&
+              s.id.startsWith('EP10_STAR_ACT02_') &&
+              s.entryTarot === 'STAR')) &&
           Object.keys(s.completionFlags ?? {}).every(ownFlag) &&
           (!s.completionEffects || onceWrite(s.completionEffects)) &&
           (s.settlements ?? []).every(onceWrite) &&
@@ -253,7 +269,11 @@ export function independentChapters(story: Story): Set<string> {
               (chapter.id === 'EP10' &&
                 s.id.startsWith('EP10_TOWER_') &&
                 !!p.when &&
-                isTamaraTextCondition(p.when))
+                isTamaraTextCondition(p.when)) ||
+              (chapter.id === 'EP10' &&
+                s.id.startsWith('EP10_STAR_ACT02_') &&
+                !!p.when &&
+                isStarAdvisoryCondition(p.when))
           ) &&
           local(s.next) &&
           (local(s.completion?.nextSceneId) ||

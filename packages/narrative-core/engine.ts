@@ -11,11 +11,15 @@ import { createCampaign, enterChapter } from './campaign';
 export const clone = <T>(value: T): T => structuredClone(value);
 export function valueAt(state: GameState, path: string): unknown {
   if (
-    !/^(politicalRoute|tarotRoute|politicalScore|clear\.(alinda|finley|tamara|shalia)|flags\.[A-Z][A-Z0-9_]*)$/.test(
+    !/^(politicalRoute|tarotRoute|politicalScore|clear\.(alinda|finley|tamara|shalia)|(?:flags|historicalFlags)\.[A-Z][A-Z0-9_]*)$/.test(
       path
     )
   )
     return undefined;
+  if (path.startsWith('historicalFlags.')) {
+    const key = path.slice('historicalFlags.'.length);
+    return state.unverifiedHistoryFlags?.includes(key) ? undefined : state.flags[key];
+  }
   return path
     .split('.')
     .reduce<unknown>(
@@ -93,6 +97,10 @@ export function applyEffects(state: GameState, effects: Effect[]): GameState {
       if (!Object.hasOwn(n.flags, e.key) || typeof n.flags[e.key] !== typeof e.value)
         throw Error(`Undeclared or wrong-type flag: ${e.key}`);
       n.flags[e.key] = e.value;
+      if (n.unverifiedHistoryFlags?.includes(e.key)) {
+        n.unverifiedHistoryFlags = n.unverifiedHistoryFlags.filter((k) => k !== e.key);
+        if (!n.unverifiedHistoryFlags.length) delete n.unverifiedHistoryFlags;
+      }
     }
     if (e.type === 'clear') n.clear[e.key] += e.delta;
     if (e.type === 'score') n.politicalScore += e.delta;
@@ -274,6 +282,10 @@ export function markRead(story: Story, state: GameState): GameState {
       if (!Object.hasOwn(n.flags, key) || typeof n.flags[key] !== typeof value)
         throw Error(`Invalid completion flag ${key}`);
       n.flags[key] = value;
+      if (n.unverifiedHistoryFlags?.includes(key)) {
+        n.unverifiedHistoryFlags = n.unverifiedHistoryFlags.filter((k) => k !== key);
+        if (!n.unverifiedHistoryFlags.length) delete n.unverifiedHistoryFlags;
+      }
     }
     n = finalizePointSettlement(story, n, pointsSettled);
     if (n.currentSceneId !== state.currentSceneId) return n;
@@ -366,8 +378,18 @@ export function positionAtScene(story: Story, state: GameState, id: string): Gam
     target.chapter !== story.scenes[state.currentSceneId].chapter
       ? story.manifest.chapters.find((chapter) => chapter.id === target.chapter)?.entryEffects
       : undefined;
-  const n =
-    entry && evaluate(state, entry.when) ? applyEffects(state, entry.effects) : clone(state);
+  let n = entry && evaluate(state, entry.when) ? applyEffects(state, entry.effects) : clone(state);
+  if (target.entryTarot && n.tarotRoute === 'NONE') {
+    const route = n.politicalRoute;
+    if (
+      route === 'NONE' ||
+      (target.entryTarot === 'STAR' && route !== 'SACRED') ||
+      (target.entryTarot === 'CHARIOT' && route !== 'WORLD')
+    )
+      throw Error('無法確認此路線的歷史來源。');
+    n = applyEffects(n, [{ type: 'reinforce', value: target.entryTarot !== 'TOWER' }]);
+  }
+  if (target.entryTarot && n.tarotRoute !== target.entryTarot) throw Error('路線已鎖定。');
   n.currentSceneId = id;
   n.currentSegmentIndex = 0;
   if (n.campaign?.mode === 'PLAYER')

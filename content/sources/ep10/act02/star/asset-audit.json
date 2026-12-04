@@ -1,0 +1,316 @@
+{
+  "archive": "Lioness_Empire_EP10_Star_ACT02_29CG_1080p_v1.1.zip",
+  "scriptArchive": "Lioness_Empire_EP10_Star_ACT02_Full_Startup_v1.2.zip",
+  "sourceChecksums": {
+    "00_README.md": "8235fc914d914d94b4f887fad6f5b2ee3fbec949c7a2f0a07df6d6f6fb846a2a",
+    "01_FULL_SCRIPT.md": "acd2cbf69fc1f315208583be3df15c0933a1c66f8322941bf3927cd9ff38748c",
+    "02_CG_PROMPTS_EN.md": "1da215091c2c1dd7293dd67b2d95da27d4e663c6da33f5fd85a546be4894d5f9",
+    "03_CODEX_IMPORT.md": "02fdfb42084516533fbeb8fc89026833d8ecfb924a52a7fb6f8e2659deedc84a",
+    "04_QA.txt": "ff5d7371a07ea6189914ba06b12cfb8458398b1d8ac342e6387543729e077475",
+    "act02_content.json": "936022d403e690e002b45472f4f637f2d1000dba95bff990721f25a0859f37ca",
+    "cg_manifest.csv": "94a2a6ad221d2bf070379536586b4c2feb8f52b6197354bea08cf8f67cea2a0c",
+    "character_clear_check.json": "340e44d95293c213c28e1bbc139b3e5e0be53109e75ac579f2f7248f36e23eb4",
+    "character_reference/LE_REF_MIYER_TURNAROUND_v1.0.png": "5f1d81c877bf9b87facd61330f23e409a427092a44594d221a76625a77e3738b",
+    "character_reference/MIYER_TURNAROUND_PROMPT_EN.md": "91ec6a4ffa983227c1e1cfd3e9de8d598adda29501cdbf8ac668fa9afc69893c",
+    "character_reference/reference_manifest.json": "deb031cd527996073c83ba0df58568c8d07a77394d49a6b3385ae9e6a3cddc97",
+    "source_reference/01_CANON_PATCH.md": "04b0cedca2b7f5ae31dded331e01473ae18446f93be58c8417476b4d620da4c0",
+    "source_reference/02_EP10_SCENE_PLAN.md": "dbff9908670a1b2b9347224d3f557af962ba3d6acb42b3f776be3d6c05c38f5b",
+    "source_reference/03_CHOICES_AND_FLAGS.md": "d96f3a923b861bb86bc3213b1753436014919e454e50b3212fcaac4d44b59516",
+    "source_reference/ACT01_00_README.md": "20d3c43066497eb4558c46f9103cfd1ac07d78c0c70258bdfaa6e9597576190f",
+    "source_reference/ACT01_03_CODEX_IMPORT.md": "2f9bbb8b5b838ce7947fd0a004f8cf871257dcb73aebc37727bdc645df5e717c",
+    "source_reference/star_ep10_contract.json": "b9c61b38495cef2f582c2cd4382b58f92da428ef5445b4c5e29feaed86230c29",
+    "test_contract.py": "7feea4bafbbb72629ecd6cc8c6db2ea6b2a3ffd89935438b507342f289df30c4"
+  },
+  "images": [
+    {
+      "id": "EP10_STAR_ACT02_SC01_CG01",
+      "scene": "EP10_STAR_ACT02_SC01",
+      "path": "assets/cg/ep10/act02/star/sc01-cg01.png",
+      "label": "王宮宴會廳全景",
+      "condition": "COMMON",
+      "sha256": "bc9758581d69c9b61fbfbd01a10764884c42c6741e4bbc9dd2213304c2dcbc72",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC01_CG02",
+      "scene": "EP10_STAR_ACT02_SC01",
+      "path": "assets/cg/ep10/act02/star/sc01-cg02.png",
+      "label": "攝政與秘書觀察賓客",
+      "condition": "COMMON",
+      "sha256": "8b7c2f902432cab560e1e012f132f936f7816b0cc9e28278681ab6e7a5f564af",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC01_CG03",
+      "scene": "EP10_STAR_ACT02_SC01",
+      "path": "assets/cg/ep10/act02/star/sc01-cg03.png",
+      "label": "各地領主交談",
+      "condition": "COMMON",
+      "sha256": "2ae1b8c515b5f42f6331e72e6e098a55bb74f8330c37c56330be111a1ed9c99c",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC01_CG04",
+      "scene": "EP10_STAR_ACT02_SC01",
+      "path": "assets/cg/ep10/act02/star/sc01-cg04.png",
+      "label": "宴會的幽默評論",
+      "condition": "COMMON",
+      "sha256": "0ab0053150e087299b9a1ce8bc5825fadfb7586a4e0a97dcf305d8d3dc31ac00",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC02_CG01",
+      "scene": "EP10_STAR_ACT02_SC02",
+      "path": "assets/cg/ep10/act02/star/sc02-cg01.png",
+      "label": "側廳軍務交涉",
+      "condition": "COMMON",
+      "sha256": "f417a9afb5a56a2f2f2ed0ce25a5f54f9c6ba6bc8b2e138a83385e62e3417ddd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC02_CG02",
+      "scene": "EP10_STAR_ACT02_SC02",
+      "path": "assets/cg/ep10/act02/star/sc02-cg02.png",
+      "label": "第三團傷兵需求",
+      "condition": "COMMON",
+      "sha256": "0c558e2997af09ddf26490fc509ee928a13e4260c765b7a2aa20e44d78a57616",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC02_CG05",
+      "scene": "EP10_STAR_ACT02_SC02",
+      "path": "assets/cg/ep10/act02/star/sc02-cg05.png",
+      "label": "莎莉雅支柱差分",
+      "condition": "COMMON",
+      "sha256": "a256402f4554aab20cb36f2749893b924986131796f488c32194c4ed7b1168eb",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC02_CG03",
+      "scene": "EP10_STAR_ACT02_SC02",
+      "path": "assets/cg/ep10/act02/star/sc02-cg03.png",
+      "label": "王都留守責任",
+      "condition": "COMMON",
+      "sha256": "44716de7d302ae4115696f64798a6383ad2d9f473fbfbefd05a81b4b4ba1d9dd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC02_CG06",
+      "scene": "EP10_STAR_ACT02_SC02",
+      "path": "assets/cg/ep10/act02/star/sc02-cg06.png",
+      "label": "塔馬拉支柱差分",
+      "condition": "COMMON",
+      "sha256": "4499d9a6a87bc8ebbbd2aa27e6f8345f5c5f7b4b779e5acdddc1beb547ed6cb5",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC02_CG04",
+      "scene": "EP10_STAR_ACT02_SC02",
+      "path": "assets/cg/ep10/act02/star/sc02-cg04.png",
+      "label": "戰後資源分配",
+      "condition": "COMMON",
+      "sha256": "cb0231fc740f688a8944a97adb375a692ba5a9cc2a99984797636a2a311810d8",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC03_CG01",
+      "scene": "EP10_STAR_ACT02_SC03",
+      "path": "assets/cg/ep10/act02/star/sc03-cg01.png",
+      "label": "米耶爾向攝政致意",
+      "condition": "COMMON",
+      "sha256": "b8d85a9114281f9dfffbeb4fce3bc497a8ea83c435fd0cdebf38dd6a9c794205",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC03_CG02",
+      "scene": "EP10_STAR_ACT02_SC03",
+      "path": "assets/cg/ep10/act02/star/sc03-cg02.png",
+      "label": "救濟文件與茶桌",
+      "condition": "COMMON",
+      "sha256": "b2e0e62b4f27b87d7a79b8c0341bd22aa2fda70ee7a44dfc99288197729aaeb9",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC03_CG04",
+      "scene": "EP10_STAR_ACT02_SC03",
+      "path": "assets/cg/ep10/act02/star/sc03-cg04.png",
+      "label": "神聖語言與現實預算",
+      "condition": "COMMON",
+      "sha256": "d29d45cb0da92de9036c0d461353eb93c651d6e79dff027a22b94dc133bb4160",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC03_CG03",
+      "scene": "EP10_STAR_ACT02_SC03",
+      "path": "assets/cg/ep10/act02/star/sc03-cg03.png",
+      "label": "救濟工作的具體對象",
+      "condition": "COMMON",
+      "sha256": "aa25a1757138abfd2594977811b84c30cd5c02f4cae5cedcd5f3b456d199b6ed",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC04_CG01",
+      "scene": "EP10_STAR_ACT02_SC04",
+      "path": "assets/cg/ep10/act02/star/sc04-cg01.png",
+      "label": "領主向攝政致意",
+      "condition": "COMMON",
+      "sha256": "5fedc7dff04c0e1ee161bc989d9cc56f7c66b3c8abef8c9e2b7e452561ca7378",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC04_CG02",
+      "scene": "EP10_STAR_ACT02_SC04",
+      "path": "assets/cg/ep10/act02/star/sc04-cg02.png",
+      "label": "核對既有領地資料",
+      "condition": "COMMON",
+      "sha256": "2d68f788756496eebe6930f7118760ce9ad52392fde59788b803ebfed14aa264",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC04_CG03",
+      "scene": "EP10_STAR_ACT02_SC04",
+      "path": "assets/cg/ep10/act02/star/sc04-cg03.png",
+      "label": "安靜紀念角落",
+      "condition": "COMMON",
+      "sha256": "c619004c2a1e3952588f803c3f4c761251cf1b5c31a8d2a8c44570e3075261e0",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC04_CG06",
+      "scene": "EP10_STAR_ACT02_SC04",
+      "path": "assets/cg/ep10/act02/star/sc04-cg06.png",
+      "label": "艾琳達支柱差分",
+      "condition": "COMMON",
+      "sha256": "a8ffff2db67d6e49965b9014308841eb64fd55b0d5cd61411c125ca45e6dca87",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC04_CG04",
+      "scene": "EP10_STAR_ACT02_SC04",
+      "path": "assets/cg/ep10/act02/star/sc04-cg04.png",
+      "label": "新舊貴族交流",
+      "condition": "COMMON",
+      "sha256": "8c553f2dd7754f0ab98ff996177656a7ed44172102b92ac3c9d96fab3cad8de8",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC04_CG05",
+      "scene": "EP10_STAR_ACT02_SC04",
+      "path": "assets/cg/ep10/act02/star/sc04-cg05.png",
+      "label": "新的政治中心",
+      "condition": "COMMON",
+      "sha256": "3e595b414868eb78e89471f1bf788df0c6b79fcd703efc8c54a4dbecd5a88681",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC05_CG01",
+      "scene": "EP10_STAR_ACT02_SC05",
+      "path": "assets/cg/ep10/act02/star/sc05-cg01.png",
+      "label": "艾維斯與昔日支持者",
+      "condition": "COMMON",
+      "sha256": "73f0fa38bc84731be6199c3566afcc2c0fd2db9e9dc75ca3771a6f2ae8a4ee53",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC05_CG02",
+      "scene": "EP10_STAR_ACT02_SC05",
+      "path": "assets/cg/ep10/act02/star/sc05-cg02.png",
+      "label": "奧莉薇雅觀察兄長",
+      "condition": "COMMON",
+      "sha256": "7343dc7e750bf3a3e5694d9652d22d7f9ce9b969ed6be288f5036e3a74c17a5c",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC05_CG03",
+      "scene": "EP10_STAR_ACT02_SC05",
+      "path": "assets/cg/ep10/act02/star/sc05-cg03.png",
+      "label": "兄妹引薦交換眼神",
+      "condition": "COMMON",
+      "sha256": "8bc0eaffe48ab3c011fb169e53be93760a0e5abbbc508ef0a5fd32caa5f40ccd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC05_CG04",
+      "scene": "EP10_STAR_ACT02_SC05",
+      "path": "assets/cg/ep10/act02/star/sc05-cg04.png",
+      "label": "兄妹陽台夜談",
+      "condition": "COMMON",
+      "sha256": "fd3a094b1901374fd2710d2489982ad04ac2240c913557bd58d6469b1ea8461e",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC06_CG01",
+      "scene": "EP10_STAR_ACT02_SC06",
+      "path": "assets/cg/ep10/act02/star/sc06-cg01.png",
+      "label": "夜晚東北塔",
+      "condition": "COMMON",
+      "sha256": "413682c06cbd2134c2b09cfaa609b8eb414d9a6516e9cf082a981ed05abd9285",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC06_CG02",
+      "scene": "EP10_STAR_ACT02_SC06",
+      "path": "assets/cg/ep10/act02/star/sc06-cg02.png",
+      "label": "封存私人信件",
+      "condition": "COMMON",
+      "sha256": "c4ba994eef74550119e601ada693c00dab16a62e4539af7c0477a117c0aec407",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC06_CG03",
+      "scene": "EP10_STAR_ACT02_SC06",
+      "path": "assets/cg/ep10/act02/star/sc06-cg03.png",
+      "label": "莎莉雅聯絡人差分",
+      "condition": "INTERMEDIARY_SHALIA",
+      "sha256": "4413fcdeb1142b64247e5df9a77788ebf63024a40cecaf5da8ea66ac86e5c7cc",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC06_CG04",
+      "scene": "EP10_STAR_ACT02_SC06",
+      "path": "assets/cg/ep10/act02/star/sc06-cg04.png",
+      "label": "塔馬拉聯絡人差分",
+      "condition": "INTERMEDIARY_TAMARA",
+      "sha256": "ec076e31260858d059d4926f09e73e3830dcf85e490dec2ee009d61fe700c44e",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "EP10_STAR_ACT02_SC06_CG05",
+      "scene": "EP10_STAR_ACT02_SC06",
+      "path": "assets/cg/ep10/act02/star/sc06-cg05.png",
+      "label": "芬利與深夜政治評估",
+      "condition": "COMMON",
+      "sha256": "b9fa93184af38b3d77051f7c6f767aa75646f1a64cddf3fa8271e9739cc7669e",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

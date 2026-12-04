@@ -173,11 +173,17 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   }
   for (const [k, v] of Object.entries(story.manifest.flags)) {
     if (state.flags[k] === undefined) {
+      // The old gameplay default remains unchanged; the new read-only advisory must
+      // distinguish an explicitly absent seal from an omitted legacy record.
+      if (k === 'FINLEY_SECRETARY_SEAL')
+        state.unverifiedHistoryFlags = [...new Set([...(state.unverifiedHistoryFlags ?? []), k])];
       state.flags[k] = v.initial;
       notices.push(`已加入新版旗標：${k}`);
     } else if (typeof state.flags[k] !== typeof v.initial) throw Error(`旗標型別不相容：${k}`);
   }
   const restoredScene = story.scenes[state.currentSceneId];
+  if (restoredScene.entryTarot && state.tarotRoute !== restoredScene.entryTarot)
+    throw Error('存檔塔羅路線與劇情不一致。');
   if (
     !chapterEntryAllowed(story, state, restoredScene.chapter) ||
     !sceneInCampaignEdition(story, state, restoredScene)

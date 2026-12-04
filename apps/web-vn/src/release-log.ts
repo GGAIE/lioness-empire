@@ -13,6 +13,15 @@ export function releaseVersion(date: string): string {
 
 export const releaseLog = [
   {
+    date: '2026-12-04',
+    title: '第十章星星線第二幕 · The Great Gatsby',
+    changes: [
+      '星星線〈勝利者的宴會〉新增六場、29 張 CG、三組對話選項與三組政治選擇，第一幕可直接接續並確認星星路線。',
+      '三組政治選擇採已確認的點數與動盪結算；不重複章初費或讀檔扣點。',
+      '依既有四位角色合作進度、秘書印與尼爾斯聯絡人顯示宴會差分及幕末提醒；不授印、不增減 CLEAR，也不提前判定結局。',
+    ],
+  },
+  {
     date: '2026-12-03',
     title: '第十章戰車線第二幕 · Elizabeth／高塔線第一幕 · Children of Men',
     changes: [

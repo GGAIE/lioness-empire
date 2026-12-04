@@ -1,5 +1,6 @@
 import type { Story, Condition, GameState } from '../packages/narrative-core/schema';
 import { settlementDebit } from './chapter-boundaries';
+import { valueAt } from '../packages/narrative-core/engine';
 // Keep only values that can still affect executable story flow. Saved player state stays intact.
 export function explorationKey(story: Story, options: { independentChapters?: Set<string> } = {}) {
   const live = new Map<string, Set<string>>(),
@@ -177,8 +178,8 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
         .sort()
         .map((k) => [
           k,
-          k.startsWith('flags.')
-            ? s.flags[k.slice(6)]
+          k.startsWith('flags.') || k.startsWith('historicalFlags.')
+            ? valueAt(s, k)
             : k.startsWith('clear.')
               ? s.clear[k.slice(6) as keyof typeof s.clear]
               : k === 'politicalScore'

@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile, copyFile, stat, readdir } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, copyFile, stat, readdir, unlink } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
@@ -14,9 +14,17 @@ const assets = JSON.parse(
   await readFile(resolve(root, 'content/manifests/assets.json'), 'utf8')
 ) as { id: string; src: string }[];
 const webPath = (path: string) => path.replace(/\.(png|jpe?g)$/i, '.webp');
+// Keep previous art bytes and full resolution for all CGs. Only the new
+// publishing batch uses a smaller WebP encoding to remain within the Pages size limit.
+const qualityOverrides: Record<string, number> = { 'assets/cg/ep10/act02/star/': 90 };
+const qualityFor = (path: string) =>
+  Object.entries(qualityOverrides).find(([prefix]) => path.startsWith(prefix))?.[1] ?? 95;
 // A retained Pages folder can reuse unchanged, checksum-verified encodings.
 // A clean build still follows the original full conversion path.
-let previousAssets = new Map<string, { output: string; sourceSha256: string; sha256: string }>();
+let previousAssets = new Map<
+  string,
+  { output: string; sourceSha256: string; sha256: string; quality?: number }
+>();
 try {
   const previous = JSON.parse(
     await readFile(resolve(root, 'docs/github-pages-package-report.json'), 'utf8')
@@ -24,10 +32,13 @@ try {
   if (previous.quality === 95 && previous.resizing === false)
     previousAssets = new Map(
       previous.assets.map(
-        (a: { source: string; output: string; sourceSha256: string; sha256: string }) => [
-          a.source,
-          a,
-        ]
+        (a: {
+          source: string;
+          output: string;
+          sourceSha256: string;
+          sha256: string;
+          quality?: number;
+        }) => [a.source, a]
       )
     );
 } catch {
@@ -68,6 +79,7 @@ const audit: {
   sha256: string;
   width?: number;
   height?: number;
+  quality?: number;
 }[] = [];
 let cursor = 0,
   done = 0;
@@ -84,8 +96,13 @@ await Promise.all(
       const sourceSha256 = createHash('sha256').update(original).digest('hex');
       await mkdir(dirname(dest), { recursive: true });
       const cached = previousAssets.get(path);
+      const quality = qualityFor(path);
       let reused = false;
-      if (cached?.sourceSha256 === sourceSha256 && cached.output === webPath(path)) {
+      if (
+        cached?.sourceSha256 === sourceSha256 &&
+        cached.output === webPath(path) &&
+        (cached.quality ?? 95) === quality
+      ) {
         try {
           reused =
             createHash('sha256')
@@ -102,7 +119,7 @@ await Promise.all(
         height = info.height;
         // A separate web delivery encoding; original art and the original-image dist stay untouched.
         if (!reused)
-          await sharp(original).keepIccProfile().webp({ quality: 95, effort: 4 }).toFile(dest);
+          await sharp(original).keepIccProfile().webp({ quality, effort: 4 }).toFile(dest);
         const result = await sharp(dest).metadata();
         if (result.width !== width || result.height !== height)
           throw Error('Changed image dimensions');
@@ -117,12 +134,20 @@ await Promise.all(
         sha256: createHash('sha256').update(bytes).digest('hex'),
         width,
         height,
+        ...(quality !== 95 ? { quality } : {}),
       });
       if (++done % 50 === 0) console.log(`Web assets ${done}/${paths.length}`);
     }
   })
 );
 await writeFile(resolve(output, '.nojekyll'), '');
+// Incremental Vite builds retain generated entry bundles. Only remove obsolete
+// generated entry names at this specific path, not art or arbitrary files.
+const html = await readFile(resolve(output, 'index.html'), 'utf8');
+for (const name of await readdir(resolve(output, 'assets'))) {
+  if (/^index-[A-Za-z0-9_-]+\.(js|css)$/.test(name) && !html.includes('./assets/' + name))
+    await unlink(resolve(output, 'assets', name));
+}
 const walk = async (path: string): Promise<string[]> => {
   const entries = await readdir(path, { withFileTypes: true });
   return (
@@ -138,6 +163,7 @@ const report = {
   contentVersion: manifest.version,
   mode: 'pages',
   quality: 95,
+  qualityOverrides,
   resizing: false,
   totalBytes,
   files: files.length,

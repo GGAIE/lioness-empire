@@ -424,7 +424,7 @@
           "properties": {
             "path": {
               "type": "string",
-              "pattern": "^(politicalRoute|tarotRoute|politicalScore|clear\\.(alinda|finley|tamara|shalia)|flags\\.[A-Z][A-Z0-9_]*)$"
+              "pattern": "^(politicalRoute|tarotRoute|politicalScore|clear\\.(alinda|finley|tamara|shalia)|(?:flags|historicalFlags)\\.[A-Z][A-Z0-9_]*)$"
             },
             "op": {
               "type": "string",

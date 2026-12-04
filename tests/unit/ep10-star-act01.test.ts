@@ -133,7 +133,7 @@ it('plays each reply, publishes three facts at their authored moments, and displ
       state.currentSegmentIndex = segments.length - 1;
       if (scene.kind === 'end') {
         expect(scene.completion?.scope).toBe('ACT');
-        expect(completionTarget(story, state)).toBeUndefined();
+        expect(completionTarget(story, state)).toBe('EP10_STAR_ACT02_SC01');
         const read = markRead(story, state);
         expect(read.flags[deferred]).toBe(true);
         expect(markRead(story, read).flags).toEqual(read.flags);
@@ -154,7 +154,9 @@ it('plays each reply, publishes three facts at their authored moments, and displ
     expect(sections.size).toBe(7);
     expect(menus).toBe(4);
     const gallery = galleryEntries(story).filter(({ locations }) =>
-      locations.some((item) => item.chapter === 'EP10' && item.route === 'SACRED')
+      locations.some(
+        (item) => item.chapter === 'EP10' && item.act === 'ACT01' && item.route === 'SACRED'
+      )
     );
     expect(gallery).toHaveLength(25);
     expect([...art]).toEqual(gallery.map(({ asset }) => asset.id));

@@ -1,0 +1,49 @@
+{
+  "approved": true,
+  "approvedDate": "2026-12-04",
+  "approval": "作者回覆：採用建議，三題相同",
+  "choices": {
+    "P02_01": {
+      "A": {
+        "political": -10,
+        "unrest": -5
+      },
+      "B": {
+        "political": -3,
+        "unrest": 0
+      },
+      "C": {
+        "political": 5,
+        "unrest": 10
+      }
+    },
+    "P02_02": {
+      "A": {
+        "political": -10,
+        "unrest": -5
+      },
+      "B": {
+        "political": -3,
+        "unrest": 0
+      },
+      "C": {
+        "political": 5,
+        "unrest": 10
+      }
+    },
+    "P02_03": {
+      "A": {
+        "political": -10,
+        "unrest": -5
+      },
+      "B": {
+        "political": -3,
+        "unrest": 0
+      },
+      "C": {
+        "political": 5,
+        "unrest": 10
+      }
+    }
+  }
+}
