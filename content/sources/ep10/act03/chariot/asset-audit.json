@@ -1,0 +1,192 @@
+{
+  "archive": "Lioness_Empire_EP10_Chariot_ACT03_21CG_1080p_v1.1.zip",
+  "scriptArchive": "Lioness_Empire_EP10_Chariot_ACT03_Full_Startup_v1.1.zip",
+  "sourceChecksums": {
+    "00_README.md": "c36189e5fb1e142d1e806e2d55ef3c97a4ab0da03ccd940f43d008721345f288",
+    "01_FULL_SCRIPT.md": "60ba3c4bea8ee73058a4ce7b94bbdcf2f42e13c2cd7c6db6c77c9c188b8f2d50",
+    "02_CHOICES_AND_FLAGS.md": "3fd43aa2b83dfdc1e73dafd7c308a395e907c0508928155961781cbdedb2a48c",
+    "03_CG_PROMPTS.md": "cc5464eef2a1ff47405ec56d06da08597bab924d3b59bf952287e1ba7ad268ba",
+    "04_CODEX_START_PROMPT.md": "a3830c54fb67832a735126bb798e524af0831cec4e8480bfa106779d04985b31",
+    "05_QA_REPORT.md": "ae99f2dc8f9a29d455abb5f9b4cd3f8ee4182ed22c2ba8e3bf6a713376619aa0",
+    "06_SOURCE_AND_MIGRATION.md": "35f7874e74b62bdf7a470930a3794693fb1b67a62b320df8f8cea0702b3ca0ff",
+    "cg_manifest.csv": "5891a7028d7297876b27d4415f8a93fb97fa9836ace3109790560b3e8a285ff3",
+    "choices.json": "341a415402c77a8e56519f0b2dce14da4b32e1a489a5610bbeae3924bf44b5b4",
+    "references/Kara_Kazimir_Approved_Reference.jpeg": "b87af78c5fe8150d76b4ee2772e07325dd37a11c1acb2a5863cc386e41553d7a",
+    "references/README.md": "e2b6762b3c45b01faf204a34026afd553771aa700ceafc7609aa36cfa530cb61",
+    "scene_contract.json": "275ca3a5773ff6451fef7c0563c08a00102bff4bdb3a73501b1c42b327e6187a",
+    "scene_manifest.csv": "6e1c054d8bb3aa5d2149cc7283f57da9f799d12f94d0fcc9b5208746d3fe8825",
+    "scenes.json": "33458afd971403ecdc09d25dc0a70899ebadef2ab0d228f78a85dc3cdb352ae0",
+    "art-package/CG_QA_manifest.csv": "3426de12672b38de8117470b34a5c8d2f674e0dc014ec73762161b499df755ed",
+    "art-package/CG_QA_README.md": "bec7519ac3e295121ef31201598e849d5f889c154fb79c1c94820840e75047e6"
+  },
+  "images": [
+    {
+      "id": "EP10_CHARIOT_ACT03_SC01_CG01",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC01_CG01.png",
+      "sha256": "74f57b1f89347b2f1fe0f883781b19c34ffcbf5b2dbbe516ecab5e09c318b8d3",
+      "width": 1920,
+      "height": 1080,
+      "title": "私人會議廳全景"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC01_CG02",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC01_CG02.png",
+      "sha256": "87f0cb8c6f3f1be56f139db153faed4c79eb0fba6b352baa933b6b92aad3fd35",
+      "width": 1920,
+      "height": 1080,
+      "title": "四位領主抵達"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC01_CG03",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC01_CG03.png",
+      "sha256": "f3b9ddf0080b2523221e2fb5605c96b17277cc829d4936d25916fc648473e7ce",
+      "width": 1920,
+      "height": 1080,
+      "title": "六人入座"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC02_CG04",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC02_CG04.png",
+      "sha256": "1ab531b812e1eb563aebaadfc21ae3b3c235485b3e725abd0d2e5230a56693bd",
+      "width": 1920,
+      "height": 1080,
+      "title": "戰後領地地圖"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC02_CG05",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC02_CG05.png",
+      "sha256": "6d3b76892c3b5d1f9c17c8dbe3725453d705b6b30b2c5ef3844e0bb313533376",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達談地方治理"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC02_CG06",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC02_CG06.png",
+      "sha256": "1f31c9f00c67d6c0147ae2bf3326fb595bddfc6aff85866d0a448a44e94fc0cc",
+      "width": 1920,
+      "height": 1080,
+      "title": "莎莉雅切入正題"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC03_CG07",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC03_CG07.png",
+      "sha256": "abd972f3abe22cb377d4e6c7210964c0f5d7871c8eaedd6a11ae554762a4abe7",
+      "width": 1920,
+      "height": 1080,
+      "title": "軍事與地方情報"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC03_CG08",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC03_CG08.png",
+      "sha256": "441c425b1489241990cca0578458f8f8d7b722b26d3d85dff2fc36cf4b5b7637",
+      "width": 1920,
+      "height": 1080,
+      "title": "地方接管條件"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC03_CG09",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC03_CG09.png",
+      "sha256": "fb3e7c72ee722696f5daa92efe20d7f8ff9c58b0b613dbc5abf92128727794fa",
+      "width": 1920,
+      "height": 1080,
+      "title": "議會舊緊急措施"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC04_CG10",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC04_CG10.png",
+      "sha256": "b3eb5ca12854eac9aff60a1c0543ac7c8378b5f45fdfae73dccf46d9caf8df8d",
+      "width": 1920,
+      "height": 1080,
+      "title": "拼湊情報"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC04_CG11",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC04_CG11.png",
+      "sha256": "9575db4564d997034959aced2ec161024edade08a29ac23afac6262974ac1769",
+      "width": 1920,
+      "height": 1080,
+      "title": "內亂名義的推測"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC04_CG12",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC04_CG12.png",
+      "sha256": "c45be2829f57291fcc788785cc1732fc1108fa751d9d9b9945e391200b1443b7",
+      "width": 1920,
+      "height": 1080,
+      "title": "政治綁架"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC05_CG13",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC05_CG13.png",
+      "sha256": "788867b2fba90de71d2e03e6201cd4c3f6acc1970cf86b09e3aeb202ece14fe5",
+      "width": 1920,
+      "height": 1080,
+      "title": "卡拉與莎莉雅的價碼"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC05_CG14",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC05_CG14.png",
+      "sha256": "037f18477e2cffee6c00727f95484df929436e8eb813cfeebbac8de53c3895b1",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達的議員席位"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC05_CG15",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC05_CG15.png",
+      "sha256": "95cee6f59f2517ea69d3112c60cdcc5b234d3e102c690282fbc0a2a533728569",
+      "width": 1920,
+      "height": 1080,
+      "title": "塔馬拉的領地要求"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC06_CG16",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC06_CG16.png",
+      "sha256": "0e05e36353bb32e923b9b13dc21f870797a0efaa49f46b4bb083aaaced789c0a",
+      "width": 1920,
+      "height": 1080,
+      "title": "確認交易內容"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC06_CG17",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC06_CG17.png",
+      "sha256": "408bf62484c03a640348a756ad3625225aebb24cd55181e772993b512ac15f5f",
+      "width": 1920,
+      "height": 1080,
+      "title": "四位領主表態"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC06_CG18",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC06_CG18.png",
+      "sha256": "21bf9d8c371eae8785403e263dfd6688d6658e1969828a353b3a078511be20d5",
+      "width": 1920,
+      "height": 1080,
+      "title": "會議散場"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC07_CG19",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC07_CG19.png",
+      "sha256": "876886fc7d7a7310fcd02b15f8419df2ee5b37d92cdccbfffa7253d1db5e7aa8",
+      "width": 1920,
+      "height": 1080,
+      "title": "整理領主成果"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC07_CG20",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC07_CG20.png",
+      "sha256": "da903cd492a5019ebbcbf553f8a9593f97bd5fdb29df121950d10d48a93501bf",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾拉分析聖光會"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT03_SC07_CG21",
+      "path": "assets/cg/ep10/act03/chariot/EP10_CHARIOT_ACT03_SC07_CG21.png",
+      "sha256": "58c75d8c3322db800294c96c8ef95388c9f99f60172672fdd664cf00a1db25b7",
+      "width": 1920,
+      "height": 1080,
+      "title": "決定前往聖安奴"
+    }
+  ]
+}

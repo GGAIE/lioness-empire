@@ -30,7 +30,7 @@ const entry = prefix + 'SC01';
 const interlude = 'EP_INTERLUDE_EAST_ALARM';
 const rescue = interlude + '_EAST_RESCUE';
 const endings = {
-  WORLD: interlude + '_ACT05_SC02_W_N22_COMMON',
+  WORLD: interlude + '_ACT01_SC01_W_TOWER',
   HELD: interlude + '_ACT05_SC02_S_F15_T_COMMON',
   NO_OFFER: interlude + '_ACT05_SC02_S_F15_T_COMMON',
 };
@@ -136,8 +136,10 @@ it('plays all 168 combinations: eight reply combinations × seven T CLEAR values
           state.currentSegmentIndex = segments.length - 1;
           if (scene.kind === 'end') {
             expect(scene.completion?.scope).toBe('ACT');
-            expect(scene.completion?.pendingLabel).toContain('第三騎士團的終末');
-            expect(completionTarget(story, state)).toBeUndefined();
+            expect(scene.completion?.nextLabel).toContain('The Last Stand');
+            expect(completionTarget(story, state)).toBe(
+              origin === 'HELD' ? 'EP10_TOWER_ACT02_A_SC01' : 'EP10_TOWER_ACT02_B_SC01'
+            );
             expect(segments.at(-1)).toMatchObject({ text: ' ', visual: 'BLACK' });
             expect(persistent(markRead(story, state))).toEqual(base);
             break;
@@ -178,7 +180,7 @@ it('exposes four Tower sections and nine illustrations only in its own free-read
     );
   expect(
     galleryEntries(story).filter((e) =>
-      e.locations.some((l) => l.chapter === 'EP10' && l.route === 'TOWER')
+      e.locations.some((l) => l.chapter === 'EP10' && l.act === 'ACT01' && l.route === 'TOWER')
     )
   ).toHaveLength(9);
 });

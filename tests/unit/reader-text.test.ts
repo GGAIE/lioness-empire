@@ -18,8 +18,8 @@ beforeAll(async () => {
 });
 it('preserves the story graph and applies only reviewed text and character name changes', () => {
   const scenes = Object.values(reader.scenes).filter((s) => s.status !== 'DEMO_ONLY');
-  expect(scenes.flatMap((s) => s.segments)).toHaveLength(17844);
-  expect(scenes.flatMap((s) => s.choices)).toHaveLength(1752);
+  expect(scenes.flatMap((s) => s.segments)).toHaveLength(18970);
+  expect(scenes.flatMap((s) => s.choices)).toHaveLength(1884);
   expect(readerTextEdits).toHaveLength(211);
   expect(readerTextEdits.filter((e) => e.choiceId)).toHaveLength(1);
   const reconstructed = structuredClone(reader.scenes);

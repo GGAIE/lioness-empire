@@ -1,0 +1,259 @@
+{
+  "schema": "tower-act02-v1",
+  "entry_gate": "TAROT_ROUTE == TOWER",
+  "snapshot": "ACT02 entry before first scene; same authoritative S/F event completion counters used by game; persist once",
+  "branches": {
+    "A": {
+      "condition": "S>0",
+      "entry": "EP10_TOWER_ACT02_A_SC01",
+      "exit_effects": {
+        "TOWER_DELAY_SOURCE": "SHALIA",
+        "TOWER_DELAY_SECURED": true,
+        "SHALIA_SACRIFICE": true
+      }
+    },
+    "B": {
+      "condition": "S==0 and F>0",
+      "entry": "EP10_TOWER_ACT02_B_SC01",
+      "exit_effects": {
+        "TOWER_DELAY_SOURCE": "FINLEY",
+        "TOWER_DELAY_SECURED": true,
+        "SHALIA_SACRIFICE": false
+      }
+    },
+    "C": {
+      "condition": "S==0 and F==0",
+      "entry": "EP10_TOWER_ACT02_C_SC01",
+      "exit_effects": {
+        "TOWER_DELAY_SOURCE": "NONE",
+        "TOWER_DELAY_SECURED": false,
+        "SHALIA_SACRIFICE": false,
+        "DEATH_END_REASON": "NO_INTERCEPTOR",
+        "OLIVIA_CAPTURED": true,
+        "ENDING_ID": "XIII"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "scene_id": "EP10_TOWER_ACT02_A_SC01",
+      "branch": "A",
+      "pov": "SHALIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_A_SC01_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC01_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC01_IMG03_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "EP10_TOWER_ACT02_A_SC02"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_A_SC02",
+      "branch": "A",
+      "pov": "SHALIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG03_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG04_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "EP10_TOWER_ACT02_A_SC03"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_A_SC03",
+      "branch": "A",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_A_SC03_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC03_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC03_IMG03_v1.0"
+      ],
+      "choices": [
+        {
+          "id": "A1",
+          "options": [
+            {
+              "text": "……她最後還說了什麼？",
+              "response": "軍官：「她確實有一句話要我帶回來。」",
+              "effects": {}
+            },
+            {
+              "text": "她帶回來了多少人？",
+              "response": "軍官：「還在清點，殿下。最後一批車先走了。」\n奧莉薇雅：「好，繼續清點。」",
+              "effects": {}
+            },
+            {
+              "text": "芬利，把第三騎士團的名冊拿來。",
+              "response": "芬利：「已經讓人去拿了。」",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP10_TOWER_ACT02_A_SC04"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_A_SC04",
+      "branch": "A",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_A_SC04_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC04_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_A_SC04_IMG03_v1.0"
+      ],
+      "choices": [
+        {
+          "id": "A2",
+          "options": [
+            {
+              "text": "塔馬拉，王都還能撐多久？",
+              "response": "塔馬拉：「現在還不能給妳一個準確的時間。」",
+              "effects": {}
+            },
+            {
+              "text": "芬利，我們還剩多少時間？",
+              "response": "芬利：「沒有多到可以拿來浪費。」",
+              "effects": {}
+            },
+            {
+              "text": "看來，我得去見父王了。",
+              "response": "塔馬拉：「嗯，有些事確實不能再等了。」",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP10_TOWER_ACT03_ENTRY"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_B_SC01",
+      "branch": "B",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_B_SC01_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_B_SC01_IMG02_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "EP10_TOWER_ACT02_B_SC02"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_B_SC02",
+      "branch": "B",
+      "pov": "FINLEY",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG03_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG04_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "EP10_TOWER_ACT02_B_SC03"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_B_SC03",
+      "branch": "B",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_B_SC03_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_B_SC03_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_B_SC03_IMG03_v1.0"
+      ],
+      "choices": [
+        {
+          "id": "B1",
+          "options": [
+            {
+              "text": "妳先坐著休息一下。",
+              "response": "芬利：「我已經坐下來了，謝謝妳的許可。」",
+              "effects": {}
+            },
+            {
+              "text": "下次別一個人做這種事。",
+              "response": "芬利：「那妳最好別再讓我遇到這種事。」",
+              "effects": {}
+            },
+            {
+              "text": "好，我不問時間了。",
+              "response": "芬利：「終於問完了啊。」",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP10_TOWER_ACT02_B_SC04"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_B_SC04",
+      "branch": "B",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_B_SC04_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_B_SC04_IMG02_v1.0"
+      ],
+      "choices": [
+        {
+          "id": "B2",
+          "options": [
+            {
+              "text": "塔馬拉，先確認現有的人手。",
+              "response": "塔馬拉：「我會把現在能確認的情況整理出來。」",
+              "effects": {}
+            },
+            {
+              "text": "芬利，別再勉強自己了。",
+              "response": "芬利：「放心，我還想睡個好覺呢。」",
+              "effects": {}
+            },
+            {
+              "text": "我得先去見父王。",
+              "response": "塔馬拉：「嗯，這件事確實不能再拖了。」",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP10_TOWER_ACT03_ENTRY"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_C_SC01",
+      "branch": "C",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_C_SC01_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_C_SC01_IMG02_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "EP10_TOWER_ACT02_C_SC02"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_C_SC02",
+      "branch": "C",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_C_SC02_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_C_SC02_IMG02_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "EP10_TOWER_ACT02_C_SC03"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT02_C_SC03",
+      "branch": "C",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT02_C_SC03_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT02_C_SC03_IMG02_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "ENDING_XIII_UI"
+    }
+  ],
+  "choice_effects": {},
+  "later_gate": {
+    "snapshot": "ACT03 end",
+    "T==0": "FORCED",
+    "T>0": "existing A threshold route"
+  },
+  "global_priority_pending": true
+}

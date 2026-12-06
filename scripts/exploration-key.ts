@@ -30,7 +30,9 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       scene.availableWhen,
       scene.imageWhen,
       scene.conditionalNext?.when,
+      scene.nextWhen,
       separateEntry ? undefined : scene.completion?.alternateNext?.when,
+      ...(separateEntry ? [] : (scene.completion?.nextVariants ?? []).map((v) => v.when)),
       scene.completionEffects?.when,
       ...scene.segments.map((s) => s.when),
       ...scene.choices.map((c) => c.when),
@@ -45,12 +47,17 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
         if (rule.when && (!scene.specialEnding || rule.id === scene.specialEnding))
           refs(rule.when, set);
     }
+    if (scene.entryClearSnapshot) {
+      set.add('clear.' + scene.entryClearSnapshot.character);
+      set.add('flags.' + scene.entryClearSnapshot.flag);
+    }
     live.set(scene.id, set);
     chapters.set(scene.id, new Set([scene.chapter]));
     reachable.set(scene.id, new Set(scene.kind === 'choice' ? [scene.id] : []));
     const effects = [
       ...scene.choices.flatMap((c) => [
         ...c.effects,
+        ...(c.survivalEffects ?? []),
         ...(c.previewEffects ?? []).flatMap((p) => p.effects),
       ]),
       ...(scene.completionEffects?.effects ?? []),
@@ -84,6 +91,7 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
         scene.conditionalNext?.next,
         separateEntry ? undefined : scene.completion?.nextSceneId,
         separateEntry ? undefined : scene.completion?.alternateNext?.next,
+        ...(separateEntry ? [] : (scene.completion?.nextVariants ?? []).map((v) => v.next)),
         ...scene.choices.map((c) => c.next),
       ].filter(Boolean) as string[]
     );
@@ -146,7 +154,9 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       ...(edges.get(id) ?? []).map(
         (to) =>
           bound(to, chain, upkeep) +
-          ((scene.completion?.nextSceneId === to || scene.completion?.alternateNext?.next === to) &&
+          ((scene.completion?.nextSceneId === to ||
+            scene.completion?.alternateNext?.next === to ||
+            scene.completion?.nextVariants?.some((v) => v.next === to)) &&
           scene.completion?.nextChapterId !== scene.chapter
             ? upkeep
             : 0)

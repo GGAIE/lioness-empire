@@ -6,37 +6,28 @@
     "grade": "BAD",
     "status": "APPROVED",
     "priority": -1000,
-    "reason": "正式政治點數結算後耗盡，優先進入VI；不以舊政治評分或Tarot路線作門檻。",
-    "source": "sources/endings/Lioness_Empire_Bad_End_VI_Written_Back_Into_the_Treaty_v1.0.md",
     "when": {
       "path": "flags.POLITICAL_POINTS_EXHAUSTED",
       "op": "eq",
       "value": true
-    }
+    },
+    "reason": "正式政治點數結算後耗盡，優先進入VI；不以舊政治評分或Tarot路線作門檻。",
+    "source": "sources/endings/Lioness_Empire_Bad_End_VI_Written_Back_Into_the_Treaty_v1.0.md"
   },
   {
     "id": "ARCANA_13",
     "title": "女王沒有明天",
     "orientation": "UPRIGHT",
     "grade": "BAD",
-    "status": "DRAFT",
-    "priority": 20,
+    "status": "APPROVED",
+    "priority": -999,
     "when": {
-      "all": [
-        {
-          "path": "tarotRoute",
-          "op": "eq",
-          "value": "TOWER"
-        },
-        {
-          "path": "clear.tamara",
-          "op": "eq",
-          "value": 0
-        }
-      ]
+      "path": "flags.EP10_TOWER_ACT02_XIII_COMMITTED",
+      "op": "eq",
+      "value": true
     },
-    "reason": "Tower 塔娜拉支柱為零，硬失敗優先。",
-    "source": "00_專案入口/01_結局Resolver與測試案例_v2.md（規則草案）"
+    "reason": "高塔線第二幕無攔截者，奧莉薇雅被俘；門關上切黑後直接結算。T=0 不再觸發 XIII。",
+    "source": "sources/ep10/act02/tower/05_CANON_PATCH.md"
   },
   {
     "id": "ARCANA_01",

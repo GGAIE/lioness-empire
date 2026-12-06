@@ -2337,3 +2337,34 @@ input[type='range'] {
   color: #dcc495;
   margin-top: 3px;
 }
+
+/* Chapter X and later: route identity is distinct from political allegiance. */
+.tarot-route-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 2px 7px;
+  font: 600 11px/1.5 var(--sans, sans-serif);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  vertical-align: middle;
+  background: #101822e8;
+  text-shadow: none;
+}
+.tarot-route-badge--star { color: #b8d4fa; }
+.tarot-route-badge--chariot { color: #efd094; }
+.tarot-route-badge--tower { color: #edb0b8; }
+.scene-heading .tarot-route-badge {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  margin-inline-start: 8px;
+}
+.scene-heading .tarot-route-badge--star { color: #b8d4fa; }
+.scene-heading .tarot-route-badge--chariot { color: #efd094; }
+.scene-heading .tarot-route-badge--tower { color: #edb0b8; }
+.directory-chapter summary .tarot-route-badge { margin-top: 5px; }
+.gallery-grid article .tarot-route-badge { margin: 2px 10px 8px; }
+
+.directory-tarot-routes { display: flex; flex-wrap: wrap; gap: 5px; }

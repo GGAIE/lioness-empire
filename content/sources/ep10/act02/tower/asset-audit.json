@@ -1,0 +1,234 @@
+{
+  "archive": "Lioness_Empire_Tower_EP10_ACT02_30CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_Tower_EP10_ACT02_Full_Startup_v1.0.zip",
+  "sourceChecksums": {
+    "00_README.md": "dff21dd9efef0cb216338f4ac077b026e60ad45d85b24187751f399cf9c4c149",
+    "01_FULL_SCRIPT_ZH.md": "d02113a2f177d30d8018ccaaabc92db3aba1962bc2eb6b37019143b9841b41a8",
+    "02_CG_PROMPTS_EN.md": "30621510a6929a4bd8d54274225e3582f868886424f8eb6735a92cc1b0e1ba43",
+    "03_CODEX_START.md": "751ae539afe292c2fa4d0387bc9adbb196755850e8be6747ea8320835fae944d",
+    "04_QA.md": "5c23219c2f7ac84506ca56b2f2d0c7f5424ebc5ee6ea897bf4013e2facb545e9",
+    "05_CANON_PATCH.md": "f6854d7ef115d7a91791b68ded80387bd5a1a94eccc62e53d5e2887722c49268",
+    "06_TEST_RESULTS.txt": "a8110c14c71c8e3c079e65c9b55fd82086d0390f746622d77f9d5b7c413ab817",
+    "cg_manifest.csv": "9628b112f02838e399a38f60fe614bb0548180c8b2a3b39c65e91afaf35618dc",
+    "reference_route.py": "bbe852086d11ab6a0e3fc7406c9d898bca6eec6cdfc31b4f8935c3f0cb8e8b4c",
+    "scene_contract.json": "5ed97eaae16957213128ac6c35ad6b93a3a260a8cf65ba2f5e7724316afcb857",
+    "test_reference_route.py": "d08275cfbbe243bcfd22482e2020bc4113ed4836bbd7df010a11f5a67d489cdc",
+    "art-package/02_CG_PROMPTS_EN.md": "30621510a6929a4bd8d54274225e3582f868886424f8eb6735a92cc1b0e1ba43",
+    "art-package/PROMPT_QA_NOTES.md": "73ce7fcbc0878849342dfdeafc182649ce82e0dcac97b151465eb8806febcccb",
+    "art-package/README_QA.md": "a0d5f9db1a5b3b41b60e3f532b6782b5b146bd96d1c1e9db65a7359f3a9e7397",
+    "art-package/cg_manifest.csv": "9e6398de631443fb8f139840f8a628d870f16966ba9b164226abc94dd9ad4c33",
+    "art-package/references/LE_REF_DRAGON_EMPRESS_PREINJURY_TURNAROUND_v0.1.png": "b2904ea11c24a99e3bd18c08b51de839cc3a0d8aa3992ca535eadcc81f2d8fcf"
+  },
+  "images": [
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC01_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC01_IMG01_v1.0.png",
+      "sha256": "46dee8aa95f5d5d0b9854946620211e36a0fe7ba2b0b7d5b76811501965b491a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC01_IMG02_v1.0.png",
+      "sha256": "18d3145e3e6de845be6c27e6c2b5ac07d1072e214d8ec3b4c59c23bd510a6044",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC01_IMG03_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC01_IMG03_v1.0.png",
+      "sha256": "4cdc2787a52e5517bac3a3173615b203edaecf240f96ceb354bf5d0511d001ce",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC02_IMG01_v1.0.png",
+      "sha256": "01ad71431f66e0770046c02e42ca5d0de3c7fc545b7ebf1d345412bfd8ffacb6",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC02_IMG02_v1.0.png",
+      "sha256": "86de3ee7e6dc34d0cf4ec7f89338aee167cd480f8b0c11038d8676aee39f8c9a",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG03_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC02_IMG03_v1.0.png",
+      "sha256": "09bcadda4c4f0edde2af679bc88e8dd8cd527a4e219e0e0fc8f1e4c46bfe2e64",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC02_IMG04_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC02_IMG04_v1.0.png",
+      "sha256": "aa7a8b0ef96fd935118a719fd211cf3ef497475b2f6bff0732f93e1aecf4a857",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC03_IMG01_v1.0.png",
+      "sha256": "425d9fbd87dfbb3ca3d78c37f1491956fb24a6651114046c3241c918cf113c8f",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC03_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC03_IMG02_v1.0.png",
+      "sha256": "1b6a87ab61e577cf54c417e830ba7fad5db29f6ae5105e16adad72419c1e474c",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC03_IMG03_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC03_IMG03_v1.0.png",
+      "sha256": "a111563dee476edb031c64667753419122bff1cebe7adb9e4acda0f67c37fb86",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC04_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC04_IMG01_v1.0.png",
+      "sha256": "a420405c2203198b0691b031011676b041405f25b6ad458b9db10a4115a143d0",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC04_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC04_IMG02_v1.0.png",
+      "sha256": "076b47e541dadc553caa9b10cb7e124829fbd8230aafe215e1400afa7c7f9d1d",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_A_SC04_IMG03_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_A_SC04_IMG03_v1.0.png",
+      "sha256": "c4da9107a98c741cf4b41c75babf77a69f08fb6c7d711abd3d862c7a5d313aa9",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC01_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC01_IMG01_v1.0.png",
+      "sha256": "66ea9ecd7e1d2a3ba004fa2eaba9a736b46ea67d16d6e3585afe1d7aed10764c",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC01_IMG02_v1.0.png",
+      "sha256": "de03738e238bb79f8aede7d86df1c042dbd527739f62e551cea396d2e019433f",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC02_IMG01_v1.0.png",
+      "sha256": "66effb7d65db131c632d81f9b751ef8bd5e630e1c7c8186859fae4c5adf95a74",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC02_IMG02_v1.0.png",
+      "sha256": "d1267be927cf7a5bcaac3e0137c23a418b0a08e829e6a8f34e924114f6a811a5",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG03_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC02_IMG03_v1.0.png",
+      "sha256": "1132c3a81f761d1731cb86b8727af87531335cd62cce2a31c114179cee3577a8",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC02_IMG04_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC02_IMG04_v1.0.png",
+      "sha256": "e59c9f6c7b8ebdc6adf196f5783a47d75d925119989497e6e99898306e80bd65",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC03_IMG01_v1.0.png",
+      "sha256": "590ace117e6e880943201cbc1fb1da4b11403b9de6779a3a89d93e1c8f2f9930",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC03_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC03_IMG02_v1.0.png",
+      "sha256": "8e3974fe5427f699a9449afefd44dbb1867b0fcad4efb5413a070df951aa8325",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC03_IMG03_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC03_IMG03_v1.0.png",
+      "sha256": "51e9fa2a4e32b1f1053da93928bd69532171ad9cdfe12a35fab64091b895a2b9",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC04_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC04_IMG01_v1.0.png",
+      "sha256": "e50c679ec7b62e27a4a2369f31265c5605a50dcb1966c988950c52d830ed3900",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_B_SC04_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_B_SC04_IMG02_v1.0.png",
+      "sha256": "05a0beec2c48c89157d909ceffde6e66c5660133e04ff864b0f96194e3635cf9",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_C_SC01_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_C_SC01_IMG01_v1.0.png",
+      "sha256": "aa66c57e21c3d569e715265de93f2a99e8031857f0be93120ca289d8366b86fd",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_C_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_C_SC01_IMG02_v1.0.png",
+      "sha256": "259920b5409f0344c5d5284c34039c20cd2eb9043d35bfe9c071fa445616ef3b",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_C_SC02_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_C_SC02_IMG01_v1.0.png",
+      "sha256": "3ee1c6c2e2a42466fb44e7236d2ccba779ae3944e59164f5e47b94a7b78c4c40",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_C_SC02_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_C_SC02_IMG02_v1.0.png",
+      "sha256": "132170229ce2ca42e5e8fe3671fad4fb795092cac6bb198c775f2dc27a563035",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_C_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_C_SC03_IMG01_v1.0.png",
+      "sha256": "0064690846c9788293dd8dd0b7bd829455a6a7cb16679e3acbd7562fba3c7ffe",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT02_C_SC03_IMG02_v1.0",
+      "path": "assets/cg/ep10/act02/tower/LE_CG_EP10_TOWER_ACT02_C_SC03_IMG02_v1.0.png",
+      "sha256": "d20565a3ca4b8ebb6f5fcbc3b979ffac0f663fe4f76e61f01cfd63da9fdee373",
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}

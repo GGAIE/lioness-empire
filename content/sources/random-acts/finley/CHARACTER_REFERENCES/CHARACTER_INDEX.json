@@ -1,0 +1,156 @@
+[
+  {
+    "character_id": "F1-01",
+    "event_id": "F-R01",
+    "name": "學院講師",
+    "reference_file": "CHARACTER_REFERENCES/F1_Turnarounds.png",
+    "row": 1,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "Royal Academy lecturer, mature woman with black hair in low twist, navy academic robe and ivory cuffs",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F1-02",
+    "event_id": "F-R01",
+    "name": "研究員",
+    "reference_file": "CHARACTER_REFERENCES/F1_Turnarounds.png",
+    "row": 2,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "researcher, young adult man with dark auburn hair and glasses, muted teal academic coat and practical trousers",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F1-03",
+    "event_id": "F-R01",
+    "name": "學院庫管",
+    "reference_file": "CHARACTER_REFERENCES/F1_Turnarounds.png",
+    "row": 3,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "academy storeroom custodian, middle-aged adult man with greying brown hair, tan leather work apron over slate-grey tunic",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F2-01",
+    "event_id": "F-R02",
+    "name": "廢塔庫管",
+    "reference_file": "CHARACTER_REFERENCES/F2_Turnarounds.png",
+    "row": 1,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "sealed tower custodian, older adult man with silver-grey short hair, muted brown long coat and ring of keys at belt",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F2-02",
+    "event_id": "F-R02",
+    "name": "學院書記",
+    "reference_file": "CHARACTER_REFERENCES/F2_Turnarounds.png",
+    "row": 2,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "academy clerk, adult woman with dark hair and glasses, modest grey-blue academic jacket and long skirt",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F3-01",
+    "event_id": "F-R03",
+    "name": "地方助理／觀測員",
+    "reference_file": "CHARACTER_REFERENCES/F3_Turnarounds.png",
+    "row": 1,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "local field assistant and observer, adult woman with short brown hair, olive weatherproof cloak, cream shirt and sturdy brown boots",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F3-02",
+    "event_id": "F-R03",
+    "name": "地方管理人",
+    "reference_file": "CHARACTER_REFERENCES/F3_Turnarounds.png",
+    "row": 2,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "local station manager, mature man with dark greying hair, slate blue work coat, sturdy trousers, weatherproof boots",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F4-01",
+    "event_id": "F-R04",
+    "name": "檔案保管人員",
+    "reference_file": "CHARACTER_REFERENCES/F4_Turnarounds.png",
+    "row": 1,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "archival keeper, older adult woman with silver hair in bun, dark navy archivist robe and small reading spectacles",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F4-02",
+    "event_id": "F-R04",
+    "name": "第一位讀者",
+    "reference_file": "CHARACTER_REFERENCES/F4_Turnarounds.png",
+    "row": 2,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "reader one, adult man with black curly hair, subdued forest-green academic coat",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F4-03",
+    "event_id": "F-R04",
+    "name": "第二位讀者",
+    "reference_file": "CHARACTER_REFERENCES/F4_Turnarounds.png",
+    "row": 3,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "reader two, adult woman with chestnut shoulder-length hair, dark plum academic coat and beige cuffs",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "F4-04",
+    "event_id": "F-R04",
+    "name": "第三位讀者／收件人",
+    "reference_file": "CHARACTER_REFERENCES/F4_Turnarounds.png",
+    "row": 4,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "third reader and recipient, adult man with sandy hair, muted brown jacket and cream collar",
+    "status": "provisional_visual_design"
+  }
+]

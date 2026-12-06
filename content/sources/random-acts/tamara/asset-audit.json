@@ -1,0 +1,205 @@
+{
+  "archive": "Lioness_Empire_Tamara_Random_Acts_22CG_1080p_v1.2.zip",
+  "scriptArchive": "Lioness_Empire_Tamara_Random_Acts_Startup_v1.2.zip",
+  "sourceChecksums": {
+    "00_START_HERE.md": "bda3f5450d9a959f1146be86a3af529e5f0675baa5b553cb1a0e2c6244434b9a",
+    "T-R01/01_FULL_SCRIPT.md": "2c2526f3a8306b9ad81a86dd9b3b4d52fca3ea7429ee30a56d74e632de41d67a",
+    "T-R01/02_CHOICES_AND_RESULTS.md": "0406e9b51da67c9d2338d1fc50bc1a0a3c5c614bd51012b9b0678825a8d5ecf5",
+    "T-R01/03_CG_PROMPTS_EN.md": "dd6948ced82ea093cab762be1f93964c47a8c73872afa47a52de72309da75908",
+    "T-R01/04_BRANCH_DATA.json": "88a20d3c4816d3076c089cc1c23879b2554510c7e092926c0746df45c781683e",
+    "T-R02/01_FULL_SCRIPT.md": "65ab79c4c261816dbe6b991683331acf341b9df40722b5a93ffcf3f30a7b4f0b",
+    "T-R02/02_CHOICES_AND_RESULTS.md": "ad41debce164142f6e2c77d8265e33e71dd4223c3d5668c80119b9e08f53b497",
+    "T-R02/03_CG_PROMPTS_EN.md": "300d4df467e6972a5ecd30d038965ae8fc05b870494d4ff91c214a3362c0169c",
+    "T-R02/04_BRANCH_DATA.json": "99d3b6512d865e9ba24a2a6d225163b10457b12c7ba5ca08f1100091740470cb",
+    "T-R03/01_FULL_SCRIPT.md": "92129a8e8297c873b3ca2f418c384950f8b854d37de1f3ab97827b778d1e17cb",
+    "T-R03/02_CHOICES_AND_RESULTS.md": "cd81bc2aa9316d2947b7458fc4d22898010fd562f130ec3b9df9a150db09aaa3",
+    "T-R03/03_CG_PROMPTS_EN.md": "189bf6011db6f4d133a95fa4f71f3bddb1b3f21c55ef06c90e1b3f5118b49f19",
+    "T-R03/04_BRANCH_DATA.json": "5405a0011b774fea23ee758a72c4911db1a65974868aac0b891003e6bae1eaf7",
+    "CHARACTER_REFERENCES/T1_Turnarounds.png": "c21c2ea2c0d8b5a205c15553bc05b5a28a7cc82b95757bf467d241d45a232b72",
+    "CHARACTER_REFERENCES/T1_PROMPT_EN.txt": "b6e1844b36e9e8410903991e6837f05fa6738b9517db801ca0aa79273bdfdcf8",
+    "CHARACTER_REFERENCES/T2_Turnarounds.png": "3a913999c704e0f271601451c66f1f05a60731e9817eae339af6a83ed21cdd07",
+    "CHARACTER_REFERENCES/T2_PROMPT_EN.txt": "d808687cf8bd74f89c0ddf4226f386bbf166a733d96fc00f83114ee5e7ebeb39",
+    "CHARACTER_REFERENCES/T3_Turnarounds.png": "07bc67f0d1aabfcc707c3e43831bb8ceda3e97f073a4c978c73a88eaf0704593",
+    "CHARACTER_REFERENCES/T3_PROMPT_EN.txt": "28b5356fc5169a9dfd99ff19d5996e09c2b53bb1d85807674821b2f0b20c3533",
+    "CHARACTER_REFERENCES/00_CHARACTER_INDEX.md": "190b2c81d845a64522c9ed7aa270fd32afbb969d40199eab889e4258bf176714",
+    "CHARACTER_REFERENCES/CHARACTER_INDEX.json": "2394d5a0e28f69adf8838864862cc7c325839ca5ce73691da55f517b19d11ee0"
+  },
+  "images": [
+    {
+      "id": "T-R01-SC01-CG01",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc01-cg01.png",
+      "sha256": "88b5f817d0653bb16f05234f3c489612a2afb723be3fc412465c78070b395823",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R01-SC01-CG02",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc01-cg02.png",
+      "sha256": "16be53e4f56acbe32772893d1c99f4fdd80ab430e0e40aaf415726d0909a3dfd",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R01-SC02-CG01",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc02-cg01.png",
+      "sha256": "bf316a3f34bed04fbd5bf313e7f59af705320fbef210872a506ddd60c737bb1f",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R01-SC02-CG02",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc02-cg02.png",
+      "sha256": "ea6b32f152844136a3e4749c0e14481231f1dbe4d628d2ce849c0478d355f35d",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R01-SC03-CG01",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc03-cg01.png",
+      "sha256": "53f78cb7841e72caa380156009fa81a52e535eab302c87af4ddbe5883b516015",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R01-SC03-CG02",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc03-cg02.png",
+      "sha256": "382a643ae9d68963fb731f0989ad4993dcd760b4bef0612e027f378939f78ebf",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R01-SC04-CG01",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc04-cg01.png",
+      "sha256": "73387b7b8250b34cd7eac8233059e6b5f0dee7808f2846a9395e322df5972ed9",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R01-SC04-CG02",
+      "path": "assets/cg/random-acts/t-r01/t-r01-sc04-cg02.png",
+      "sha256": "f878030bc665da00485725ee535bcbb67046f600f01c30103678b95b39ce5742",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R01"
+    },
+    {
+      "id": "T-R02-SC01-CG01",
+      "path": "assets/cg/random-acts/t-r02/t-r02-sc01-cg01.png",
+      "sha256": "550ca80766ceab6c03a2523be61bd97235cab4909f053f01998a1d620073bf36",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R02"
+    },
+    {
+      "id": "T-R02-SC01-CG02",
+      "path": "assets/cg/random-acts/t-r02/t-r02-sc01-cg02.png",
+      "sha256": "068e6409e5a2f274b4e4109c34819eb8d00d7fc62e8540ec924ab0e82c3b1e51",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R02"
+    },
+    {
+      "id": "T-R02-SC02-CG01",
+      "path": "assets/cg/random-acts/t-r02/t-r02-sc02-cg01.png",
+      "sha256": "3f024664e1333537da463b1f027842f615e2975873ec6e99578a54ea2b51b37d",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R02"
+    },
+    {
+      "id": "T-R02-SC02-CG02",
+      "path": "assets/cg/random-acts/t-r02/t-r02-sc02-cg02.png",
+      "sha256": "48d5ab93d1e22d888c5c67ea2b6b206e63ff85935622284c81cdcd8d5f37510e",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R02"
+    },
+    {
+      "id": "T-R02-SC03-CG01",
+      "path": "assets/cg/random-acts/t-r02/t-r02-sc03-cg01.png",
+      "sha256": "6ecb7b828b68c84b404322c6b33fc8dc59748a0997807c3c503a702b9440c26b",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R02"
+    },
+    {
+      "id": "T-R02-SC03-CG02",
+      "path": "assets/cg/random-acts/t-r02/t-r02-sc03-cg02.png",
+      "sha256": "5ac5d5d098ba5f6ffb8671ee6f6ca647214aca9dce50eb06363c7cc31a6cfa2b",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R02"
+    },
+    {
+      "id": "T-R03-SC01-CG01",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc01-cg01.png",
+      "sha256": "558e70099b1c8c8ad1156716c6887a11f377bcae0b4eb4479da8432e277d50ff",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    },
+    {
+      "id": "T-R03-SC01-CG02",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc01-cg02.png",
+      "sha256": "0d5d0a14a9fa2a7515fa391948b9429bc3b3c9fde8c15fdcf20ec655a80063d1",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    },
+    {
+      "id": "T-R03-SC02-CG01",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc02-cg01.png",
+      "sha256": "932e6fbcf11f2972c3017f0d632bf4aada57022283d26657c085fe548fc57f3d",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    },
+    {
+      "id": "T-R03-SC02-CG02",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc02-cg02.png",
+      "sha256": "8fbe57193a4084c64b14312b678bd03f3d461c946f1c9180fa1baef581318dfb",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    },
+    {
+      "id": "T-R03-SC03-CG01",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc03-cg01.png",
+      "sha256": "511a12a7330a785b33de99d2e7f75bf44f286c63a2f57428eca023b73baf8fe5",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    },
+    {
+      "id": "T-R03-SC03-CG02",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc03-cg02.png",
+      "sha256": "396648eb7f9461a17e3c2b87907e7054756bd80c82d4bf201caf6ecd58da7be2",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    },
+    {
+      "id": "T-R03-SC04-CG01",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc04-cg01.png",
+      "sha256": "29d5f6a42c29a0bdd59e2708a06e4fb87328b3272dfb033950de2f79436aeb35",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    },
+    {
+      "id": "T-R03-SC04-CG02",
+      "path": "assets/cg/random-acts/t-r03/t-r03-sc04-cg02.png",
+      "sha256": "29296960b19792d3092d4da714554189cb35b35e8e5aa46f6aed5d9c8d621067",
+      "width": 1920,
+      "height": 1080,
+      "event": "T-R03"
+    }
+  ]
+}

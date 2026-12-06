@@ -1,0 +1,282 @@
+{
+  "F01": {
+    "id": "F01",
+    "cg": 2,
+    "type": "flavor",
+    "options": [
+      {
+        "id": "A",
+        "label": "我可是特別準備了好茶跟點心喔。",
+        "dialogue": "莎莉雅：「妳以為我是那麼容易收買的人嗎？」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "這次真的不算正式會議啦。",
+        "dialogue": "莎莉雅：「妳上次也是這麼說的。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "要不然先吃點東西？",
+        "dialogue": "莎莉雅：「……妳最好不是想用點心打發我。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ],
+    "converges": true
+  },
+  "F02": {
+    "id": "F02",
+    "cg": 5,
+    "type": "flavor",
+    "options": [
+      {
+        "id": "A",
+        "label": "至少比我們有更多旅行的機會。",
+        "dialogue": "莎莉雅：「我寧願它們少旅行一點。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "下次替公文安排個導遊吧。",
+        "dialogue": "芬利：「恐怕還需要額外的差旅預算。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "嗯，難怪它們總是遲到。",
+        "dialogue": "芬利：「而且從來不會寫請假單。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ],
+    "converges": true
+  },
+  "F03": {
+    "id": "F03",
+    "cg": 8,
+    "type": "flavor",
+    "options": [
+      {
+        "id": "A",
+        "label": "這些人問的東西還真不少呢。",
+        "dialogue": "塔馬拉：「是啊，還都不肯說清楚。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "嗯，這可不像普通的寒暄。",
+        "dialogue": "艾琳達：「我也有這樣的疑慮。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "看來哥哥的休假挺忙的嘛。",
+        "dialogue": "莎莉雅：「他本人倒是不一定有出面。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ],
+    "converges": true
+  },
+  "F04": {
+    "id": "F04",
+    "cg": 12,
+    "type": "flavor",
+    "options": [
+      {
+        "id": "A",
+        "label": "欸，怎麼說得這麼難聽啊？",
+        "dialogue": "莎莉雅：「那妳自己說這叫什麼？」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "哎呀，我只是善意提醒各位嘛。",
+        "dialogue": "莎莉雅：「妳的善意還真沉重啊。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "妳也太了解我了吧？",
+        "dialogue": "莎莉雅：「我又不是第一天認識妳。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ],
+    "converges": true
+  },
+  "F05": {
+    "id": "F05",
+    "cg": 17,
+    "type": "flavor",
+    "options": [
+      {
+        "id": "A",
+        "label": "好啦，這次真的讓妳休息。",
+        "dialogue": "芬利：「我會把這句話記錄下來。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "妳要不要順便把假單交給芬利？",
+        "dialogue": "芬利：「我可以先替您保管。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "等我把聖光會的事情辦完嘛。",
+        "dialogue": "莎莉雅：「妳看，果然又來了。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ],
+    "converges": true
+  },
+  "M03-01": {
+    "id": "M03-01",
+    "cg": 13,
+    "type": "political",
+    "options": [
+      {
+        "id": "A",
+        "label": "利用現有外交、商業與建設管道。",
+        "dialogue": "奧莉薇雅：「卡拉的事情就請艾拉跟赫碧幫忙吧。路恩那邊也有現成的外交管道可以談。東線建設本來就需要有人負責，那就優先交給莎莉雅處理吧。」\n芬利：「如此一來，不必另設機構或重新編列大筆預算。」\n卡拉：「嗯，這樣就行了。」\n莎莉雅：「呵呵，謝啦。」",
+        "ps_cost": 5,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「我會沿用現有外交與商業聯絡，請艾拉安排赫碧家族引介，東線建設則由既有工程管道處理。」"
+      },
+      {
+        "id": "B",
+        "label": "由攝政府另訂專案合作方案。",
+        "dialogue": "奧莉薇雅：「那就由攝政府分別整理貿易、家族引介與建設的合作方案吧。」\n芬利：「需要額外協調外交與工程部門。」\n卡拉：「只要別讓我等太久就好。」\n莎莉雅：「工程的事情我會配合。」",
+        "ps_cost": 8,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「我會分別準備攝政府專案文件，安排對外協商、家族引介及工程分工。」"
+      },
+      {
+        "id": "C",
+        "label": "提供額外財政補助與優惠條件。",
+        "dialogue": "奧莉薇雅：「除了原本的要求，我們也可以研議一些額外的補助與優惠。」\n芬利：「必須先確認預算和適用範圍。」\n卡拉：「哦，今天挺大方嘛。」\n莎莉雅：「那我就等妳的消息了。」",
+        "ps_cost": 10,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「我會先核對補助與優惠的預算上限，再安排對外協商、引介及工程程序。」"
+      }
+    ],
+    "converges": true
+  },
+  "M03-02": {
+    "id": "M03-02",
+    "cg": 14,
+    "type": "political",
+    "options": [
+      {
+        "id": "A",
+        "label": "透過既有議會制度協助取得額外一席。",
+        "dialogue": "奧莉薇雅：「芬利，我們應該可以利用現有的議會機制處理吧？」\n芬利：「可以先確認席位安排與適用程序。」\n艾琳達：「非常感謝，殿下。」",
+        "ps_cost": 5,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「艾琳達的一席，我會先查現行席位程序，不另開制度。」"
+      },
+      {
+        "id": "B",
+        "label": "與其他政治派系交換席位支持。",
+        "dialogue": "奧莉薇雅：「那就跟其他派系談談，看看能不能取得席位安排上的支持。」\n芬利：「需要逐一協調各方條件。」\n艾琳達：「麻煩各位了。」",
+        "ps_cost": 8,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「我會安排派系交涉，記錄各方承諾，再依議會程序辦理。」"
+      },
+      {
+        "id": "C",
+        "label": "推動議會席位分配的全面調整。",
+        "dialogue": "奧莉薇雅：「乾脆把席位分配一起重新檢視吧。」\n芬利：「這會牽涉更多議員與程序，政治成本也比較高。」\n艾琳達：「只要能合法取得代表席位，我願意配合。」",
+        "ps_cost": 10,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「席位分配檢視將列入議程，先確認法定程序及其他代表的意見。」"
+      }
+    ],
+    "converges": true
+  },
+  "M03-03": {
+    "id": "M03-03",
+    "cg": 15,
+    "type": "political",
+    "options": [
+      {
+        "id": "A",
+        "label": "透過既有戰後重整制度安排塔馬拉接管。",
+        "dialogue": "奧莉薇雅：「反正那些地方本來就需要重新安排管理人員，那就趁戰後整備一起處理吧。」\n芬利：「可以利用現行行政程序提出接管安排。」\n塔馬拉：「嗯，這樣就夠了。」",
+        "ps_cost": 5,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「第一騎士團領地先走戰後重整程序，並確認倖存人員與原權利人的安排。」"
+      },
+      {
+        "id": "B",
+        "label": "透過議會提出正式領地重新分配方案。",
+        "dialogue": "奧莉薇雅：「那就把領地重新分配的方案送進議會吧。」\n芬利：「需要確認原有權利及相關代表的意見。」\n塔馬拉：「行，至少別讓那些地方一直沒人管。」",
+        "ps_cost": 10,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「領地分配案會送交適用的議會程序，先處理權利與人員安置問題。」"
+      },
+      {
+        "id": "C",
+        "label": "由攝政府主導重整並投入額外資源。",
+        "dialogue": "奧莉薇雅：「由攝政府直接準備重整方案，行政跟軍事整備的資源也一起安排。」\n芬利：「必須先確認權限與預算，不能直接視為完成領地移轉。」\n塔馬拉：「嗯，妳把該辦的事情辦好就行。」",
+        "ps_cost": 15,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「攝政府會準備重整、人員安置和資源分配方案，再依法辦理接管。」"
+      }
+    ],
+    "converges": true
+  }
+}

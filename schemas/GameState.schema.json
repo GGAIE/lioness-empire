@@ -323,6 +323,133 @@
         "type": "string"
       }
     },
+    "randomActs": {
+      "type": "object",
+      "properties": {
+        "offered": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[AFTS]-R\\d{2}$"
+            },
+            "chapter": {
+              "type": "string",
+              "pattern": "^EP0[4-9]$"
+            },
+            "anchor": {
+              "type": "string"
+            },
+            "resume": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "chapter",
+            "anchor",
+            "resume"
+          ],
+          "additionalProperties": false
+        },
+        "active": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[AFTS]-R\\d{2}$"
+            },
+            "chapter": {
+              "type": "string",
+              "pattern": "^EP0[4-9]$"
+            },
+            "anchor": {
+              "type": "string"
+            },
+            "resume": {
+              "type": "string"
+            },
+            "preview": {
+              "type": "boolean",
+              "const": true
+            }
+          },
+          "required": [
+            "id",
+            "chapter",
+            "anchor",
+            "resume"
+          ],
+          "additionalProperties": false
+        },
+        "deferred": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "seenAnchors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "records": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "chapter": {
+                "type": "string",
+                "pattern": "^EP0[4-9]$"
+              },
+              "ending": {
+                "type": "string"
+              },
+              "success": {
+                "type": "boolean"
+              },
+              "first": {
+                "type": "string"
+              },
+              "second": {
+                "type": "string"
+              },
+              "clearAward": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "chapter",
+              "ending",
+              "success",
+              "first",
+              "second",
+              "clearAward"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "expired": {
+          "type": "boolean",
+          "const": true
+        }
+      },
+      "required": [
+        "deferred",
+        "seenAnchors",
+        "records"
+      ],
+      "additionalProperties": false
+    },
     "decisionLog": {
       "type": "array",
       "items": {

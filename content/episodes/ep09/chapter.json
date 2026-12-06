@@ -82095,7 +82095,26 @@
         "policy": "NO_SCORING",
         "nextSceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W",
         "nextLabel": "幕間〈東線告急〉",
-        "continueLabel": "進入幕間"
+        "continueLabel": "進入幕間",
+        "alternateNext": {
+          "when": {
+            "all": [
+              {
+                "path": "clear.shalia",
+                "op": "eq",
+                "value": 0
+              },
+              {
+                "not": {
+                  "path": "flags.EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_DISPATCHED",
+                  "op": "eq",
+                  "value": true
+                }
+              }
+            ]
+          },
+          "next": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W_TOWER"
+        }
       }
     }
   ]

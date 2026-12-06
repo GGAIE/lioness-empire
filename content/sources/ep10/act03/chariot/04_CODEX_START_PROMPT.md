@@ -1,0 +1,2 @@
+# Codex 啟動指令
+先讀 README、完整劇本、選項旗標、scene_contract 及兩份 JSON/CSV；檢查既有 EP10 Chariot 工程、ACT02 SC07 出口及 ACT04 SC01 入口。僅替換 ACT03 內容，保留其他路線。用 scenes.json blocks 順序實裝 line/choice/result；choice 查 choices.json，F 題先播放奧莉薇雅 label，再播放 dialogue；M 題 label 僅供選項UI，dialogue 已含決策台詞，不重複朗讀。result 僅播放保存答案之 result。每次 M 原子扣點、立即歸零判定、存檔防重入；禁止額外扣點、補點、動盪及 CLEAR。候選旗標必須核對 repo 語義，不造新鍵或直接覆蓋歷史。若缺 CG 用現行缺圖策略並報告，禁止以參考三視圖當 CG。CG manifest 是唯一檔名清單，勿將 JPEG 搬進事件CG槽。保留既有路徑前綴慣例，若 repo 命名不同建立映射並報告。移除舊 M03 五選一的重複扣費入口；舊存檔若已扣費，不自動再執行新三題，依 repo 版本遷移規則人工確認。測試三題逐次歸零、27條路徑、F題零效果、九段結果差分、ACT04接續、既有旗標保留。完成後列出實際修改檔案、測試結果與未解映射。

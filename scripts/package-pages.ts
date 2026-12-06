@@ -16,9 +16,15 @@ const assets = JSON.parse(
 const webPath = (path: string) => path.replace(/\.(png|jpe?g)$/i, '.webp');
 // Keep previous art bytes and full resolution for all CGs. Only the new
 // publishing batch uses a smaller WebP encoding to remain within the Pages size limit.
-const qualityOverrides: Record<string, number> = { 'assets/cg/ep10/act02/star/': 90 };
+const qualityOverrides: Record<string, number> = JSON.parse(
+  await readFile(resolve(root, 'scripts/pages-web-quality.json'), 'utf8')
+);
 const qualityFor = (path: string) =>
-  Object.entries(qualityOverrides).find(([prefix]) => path.startsWith(prefix))?.[1] ?? 95;
+  qualityOverrides[path] ??
+  Object.entries(qualityOverrides).find(
+    ([prefix]) => prefix.endsWith('/') && path.startsWith(prefix)
+  )?.[1] ??
+  95;
 // A retained Pages folder can reuse unchanged, checksum-verified encodings.
 // A clean build still follows the original full conversion path.
 let previousAssets = new Map<

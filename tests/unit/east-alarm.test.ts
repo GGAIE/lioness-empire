@@ -56,7 +56,12 @@ function previousSave(route: Exclude<ReadingRoute, 'TOWER'>, shalia: number) {
 
 function play(saved: GameState, answer = 'A', flavor = 'B') {
   let state = continueChapter(story, restoreSave(saved, story).state);
-  expect(state.currentSceneId).toBe(chapter + '_ACT01_SC01_' + state.politicalRoute[0]);
+  expect(state.currentSceneId).toBe(
+    chapter +
+      '_ACT01_SC01_' +
+      state.politicalRoute[0] +
+      (state.politicalRoute === 'WORLD' && saved.clear.shalia === 0 ? '_TOWER' : '')
+  );
   expect(state.readChapters).toContain('EP09');
   const visited = new Set<string>(),
     images = new Set<string>(),
@@ -120,11 +125,19 @@ function play(saved: GameState, answer = 'A', flavor = 'B') {
   throw new Error('Interlude became stuck at ' + state.currentSceneId);
 }
 
-it('carries World through deployment at either CLEAR with all 28 illustrations', () => {
+it('keeps the zero-CLEAR World army home and preserves the positive deployment with all 28 illustrations', () => {
   for (const clear of [0, 6]) {
     const result = play(previousSave('WORLD', clear));
     expect(result.state.flags[rescue]).toBe('UNSET');
     expect(result.last).toMatchObject({ text: ' ', visual: 'BLACK' });
+    if (clear === 0) {
+      expect(result.images.size).toBe(1);
+      expect(result.dialogue).toBe(0);
+      expect(result.decisions).toBe(0);
+      expect(result.state.flags[chapter + '_WORLD_VOLUNTEER_FORCE_DISPATCHED']).toBe(false);
+      expect(result.text).toContain('沒有出征');
+      continue;
+    }
     expect(result.images.size).toBe(28);
     expect(result.dialogue).toBe(22);
     expect(result.decisions).toBe(0);

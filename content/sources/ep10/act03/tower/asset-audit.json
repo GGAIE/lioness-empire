@@ -1,0 +1,166 @@
+{
+  "archive": "Lioness_Empire_Tower_EP10_ACT03_18CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_Tower_EP10_ACT03_Full_Startup_v1.0.zip",
+  "sourceChecksums": {
+    "00_README.md": "f079c1e88bc0fa3e047eff302c49af56975b663cfaccda9259db52b1bf65d528",
+    "01_FULL_SCRIPT_ZH.md": "639ffbabc1f92cf1db878f51ee52da533195ef81614920f97d96deb4192e9070",
+    "02_CG_PROMPTS_EN.md": "f7786ade1a4968c03c6984f5223ff0ed9f2162a5315bd078cdccdd036fe52892",
+    "03_CODEX_START.md": "358bca6d42cc633149c5f4419a28733a6f9a88040ba0f30a48dae8f98b0d0b50",
+    "04_QA.md": "418127d918b8ae4f6c50345e44d522989a68dc45ee4c1bf07de32275c2e54d1c",
+    "05_CANON_PATCH.md": "f33b8e898e519ecca949fa262137f5701f4ff4c4f0750de39fb4e913c1344916",
+    "06_TEST_RESULTS.txt": "1839fed6cae81af51fc5b7c856f4257f80057357d8c6796eee4afc40fcf963d8",
+    "cg_manifest.csv": "1f63ac43e22d5f0a96b0ef91b43fa1103562827a11c200d2f5b383a2e20b346f",
+    "reference_route.py": "9784f8842686c47ce113291df3af8b8f70876093ad772063efc2e12e7e171980",
+    "scene_contract.json": "701c85538c18c55d3bdc59b2760ad19f844c2e33c07562a05c22da13f94adcd6",
+    "test_reference_route.py": "c72a401aaa9196e18b897e5a40ca8e70f60b130f645c8840160f4c6480af6c45",
+    "art-package/cg_manifest_QA.csv": "cba5b7a7b1254fd9c841cc09b111945df72d0c8eb6e1f9703c92837062d7dd56",
+    "art-package/QA_README.md": "18ad11f2a655f376c98dbafb5c426ae3fc7c8c537d35f8e8e1973598dcce218b",
+    "art-package/02_CG_PROMPTS_EN.md": "f7786ade1a4968c03c6984f5223ff0ed9f2162a5315bd078cdccdd036fe52892"
+  },
+  "images": [
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC01_IMG01_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC01_IMG01_v1.0.png",
+      "sha256": "89cb11b85e89af2999cc57354b0e1d9b8bd53f254a4101d8eef653b9a039c84c",
+      "width": 1920,
+      "height": 1080,
+      "title": "北翼寢宮"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC01_IMG02_v1.0.png",
+      "sha256": "0ee543dd5e9fe6c72672733608ddb672664a28ea6335290af7bccfdbfb36b54e",
+      "width": 1920,
+      "height": 1080,
+      "title": "戰事回報"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC01_IMG03_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC01_IMG03_v1.0.png",
+      "sha256": "e4a83d64770a3e5a9e397ca01fb59a00500f65459e9ee3f79450a13a0ebe78c2",
+      "width": 1920,
+      "height": 1080,
+      "title": "留下的國王"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC02_IMG01_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC02_IMG01_v1.0.png",
+      "sha256": "b60d3a35209ec6bd3b6dc98e9d827f6e6d6646316b8dc4f6df8c90e964d71409",
+      "width": 1920,
+      "height": 1080,
+      "title": "父女閒談"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC02_IMG02_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC02_IMG02_v1.0.png",
+      "sha256": "a722dcc1291ec87b65a936435ed3c3b6c6fb9172e9f6627aa7310fb13e15e122",
+      "width": 1920,
+      "height": 1080,
+      "title": "最後的告別"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC02_IMG03_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC02_IMG03_v1.0.png",
+      "sha256": "62fa06f19ac3208e8f05f272a25ae7397f889433633f6cfb1a3e126f3f415398",
+      "width": 1920,
+      "height": 1080,
+      "title": "王宮的窗"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC03_IMG01_v1.0.png",
+      "sha256": "05b39b0251848aedf3562fea722642a619794ca81a92cf2f9f84fadf69c3bb94",
+      "width": 1920,
+      "height": 1080,
+      "title": "北翼急件"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC03_IMG02_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC03_IMG02_v1.0.png",
+      "sha256": "5302e5beab6d211d2b19f5e0855120b451941d1039f5e1f33a999f8024311b4c",
+      "width": 1920,
+      "height": 1080,
+      "title": "格哈德死訊"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC03_IMG03_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC03_IMG03_v1.0.png",
+      "sha256": "c023623bfd2575abc5539c53f753901d8d8520ee5a035ca016ad10661fe27e5c",
+      "width": 1920,
+      "height": 1080,
+      "title": "龍喉探針遺物"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_A_SC04_IMG01_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_A_SC04_IMG01_v1.0.png",
+      "sha256": "bf3eff5b80ae7561f5e8c6b553da65372e3de84d5afca813027666e56bfa6348",
+      "width": 1920,
+      "height": 1080,
+      "title": "門後的艾琳達"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_A_SC04_IMG02_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_A_SC04_IMG02_v1.0.png",
+      "sha256": "a12e8aeb1dab1ab30be793f6b01b136e1f43ccbac30f7cce396d92b28e4f807e",
+      "width": 1920,
+      "height": 1080,
+      "title": "接應安排"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_A_SC04_IMG03_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_A_SC04_IMG03_v1.0.png",
+      "sha256": "d5aae96225ad1efd9f9c9b84f6f610aa8950f628883246bdec0a36e64c2d6e6a",
+      "width": 1920,
+      "height": 1080,
+      "title": "等待的兩人"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_B_SC04_IMG01_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_B_SC04_IMG01_v1.0.png",
+      "sha256": "c91a3dd5621bdcf9720c11041c7fb5f5b8a330c7d04d2e3e890ad36daaedac60",
+      "width": 1920,
+      "height": 1080,
+      "title": "空蕩的東北塔"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_B_SC04_IMG02_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_B_SC04_IMG02_v1.0.png",
+      "sha256": "6752717fb1668f2ade73bcb1160bbccbc649912c5284c21ef3b83f70f19a7cdd",
+      "width": 1920,
+      "height": 1080,
+      "title": "卡茲米爾來信"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_B_SC04_IMG03_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_B_SC04_IMG03_v1.0.png",
+      "sha256": "b0998803e945f9bc0b8fe24fd1321d9f296a152f9fe86a14c1f5b19b46b35074",
+      "width": 1920,
+      "height": 1080,
+      "title": "空椅"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC05_IMG01_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC05_IMG01_v1.0.png",
+      "sha256": "46f10f90040bcc1f2f1122c64f05e5aa84f969627cf379874c49e476f3f97e4e",
+      "width": 1920,
+      "height": 1080,
+      "title": "最後的夕陽"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC05_IMG02_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC05_IMG02_v1.0.png",
+      "sha256": "1c044b09077ada7a0cb9be28e86e5f65998f457edf67eee1048bad849d6098dd",
+      "width": 1920,
+      "height": 1080,
+      "title": "東北塔深夜"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT03_SC05_IMG03_v1.0",
+      "path": "assets/cg/ep10/act03/tower/LE_CG_EP10_TOWER_ACT03_SC05_IMG03_v1.0.png",
+      "sha256": "5c4cf496876104bc0d5b72d6414ce741e5b9fdd35742863268eb766f996740a0",
+      "width": 1920,
+      "height": 1080,
+      "title": "黎明之前"
+    }
+  ]
+}

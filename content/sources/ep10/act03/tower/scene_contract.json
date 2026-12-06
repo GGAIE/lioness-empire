@@ -1,0 +1,147 @@
+{
+  "schema": "tower-act03-v1",
+  "entry_gate": "TAROT_ROUTE == TOWER and TOWER_DELAY_SECURED == true and not terminal",
+  "threshold": {
+    "ALINDA_CLEAR_MIN": null,
+    "legacy_reference_only": 4
+  },
+  "snapshot": "SC04 entry after existing SC03 event completion; persist once; no T evaluation",
+  "gate": {
+    "A": "A >= authoritative ALINDA_CLEAR_MIN",
+    "B": "A < authoritative ALINDA_CLEAR_MIN"
+  },
+  "branch_state": {
+    "A": {
+      "TOWER_RECEPTION": "ALINDA",
+      "TOWER_PLANNED_DEST": "KABAGANDE"
+    },
+    "B": {
+      "TOWER_RECEPTION": "KAZIMIR_LETTER",
+      "TOWER_PLANNED_DEST": "KALADIN_DROG"
+    }
+  },
+  "state_names": "proposed aliases; map existing schema",
+  "fixed_facts": {
+    "ELVIR_ABDICATED": false,
+    "OLIVIA_CORONATED": false,
+    "AIRSHIP_ARRIVED": false,
+    "AIRSHIP_EXPECTED": "NEXT_MORNING"
+  },
+  "scenes": [
+    {
+      "scene_id": "EP10_TOWER_ACT03_SC01",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT03_SC01_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC01_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC01_IMG03_v1.0"
+      ],
+      "choices": [
+        {
+          "id": "C1",
+          "options": [
+            {
+              "text": "您真的不再考慮一下嗎？",
+              "response": "艾爾維爾：「我已經考慮過了。」",
+              "effects": {}
+            },
+            {
+              "text": "……我明白了。",
+              "response": "艾爾維爾：「那就好。」",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP10_TOWER_ACT03_SC02"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT03_SC02",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT03_SC02_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC02_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC02_IMG03_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "EP10_TOWER_ACT03_SC03"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT03_SC03",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT03_SC03_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC03_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC03_IMG03_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "ALINDA_GATE"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT03_A_SC04",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT03_A_SC04_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_A_SC04_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_A_SC04_IMG03_v1.0"
+      ],
+      "choices": [
+        {
+          "id": "C2A",
+          "options": [
+            {
+              "text": "謝謝妳，艾琳達。",
+              "response": "艾琳達：「您不用客氣。」",
+              "effects": {}
+            },
+            {
+              "text": "那我可就真的要麻煩妳了。",
+              "response": "艾琳達：「嗯，我有心理準備。」",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP10_TOWER_ACT03_SC05"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT03_B_SC04",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT03_B_SC04_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_B_SC04_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_B_SC04_IMG03_v1.0"
+      ],
+      "choices": [
+        {
+          "id": "C2B",
+          "options": [
+            {
+              "text": "替我留了個位置啊。",
+              "response": "她輕輕摸過信紙的邊緣。",
+              "effects": {}
+            },
+            {
+              "text": "至少還有一條路。",
+              "response": "她重新確認了信上的時間。",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP10_TOWER_ACT03_SC05"
+    },
+    {
+      "scene_id": "EP10_TOWER_ACT03_SC05",
+      "pov": "OLIVIA",
+      "cg_ids": [
+        "LE_CG_EP10_TOWER_ACT03_SC05_IMG01_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC05_IMG02_v1.0",
+        "LE_CG_EP10_TOWER_ACT03_SC05_IMG03_v1.0"
+      ],
+      "choices": [],
+      "next_scene_id": "ACT04_ENTRY_PENDING_MAPPING"
+    }
+  ],
+  "exit": "ACT04; intrusion then T gate; no ending resolution here"
+}

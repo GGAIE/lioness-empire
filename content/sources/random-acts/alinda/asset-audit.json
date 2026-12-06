@@ -1,0 +1,205 @@
+{
+  "archive": "Lioness_Empire_Alinda_Random_Acts_CG_22_1080p_v1.2.zip",
+  "scriptArchive": "Lioness_Empire_Alinda_Random_Acts_Startup_v1.2.zip",
+  "sourceChecksums": {
+    "00_START_HERE.md": "7b6d962812b45e2827c081b12e78aeaec04c6744a7a175be284b79ae326b568d",
+    "A-R01/01_FULL_SCRIPT.md": "840fdebe889ad8119b7c75261b236b108a87cc071c65a455be63e2efd0ab57fa",
+    "A-R01/02_CHOICES_AND_RESULTS.md": "f7a476bfe48407b69b50b11353d7053cc6af929489a1d6d341072189bb8bf74a",
+    "A-R01/03_CG_PROMPTS_EN.md": "6f5d53cf42dcfad6553f1ac9f0bdaf91680e4010364667d2093be86082a8287e",
+    "A-R01/04_BRANCH_DATA.json": "55940baa0eafabb09232197d096c759744deeb0c7b20ebb9d6cd375088222923",
+    "A-R02/01_FULL_SCRIPT.md": "10b29cd425e8bbbc4f202d8310c52063058007a8bf18db17cbf451b5acb7e903",
+    "A-R02/02_CHOICES_AND_RESULTS.md": "efb9af17153bfac1c0eb19db8ae10a0b8acbfcc99d8fe6c08bce100d0960c09d",
+    "A-R02/03_CG_PROMPTS_EN.md": "383d0e9c6d762bee039f0b6fd1054628ec9ab680bc5b7eaa602a6e6d82050890",
+    "A-R02/04_BRANCH_DATA.json": "cc58db161187fcec820769376931a33ca7728daf48d11416e9aa6be58aa33ff8",
+    "A-R03/01_FULL_SCRIPT.md": "986ff5a9f7fb1af990eb17306b68ee7f66f2c26108b4beee2802aab6b0f2bfd9",
+    "A-R03/02_CHOICES_AND_RESULTS.md": "b9e426516d0858abe07c46a131e925ee0923de57207ccbb62a1d6ad2a56ff4ae",
+    "A-R03/03_CG_PROMPTS_EN.md": "b50f396b6d291f7d5630c974afd6202aa04ecad2aba9daea771c5db440b31e7e",
+    "A-R03/04_BRANCH_DATA.json": "26a59bf9eaa95e041c1fc34a7d5b8320ca8628cc2491e07c0d985f8efe7456af",
+    "CHARACTER_REFERENCES/A1_Turnarounds.png": "b121792d6aef3da0e70e09dbd45e153bae136ec02bcdc623417465fba9ba8a06",
+    "CHARACTER_REFERENCES/A1_PROMPT_EN.txt": "9cb399d4b665ed7b8a32665e6ffda7e75e7ce3ce2e01aa506017a6c0fa380926",
+    "CHARACTER_REFERENCES/A3_Turnarounds.png": "86e280d3189e0c9658fb476e755ee604f08b2e50e65346b2ca723f3680bd82c5",
+    "CHARACTER_REFERENCES/A3_PROMPT_EN.txt": "66f4e5970a6bdfd81cd5655c9664b2cd8327df09920c7a46001e9b0f5e7173ae",
+    "CHARACTER_REFERENCES/A2_Turnarounds.png": "0473c2dbe9ecd56155b89645c396fa82c55d7e1d40b39e4d23195ac4e4f79035",
+    "CHARACTER_REFERENCES/A2_PROMPT_EN.txt": "d23f8fbb25eb78d0653a029bce4ab081011d921b34f925eb10320b45637c8a38",
+    "CHARACTER_REFERENCES/00_CHARACTER_INDEX.md": "3893df65cb8b9cab254c1a0a301a704fb702f3ea947bef9a0556cf2ad45aa2a8",
+    "CHARACTER_REFERENCES/CHARACTER_INDEX.json": "fd1937fbf9e350e511d04495cb23f3c0eeaa93a118860aa5151aa66defe2d6d2"
+  },
+  "images": [
+    {
+      "id": "A-R01-SC01-CG01",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc01-cg01.png",
+      "sha256": "ae6c45e5c4f17c3dc2a7a419a43164d514213106aa2ca708924e324e1699a7f1",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R01-SC01-CG02",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc01-cg02.png",
+      "sha256": "6532ae57dfc1bbc370f0a3f66dddd3e9008cc6d934f2d3bf46bb6633cd946d30",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R01-SC02-CG01",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc02-cg01.png",
+      "sha256": "2e086cb91f58f9dc442c55169927b3a5b5ee80097946b257e9d9ad32cf131465",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R01-SC02-CG02",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc02-cg02.png",
+      "sha256": "2188fe497dbca6034d0b43c9d1c1f1e754cfd3b3152b2d8d19b4a924c8e5b4fe",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R01-SC03-CG01",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc03-cg01.png",
+      "sha256": "37f5fc86e375065ebf7157105886e867c0a1ceff01383a519735f68ee87119e3",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R01-SC03-CG02",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc03-cg02.png",
+      "sha256": "e674caedaef69f78a9e7e8ec752a30ad316c2d45a00b795789a5bcadc774b556",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R01-SC04-CG01",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc04-cg01.png",
+      "sha256": "4a4c04f1ddbf100750111ae5e03948cd3ed4dd08308a1e0cd2447bc519159a13",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R01-SC04-CG02",
+      "path": "assets/cg/random-acts/a-r01/a-r01-sc04-cg02.png",
+      "sha256": "99eff4bb725862100d81a16b68e37d107a4f0d1d2a271c07938da8c3960634cb",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R01"
+    },
+    {
+      "id": "A-R02-SC01-CG01",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc01-cg01.png",
+      "sha256": "9693485a8dfdad39b1a3b4e8ad44371bf7491d6a278d7500fc1048329b75d635",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R02-SC01-CG02",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc01-cg02.png",
+      "sha256": "b767b395b838268b4509be73c9aa6ce42593c137e1c2b1e70df94cf368e07ebd",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R02-SC02-CG01",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc02-cg01.png",
+      "sha256": "188c0eb56c803f73a854d2b02d1519aeef6ad2bab30e69729f69ca93310b7b7b",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R02-SC02-CG02",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc02-cg02.png",
+      "sha256": "13833c4744eda88fd6435d50a80c2aec9c54e640e6b8ded3154c18672d5c8295",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R02-SC03-CG01",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc03-cg01.png",
+      "sha256": "9d73851a16ee7e035068997413011ead0e0a9a125ba89c5062ad93bf599ffa51",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R02-SC03-CG02",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc03-cg02.png",
+      "sha256": "0f3bc0b5fa60fbb466e2c47e5588fe7e95e38e2de2a6fcb8d7bbbd2e4c078fec",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R02-SC04-CG01",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc04-cg01.png",
+      "sha256": "887edf6e2509d4139ae80add086d2b917bd516553fe2d37b393278e0a9b0c90f",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R02-SC04-CG02",
+      "path": "assets/cg/random-acts/a-r02/a-r02-sc04-cg02.png",
+      "sha256": "f268bedf091bd356c5464bc1242a264c545383ed5e784d9b7d13c42c3590c290",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R02"
+    },
+    {
+      "id": "A-R03-SC01-CG01",
+      "path": "assets/cg/random-acts/a-r03/a-r03-sc01-cg01.png",
+      "sha256": "6b50222ae3566fe5e803e67884dfc1f9eaf4ca018b55147d5c8396011f9a229e",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R03"
+    },
+    {
+      "id": "A-R03-SC01-CG02",
+      "path": "assets/cg/random-acts/a-r03/a-r03-sc01-cg02.png",
+      "sha256": "28ff3f108234f3bdde004e956876f6e151423015de38262fec719679166cdcc1",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R03"
+    },
+    {
+      "id": "A-R03-SC02-CG01",
+      "path": "assets/cg/random-acts/a-r03/a-r03-sc02-cg01.png",
+      "sha256": "81d92313c8ed8415f3c53313b2a611255de3faf84d1d27a7ad7584f767fedb9a",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R03"
+    },
+    {
+      "id": "A-R03-SC02-CG02",
+      "path": "assets/cg/random-acts/a-r03/a-r03-sc02-cg02.png",
+      "sha256": "07388f2aeea421d9873d2e21ea5feb76ecc2ccdda2cf2a6ab43a026da76a29f8",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R03"
+    },
+    {
+      "id": "A-R03-SC03-CG01",
+      "path": "assets/cg/random-acts/a-r03/a-r03-sc03-cg01.png",
+      "sha256": "8b1a13d455ea8619f1729827e115e82ecf94bbbe3db49ba3c7c3358ce3055453",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R03"
+    },
+    {
+      "id": "A-R03-SC03-CG02",
+      "path": "assets/cg/random-acts/a-r03/a-r03-sc03-cg02.png",
+      "sha256": "a2cfa706b1650c72c0aa0dc49b1c9367e92cb70c9f1dd9c9dba49f3032475ed1",
+      "width": 1920,
+      "height": 1080,
+      "event": "A-R03"
+    }
+  ]
+}

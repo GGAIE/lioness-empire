@@ -17,7 +17,11 @@ type FlagValue = GameState['flags'][string];
 const externalFlagInputs: Readonly<Record<string, Readonly<Record<string, readonly FlagValue[]>>>> =
   {
     EP09: { FINLEY_SECRETARY_SEAL: [false, true] },
-    EP10: { EP_INTERLUDE_EAST_ALARM_EAST_RESCUE: ['UNSET', 'DISPATCHED', 'HELD', 'NO_OFFER'] },
+    EP10: {
+      FINLEY_SECRETARY_SEAL: [false, true],
+      EP_INTERLUDE_EAST_ALARM_EAST_RESCUE: ['UNSET', 'DISPATCHED', 'HELD', 'NO_OFFER'],
+      EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_DISPATCHED: [false, true],
+    },
   };
 function flagInputStates(chapter: string) {
   return Object.entries(externalFlagInputs[chapter] ?? {}).reduce<GameState['flags'][]>(
@@ -44,6 +48,18 @@ function isStarAdvisoryCondition(c: Condition): boolean {
   );
 }
 
+// ACT03 F tiers affect only dialogue; the executable branch uses the
+// inherited seal and the three authored political choices.
+function isStarAct03TextCondition(c: Condition): boolean {
+  if ('all' in c) return c.all.every(isStarAct03TextCondition);
+  if ('any' in c) return c.any.every(isStarAct03TextCondition);
+  if ('not' in c) return isStarAct03TextCondition(c.not);
+  return (
+    (c.path === 'clear.finley' && ['eq', 'gte', 'lte'].includes(c.op)) ||
+    (c.path === 'historicalFlags.FINLEY_SECRETARY_SEAL' && c.op === 'eq')
+  );
+}
+
 function isTamaraTextCondition(c: Condition): boolean {
   if ('all' in c) return c.all.every(isTamaraTextCondition);
   return 'path' in c && c.path === 'clear.tamara' && ['eq', 'gte', 'lte'].includes(c.op);
@@ -52,6 +68,7 @@ function isTamaraTextCondition(c: Condition): boolean {
 const effectsOf = (s: Scene): Effect[] => [
   ...s.choices.flatMap((c) => [
     ...c.effects,
+    ...(c.survivalEffects ?? []),
     ...(c.previewEffects ?? []).flatMap((p) => p.effects),
   ]),
   ...(s.settlements ?? []).flatMap((p) => p.effects),
@@ -130,16 +147,19 @@ export function independentChapters(story: Story): Set<string> {
       continue;
     const local = (id?: string) => !id || story.scenes[id]?.chapter === chapter.id;
     const permittedEntry = (condition: Condition): boolean => {
-      if (chapter.id === 'EP10') {
+      if (chapter.id === 'EP10' || chapter.id === 'EP_INTERLUDE_EAST_ALARM') {
         if ('all' in condition) return condition.all.every(permittedEntry);
         if ('any' in condition) return condition.any.every(permittedEntry);
+        if ('not' in condition) return permittedEntry(condition.not);
         if (!('path' in condition)) return false;
         if (condition.path === 'tarotRoute')
           return (
             condition.op === 'eq' &&
             ['NONE', 'STAR', 'CHARIOT', 'TOWER'].includes(String(condition.value))
           );
-        if (condition.path === 'clear.shalia') return ['eq', 'gte'].includes(condition.op);
+        if (condition.path === 'clear.shalia') return ['eq', 'gte', 'gt'].includes(condition.op);
+        if (condition.path === 'flags.EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_DISPATCHED')
+          return condition.op === 'eq' && typeof condition.value === 'boolean';
         if (condition.path === 'flags.EP_INTERLUDE_EAST_ALARM_EAST_RESCUE')
           return (
             condition.op === 'eq' &&
@@ -167,19 +187,67 @@ export function independentChapters(story: Story): Set<string> {
     const clearInput = externalClearInputs[chapter.id];
     if (
       (clearInput &&
-        scenes.some((s) => effectsOf(s).some((e) => e.type === 'clear' && e.key === clearInput))) ||
+        scenes.some((s) =>
+          effectsOf(s).some(
+            (e) =>
+              e.type === 'clear' &&
+              (e.key === clearInput ||
+                (chapter.id === 'EP10' &&
+                  e.key === 'finley' &&
+                  !(
+                    s.id.startsWith('EP10_STAR_ACT03_') &&
+                    e.delta === 1 &&
+                    (s.settlements ?? []).some(
+                      (settlement) =>
+                        settlement.effects.includes(e) &&
+                        closingGuard(
+                          settlement,
+                          effectsOf(s),
+                          (key) => key === 'STAR_EP10_FINLEY_CLEAR'
+                        )
+                    )
+                  )))
+          )
+        )) ||
       inputs.some(
         (key) =>
           !story.manifest.flags[key] ||
           inputDomains[key].some(
             (value) => typeof value !== typeof story.manifest.flags[key].initial
           ) ||
-          scenes.some((scene) => effectsOf(scene).some((e) => e.type === 'flag' && e.key === key))
+          scenes.some((scene) =>
+            effectsOf(scene).some(
+              (e) =>
+                e.type === 'flag' &&
+                e.key === key &&
+                !(
+                  chapter.id === 'EP10' &&
+                  key === 'FINLEY_SECRETARY_SEAL' &&
+                  scene.id === 'EP10_STAR_ACT03_SC03B' &&
+                  e.value === true &&
+                  scene.choices.some((c) => c.id === 'A' && c.survivalEffects?.includes(e))
+                )
+            )
+          )
       )
     )
       continue;
     const ownFlag = (key: string) =>
-      key.startsWith(chapter.id + '_') && !!story.manifest.flags[key];
+      (key.startsWith(chapter.id + '_') ||
+        (chapter.id === 'EP10' &&
+          [
+            'TOWER_DELAY_SOURCE',
+            'TOWER_DELAY_SECURED',
+            'SHALIA_SACRIFICE',
+            'OLIVIA_CAPTURED',
+            'DEATH_END_REASON',
+            'STAR_EP10_FINLEY_CLEAR',
+            'STAR_EP10_FINLEY_RESOLUTION',
+            'STAR_MAGIC_SEATS_RESOLVED',
+            'TOWER_RECEPTION',
+            'TOWER_PLANNED_DEST',
+          ].includes(key))) &&
+      !!story.manifest.flags[key];
     const ownCondition = (c?: Condition): boolean =>
       !c ||
       ('all' in c
@@ -192,6 +260,16 @@ export function independentChapters(story: Story): Set<string> {
               (['EP10', 'EP_INTERLUDE_EAST_ALARM'].includes(chapter.id) &&
                 c.path === 'tarotRoute') ||
               (!!clearInput && c.path === `clear.${clearInput}`) ||
+              (chapter.id === 'EP10' &&
+                c.path === 'clear.finley' &&
+                ['eq', 'gt'].includes(c.op) &&
+                c.value === 0) ||
+              (chapter.id === 'EP10' &&
+                c.path === 'historicalFlags.FINLEY_SECRETARY_SEAL' &&
+                c.op === 'eq') ||
+              (chapter.id === 'EP10' &&
+                c.path === 'clear.alinda' &&
+                ['eq', 'gte'].includes(c.op)) ||
               (c.path.startsWith('flags.') &&
                 (ownFlag(c.path.slice(6)) || inputs.includes(c.path.slice(6)))));
     const ownWrite = (e: Effect) => e.type === 'flag' && ownFlag(e.key);
@@ -230,6 +308,7 @@ export function independentChapters(story: Story): Set<string> {
         s.conditionalNext?.next,
         s.completion?.nextSceneId,
         s.completion?.alternateNext?.next,
+        ...(s.completion?.nextVariants ?? []).map((v) => v.next),
         ...s.choices.map((c) => c.next),
       ].filter((x): x is string => !!x && local(x));
       if (!next.every(acyclic)) return false;
@@ -250,15 +329,27 @@ export function independentChapters(story: Story): Set<string> {
     if (
       scenes.every(
         (s) =>
-          !s.specialEnding &&
+          (!s.specialEnding ||
+            (chapter.id === 'EP10' &&
+              s.id === 'EP10_TOWER_ACT02_C_SC03' &&
+              s.specialEnding === 'ARCANA_13')) &&
           (!s.entryTarot ||
             (chapter.id === 'EP10' &&
-              s.id.startsWith('EP10_STAR_ACT02_') &&
-              s.entryTarot === 'STAR')) &&
+              ((s.id.startsWith('EP10_STAR_ACT02_') && s.entryTarot === 'STAR') ||
+                (s.id.startsWith('EP10_TOWER_ACT02_') && s.entryTarot === 'TOWER') ||
+                (s.id.startsWith('EP10_STAR_ACT03_') && s.entryTarot === 'STAR') ||
+                (s.id.startsWith('EP10_CHARIOT_ACT03_') && s.entryTarot === 'CHARIOT') ||
+                (s.id.startsWith('EP10_TOWER_ACT03_') && s.entryTarot === 'TOWER')))) &&
+          (!s.entryClearSnapshot ||
+            (chapter.id === 'EP10' &&
+              s.id.startsWith('EP10_STAR_ACT03_') &&
+              s.entryClearSnapshot.flag === 'EP10_STAR_ACT03_F_SNAPSHOT' &&
+              s.entryClearSnapshot.character === 'finley')) &&
           Object.keys(s.completionFlags ?? {}).every(ownFlag) &&
           (!s.completionEffects || onceWrite(s.completionEffects)) &&
           (s.settlements ?? []).every(onceWrite) &&
           ownCondition(s.conditionalNext?.when) &&
+          ownCondition(s.nextWhen) &&
           local(s.conditionalNext?.next) &&
           ownCondition(s.imageWhen) &&
           (s.cgWhen ?? []).every((p) => ownCondition(p.when)) &&
@@ -273,7 +364,11 @@ export function independentChapters(story: Story): Set<string> {
               (chapter.id === 'EP10' &&
                 s.id.startsWith('EP10_STAR_ACT02_') &&
                 !!p.when &&
-                isStarAdvisoryCondition(p.when))
+                isStarAdvisoryCondition(p.when)) ||
+              (chapter.id === 'EP10' &&
+                s.id.startsWith('EP10_STAR_ACT03_') &&
+                !!p.when &&
+                isStarAct03TextCondition(p.when))
           ) &&
           local(s.next) &&
           (local(s.completion?.nextSceneId) ||
@@ -281,10 +376,20 @@ export function independentChapters(story: Story): Set<string> {
               story.scenes[s.completion.nextSceneId!]?.chapter === s.completion.nextChapterId)) &&
           (s.kind !== 'end' ||
             s.completion?.scope === 'ACT' ||
-            s.completion?.scope === 'CHAPTER') &&
+            s.completion?.scope === 'CHAPTER' ||
+            s.specialEnding === 'ARCANA_13') &&
           s.choices.every(
             (c) =>
               c.effects.every((e) => e.type === 'points' || e.type === 'unrest' || ownWrite(e)) &&
+              (c.survivalEffects ?? []).every(
+                (e) =>
+                  ownWrite(e) ||
+                  (chapter.id === 'EP10' &&
+                    s.id === 'EP10_STAR_ACT03_SC03B' &&
+                    c.id === 'A' &&
+                    e.key === 'FINLEY_SECRETARY_SEAL' &&
+                    e.value === true)
+              ) &&
               (c.previewEffects ?? []).every(
                 (p) => ownCondition(p.when) && p.effects.every((e) => e.type === 'points')
               ) &&
@@ -359,6 +464,7 @@ export function independentEntryStates(story: Story, chapter: string) {
       s.conditionalNext?.next,
       s.completion?.nextSceneId,
       s.completion?.alternateNext?.next,
+      ...(s.completion?.nextVariants ?? []).map((v) => v.next),
       ...s.choices.map((c) => c.next),
     ].filter((id): id is string => !!id);
     const total = own + Math.max(0, ...next.map(bound));
@@ -391,39 +497,45 @@ export function independentEntryStates(story: Story, chapter: string) {
       for (let points = 0; points <= budget; points++)
         for (let unrest = 0; unrest <= 100; unrest++)
           for (const flags of inputs)
-            for (const clear of clearValues) {
-              const state = initialState({
-                ...story,
-                manifest: { ...story.manifest, start: scene.id },
-              });
-              state.politicalRoute = entryRoute;
-              state.campaign!.politicalRoute = entryRoute;
-              state.campaign!.politicalPoints = points;
-              state.campaign!.unrest = unrest;
-              Object.assign(state.flags, flags);
-              if (clearInput && clear !== undefined) state.clear[clearInput] = clear;
-              if (parent) state.readChapters.push(parent);
-              if (
-                !chapterEntryAllowed(story, state, chapter) ||
-                (condition && !evaluate(state, condition))
-              )
-                continue;
-              if (chapter === 'EP10') {
-                const matching = incoming.find(
-                  (from) =>
-                    from.completion?.nextChapterId === chapter &&
-                    (!from.availableWhen || evaluate(state, from.availableWhen)) &&
-                    completionTarget(story, { ...state, currentSceneId: from.id }) === scene.id
-                );
-                if (!matching) continue;
-              }
-              const opening = entry?.entryEffects;
-              states.push(
-                opening && evaluate(state, opening.when)
-                  ? applyEffects(state, opening.effects)
-                  : state
-              );
-            }
+            for (const clear of clearValues)
+              for (const finley of chapter === 'EP10' ? [0, 1] : [undefined])
+                for (const alinda of chapter === 'EP10' && scene.id.startsWith('EP10_TOWER_')
+                  ? [0, 1, 2, 3, 4, 5, 6, 7]
+                  : [undefined]) {
+                  const state = initialState({
+                    ...story,
+                    manifest: { ...story.manifest, start: scene.id },
+                  });
+                  state.politicalRoute = entryRoute;
+                  state.campaign!.politicalRoute = entryRoute;
+                  state.campaign!.politicalPoints = points;
+                  state.campaign!.unrest = unrest;
+                  Object.assign(state.flags, flags);
+                  if (clearInput && clear !== undefined) state.clear[clearInput] = clear;
+                  if (finley !== undefined) state.clear.finley = finley;
+                  if (alinda !== undefined) state.clear.alinda = alinda;
+                  if (parent) state.readChapters.push(parent);
+                  if (
+                    !chapterEntryAllowed(story, state, chapter) ||
+                    (condition && !evaluate(state, condition))
+                  )
+                    continue;
+                  if (chapter === 'EP10') {
+                    const matching = incoming.find(
+                      (from) =>
+                        from.completion?.nextChapterId === chapter &&
+                        (!from.availableWhen || evaluate(state, from.availableWhen)) &&
+                        completionTarget(story, { ...state, currentSceneId: from.id }) === scene.id
+                    );
+                    if (!matching) continue;
+                  }
+                  const opening = entry?.entryEffects;
+                  states.push(
+                    opening && evaluate(state, opening.when)
+                      ? applyEffects(state, opening.effects)
+                      : state
+                  );
+                }
     return states;
   });
 }
@@ -437,14 +549,13 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
       continue;
     const target = story.scenes[end.nextSceneId];
     const condition = target.availableWhen;
-    const route =
-      end.nextChapterId === 'EP10'
-        ? from.id.includes('_SC02_W')
-          ? 'WORLD'
-          : 'SACRED'
-        : condition && 'value' in condition
-          ? condition.value
-          : 'NONE';
+    const route = ['EP10', 'EP_INTERLUDE_EAST_ALARM'].includes(end.nextChapterId)
+      ? /_W(?:_|$)/.test(from.id)
+        ? 'WORLD'
+        : 'SACRED'
+      : condition && 'value' in condition
+        ? condition.value
+        : 'NONE';
     if (!['SACRED', 'WORLD', 'NONE'].includes(String(route)))
       throw Error('Unsupported independent entry');
     const entry = story.manifest.chapters.find((c) => c.id === end.nextChapterId);
@@ -456,7 +567,9 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
         continue;
       }
       for (const entryFlags of flagInputStates(end.nextChapterId))
-        for (const shalia of end.nextChapterId === 'EP10' ? [0, 1] : [undefined])
+        for (const shalia of ['EP10', 'EP_INTERLUDE_EAST_ALARM'].includes(end.nextChapterId)
+          ? [0, 1]
+          : [undefined])
           for (const points of new Set([0, Math.max(0, cost - 1), cost, cost + 1, 50])) {
             const state = initialState({
               ...story,
@@ -521,7 +634,11 @@ export function independentEntryScenes(story: Story, chapter: string): Scene[] {
   const incoming = new Set(
     Object.values(story.scenes)
       .filter((s) => s.chapter !== chapter && s.completion?.nextChapterId === chapter)
-      .flatMap((s) => [s.completion?.nextSceneId, s.completion?.alternateNext?.next])
+      .flatMap((s) => [
+        s.completion?.nextSceneId,
+        s.completion?.alternateNext?.next,
+        ...(s.completion?.nextVariants ?? []).map((v) => v.next),
+      ])
   );
   return Object.values(story.scenes).filter((s) => s.chapter === chapter && incoming.has(s.id));
 }

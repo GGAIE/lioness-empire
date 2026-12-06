@@ -49,6 +49,7 @@ test('sacred non-dispatch proceeds to Tower, then its own gallery and four-secti
   await expect(
     gallery.getByLabel('幕', { exact: true }).locator('option[value=ACT01]')
   ).toContainText('Children of Men');
+  await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
   await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toContainText('共 9 張');
   await gallery.getByRole('button', { name: '關閉視窗', exact: true }).click();
   const mid = structuredClone(s);

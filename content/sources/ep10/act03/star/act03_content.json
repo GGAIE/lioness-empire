@@ -1,0 +1,1631 @@
+{
+  "scope": "EP10_STAR_ACT03_ONLY",
+  "status": "PRODUCTION_DRAFT_UNCALIBRATED",
+  "entry": "EP10_STAR_ACT03_SC01",
+  "route_gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "exit": "EP10_STAR_ACT04_SC01",
+  "scenes": [
+    {
+      "scene_id": "EP10_STAR_ACT03_SC01",
+      "title": "議會裡的老問題",
+      "branch": "COMMON",
+      "location": "Northeast Tower study, morning",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "EP10_STAR_ACT03_SC02",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC01_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "慶功宴結束後的第一個早晨，東北塔又恢復了往日的模樣。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "昨天晚上大家明明都說，要讓王國好好休息一下。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "他們的意思是讓王國休息，不是讓您休息。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "啊，這兩件事原來是分開的喔。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "從目前送來的文件數量看來，是的。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利將最上面的一疊文件推到她面前。封緘各不相同，請求卻指向同一件事：國王議會中的魔法學派代表權。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC01_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "葛拉維茨家族希望原有的影響力受到保障。赫碧家族近來的研究與聲望則讓他們有了新的要求。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "兩家都想坐進議會？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "更準確地說，他們都希望議會作決定的時候，有人能替自己說話。其他學派也一樣。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我記得以前在學院念書的時候，大家不是都只關心自己的研究嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "那是因為您當時不負責審核研究經費。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……我開始懷念以前的生活了。"
+        },
+        {
+          "type": "choice",
+          "id": "D03_01",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "所以我們現在缺的是椅子？",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "椅子很便宜。坐在上面的人比較貴。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "那還真是不幸。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "學院什麼時候變得這麼複雜了？",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "一直都是如此。只是以前您不用替他們收拾。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "謝謝你提醒我以前過得多幸福。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "我能把這件事情交給你嗎？",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "這正是我們接下來要討論的問題。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "你這個回答讓我有點不安。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC01_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "問題從來不是多搬幾張椅子進議會。已經確定的席位與程序仍然有效；真正需要處理的是，誰能透過它們表達意見，以及誰有資格作出承諾。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好啦，先從我還不知道的事情開始吧。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC02",
+      "title": "芬利的名單",
+      "branch": "COMMON",
+      "location": "Northeast Tower study, morning",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "SEAL_GATE",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC02_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "葛拉維茨那邊最在意的是既有投入能否延續。赫碧希望研究成果有相應的發言管道。這幾個學派則有共同的研究需求，但不願由兩家替他們作主。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你連他們願不願意一起坐下來談都知道？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "有幾位已經交換過意見了。剩下的，也有可以聯絡的人。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC02_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "等一下。你到底在學院安排了多少事情？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "您想知道正式的，還是實際的？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……你最好兩個都告訴我。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "那可能需要再泡一壺茶。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC02_CG03"
+        },
+        {
+          "type": "variant",
+          "id": "ENTRY_F_TIER",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我以前只知道你替王室處理文件。原來學院那邊，我知道的還真不多。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "您若有興趣，我可以從能公開的部分說起。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我知道你認識不少人，可是沒想到已經到這種程度。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "有些合作不需要王室出面，自然也不會每件事都報給您。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "難怪前幾次學院的事情，你總是找得到人。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "先前建立的聯絡管道，到現在也還能用。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我就知道你那幾份往來文件不只是例行公事。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "您果然還記得。那些合作如今總算有點成果了。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "這些關係如今能做到什麼程度？"
+              },
+              {
+                "speaker": "芬利",
+                "text": "得看各方願意確認的安排。先別替他們下結論。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC02_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "我有自己的研究合作，也有一些願意跟我商量事情的人。不過，人脈是人脈，替王室作決定是另一回事。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "這句話我很喜歡。尤其是後面那半句。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅將手中的資料放回桌上。她已經明白，芬利在學院裡經營的並不只是一份工作。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC03A",
+      "title": "已經談好了",
+      "branch": "SEAL_AUTO",
+      "location": "Northeast Tower study, daylight",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "EP10_STAR_ACT03_SC08",
+      "nodes": [
+        {
+          "type": "transition",
+          "condition": "AUTO_NEW_SEAL",
+          "text": "數日後",
+          "style": "fade"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC03A_CG01"
+        },
+        {
+          "type": "variant",
+          "id": "AUTO_TIMING",
+          "variants": {
+            "AUTO_EXISTING_SEAL": [
+              {
+                "speaker": "芬利",
+                "text": "其實，相關協調已經完成了。昨天跟艾拉談完，前天跟赫碧談完，其他學派的意見也確認了。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "……你剛才跟我解釋那麼多，是為了讓我知道自己有多忙嗎？"
+              }
+            ],
+            "AUTO_NEW_SEAL": [
+              {
+                "speaker": "旁白",
+                "text": "數日後。芬利取得正式授權，才以王室代表身分完成各方協調。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "這幾天跟艾拉、赫碧及其他代表確認過了。現在可以送交正式程序。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "這麼快？我本來還留了好幾天的行程耶。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC03A_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "既有合規代表權照舊，新提出的資格依程序審查，其他學派也有提案與表達意見的管道。沒有額外增加任何正式席位。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "也就是說，他們都接受了？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "接受這次協調的安排。往後若有新的爭議，還是得依程序處理。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，至少不是把問題藏進抽屜裡。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC03A_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以我今天要做什麼？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "喝茶吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你可不可以每天都這樣跟我說？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "如果您願意讓我每天都替您工作。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……那還是偶爾就好。"
+        },
+        {
+          "type": "settle",
+          "result": "AUTO_EXISTING_SEAL_OR_AUTO_NEW_SEAL",
+          "resolved": true,
+          "clear_event_once": true,
+          "extra_political_delta": 0,
+          "extra_unrest_delta": 0
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC03B",
+      "title": "第三次機會",
+      "branch": "NO_SEAL",
+      "location": "Northeast Tower study, daylight",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "CHOICE_GATE",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC03B_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "目前我能替您轉達意見，卻不能以王室名義確認最後的協議。各方自然會問，這究竟是我的看法，還是您的決定。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你該不會又要跟我要那個印章吧？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "您還記得啊。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "都第三次了，我記憶力還沒有那麼差。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "那倒是省下不少解釋的時間。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC03B_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "永久的資格跟這一次的委託可不一樣。你是想要以後也能代表王室？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "是。那樣各方就不必每次等您親自到場。我也能更有效地協調學院內部的事務。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以對你自己也有好處。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "當然。如果我說完全沒有，您大概會先把我趕出去。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，至少你今天很誠實。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC03B_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "您也可以跟我一起去談。需要王室決定的部分由您確認，我負責把各方意見整理起來。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "或者我自己處理。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "當然。只是那樣就不是由我負責這次協調了。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC03B_CG04"
+        },
+        {
+          "type": "choice",
+          "id": "M03_01",
+          "kind": "political",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "授予芬利永久王室秘書印。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "好吧，這次就正式交給你了。既有程序可不能因為你有印章就省掉喔。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "我明白。等正式授權生效，我再與各方確認。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "那就麻煩你了。"
+                }
+              ],
+              "effect": {
+                "set_seal_true": true,
+                "resolution": "AUTO_NEW_SEAL",
+                "next": "EP10_STAR_ACT03_SC03A"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "B",
+              "label": "我們一起去談吧。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "這一次我們一起處理。需要我作決定的地方，你就直接告訴我。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "那我先安排三場會面。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "三場？你剛才怎麼沒先說。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "您也沒有先問。"
+                }
+              ],
+              "effect": {
+                "resolution": "JOINT_PENDING",
+                "next": "EP10_STAR_ACT03_SC04B"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "C",
+              "label": "這次由王室自行處理。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "這次先交由王室自己的程序處理吧。你的學院工作就照原本的安排。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "明白。我會把可公開的資料留給您，後續由承辦官署接手。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "謝啦。至少讓我知道事情到底在哪裡。"
+                }
+              ],
+              "effect": {
+                "resolution": "ROYAL_ONLY",
+                "resolved": false,
+                "clear_event_once": false,
+                "next": "EP10_STAR_ACT03_SC08"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC04B",
+      "title": "葛拉維茨的算盤",
+      "branch": "JOINT",
+      "location": "Gravitz family reception room",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利",
+        "艾拉"
+      ],
+      "next": "EP10_STAR_ACT03_SC05B",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC04B_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "葛拉維茨家族的會客室準備得相當周到。茶還沒喝到第一口，艾拉已經談起了家族對王國的貢獻。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾拉",
+          "text": "殿下，您知道的，我們葛拉維茨家族一直都是王國最忠實的投資者。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我還以為你們是臣民。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾拉",
+          "text": "臣民也需要合理的投資回報嘛。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "至少今天沒有說自己是在做慈善。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾拉",
+          "text": "哎呀，兩位今天怎麼這麼不給面子呢？"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC04B_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "艾拉",
+          "text": "我們以前提供的設備、研究資源與合作管道，不會因為新的代表出現就變得沒有價值吧？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "當然不會。不過以前的合作，也不能直接變成未來的特權。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾拉",
+          "text": "您這樣說，我就得仔細看看所謂的「以前」與「未來」到底差在哪裡了。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "差在既有合規權利可以延續，新的要求則仍須照程序。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC04B_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你們希望保留哪些既有安排？先把它們跟新增的要求分開。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾拉",
+          "text": "這倒是可以談。我們希望有個穩定的窗口，不必每次換一批官員就從頭解釋。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "這是可以核對的事項，不需要用額外席次作交換。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC04B_CG04"
+        },
+        {
+          "type": "choice",
+          "id": "M03_02",
+          "kind": "political",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "保障葛拉維茨既有的合規代表權。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "合規的既有安排會受到保障。新增的要求就另外走程序，不混在一起。"
+                },
+                {
+                  "speaker": "艾拉",
+                  "text": "嗯，這至少讓我們知道原來的投入不會白費。這次安排，我可以接受。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "那我將既有權利與新增申請分別記錄。"
+                }
+              ],
+              "effect": {
+                "gravitz": "ACCEPTED"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "B",
+              "label": "先保留提案，確認相關資格。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "我先把你們的提案帶回去核對，等確認資格再說。"
+                },
+                {
+                  "speaker": "艾拉",
+                  "text": "可以啊，不過在那之前，我恐怕還不能答應最後的協議。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "我會記下待查的部分，不把它列為已同意。"
+                }
+              ],
+              "effect": {
+                "gravitz": "PENDING"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "C",
+              "label": "不經協商直接否決家族要求。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "這次我不接受你們提出的保障要求。"
+                },
+                {
+                  "speaker": "艾拉",
+                  "text": "既然如此，我們也得重新評估接下來能承諾的合作。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "我會保留既有合法權利不受本次口頭否決影響，並記錄尚未取得共識。"
+                }
+              ],
+              "effect": {
+                "gravitz": "REJECTED"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利收起文件，向艾拉確認紀錄。離開會客室時，奧莉薇雅看見下一份行程已經夾在他的筆記本裡。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好，下一個。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "赫碧那邊的資料比較多。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你這個「比較」有多大？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "到了就知道。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC05B",
+      "title": "新家族的席位",
+      "branch": "JOINT",
+      "location": "Royal Magic Academy reception room",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利",
+        "赫碧"
+      ],
+      "next": "EP10_STAR_ACT03_SC06B",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC05B_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "赫碧",
+          "text": "殿下，這些是我們近期整理的研究成果、資源需求與合作紀錄。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，準備得很齊全嘛。"
+        },
+        {
+          "type": "line",
+          "speaker": "赫碧",
+          "text": "這只是摘要。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……摘要？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "所以我建議您不要問有沒有完整版。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，我很少這麼認同你的建議。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC05B_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "赫碧",
+          "text": "我們不是要求用研究成果換取特權。只是當議會決定研究資源與相關規範時，希望實際負責研究的人也能表達意見。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "這個要求不過分。不過，能把研究做得很好，不表示就能替整個學院決定事情。"
+        },
+        {
+          "type": "line",
+          "speaker": "赫碧",
+          "text": "是的。我們能提供的是自己掌握的研究資料，其他學派的意見仍該由他們自己提出。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC05B_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "目前的問題可以分開處理。既有議席不能因為這次談話重新分配；新提出的代表資格則可以依原有程序確認。"
+        },
+        {
+          "type": "line",
+          "speaker": "赫碧",
+          "text": "只要審查標準一致，我們願意提供必要資料。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那至少不用先把議會的椅子全部搬出來重排了。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC05B_CG04"
+        },
+        {
+          "type": "choice",
+          "id": "M03_03",
+          "kind": "political",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "依學術與既有代表資格協調。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "你們提出的研究資料可以進入既有審查程序，符合資格的部分就照規定處理。"
+                },
+                {
+                  "speaker": "赫碧",
+                  "text": "明白。我們接受這樣的安排，也會補齊所需資料。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "我記錄的是程序共識，不是新增議席。"
+                }
+              ],
+              "effect": {
+                "hebi": "ACCEPTED"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "B",
+              "label": "保留現有安排，先核對資料。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "現有安排先不變，我們回去再確認這些資料。"
+                },
+                {
+                  "speaker": "赫碧",
+                  "text": "可以，不過希望能有後續的答覆。在此之前我們還不能確認協議。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "列為待核對。"
+                }
+              ],
+              "effect": {
+                "hebi": "PENDING"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "C",
+              "label": "直接承諾未獲授權的代表權。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "我希望你們能直接取得新的代表權。"
+                },
+                {
+                  "speaker": "赫碧",
+                  "text": "殿下，這需要既有程序的確認吧？我們不能只拿著口頭承諾就宣稱取得席位。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "這項承諾尚無法生效，我會記錄權限衝突。"
+                }
+              ],
+              "effect": {
+                "hebi": "CONFLICT"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "離開學院會客室時，奧莉薇雅看著芬利手裡的文件。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "這些真的都要帶回去？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "這是摘要。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好了，我知道了。不要再說一次。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC06B",
+      "title": "剩下的椅子",
+      "branch": "JOINT",
+      "location": "Council small meeting room",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利",
+        "學派代表"
+      ],
+      "next": "EP10_STAR_ACT03_SC07B",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC06B_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "最後一場會面沒有華麗的家族徽記，也沒有堆滿桌面的研究成果。幾位來自不同學派的代表，帶著各自的請求來到議會的小會議室。"
+        },
+        {
+          "type": "line",
+          "speaker": "學派代表甲",
+          "text": "我們並不反對兩大家族取得合理的代表權。但有些研究並不隸屬於任何一家。"
+        },
+        {
+          "type": "line",
+          "speaker": "學派代表乙",
+          "text": "如果未來所有學院意見都透過他們提出，我們恐怕只能在決定做完以後才知道結果。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以你們要的也是能夠表達意見的管道？"
+        },
+        {
+          "type": "line",
+          "speaker": "學派代表甲",
+          "text": "是。我們不希望每個問題都得先找一家貴族代為提出。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC06B_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "各位的需求並不完全相同。有人關心研究經費，有人關心規範，有人需要技術上的協調。若只把它們塞進同一份請求，反而很難處理。"
+        },
+        {
+          "type": "line",
+          "speaker": "學派代表乙",
+          "text": "那麼我們能否直接提交不同的意見？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "可以依既有提案與代表協商程序整理，不必先增加正式席次。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "也就是讓大家有機會說話，不代表大家都必須在議會裡多坐一張椅子。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC06B_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "涉及既有議席的決定仍交由原本有權限的機構。學派的意見可以分別記錄，提交給合法的代表處理；不同意見也不需要勉強合併。"
+        },
+        {
+          "type": "line",
+          "speaker": "學派代表甲",
+          "text": "這樣至少我們能確認自己的問題確實被送到了。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC06B_CG04"
+        },
+        {
+          "type": "choice",
+          "id": "M03_04",
+          "kind": "political",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "保障各學派的代表與提案程序。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "就照這個方向確認。各方意見可以分別提出，既有席次與權限維持不變。"
+                },
+                {
+                  "speaker": "學派代表甲",
+                  "text": "若能依這些程序表達意見，我們願意接受。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "我會將參與方式及承辦責任一併記下。"
+                }
+              ],
+              "effect": {
+                "other": "ACCEPTED"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "B",
+              "label": "先確認已達成的協議，延後爭議。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "今天先把已經同意的部分記錄下來，其他事情之後再談。"
+                },
+                {
+                  "speaker": "學派代表乙",
+                  "text": "可以先記錄，但我們希望未決的要求不要被當成已經同意。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "我會明確分開兩種狀態。"
+                }
+              ],
+              "effect": {
+                "other": "PENDING"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            },
+            {
+              "id": "C",
+              "label": "只處理兩大家族的要求。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "本次先處理兩大家族的代表權，其他學派暫不列入協調。"
+                },
+                {
+                  "speaker": "學派代表甲",
+                  "text": "那我們就不能接受這是整個學院的共識。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "明白。這次協議不能以全體學派的名義送出。"
+                }
+              ],
+              "effect": {
+                "other": "REJECTED"
+              },
+              "political_delta": null,
+              "unrest_delta": null,
+              "clear_delta": null
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利向各位代表確認會議紀錄，並將尚未處理的部分另行保留。奧莉薇雅站起身時，窗外的日光已經偏向西側。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC07B",
+      "title": "學派的共識",
+      "branch": "JOINT",
+      "location": "Northeast Tower study, late afternoon",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "EP10_STAR_ACT03_SC08",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC07B_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好了，三場都談完了。現在可以宣布下班了嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "先確認一下我們究竟談成了什麼。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你這句話通常都不是好消息。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "也不一定。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC07B_CG02"
+        },
+        {
+          "type": "variant",
+          "id": "JOINT_RESULT",
+          "variants": {
+            "JOINT_SUCCESS": [
+              {
+                "speaker": "芬利",
+                "text": "三方都接受這次的安排。葛拉維茨的既有合規利益受到保障，赫碧的資格依程序處理，其他學派也保有參與管道。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "所以終於可以從待辦清單上劃掉了？"
+              },
+              {
+                "speaker": "芬利",
+                "text": "這次協調可以。正式執行還是得由承辦機構接手。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "好啦，這已經很值得慶祝了。"
+              }
+            ],
+            "JOINT_FAILED": [
+              {
+                "speaker": "芬利",
+                "text": "目前還不能列為完整協議。有些部分尚未確認，有些則存在明確的利益衝突。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "已經談好的部分呢？"
+              },
+              {
+                "speaker": "芬利",
+                "text": "會保留，不必全部重來。但未決事項不能當作已經完成。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "那就先把它們分開吧。別讓下一個承辦人以為事情都解決了。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "variant",
+          "id": "UNRESOLVED_PARTY_NOTES",
+          "variants": {
+            "GRAVITZ_PENDING": [
+              {
+                "speaker": "芬利",
+                "text": "葛拉維茨仍在等待資格核對，尚未承諾接受。"
+              }
+            ],
+            "GRAVITZ_REJECTED": [
+              {
+                "speaker": "芬利",
+                "text": "葛拉維茨對本次否決表示異議；既有合法權利仍須尊重。"
+              }
+            ],
+            "HEBI_PENDING": [
+              {
+                "speaker": "芬利",
+                "text": "赫碧的資料尚待確認。"
+              }
+            ],
+            "HEBI_CONFLICT": [
+              {
+                "speaker": "芬利",
+                "text": "赫碧的口頭代表權承諾缺乏授權，不能視為正式席次。"
+              }
+            ],
+            "OTHER_PENDING": [
+              {
+                "speaker": "芬利",
+                "text": "其他學派還有未決要求，不能列成同意。"
+              }
+            ],
+            "OTHER_REJECTED": [
+              {
+                "speaker": "芬利",
+                "text": "其他學派拒絕讓兩家代表全體。"
+              }
+            ],
+            "NONE": []
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC07B_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，至少今天之後，我們知道該由誰處理哪些問題了。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "是。這一點比把所有文件蓋上完成的印章重要。"
+        },
+        {
+          "type": "settle",
+          "rule": "all_three_ACCEPTED",
+          "success": "JOINT_SUCCESS",
+          "failure": "JOINT_FAILED",
+          "clear_event_once_on_success": true,
+          "never_grant_seal": true
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT03_SC08",
+      "title": "各自的前途",
+      "branch": "MERGE",
+      "location": "Northeast Tower study, sunset",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "EP10_STAR_ACT04_SC01",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC08_CG01"
+        },
+        {
+          "type": "variant",
+          "id": "RESOLUTION_RECAP",
+          "variants": {
+            "AUTO_EXISTING_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "今天還真難得，你居然讓我少處理一件事情。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "我會努力維持這項罕見的成就。"
+              }
+            ],
+            "AUTO_NEW_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "看來這次授權沒有白費。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "至少現在不必每一份協議都等您親自確認。"
+              }
+            ],
+            "JOINT_SUCCESS": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我們今天總算把三邊都談妥了。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "嗯，下一步就是讓正式程序接手。"
+              }
+            ],
+            "JOINT_FAILED": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "剩下的問題，之後還得再處理吧。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "是。不過已經取得的共識可以保留。"
+              }
+            ],
+            "ROYAL_ONLY": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學派的事情就先留給王室承辦官署了。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "我會把相關資料交接清楚。至於協調結果，就等他們的回報。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "說起來，你到底打算在學院做到什麼程度？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "您是問我的研究，還是職務？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "少來。你知道我在問什麼。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "……我希望有一天，學院不必每次遇到爭議都等著外面的人替它決定方向。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "然後由你來決定？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "至少，我希望自己有能力整合那些意見。最後能做到哪一步，還要看學院裡的人願不願意接受。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC08_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以，你打算有一天把整個魔法學院都接過去？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "您說得好像那是什麼不得了的陰謀。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "不是嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "殿下，您最近是不是忘了自己做過哪些事情？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……好吧，這個話題到此為止。"
+        },
+        {
+          "type": "variant",
+          "id": "EXIT_RELATION",
+          "variants": {
+            "CORE_WITH_SEAL": [
+              {
+                "speaker": "芬利",
+                "text": "既有合作能夠繼續。只要王室與學院各自的權限清楚，我願意讓這些管道成為雙方可以使用的資源。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "那就別忘了，合作不是把兩個地方變成同一個地方。"
+              }
+            ],
+            "CORE_NO_SEAL": [
+              {
+                "speaker": "芬利",
+                "text": "我們之前建立的合作還在。只是涉及正式王室承諾時，仍然需要您或原本的承辦機構確認。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯，該有的程序還是要有。"
+              }
+            ],
+            "LOW_WITH_SEAL": [
+              {
+                "speaker": "芬利",
+                "text": "印章給了我正式權限，但不代表我們已經建立足夠的合作。後續哪些事情可以交接，還得慢慢確認。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "這個我知道。總不能一個印章就解決所有事情。"
+              }
+            ],
+            "LOW_NO_SEAL": [
+              {
+                "speaker": "芬利",
+                "text": "目前我會依自己的學院職務繼續工作。王室若需要協助，可以另外確認範圍。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "看來我們還有不少事情得談啊。"
+              }
+            ],
+            "ZERO_WITH_SEAL": [
+              {
+                "speaker": "芬利",
+                "text": "正式權限已經有了，但王室與學院之間的合作基礎仍未建立。若只剩印章，很多事情還是辦不下去。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "……嗯，這確實不是一張文件能解決的。"
+              }
+            ],
+            "ZERO_NO_SEAL": [
+              {
+                "speaker": "芬利",
+                "text": "殿下，王室與學院目前還沒有足夠的合作基礎。若往後需要學院承擔更多責任，不能只靠命令。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我明白。那會是個很大的問題。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "芬利",
+                "text": "合作能走到哪裡，要看已經確認的權限與各方意願。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "那就先把能確認的事情做好吧。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT03_SC08_CG03"
+        },
+        {
+          "type": "choice",
+          "id": "D03_02",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "那就祝我們兩個都能升官吧。",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "也祝您升官之後，還能記得現在的工作有多少。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "這句祝福怎麼聽起來這麼不吉利。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "你以後可不要比我還難搞。",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "那個難度相當高，我會量力而為。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "你剛才是不是在罵我？"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "我是在肯定您的成就。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "所以你什麼時候要開始付管理費？",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "我記得那筆費用原本是艾維斯殿下欠您的。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "可以一起算嘛。"
+                },
+                {
+                  "speaker": "芬利",
+                  "text": "您還真會開發新的財源。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "窗外的王都逐漸亮起燈火。學院的塔樓依然矗立在遠處，與王宮隔著一段不算太遠、卻也無法忽視的距離。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "侍從在門外輕輕敲門，轉達老國王希望與奧莉薇雅私下談話的消息。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好，我知道了。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "那我先把今天的文件收好。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "麻煩你了。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她放下茶杯。今天的事情已告一段落，而父親想談的，恐怕是另一個更難回答的問題。"
+        }
+      ]
+    }
+  ]
+}

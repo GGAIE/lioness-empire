@@ -13,6 +13,7 @@ import {
   markRead,
 } from '../../../../packages/narrative-core/engine';
 import { createCampaign } from '../../../../packages/narrative-core/campaign';
+import { validateRandomSave } from '../../../../packages/narrative-core/random-acts';
 import { sceneInCampaignEdition } from '../../../../packages/narrative-core/directory';
 import { reviewedHistoryText } from '../../../../packages/narrative-core/reader-text';
 import { CoverIdSchema, CoverRouteSchema } from '../engine/covers';
@@ -181,7 +182,45 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
       notices.push(`已加入新版旗標：${k}`);
     } else if (typeof state.flags[k] !== typeof v.initial) throw Error(`旗標型別不相容：${k}`);
   }
+  // Old S=0 World saves must not silently rewrite an actual recorded deployment.
+  const legacyWorld =
+    state.politicalRoute === 'WORLD' &&
+    state.clear.shalia === 0 &&
+    state.flags.EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_DISPATCHED === true;
+  if (
+    legacyWorld &&
+    (state.currentSceneId.includes('EAST_ALARM') || state.currentSceneId.startsWith('EP10_TOWER_'))
+  )
+    notices.push(
+      '舊版記錄為第三團已出征，但新版高塔線要求莎莉雅進度為零時不出征；保留原紀錄，第二幕暫不可銜接。'
+    );
+  const noDeploy = 'EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W_TOWER';
+  if (
+    state.contentVersion !== story.manifest.version &&
+    !legacyWorld &&
+    story.scenes[noDeploy] &&
+    state.politicalRoute === 'WORLD' &&
+    state.clear.shalia === 0 &&
+    state.currentSceneId.startsWith('EP_INTERLUDE_EAST_ALARM_') &&
+    state.currentSceneId.includes('_W') &&
+    state.currentSceneId !== noDeploy &&
+    state.flags.EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_COMMAND_AUTHORIZED !== true
+  ) {
+    state.currentSceneId = noDeploy;
+    state.currentSegmentIndex = 0;
+    notices.push(
+      '新版高塔世界線改為第三團未出征；尚未核准出征的幕間進度可接續短過場，原存檔與已讀歷史保留。'
+    );
+  }
   const restoredScene = story.scenes[state.currentSceneId];
+  validateRandomSave(story, state);
+  if (
+    restoredScene.towerAct02Branch &&
+    (state.flags.EP10_TOWER_ACT02_BRANCH !== restoredScene.towerAct02Branch ||
+      state.flags.EP10_TOWER_ACT02_S !== state.clear.shalia ||
+      state.flags.EP10_TOWER_ACT02_F !== state.clear.finley)
+  )
+    throw Error('高塔線第二幕入幕快照與存檔不符。');
   if (restoredScene.entryTarot && state.tarotRoute !== restoredScene.entryTarot)
     throw Error('存檔塔羅路線與劇情不一致。');
   if (
@@ -199,6 +238,8 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   )
     throw Error('存檔世界線與劇情不一致，請載入對應路線的進度。');
   if (restoredScene.availableWhen && !evaluate(state, restoredScene.availableWhen)) {
+    if (/^EP10_(STAR|CHARIOT|TOWER)_ACT03_/.test(restoredScene.id))
+      throw Error('存檔缺少第三幕所需的歷史前情，請返回先前存檔。');
     if (!restoredScene.next || !story.scenes[restoredScene.next])
       throw Error('找不到可閱讀的接續位置。');
     state.currentSceneId = restoredScene.next;

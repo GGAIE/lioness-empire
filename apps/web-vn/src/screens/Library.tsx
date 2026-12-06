@@ -3,6 +3,12 @@ import { galleryEntries, galleryActTitle, type GalleryRoute } from '../engine/ga
 import type { Story } from '../../../../packages/narrative-core/schema';
 import type { Meta } from '../storage/saves';
 import { assetUrl } from '../engine/load';
+import {
+  readingRouteLabel,
+  tarotRouteForReading,
+  usesTarotRouteNames,
+} from '../../../../packages/narrative-core/directory';
+import { TarotRouteBadge } from '../components/TarotRouteBadge';
 export function Library({
   story,
   meta,
@@ -156,9 +162,15 @@ export function Library({
           >
             <option value="ALL">全部路線</option>
             <option value="COMMON">共同篇章</option>
-            <option value="SACRED">神聖線</option>
-            <option value="WORLD">世界線</option>
-            <option value="TOWER">高塔線</option>
+            <option value="SACRED">
+              {readingRouteLabel('SACRED', chapter === 'ALL' ? undefined : chapter)}
+            </option>
+            <option value="WORLD">
+              {readingRouteLabel('WORLD', chapter === 'ALL' ? undefined : chapter)}
+            </option>
+            <option value="TOWER">
+              {readingRouteLabel('TOWER', chapter === 'ALL' ? undefined : chapter)}
+            </option>
           </select>
         </label>
         <label>
@@ -184,7 +196,7 @@ export function Library({
       </p>
       {filtered.length === 0 && <p className="gallery-empty">此分類目前沒有符合條件的 CG。</p>}
       <div className="gallery-grid">
-        {filtered.slice(currentPage * 24, (currentPage + 1) * 24).map(({ asset: a }) => (
+        {filtered.slice(currentPage * 24, (currentPage + 1) * 24).map(({ asset: a, locations }) => (
           <article key={a.id}>
             {unlocked.has(a.id) ? (
               <a href={assetUrl(a.src)} target="_blank" rel="noreferrer">
@@ -196,6 +208,20 @@ export function Library({
               </div>
             )}
             <h3>{unlocked.has(a.id) ? a.label : '未知的場景'}</h3>
+            {Array.from(
+              new Set(
+                locations
+                  .filter(
+                    (l) =>
+                      usesTarotRouteNames(l.chapter) &&
+                      l.route !== 'COMMON' &&
+                      (chapter === 'ALL' || l.chapter === chapter) &&
+                      (act === 'ALL' || l.act === act) &&
+                      (route === 'ALL' || l.route === route)
+                  )
+                  .map((l) => (l.route === 'COMMON' ? undefined : tarotRouteForReading(l.route)))
+              )
+            ).map((tarot) => tarot && <TarotRouteBadge key={tarot} route={tarot} />)}
           </article>
         ))}
       </div>

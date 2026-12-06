@@ -7144,6 +7144,20 @@
         ]
       },
       "directoryVisibleWhenLocked": true,
+      "completionEffects": {
+        "when": {
+          "path": "clear.shalia",
+          "op": "gt",
+          "value": 0
+        },
+        "effects": [
+          {
+            "type": "flag",
+            "key": "EP_INTERLUDE_EAST_ALARM_TOWER_AUTONOMOUS_INTERCEPT",
+            "value": true
+          }
+        ]
+      },
       "completion": {
         "title": "幕間完 · 東線告急",
         "nextChapterId": "EP10",
@@ -7170,10 +7184,142 @@
           "visual": "SCENE",
           "text": "新的防線正在準備。但前線的沉默，比黎明來得更早。",
           "cg": "EAST-ALARM-SACRED-CG20B"
+        },
+        {
+          "id": "L_TOWER_INTERCEPT",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "第三騎士團沒有奉命增援。莎莉雅在確認地方防線後，自主帶可動用的部隊向東方攔截。",
+          "when": {
+            "path": "clear.shalia",
+            "op": "gt",
+            "value": 0
+          }
+        },
+        {
+          "id": "L_TOWER_HELD",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "第三騎士團沒有出征，莎莉雅繼續履行原有的地方防務。",
+          "when": {
+            "path": "clear.shalia",
+            "op": "eq",
+            "value": 0
+          }
+        },
+        {
+          "id": "L_TOWER_BLACK",
+          "kind": "caption",
+          "visual": "BLACK",
+          "text": " "
         }
       ],
       "choices": [],
       "cg": "EAST-ALARM-SACRED-CG19B",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W_TOWER",
+      "chapter": "EP_INTERLUDE_EAST_ALARM",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "未能送出的援軍",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "TAMARA",
+        "SHALIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "path": "clear.shalia",
+            "op": "eq",
+            "value": 0
+          },
+          {
+            "not": {
+              "path": "flags.EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_DISPATCHED",
+              "op": "eq",
+              "value": true
+            }
+          }
+        ]
+      },
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "幕間完 · 東線告急",
+        "nextChapterId": "EP10",
+        "policy": "NO_SCORING",
+        "scope": "CHAPTER",
+        "nextSceneId": "EP10_TOWER_ACT01_COMMON_SC01",
+        "nextLabel": "第十章〈Viva La Vida〉",
+        "continueLabel": "進入第十章"
+      },
+      "directions": [],
+      "source": "sources/east-alarm/world/01_STORY/ACT01/ACT01_SC01_FULL_SCRIPT_EXPANDED.md",
+      "version": "1.2.0",
+      "knowledge": {
+        "knows": [
+          "依本幕對話及已選前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "桌上的東線軍報尚未冷卻。王都可以調度的軍力逐項核對過，卻沒有成建制部隊能立刻前往攔截。",
+          "cg": "EAST-ALARM-WORLD-CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「第三團仍有地方上的職責，沒有出征的安排。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先把王都與難民的接應工作準備好。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "第三騎士團沒有出征。莎莉雅仍留在原有的地方職責上。"
+        },
+        {
+          "id": "L005",
+          "kind": "caption",
+          "visual": "BLACK",
+          "text": " "
+        }
+      ],
+      "choices": [],
       "presentation": {
         "fit": "contain",
         "focusX": 50,
@@ -7202,9 +7348,27 @@
       "scoring": "NONE",
       "choiceMode": "DIALOGUE_FLAVOR",
       "availableWhen": {
-        "path": "politicalRoute",
-        "op": "eq",
-        "value": "WORLD"
+        "all": [
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          {
+            "any": [
+              {
+                "path": "clear.shalia",
+                "op": "gt",
+                "value": 0
+              },
+              {
+                "path": "flags.EP_INTERLUDE_EAST_ALARM_WORLD_VOLUNTEER_FORCE_DISPATCHED",
+                "op": "eq",
+                "value": true
+              }
+            ]
+          }
+        ]
       },
       "directoryVisibleWhenLocked": true,
       "directions": [],

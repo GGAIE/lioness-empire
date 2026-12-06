@@ -1,0 +1,176 @@
+{
+  "event_id": "A-R01",
+  "title": "辛薩爾盜賊團事件",
+  "character": "A",
+  "eligible_window": "EP04～EP09（含首尾），第六團可接觸的商道轉場，地方治安仍能正常運作",
+  "version": "1.1-draft",
+  "choices": [
+    {
+      "id": "C01",
+      "scene": 2,
+      "prompt": "奧莉薇雅先找誰？",
+      "options": [
+        {
+          "id": "M",
+          "text": "問磨坊主，哪一趟貨少了就撐不住。",
+          "reaction": "磨坊主｜私貨可以晚一天，麵粉和藥品不能。三個村願把明早的車併成一班。〔記錄：共運〕"
+        },
+        {
+          "id": "W",
+          "text": "問報案的車夫，他願不願意作證。",
+          "reaction": "車夫｜我認得失物的修補痕。兩個車隊有各自的收貨紀錄，但請別在出車前公開我的名字。〔記錄：具名待核證詞〕"
+        },
+        {
+          "id": "P",
+          "text": "問巡防隊今晚還有多少人。",
+          "reaction": "隊長｜留一組在村口就只能做眼前的巡防。若要同時辦案，得把地方承辦人請進來。〔記錄：巡防限制〕"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "scene": 3,
+      "prompt": "怎麼分派？",
+      "options": [
+        {
+          "id": "A",
+          "text": "優先護送必要物資，報案交地方文書受理。",
+          "reaction": "地方文書把自己的名牌推到桌前。艾琳達請磨坊主當面確認明早的車次。"
+        },
+        {
+          "id": "B",
+          "text": "讓承辦人先辦證詞與失物，另外公告最低限度的通行安排。",
+          "reaction": "奧莉薇雅將證人保護和商路公告分成兩份。艾琳達只把第二份帶去門口。"
+        },
+        {
+          "id": "C",
+          "text": "只延長封路，等下次軍議再說。",
+          "reaction": "艾琳達收起公文。磨坊主在門邊算了兩遍，還是沒問明天。"
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "R01",
+      "condition": "A+M",
+      "result": "成功",
+      "reaction": "旁白｜麵粉與藥品同車抵達。地方文書送來受理回執，磨坊主在門口拍掉手上的粉。磨坊主｜我今天能磨了。艾琳達｜報案還是會辦。兩件都記上。"
+    },
+    {
+      "id": "R02",
+      "condition": "B+W/P",
+      "result": "成功",
+      "reaction": "旁白｜失物與證詞分別入冊，地方承辦人接手。通行安排沒有恢復整條路，但三村都等到了必要物資。車夫悄悄向艾琳達點頭。"
+    },
+    {
+      "id": "R03",
+      "condition": "A+W/P 或 B+M",
+      "result": "未完成",
+      "reaction": "旁白｜其中一頭有了著落，另一頭的承接卻沒有得到核實。艾琳達把那一欄圈起來，差人補送回執。"
+    },
+    {
+      "id": "R04",
+      "condition": "C",
+      "result": "未完成",
+      "reaction": "旁白｜隔天路障還在。磨坊主掛起歇業木牌，另外兩村也沒等到車。"
+    }
+  ],
+  "resolution_matrix": [
+    {
+      "C01": "M",
+      "C02": "A",
+      "result": "成功",
+      "ending_id": "R01",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "M",
+      "C02": "B",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "M",
+      "C02": "C",
+      "result": "未完成",
+      "ending_id": "R04",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "W",
+      "C02": "A",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "W",
+      "C02": "B",
+      "result": "成功",
+      "ending_id": "R02",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "W",
+      "C02": "C",
+      "result": "未完成",
+      "ending_id": "R04",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "P",
+      "C02": "A",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "P",
+      "C02": "B",
+      "result": "成功",
+      "ending_id": "R02",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "P",
+      "C02": "C",
+      "result": "未完成",
+      "ending_id": "R04",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    }
+  ],
+  "cg_ids": [
+    "A-R01-SC01-CG01",
+    "A-R01-SC01-CG02",
+    "A-R01-SC02-CG01",
+    "A-R01-SC02-CG02",
+    "A-R01-SC03-CG01",
+    "A-R01-SC03-CG02",
+    "A-R01-SC04-CG01",
+    "A-R01-SC04-CG02"
+  ],
+  "eligible_episodes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "min_episode": 4,
+  "max_episode": 9,
+  "allow_interlude": false,
+  "pending_invitation_expires_after_episode": 9,
+  "finish_before_episode_transition": true
+}

@@ -201,4 +201,13 @@ def main():
  print(len(b.nodes),'nodes',sum(len(n['segments']) for n in b.nodes),'segments',sum(len(n['choices']) for n in b.nodes),'options',len(b.shots),'CG')
 
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    main()
+    if (ROOT/'content/sources/ep10/act02/tower/asset-audit.json').exists():
+        import runpy
+        if (ROOT/'content/sources/random-acts/alinda/asset-audit.json').exists():
+            runpy.run_path(str(ROOT/'scripts/import-random-acts.py'),run_name='__main__')
+        runpy.run_path(str(ROOT/'scripts/import-ep10-tower-act02.py'),run_name='__main__')
+    if (ROOT/'content/sources/ep10/act03/tower/approved-threshold.json').exists():
+        import runpy
+        runpy.run_path(str(ROOT/'scripts/import-ep10-act03.py'),run_name='__main__')

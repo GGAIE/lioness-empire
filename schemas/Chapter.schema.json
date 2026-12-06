@@ -122,6 +122,55 @@
               "TOWER"
             ]
           },
+          "entryClearSnapshot": {
+            "type": "object",
+            "properties": {
+              "flag": {
+                "type": "string",
+                "pattern": "^[A-Z][A-Z0-9_]*$"
+              },
+              "character": {
+                "type": "string",
+                "enum": [
+                  "alinda",
+                  "finley",
+                  "tamara",
+                  "shalia"
+                ]
+              }
+            },
+            "required": [
+              "flag",
+              "character"
+            ],
+            "additionalProperties": false
+          },
+          "nextWhen": {
+            "allOf": [
+              {
+                "$ref": "#/definitions/__schema0"
+              }
+            ]
+          },
+          "nextBlockedLabel": {
+            "type": "string",
+            "minLength": 1
+          },
+          "randomActId": {
+            "type": "string"
+          },
+          "randomActEnd": {
+            "type": "boolean",
+            "const": true
+          },
+          "towerAct02Branch": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
           "directoryVisibleWhenLocked": {
             "type": "boolean"
           },
@@ -135,7 +184,8 @@
             "type": "string",
             "enum": [
               "RETURN_TO_TITLE",
-              "ARCANA_06"
+              "ARCANA_06",
+              "ARCANA_13"
             ]
           },
           "completionEffects": {
@@ -552,6 +602,26 @@
                 ],
                 "additionalProperties": false
               },
+              "nextVariants": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "when": {
+                      "$ref": "#/definitions/__schema0"
+                    },
+                    "next": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "when",
+                    "next"
+                  ],
+                  "additionalProperties": false
+                }
+              },
               "pendingLabel": {
                 "type": "string"
               },
@@ -886,6 +956,36 @@
                         "additionalProperties": false
                       }
                     ]
+                  }
+                },
+                "survivalEffects": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "flag"
+                      },
+                      "key": {
+                        "type": "string",
+                        "pattern": "^[A-Z][A-Z0-9_]*$"
+                      },
+                      "value": {
+                        "type": [
+                          "boolean",
+                          "number",
+                          "string"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "key",
+                      "value"
+                    ],
+                    "additionalProperties": false
                   }
                 },
                 "pointCostPolicy": {

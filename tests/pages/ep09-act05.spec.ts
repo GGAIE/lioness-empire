@@ -17,7 +17,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
   test.setTimeout(80_000);
   const story = await loadReaderContent();
   await page.goto('/');
-  await page.getByRole('button', { name: /更新日誌 ALINDA2026\.12\.03/ }).click();
+  await page.getByRole('button', { name: /更新日誌 ALINDA2026\.12\.06/ }).click();
   await expect(page.getByRole('dialog')).toContainText('幕間〈東線告急〉');
   await expect(page.getByRole('dialog')).toContainText('王國的新席位');
   await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
@@ -53,6 +53,11 @@ test('continues both existing worldlines into the interlude, with gallery and ch
     await importPlayerState(page, old);
     await expect(completion).toContainText('第五幕〈' + movie + '〉');
     await page.getByRole('button', { name: '進入第五幕 →', exact: true }).click();
+    if (route === 'WORLD') {
+      const invite = page.getByRole('dialog', { name: '角色邀請' });
+      await expect(invite).toBeVisible();
+      await invite.getByRole('button', { name: '稍後再說' }).click();
+    }
     await expect(frame).toHaveAttribute('data-scene-id', target);
     await expect(frame.locator('.scene-act-title')).toContainText(movie);
     await expect(frame.getByRole('heading', { name: verse, exact: true })).toBeVisible();
@@ -158,7 +163,8 @@ test('continues both existing worldlines into the interlude, with gallery and ch
         '共 18 張'
       );
       await gallery.getByRole('button', { name: '關閉視窗', exact: true }).click();
-      const noClear = { ...interlude, clear: { ...interlude.clear, shalia: 0 } };
+      const noClear = continueChapter(story, { ...end, clear: { ...end.clear, shalia: 0 } });
+      noClear.currentSegmentIndex = visibleSegments(story, noClear).length - 1;
       await importPlayerState(page, noClear);
       await expect(notice).toContainText('幕間〈東線告急〉');
       await notice.getByRole('button', { name: '確認結算資訊' }).click();

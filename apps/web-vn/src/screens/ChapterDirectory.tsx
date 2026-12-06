@@ -3,11 +3,15 @@ import type { GameState, Story } from '../../../../packages/narrative-core/schem
 import {
   chapterDirectory,
   navigableScenes,
-  readingRoutes,
+  readingRouteLabel,
+  usesTarotRouteNames,
+  tarotRouteForReading,
+  sceneTarotRoute,
   type ReadingRoute,
   type ReadingSession,
 } from '../../../../packages/narrative-core/directory';
 import type { Meta } from '../storage/saves';
+import { TarotRouteBadge } from '../components/TarotRouteBadge';
 
 export function ChapterDirectory({
   story,
@@ -20,6 +24,9 @@ export function ChapterDirectory({
   readingStates,
   onExitReading,
   onRead,
+  onRandomPreview,
+  onTowerPreview,
+  onAct03Preview,
 }: {
   story: Story;
   meta: Meta;
@@ -31,6 +38,9 @@ export function ChapterDirectory({
   readingStates: Record<ReadingSession, GameState>;
   onExitReading: () => void;
   onRead: (id: string, current: boolean, route?: ReadingRoute) => void;
+  onRandomPreview?: (id: string) => void;
+  onTowerPreview?: (branch: 'A' | 'B' | 'C') => void;
+  onAct03Preview?: (branch: 'STAR_SEAL' | 'STAR_NO_SEAL' | 'TOWER_A' | 'TOWER_B') => void;
 }) {
   const [filter, setFilter] = useState<ReadingRoute | 'CURRENT'>();
   const route = unlocked && filter !== 'CURRENT' ? filter : undefined;
@@ -112,9 +122,9 @@ export function ChapterDirectory({
             >
               <option value="">所有路線</option>
               {!readingSession && <option value="CURRENT">目前進度</option>}
-              <option value="SACRED">{readingRoutes.SACRED}</option>
-              <option value="WORLD">{readingRoutes.WORLD}</option>
-              <option value="TOWER">{readingRoutes.TOWER}</option>
+              <option value="SACRED">{readingRouteLabel('SACRED')}</option>
+              <option value="WORLD">{readingRouteLabel('WORLD')}</option>
+              <option value="TOWER">{readingRouteLabel('TOWER')}</option>
             </select>
           </label>
           {readingSession && (
@@ -124,7 +134,48 @@ export function ChapterDirectory({
           )}
         </div>
       )}
+      {unlocked && story.scenes.EP10_TOWER_ACT02_A_SC01 && (
+        <details className="directory-chapter">
+          <summary>高塔線第二幕 · 分歧試閱</summary>
+          <p className="muted">獨立試閱三種歷史條件，不修改正式存檔。</p>
+          <button onClick={() => onTowerPreview?.('A')}>莎莉雅前情</button>
+          <button onClick={() => onTowerPreview?.('B')}>芬利前情</button>
+          <button onClick={() => onTowerPreview?.('C')}>無攔截者</button>
+        </details>
+      )}
+      {unlocked && story.scenes.EP10_STAR_ACT03_SC01 && (
+        <details className="directory-chapter">
+          <summary>第十章第三幕 · 分歧試閱</summary>
+          <p className="muted">以獨立歷史條件從第三幕開頭試閱，不影響正式存檔。</p>
+          <button onClick={() => onAct03Preview?.('STAR_SEAL')}>星星線 · 已持秘書印</button>
+          <button onClick={() => onAct03Preview?.('STAR_NO_SEAL')}>星星線 · 尚無秘書印</button>
+          <button onClick={() => onAct03Preview?.('TOWER_A')}>高塔線 · 艾琳達 CLEAR 5</button>
+          <button onClick={() => onAct03Preview?.('TOWER_B')}>高塔線 · 艾琳達 CLEAR 4</button>
+        </details>
+      )}
+      {unlocked && story.manifest.randomActs?.length ? (
+        <details className="directory-chapter">
+          <summary>角色隨機事件 · 試閱</summary>
+          <p className="muted">只在獨立試閱進度中播放，不增加正式存檔的 CLEAR。</p>
+          {story.manifest.randomActs.map((event) => (
+            <button key={event.id} onClick={() => onRandomPreview?.(event.id)}>
+              {event.title}
+            </button>
+          ))}
+        </details>
+      ) : null}
       {chapters.map((chapter) => {
+        const tarotChapter = usesTarotRouteNames(chapter.id);
+        const chapterTarot =
+          !tarotChapter || showAllRoutes
+            ? undefined
+            : route
+              ? tarotRouteForReading(route)
+              : view.tarotRoute !== 'NONE'
+                ? view.tarotRoute
+                : current?.chapter === chapter.id
+                  ? sceneTarotRoute(current)
+                  : undefined;
         const acts = chapter.acts.map((act) => {
           const variants = routeViews.flatMap((item) => {
             const alternate = item.chapters
@@ -136,13 +187,23 @@ export function ChapterDirectory({
           });
           return { ...act, groups: variants.length ? variants : [{ act, route, available }] };
         });
+        const listedTarotRoutes =
+          tarotChapter && showAllRoutes
+            ? (['TOWER', 'WORLD', 'SACRED'] as const)
+                .filter((r) =>
+                  acts.some((act) =>
+                    act.groups.some((group) => group.route === r && group.act.sections.length)
+                  )
+                )
+                .map(tarotRouteForReading)
+            : [];
         const sections = acts.flatMap((act) => act.groups.flatMap((group) => group.act.sections));
         const authored = acts.filter((act) =>
           act.groups.some((group) => group.act.sections.length)
         ).length;
         const count = sections.filter((s) => s.read).length;
         return (
-          <article className="directory-chapter" key={chapter.id}>
+          <article className="directory-chapter" key={chapter.id} data-chapter-id={chapter.id}>
             <details
               open={expanded.has(chapter.id)}
               onToggle={(e) => toggle(chapter.id, e.currentTarget.open)}
@@ -151,6 +212,14 @@ export function ChapterDirectory({
                 <span className="directory-number">{chapter.number}</span>
                 <div>
                   <h3>{chapter.title}</h3>
+                  {chapterTarot && <TarotRouteBadge route={chapterTarot} />}
+                  {listedTarotRoutes.length > 0 && (
+                    <div className="directory-tarot-routes">
+                      {listedTarotRoutes.map((tarot) => (
+                        <TarotRouteBadge key={tarot} route={tarot} />
+                      ))}
+                    </div>
+                  )}
                   {chapter.subtitle && <p className="chapter-subtitle">{chapter.subtitle}</p>}
                   <p>
                     {sections.length
@@ -183,6 +252,7 @@ export function ChapterDirectory({
                       <summary>
                         <div>
                           <h4>{grouped ? act.label : act.label + ' · ' + act.title}</h4>
+                          {!grouped && chapterTarot && <TarotRouteBadge route={chapterTarot} />}
                           <p>
                             {entries.length
                               ? `${entries.length} 節 · 已讀 ${entries.filter((s) => s.read).length} 節`
@@ -202,7 +272,12 @@ export function ChapterDirectory({
                             {grouped && group.route && (
                               <div className="directory-route-heading">
                                 <h5>
-                                  {readingRoutes[group.route]} · {group.act.title}
+                                  {tarotChapter ? (
+                                    <TarotRouteBadge route={tarotRouteForReading(group.route)} />
+                                  ) : (
+                                    readingRouteLabel(group.route, chapter.id)
+                                  )}{' '}
+                                  · {group.act.title}
                                 </h5>
                               </div>
                             )}

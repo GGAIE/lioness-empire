@@ -145,7 +145,7 @@ it('executes all 27 political combinations and all answers with the correct 28/2
           });
           s = endOf(s);
           if (scene.kind === 'end') {
-            expect(completionTarget(story, s)).toBeUndefined();
+            expect(completionTarget(story, s)).toBe('EP10_STAR_ACT03_SC01');
             expect(scene.completion?.scope).toBe('ACT');
             expect(markRead(story, s).flags).toEqual(base.flags);
             break;

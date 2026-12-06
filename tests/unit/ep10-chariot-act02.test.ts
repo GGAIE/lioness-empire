@@ -123,7 +123,7 @@ it('plays all 27 political combinations, all flavor answers, and authored outcom
             expect(s.flags[magic]).toBe(true);
             expect(s.flags[hebe]).toBe(a === 'A');
             expect(rows.at(-1)).toMatchObject({ text: ' ', visual: 'BLACK' });
-            expect(completionTarget(story, s)).toBeUndefined();
+            expect(completionTarget(story, s)).toBe('EP10_CHARIOT_ACT03_SC01');
             expect(scene.completion?.scope).toBe('ACT');
             break;
           }

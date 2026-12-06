@@ -95,7 +95,7 @@ test('free reading opens the new World act directly and preserves the separate n
   await act.getByRole('button', { name: /^01 赴我所預備的筵席 / }).click();
   await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', prefix + 'SC01');
   await expect(page.getByRole('navigation', { name: '遊戲選單' })).toContainText(
-    '自由閱讀 · 世界線'
+    '自由閱讀 · 戰車線'
   );
   await page.getByRole('button', { name: '返回標題' }).click();
   await expect(page.getByRole('button', { name: '繼續遊戲' })).toBeDisabled();

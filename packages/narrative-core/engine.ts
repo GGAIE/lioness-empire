@@ -8,6 +8,7 @@ import {
   type Scene,
 } from './schema';
 import { createCampaign, enterChapter } from './campaign';
+import { offerRandomAtTransition, settleRandomAct, expireRandomInvitations } from './random-acts';
 export const clone = <T>(value: T): T => structuredClone(value);
 export function valueAt(state: GameState, path: string): unknown {
   if (
@@ -102,7 +103,13 @@ export function applyEffects(state: GameState, effects: Effect[]): GameState {
         if (!n.unverifiedHistoryFlags.length) delete n.unverifiedHistoryFlags;
       }
     }
-    if (e.type === 'clear') n.clear[e.key] += e.delta;
+    if (e.type === 'clear') {
+      const cap = { alinda: 7, finley: 10, tamara: 6, shalia: 6 }[e.key];
+      n.clear[e.key] =
+        e.delta > 0 && e.delta <= cap && n.campaign?.mode === 'PLAYER'
+          ? Math.min(cap, n.clear[e.key] + e.delta)
+          : n.clear[e.key] + e.delta;
+    }
     if (e.type === 'score') n.politicalScore += e.delta;
     if (e.type === 'points') {
       if (!n.campaign || n.campaign.politicalPoints === null)
@@ -170,6 +177,7 @@ export function segmentKey(story: Story, state: GameState) {
 }
 export function nextSceneId(story: Story, state: GameState): string | undefined {
   const scene = story.scenes[state.currentSceneId];
+  if (scene.nextWhen && !evaluate(state, scene.nextWhen)) return undefined;
   return scene.conditionalNext && evaluate(state, scene.conditionalNext.when)
     ? scene.conditionalNext.next
     : scene.next;
@@ -289,6 +297,13 @@ export function markRead(story: Story, state: GameState): GameState {
     }
     n = finalizePointSettlement(story, n, pointsSettled);
     if (n.currentSceneId !== state.currentSceneId) return n;
+    if (scene.randomActEnd) n = settleRandomAct(story, n);
+    if (
+      scene.specialEnding === 'ARCANA_13' &&
+      n.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true &&
+      n.campaign
+    )
+      n.campaign.sealed = true;
     const ch = story.scenes[n.currentSceneId].chapter;
     if (
       !n.readChapters.includes(ch) &&
@@ -300,7 +315,8 @@ export function markRead(story: Story, state: GameState): GameState {
   }
   return n;
 }
-export function advance(story: Story, state: GameState): GameState {
+export function advance(story: Story, state: GameState, offerRandom = false): GameState {
+  if (state.randomActs?.offered) return state;
   const scene = story.scenes[state.currentSceneId];
   let n = markRead(story, state);
   if (n.currentSceneId !== state.currentSceneId) return n;
@@ -308,10 +324,12 @@ export function advance(story: Story, state: GameState): GameState {
   else if (nextSceneId(story, n)) {
     n.currentSceneId = nextSceneId(story, n)!;
     n.currentSegmentIndex = 0;
+    if (offerRandom) n = offerRandomAtTransition(story, n, scene.id);
   }
   return n;
 }
 export function choose(story: Story, state: GameState, id: string): GameState {
+  if (state.randomActs?.offered) throw Error('請先處理角色邀請。');
   const scene = story.scenes[state.currentSceneId];
   if (scene.kind !== 'choice' || scene.pov !== 'OLIVIA' || scene.chapter === 'EP12')
     throw Error('Player choice is forbidden');
@@ -328,7 +346,7 @@ export function choose(story: Story, state: GameState, id: string): GameState {
   if (before.currentSceneId !== state.currentSceneId) return before;
   if (c.pointCostPolicy && !story.manifest.resourceExhaustionEnding)
     throw Error('耗盡選項缺少全域結局設定');
-  const n = c.pointCostPolicy
+  let n = c.pointCostPolicy
     ? applySettlement(story, before, c.effects)
     : applyEffects(before, c.effects);
   n.decisionLog.push(key);
@@ -338,6 +356,7 @@ export function choose(story: Story, state: GameState, id: string): GameState {
     c.effects.some((e) => e.type === 'points')
   );
   if (settled.currentSceneId !== state.currentSceneId) return settled;
+  if (c.survivalEffects) n = applyEffects(settled, c.survivalEffects);
   n.currentSceneId = c.next;
   n.currentSegmentIndex = 0;
   return n;
@@ -357,13 +376,19 @@ export function chapterEntryAllowed(
 }
 export function completionTarget(story: Story, state: GameState) {
   const completion = story.scenes[state.currentSceneId].completion;
-  if (!completion?.nextSceneId || !chapterEntryAllowed(story, state, completion.nextChapterId))
+  if (
+    state.campaign?.sealed ||
+    !completion?.nextSceneId ||
+    !chapterEntryAllowed(story, state, completion.nextChapterId)
+  )
     return undefined;
   const chapter = story.manifest.chapters.find((entry) => entry.id === completion.nextChapterId);
+  const selectedVariant = completion.nextVariants?.find((v) => evaluate(state, v.when));
   const id =
-    completion.alternateNext && evaluate(state, completion.alternateNext.when)
+    selectedVariant?.next ??
+    (completion.alternateNext && evaluate(state, completion.alternateNext.when)
       ? completion.alternateNext.next
-      : completion.nextSceneId;
+      : completion.nextSceneId);
   const target = story.scenes[id];
   if (
     !target ||
@@ -390,26 +415,49 @@ export function positionAtScene(story: Story, state: GameState, id: string): Gam
     n = applyEffects(n, [{ type: 'reinforce', value: target.entryTarot !== 'TOWER' }]);
   }
   if (target.entryTarot && n.tarotRoute !== target.entryTarot) throw Error('路線已鎖定。');
+  if (target.towerAct02Branch) {
+    const branch = target.towerAct02Branch;
+    const saved = n.flags.EP10_TOWER_ACT02_BRANCH;
+    if (saved !== 'UNSET' && saved !== branch) throw Error('高塔線的歷史分歧已鎖定。');
+    if (saved === 'UNSET') {
+      n.flags.EP10_TOWER_ACT02_BRANCH = branch;
+      n.flags.EP10_TOWER_ACT02_S = n.clear.shalia;
+      n.flags.EP10_TOWER_ACT02_F = n.clear.finley;
+    }
+  }
+  if (target.entryClearSnapshot && n.flags[target.entryClearSnapshot.flag] === -1) {
+    const { flag, character } = target.entryClearSnapshot;
+    n.flags[flag] = n.clear[character];
+  }
+  n = expireRandomInvitations(n, target.chapter);
   n.currentSceneId = id;
   n.currentSegmentIndex = 0;
   if (n.campaign?.mode === 'PLAYER')
     Object.assign(n.campaign, campaignPositionForScene(story, target));
   return n;
 }
-export function continueChapter(story: Story, state: GameState, unlocked = false): GameState {
+export function continueChapter(
+  story: Story,
+  state: GameState,
+  unlocked = false,
+  offerRandom = false
+): GameState {
   const scene = story.scenes[state.currentSceneId];
-  const target = completionTarget(story, state);
   if (
     scene.kind !== 'end' ||
-    state.currentSegmentIndex !== visibleSegments(story, state).length - 1 ||
+    state.currentSegmentIndex !== visibleSegments(story, state).length - 1
+  )
+    throw Error('尚未到達可銜接的章節結尾');
+  let n = markRead(story, state);
+  if (n.currentSceneId !== state.currentSceneId) return n;
+  const target = completionTarget(story, n);
+  if (
     !target ||
     !story.scenes[target] ||
     story.scenes[target].chapter !== scene.completion?.nextChapterId ||
     (story.scenes[target].status === 'DEMO_ONLY') !== (scene.status === 'DEMO_ONLY')
   )
     throw Error('尚未到達可銜接的章節結尾');
-  let n = markRead(story, state);
-  if (n.currentSceneId !== state.currentSceneId) return n;
   if (!unlocked) n = enterPlayerChapter(story, n, story.scenes[target].chapter);
   if (
     story.manifest.resourceExhaustionEnding &&
@@ -425,10 +473,15 @@ export function continueChapter(story: Story, state: GameState, unlocked = false
     )
       n.campaign.completedChapters.push(finished.id);
   }
-  return StateSchema.parse(positionAtScene(story, n, target));
+  n = positionAtScene(story, n, target);
+  if (offerRandom && scene.completion?.scope === 'ACT')
+    n = offerRandomAtTransition(story, n, scene.id);
+  return StateSchema.parse(n);
 }
 // Charge a new chapter once; return visits use its existing receipt.
 export function enterPlayerChapter(story: Story, state: GameState, chapterId: string): GameState {
+  if (state.randomActs?.active || state.randomActs?.offered)
+    throw Error('請先完成或延後目前的角色事件。');
   if (!state.campaign || state.campaign.mode !== 'PLAYER') {
     if ((story.plan?.chapters.find((c) => c.id === chapterId)?.order ?? 0) >= 2)
       throw Error('缺少可結算的玩家數值，請載入具有政治點數與動盪值的存檔。');

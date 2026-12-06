@@ -38,6 +38,8 @@ export function recordRouteCompletion(meta: Meta, state: GameState, story: Story
     !scene ||
     scene.kind !== 'end' ||
     scene.specialEnding === 'ARCANA_06' ||
+    scene.specialEnding === 'ARCANA_13' ||
+    scene.randomActEnd ||
     scene.completion ||
     scene.status === 'DEMO_ONLY' ||
     state.currentSegmentIndex !== visibleSegments(story, state).length - 1 ||

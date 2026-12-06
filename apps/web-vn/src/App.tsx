@@ -17,6 +17,12 @@ import {
 } from '../../../packages/narrative-core/engine';
 import { loadStory, assetUrl } from './engine/load';
 import {
+  resolveRandomInvitation,
+  returnFromRandomAct,
+  startRandomPreview,
+  randomCompletionCounts,
+} from '../../../packages/narrative-core/random-acts';
+import {
   defaults,
   emptyMeta,
   getPreference,
@@ -54,11 +60,12 @@ import {
   actName,
   actTitle,
   sceneScripture,
+  sceneTarotRoute,
   continueCommittedChoice,
   openDirectorySection,
   matchesStoryPassword,
   initialReadingState,
-  readingRoutes,
+  readingRouteLabel,
   sceneOnReadingRoute,
   sceneActTitle,
   isTowerScene,
@@ -68,6 +75,7 @@ import {
 } from '../../../packages/narrative-core/directory';
 import { SaveSlots } from './screens/SaveSlots';
 import { ResourceHud } from './components/ResourceHud';
+import { TarotRouteBadge } from './components/TarotRouteBadge';
 import { Music } from './screens/Music';
 import { releaseLog, releaseVersion } from './release-log';
 import {
@@ -214,7 +222,8 @@ function Game({
     metaRef = useRef(meta),
     stateRef = useRef(state),
     autoSaveTimer = useRef<ReturnType<typeof setTimeout> | null>(null),
-    loadGeneration = useRef(0);
+    loadGeneration = useRef(0),
+    autoSaveRevision = useRef(0);
   const frameRef = useRef<HTMLElement>(null),
     dialogueRef = useRef<HTMLDivElement>(null),
     continueRef = useRef<HTMLButtonElement>(null),
@@ -265,7 +274,14 @@ function Game({
     segment = segments[state.currentSegmentIndex],
     key = `${nonce}:${segmentKey(story, state)}`,
     last = state.currentSegmentIndex === segments.length - 1;
-  const actLabel = scene.interlude ? '幕間' : actName(Number(scene.act.replace('ACT', '')));
+  const actLabel = scene.randomActId
+    ? '角色事件'
+    : scene.interlude
+      ? '幕間'
+      : actName(Number(scene.act.replace('ACT', '')));
+  const terminalXiii = scene.specialEnding === 'ARCANA_13' && last && segment.visual === 'BLACK';
+  const randomEnd = scene.randomActEnd === true && last;
+  const invitation = started && !readingSession ? state.randomActs?.offered : undefined;
   const actScenes = Object.values(story.scenes).filter(
     (s) =>
       s.chapter === scene.chapter &&
@@ -275,6 +291,7 @@ function Game({
         : sceneInCampaignEdition(story, state, s))
   );
   const movieTitle = sceneActTitle(scene, state.politicalRoute);
+  const currentTarotRoute = sceneTarotRoute(scene, state.tarotRoute);
   const scripture = sceneScripture(scene);
   const sceneNumber = scene.sceneNumber ?? actScenes.findIndex((s) => s.id === scene.id) + 1;
   const sceneCount = new Set(actScenes.map((s) => s.sceneNumber ?? s.id)).size;
@@ -296,7 +313,13 @@ function Game({
   );
   const completion = scene.completion;
   const chapter = story.manifest.chapters.find((entry) => entry.id === scene.chapter);
-  const chapterLabel = chapter?.interludeAfter ? chapter.title : scene.chapter;
+  const chapterLabel = scene.randomActId
+    ? state.randomActs?.active?.preview
+      ? '角色委託試閱'
+      : (state.randomActs?.active?.chapter ?? '') + ' · 角色委託'
+    : chapter?.interludeAfter
+      ? chapter.title
+      : scene.chapter;
   const nextChapter = story.manifest.chapters.find(
     (entry) => entry.id === completion?.nextChapterId
   );
@@ -355,6 +378,8 @@ function Game({
   const storyContinue =
     writer.complete &&
     ((scene.specialEnding === 'ARCANA_06' && last) ||
+      terminalXiii ||
+      randomEnd ||
       chapterContinue ||
       (!(last && (scene.kind === 'end' || scene.kind === 'choice')) &&
         (last
@@ -410,7 +435,7 @@ function Game({
     settings.sfx,
     settings.musicTrack,
     notify,
-    started && (scene.transient === true || scene.specialEnding === 'ARCANA_06'),
+    started && (scene.transient === true || scene.specialEnding === 'ARCANA_06' || terminalXiii),
     scene.specialEnding === 'ARCANA_06'
   );
   const refreshSaves = useCallback(async () => {
@@ -442,34 +467,54 @@ function Game({
     [story.assets]
   );
   useEffect(() => {
-    if (!started || !writer.complete) return;
+    if (!started || !writer.complete || invitation) return;
     const current = stateRef.current,
       marked = markRead(story, current);
     if (
       !current.readSegments.includes(segmentKey(story, current)) ||
       JSON.stringify(current.flags) !== JSON.stringify(marked.flags) ||
       current.campaign?.politicalPoints !== marked.campaign?.politicalPoints ||
-      current.readChapters.length !== marked.readChapters.length
+      current.readChapters.length !== marked.readChapters.length ||
+      JSON.stringify(current.randomActs) !== JSON.stringify(marked.randomActs) ||
+      JSON.stringify(current.clear) !== JSON.stringify(marked.clear) ||
+      current.campaign?.sealed !== marked.campaign?.sealed
     )
       setState(marked);
     if (readingSession) return;
     setMeta((m) => {
+      const direct =
+        last &&
+        scene.specialEnding === 'ARCANA_13' &&
+        marked.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true
+          ? 'ARCANA_13'
+          : undefined;
       const ending =
-        last && scene.kind === 'end' && !scene.completion
+        !direct && last && scene.kind === 'end' && !scene.completion && !scene.randomActEnd
           ? resolveEnding(marked, story.endings)
           : null;
       const result = mergeMeta(
         m,
         marked,
         undefined,
-        ending && (ending.status === 'RESOLVED' || ending.status === 'DEMO_ONLY')
-          ? ending.candidate?.id
-          : undefined
+        direct ??
+          (ending && (ending.status === 'RESOLVED' || ending.status === 'DEMO_ONLY')
+            ? ending.candidate?.id
+            : undefined)
       );
       const completed = recordRouteCompletion(result, marked, story);
       return JSON.stringify(m) === JSON.stringify(completed) ? m : completed;
     });
-  }, [started, writer.complete, key, scene.kind, story, last, readingSession, setState]);
+  }, [
+    started,
+    writer.complete,
+    key,
+    scene.kind,
+    story,
+    last,
+    readingSession,
+    setState,
+    invitation,
+  ]);
   async function thumbnail(snapshot: GameState): Promise<string | null> {
     const id = currentCg(story, snapshot),
       a = story.assets.find((a) => a.id === id);
@@ -489,13 +534,18 @@ function Game({
   }
   const store = useCallback(
     async (slot: string, snapshot: GameState, generation = loadGeneration.current) => {
+      const revision = slot === 'auto' ? ++autoSaveRevision.current : 0;
       try {
         if (story.scenes[snapshot.currentSceneId].transient) {
           if (!campaignReturnRef.current) return;
           snapshot = campaignReturnRef.current;
         }
         const thumb = await thumbnail(snapshot);
-        if (slot === 'auto' && generation !== loadGeneration.current) return;
+        if (
+          slot === 'auto' &&
+          (generation !== loadGeneration.current || revision !== autoSaveRevision.current)
+        )
+          return;
         await saveGame({
           slot,
           savedAt: new Date().toISOString(),
@@ -575,14 +625,42 @@ function Game({
       setDialogueHidden(false);
     }
   }, [started, scene.specialEnding, specialReturnRef]);
+  function handleInvitation(accept: boolean) {
+    try {
+      setAuto(false);
+      setSkip(false);
+      const next = resolveRandomInvitation(story, stateRef.current, accept);
+      setState(next);
+      notify('');
+    } catch (e) {
+      notify(String(e));
+    }
+  }
   const move = useCallback(() => {
-    if (panel || pending || settlement || dialogueHidden || !started) return;
+    if (panel || pending || settlement || invitation || dialogueHidden || !started) return;
     if (!writer.complete) {
       writer.reveal();
       return;
     }
-    if (scene.specialEnding === 'ARCANA_06' && last) {
-      void returnToTitle();
+    if (terminalXiii || (scene.specialEnding === 'ARCANA_06' && last)) {
+      const settled = markRead(story, stateRef.current);
+      setState(settled);
+      void returnToTitle(readingSession ? undefined : settled);
+      return;
+    }
+    if (randomEnd) {
+      setAuto(false);
+      setSkip(false);
+      try {
+        const current = markRead(story, stateRef.current);
+        if (current.randomActs?.active?.preview) {
+          endRouteReading();
+          return;
+        }
+        setState(returnFromRandomAct(story, current));
+      } catch (e) {
+        notify(String(e));
+      }
       return;
     }
     if (chapterContinue) {
@@ -590,8 +668,14 @@ function Game({
       setSkip(false);
       try {
         const before = stateRef.current;
-        const next = continueChapter(story, before, settings.storyUnlocked);
+        const next = continueChapter(
+          story,
+          before,
+          settings.storyUnlocked,
+          !readingSession && !settings.storyUnlocked
+        );
         setState(next);
+        if (next.randomActs?.offered && !readingSession) void store('auto', next);
         if (
           before.campaign &&
           next.campaign &&
@@ -606,7 +690,9 @@ function Game({
       return;
     }
     if ((scene.kind === 'end' || scene.kind === 'choice') && last) return;
-    setState((s) => advance(story, s));
+    const next = advance(story, stateRef.current, !readingSession && !settings.storyUnlocked);
+    setState(next);
+    if (next.randomActs?.offered && !readingSession) void store('auto', next);
   }, [
     panel,
     pending,
@@ -616,6 +702,11 @@ function Game({
     writer.complete,
     key,
     chapterContinue,
+    invitation,
+    terminalXiii,
+    randomEnd,
+    readingSession,
+    store,
     scene.kind,
     last,
     story,
@@ -663,7 +754,16 @@ function Game({
     }
   };
   useEffect(() => {
-    if (panel || pending || !started || scene.specialEnding === 'ARCANA_06' || (!auto && !skip))
+    if (
+      panel ||
+      pending ||
+      invitation ||
+      !started ||
+      scene.specialEnding === 'ARCANA_06' ||
+      terminalXiii ||
+      randomEnd ||
+      (!auto && !skip)
+    )
       return;
     if (skip && !skipKnown.current.has(segmentKey(story, state))) {
       setSkip(false);
@@ -868,7 +968,7 @@ function Game({
       setDirectoryBusy(false);
     }
   }
-  async function returnToTitle() {
+  async function returnToTitle(finalState?: GameState) {
     if (directoryBusy) return;
     if (readingSession && !playing) {
       endRouteReading();
@@ -880,7 +980,7 @@ function Game({
     try {
       loadGeneration.current++;
       if (autoSaveTimer.current) clearTimeout(autoSaveTimer.current);
-      const snapshot = campaignReturnRef.current ?? campaignState;
+      const snapshot = finalState ?? campaignReturnRef.current ?? campaignState;
       await saveGame({
         slot: 'auto',
         savedAt: new Date().toISOString(),
@@ -1018,6 +1118,7 @@ function Game({
                       ? 'RESULT · NO CHOICE'
                       : `${sceneNumber} / ${sceneCount}`}
                   </span>
+                  {currentTarotRoute && <TarotRouteBadge route={currentTarotRoute} />}
                   {movieTitle && <span className="scene-act-title"> · {movieTitle}</span>}
                   <h2>{scripture?.text ?? scene.title}</h2>
                   {scripture && (
@@ -1063,6 +1164,34 @@ function Game({
                     ))
                   )}
                 </div>
+              )}
+              {terminalXiii && writer.complete && (
+                <section className="chapter-complete" aria-label="結局">
+                  <span>XIII · 死神</span>
+                  <h3>女王沒有明天</h3>
+                </section>
+              )}
+              {randomEnd && writer.complete && state.randomActs?.records[scene.randomActId!] && (
+                <section className="chapter-complete" aria-label="角色事件結算">
+                  <span>角色事件</span>
+                  <h3>
+                    {state.randomActs?.records[scene.randomActId!]?.success
+                      ? '委託完成'
+                      : '委託尚未完成'}
+                  </h3>
+                  {state.randomActs?.records[scene.randomActId!] && (
+                    <p>
+                      CLEAR +{state.randomActs.records[scene.randomActId!].clearAward} · 已完成{' '}
+                      {
+                        randomCompletionCounts(story, state)[
+                          story.manifest.randomActs!.find((e) => e.id === scene.randomActId)!
+                            .character
+                        ]
+                      }{' '}
+                      件角色委託
+                    </p>
+                  )}
+                </section>
               )}
               {scene.completion && !scene.specialEnding && last && writer.complete && (
                 <section
@@ -1134,24 +1263,28 @@ function Game({
                 <div className={`dialogue-bottom${storyContinue ? ' has-story-continue' : ''}`}>
                   {storyContinue ? (
                     <button ref={continueRef} className="primary story-continue" onClick={move}>
-                      {scene.specialEnding === 'ARCANA_06' && last
+                      {terminalXiii || (scene.specialEnding === 'ARCANA_06' && last)
                         ? '返回主畫面'
-                        : chapterContinue
-                          ? continueLabel
-                          : '繼續'}{' '}
+                        : randomEnd
+                          ? '返回主線'
+                          : chapterContinue
+                            ? continueLabel
+                            : '繼續'}{' '}
                       →
                     </button>
                   ) : (
                     <span>
                       {!writer.complete
                         ? '點擊顯示全文'
-                        : scene.kind === 'end' && last
-                          ? scene.completion
-                            ? (pendingLabel ?? '待續')
-                            : '故事告一段落'
-                          : scene.kind === 'choice' && last
-                            ? '選擇下一步'
-                            : '點擊繼續 / SPACE'}
+                        : last && scene.nextWhen && !nextSceneId(story, state)
+                          ? scene.nextBlockedLabel
+                          : scene.kind === 'end' && last
+                            ? scene.completion
+                              ? (pendingLabel ?? '待續')
+                              : '故事告一段落'
+                            : scene.kind === 'choice' && last
+                              ? '選擇下一步'
+                              : '點擊繼續 / SPACE'}
                     </span>
                   )}
                   <div className="dialogue-controls">
@@ -1213,7 +1346,7 @@ function Game({
         <nav className="toolbar" aria-label="遊戲選單">
           <span className="session-label">
             {readingRoute
-              ? `自由閱讀 · ${readingRoutes[readingRoute]}`
+              ? `自由閱讀 · ${readingRouteLabel(readingRoute, scene.chapter)}`
               : readingSession
                 ? '自由閱讀'
                 : 'READING SESSION'}
@@ -1358,6 +1491,61 @@ function Game({
               readingStates={readingStates}
               onExitReading={endRouteReading}
               onRead={(id, current, route) => void readSection(id, current, route)}
+              onTowerPreview={(branch) => {
+                if (!settings.storyUnlocked) return;
+                const seed = initialReadingState(story, 'TOWER');
+                seed.clear.shalia = branch === 'A' ? 1 : 0;
+                seed.clear.finley = branch === 'C' ? 0 : 1;
+                choiceCheckpoints.current.TOWER = [];
+                applyLoaded(
+                  openDirectorySection(
+                    story,
+                    seed,
+                    'EP10_TOWER_ACT02_' + branch + '_SC01',
+                    true,
+                    'TOWER'
+                  ),
+                  'TOWER'
+                );
+                setPanel(null);
+              }}
+              onAct03Preview={(branch) => {
+                if (!settings.storyUnlocked) return;
+                const tower = branch.startsWith('TOWER_');
+                const route = tower ? 'TOWER' : 'SACRED';
+                const seed = initialReadingState(story, route);
+                if (tower) {
+                  seed.tarotRoute = 'TOWER';
+                  seed.campaign!.tarotRoute = 'TOWER';
+                  seed.clear.alinda = branch === 'TOWER_A' ? 5 : 4;
+                  seed.flags.TOWER_DELAY_SECURED = true;
+                  seed.flags.TOWER_DELAY_SOURCE = 'SHALIA';
+                  seed.flags.SHALIA_SACRIFICE = true;
+                  seed.flags.EP10_TOWER_ACT02_BRANCH = 'A';
+                  seed.flags.EP10_TOWER_ACT02_S = seed.clear.shalia;
+                  seed.flags.EP10_TOWER_ACT02_F = seed.clear.finley;
+                } else {
+                  seed.flags.FINLEY_SECRETARY_SEAL = branch === 'STAR_SEAL';
+                }
+                choiceCheckpoints.current[route] = [];
+                applyLoaded(
+                  openDirectorySection(
+                    story,
+                    seed,
+                    tower ? 'EP10_TOWER_ACT03_SC01' : 'EP10_STAR_ACT03_SC01',
+                    true,
+                    route
+                  ),
+                  route
+                );
+                setPanel(null);
+              }}
+              onRandomPreview={(id) => {
+                if (!settings.storyUnlocked) return;
+                choiceCheckpoints.current.SHARED = [];
+                applyLoaded(startRandomPreview(story, initialState(story), id), 'SHARED');
+                setPanel(null);
+              }}
             />
           )}
           {panel === 'access' && (
@@ -1494,6 +1682,18 @@ function Game({
               確認並載入
             </button>
             <button onClick={() => setPending(null)}>取消</button>
+          </div>
+        </Modal>
+      )}
+      {invitation && !panel && !pending && !settlement && (
+        <Modal title="角色邀請" close={() => handleInvitation(false)} statusBar={hud}>
+          <p>{story.manifest.randomActs?.find((e) => e.id === invitation.id)?.title}</p>
+          <p>有一件額外的委託等著你。接受後將在本章內完成，再返回目前的主線。</p>
+          <div className="dialog-actions">
+            <button className="primary" onClick={() => handleInvitation(true)}>
+              接受邀請
+            </button>
+            <button onClick={() => handleInvitation(false)}>稍後再說</button>
           </div>
         </Modal>
       )}

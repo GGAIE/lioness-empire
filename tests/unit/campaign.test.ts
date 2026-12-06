@@ -136,6 +136,7 @@ describe('source-backed chapter architecture', () => {
               'EP_INTERLUDE_EAST_ALARM',
               'EP10',
               'ENDINGS',
+              'RANDOM_ACTS',
             ].includes(s.chapter))
       )
     ).toBe(true);

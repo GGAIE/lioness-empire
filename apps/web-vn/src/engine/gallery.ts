@@ -1,5 +1,10 @@
 import type { Condition, Story } from '../../../../packages/narrative-core/schema';
-import { actName, actTitle, isTowerScene } from '../../../../packages/narrative-core/directory';
+import {
+  actName,
+  actTitle,
+  readingRouteForTarot,
+  sceneTarotRoute,
+} from '../../../../packages/narrative-core/directory';
 
 export type GalleryRoute = 'COMMON' | 'SACRED' | 'WORLD' | 'TOWER';
 const routes = ['SACRED', 'WORLD'] as const;
@@ -30,8 +35,9 @@ export function galleryEntries(story: Story) {
   for (const scene of Object.values(story.scenes)) {
     if (scene.status === 'DEMO_ONLY') continue;
     const permitted = possibleRoutes(scene.availableWhen);
-    const route: GalleryRoute = isTowerScene(scene)
-      ? 'TOWER'
+    const tarot = sceneTarotRoute(scene);
+    const route: GalleryRoute = tarot
+      ? readingRouteForTarot(tarot)
       : permitted.size === 1
         ? ([...permitted][0] as GalleryRoute)
         : 'COMMON';
@@ -62,6 +68,7 @@ export function galleryActTitle(
   interlude = false
 ) {
   const title = actTitle(chapter, act, route);
+  if (chapter === 'RANDOM_ACTS') return title ?? act;
   const number = Number(act.replace('ACT', ''));
   return `${interlude ? '幕間' : actName(number)}${title ? ` · ${title}` : ''}`;
 }

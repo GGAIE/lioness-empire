@@ -6,6 +6,10 @@ import {
   navigableScenes,
   openDirectorySection,
   sceneScripture,
+  sceneTarotRoute,
+  readingRouteLabel,
+  usesTarotRouteNames,
+  sceneActTitle,
 } from '../../packages/narrative-core/directory';
 import { choose, initialState } from '../../packages/narrative-core/engine';
 import type { Story } from '../../packages/narrative-core/schema';
@@ -13,11 +17,11 @@ let story: Story;
 beforeAll(async () => {
   story = await loadContent();
 });
-it('groups 14 chapters and 67 acts with 290 authored sections, hiding engine demos and branch internals', () => {
+it('groups 14 chapters and 67 acts with 298 authored sections, hiding engine demos and branch internals', () => {
   const index = chapterDirectory(story);
   expect(index).toHaveLength(14);
   expect(index.flatMap((c) => c.acts)).toHaveLength(67);
-  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(290);
+  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(298);
   expect(index.slice(1, 10).map((chapter) => chapter.title)).toEqual([
     'The Call',
     'The Weight',
@@ -47,7 +51,12 @@ it('groups 14 chapters and 67 acts with 290 authored sections, hiding engine dem
     (scene) => scene.status !== 'DEMO_ONLY' && scene.chapter !== 'ENDINGS'
   );
   expect(publishedScenes.filter((scene) => !sceneScripture(scene))).toEqual([]);
-  expect(index.flatMap((c) => c.acts).flatMap((a) => a.sections).every((s) => s.scriptureReference)).toBe(true);
+  expect(
+    index
+      .flatMap((c) => c.acts)
+      .flatMap((a) => a.sections)
+      .every((s) => s.scriptureReference)
+  ).toBe(true);
 });
 it('counts a decision section as read after the selected response and common passage, without requiring every branch', () => {
   const ids = ['EP01_ACT02_SC03', 'EP01_ACT02_SC03_A', 'EP01_ACT02_SC03_COMMON'];
@@ -98,4 +107,29 @@ it('replays a committed choice along its existing route without applying effects
   expect(replay.flags).toEqual(chosen.flags);
   expect(replay.decisionLog).toEqual(chosen.decisionLog);
   expect(replay.campaign).toEqual(chosen.campaign);
+});
+
+it('labels tarot routes from EP10 onward without renaming earlier political origins', () => {
+  expect(usesTarotRouteNames('EP09')).toBe(false);
+  expect(usesTarotRouteNames('EP10')).toBe(true);
+  expect(usesTarotRouteNames('EP11')).toBe(true);
+  expect(usesTarotRouteNames('EP_INTERLUDE_EAST_ALARM')).toBe(false);
+  expect(readingRouteLabel('SACRED', 'EP09')).toBe('神聖線');
+  expect(readingRouteLabel('WORLD', 'EP09')).toBe('世界線');
+  expect(readingRouteLabel('SACRED', 'EP10')).toBe('星星線');
+  expect(readingRouteLabel('WORLD', 'EP10')).toBe('戰車線');
+  expect(readingRouteLabel('TOWER', 'EP10')).toBe('高塔線');
+  expect(sceneTarotRoute(story.scenes['EP01_ACT01_SC01'], 'STAR')).toBeUndefined();
+  for (const [route, id, title] of [
+    ['TOWER', 'EP10_TOWER_ACT03_SC01', 'Downfall'],
+    ['CHARIOT', 'EP10_CHARIOT_ACT03_SC01', 'The Godfather'],
+    ['STAR', 'EP10_STAR_ACT03_SC01', 'The Negotiator'],
+  ] as const) {
+    const scene = story.scenes[id];
+    expect(sceneTarotRoute(scene, 'NONE')).toBe(route);
+    expect(sceneActTitle(scene, 'NONE')).toBe(title);
+    expect(sceneTarotRoute({ ...scene, id: 'EP11_' + route + '_SC01', chapter: 'EP11' })).toBe(
+      route
+    );
+  }
 });

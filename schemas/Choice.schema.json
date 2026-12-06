@@ -183,6 +183,36 @@
         ]
       }
     },
+    "survivalEffects": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "const": "flag"
+          },
+          "key": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]*$"
+          },
+          "value": {
+            "type": [
+              "boolean",
+              "number",
+              "string"
+            ]
+          }
+        },
+        "required": [
+          "type",
+          "key",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
     "pointCostPolicy": {
       "type": "string",
       "const": "ALLOW_EXHAUSTION"

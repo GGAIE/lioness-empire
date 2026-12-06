@@ -1,0 +1,170 @@
+{
+  "event_id": "F-R01",
+  "title": "魔法學院一團亂",
+  "character": "F",
+  "eligible_window": "EP04～EP09（含首尾），皇家魔法學院正在運作且芬利可到場",
+  "version": "1.1-draft",
+  "choices": [
+    {
+      "id": "C01",
+      "scene": 2,
+      "prompt": "先跟哪邊一起看現場？",
+      "options": [
+        {
+          "id": "C",
+          "text": "走教室和庫房，清點今天非用不可的東西。",
+          "reaction": "講師可以改用小教室。庫管確認一套器材即刻可借，留下大教室原時段。〔記錄：教學替代〕"
+        },
+        {
+          "id": "R",
+          "text": "走研究室和庫房，問清哪一項失去時段就得重做。",
+          "reaction": "研究員承認只有一組觀測不能延；庫管可按那個時段調度，另外兩組願等。〔記錄：研究限期〕"
+        },
+        {
+          "id": "N",
+          "text": "把全部申請帶回去重排格式。",
+          "reaction": "紙送回門口時，新格式比舊格式多了一格，還是沒有人知道該誰填。〔記錄：未核實〕"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "scene": 3,
+      "prompt": "今天怎麼排？",
+      "options": [
+        {
+          "id": "A",
+          "text": "先開替代教室，研究保留一個待確認時段。",
+          "reaction": "講師帶學生換教室，庫管領走留給研究室的申請板。"
+        },
+        {
+          "id": "B",
+          "text": "保住不可重做的觀測時段，讓講師帶小組輪流上課。",
+          "reaction": "研究員當面交還另外兩個時段，講師拿走自己的那一格。"
+        },
+        {
+          "id": "C",
+          "text": "今後所有排程都請芬利親自審。",
+          "reaction": "芬利環視房間。芬利｜既然時間已經不夠了，我們可以再發明一個最忙的人。"
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "R01",
+      "condition": "A+C",
+      "result": "成功",
+      "reaction": "旁白｜課開成了，研究室也收到可用的次日時段。庫管與講師以後在同一塊板交接。"
+    },
+    {
+      "id": "R02",
+      "condition": "B+R",
+      "result": "成功",
+      "reaction": "旁白｜觀測如期完成。輪替教室由講師接手，學生最後還是把當日習作交齊。"
+    },
+    {
+      "id": "R03",
+      "condition": "其餘",
+      "result": "未完成",
+      "reaction": "旁白｜至少一個必要時段沒能接上。芬利留下一張承辦名冊，明早仍要再跑一趟。"
+    }
+  ],
+  "resolution_matrix": [
+    {
+      "C01": "C",
+      "C02": "A",
+      "result": "成功",
+      "ending_id": "R01",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "C",
+      "C02": "B",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "C",
+      "C02": "C",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "R",
+      "C02": "A",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "R",
+      "C02": "B",
+      "result": "成功",
+      "ending_id": "R02",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "R",
+      "C02": "C",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "N",
+      "C02": "A",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "N",
+      "C02": "B",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "N",
+      "C02": "C",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    }
+  ],
+  "cg_ids": [
+    "F-R01-SC01-CG01",
+    "F-R01-SC01-CG02",
+    "F-R01-SC02-CG01",
+    "F-R01-SC02-CG02",
+    "F-R01-SC03-CG01",
+    "F-R01-SC03-CG02",
+    "F-R01-SC04-CG01",
+    "F-R01-SC04-CG02"
+  ],
+  "eligible_episodes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "min_episode": 4,
+  "max_episode": 9,
+  "allow_interlude": false,
+  "pending_invitation_expires_after_episode": 9,
+  "finish_before_episode_transition": true
+}

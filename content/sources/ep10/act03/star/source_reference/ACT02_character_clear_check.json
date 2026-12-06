@@ -1,0 +1,196 @@
+{
+  "version": "1.1",
+  "scope": "EP10_STAR_ACT02_READ_ONLY",
+  "source": "existing save authoritative CLEAR; random ACT events only through existing official ledger/aggregation",
+  "snapshot": "read once at ACT02 entry, on resume reuse persisted scene-local context or reconstruct same authoritative entry state; no new gameplay score",
+  "mapping_required": {
+    "A": [
+      "ALINDA_CLEAR",
+      7
+    ],
+    "F": [
+      "FINLEY_CLEAR",
+      10
+    ],
+    "T": [
+      "TAMARA_CLEAR",
+      6
+    ],
+    "S": [
+      "SHALIA_CLEAR",
+      6
+    ]
+  },
+  "mapping_note": "candidate keys; inspect repo schema; missing/invalid values UNKNOWN, never coerce to zero. If verified existing ledger instead of totals, use canonical unique event milestone IDs and existing weights; no arbitrary +1 or clamping. Never add random events again to a total. Event counts separate from CLEAR.",
+  "tiers": {
+    "A": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        7
+      ]
+    },
+    "F": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        5
+      ],
+      "CORE": [
+        6,
+        10
+      ]
+    },
+    "T": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        6
+      ]
+    },
+    "S": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        6
+      ]
+    }
+  },
+  "variants": {
+    "S": {
+      "ZERO": "莎莉雅｜軍務方面，我會照職責辦好。至於地方領主的事，殿下還是直接找他們吧。\n奧莉薇雅｜不方便幫我先打聲招呼嗎？\n莎莉雅｜我們以前也沒建立那種安排啊。妳若要他們承擔新的責任，得自己去談。",
+      "WEAK": "莎莉雅｜我可以幫妳問問幾個人，不過先說好，我可不能替他們答應。\n奧莉薇雅｜嗯，有消息就好。",
+      "STABLE": "莎莉雅｜之前那條聯絡管道還在，我會先問問各地的缺口。妳把正式安排準備好就行。\n奧莉薇雅｜那就麻煩妳啦。",
+      "CORE": "莎莉雅｜幾個領主已經習慣把消息送到我這裡，我會把能做跟不能做的整理給妳。別又臨時加東西喔。\n奧莉薇雅｜妳對我真有信心。\n莎莉雅｜就是太了解妳了才擔心啊。",
+      "UNKNOWN": "莎莉雅｜地方上的情況還得核對。我不先替別人答應。"
+    },
+    "T": {
+      "ZERO": "塔馬拉｜正式命令送過來，我們自然會處理。\n奧莉薇雅｜不能先準備一下嗎？\n塔馬拉｜我們有自己的值勤表，也沒有事先約好的調度方式。妳光跟我說一聲，下面的人怎麼知道要聽誰的？",
+      "WEAK": "塔馬拉｜我可以先安排聯絡人啦。不過其他部門出了問題，妳得自己想辦法。",
+      "STABLE": "塔馬拉｜人員跟物資的窗口都還在，正式文件送來就能核對。\n奧莉薇雅｜這樣就省事多了。",
+      "CORE": "塔馬拉｜照以前的安排先核對就行，連臨時改主意的備案也能用。\n奧莉薇雅｜妳怎麼知道我會改主意？\n塔馬拉｜工作這麼久，這點經驗總有吧。",
+      "UNKNOWN": "塔馬拉｜我得先核對目前可用的人手，現在不方便多做承諾。"
+    },
+    "A": {
+      "ZERO": "艾琳達｜目前仍由第六騎士團依職責處理。感謝殿下關心。\n奧莉薇雅｜如果有需要，可以直接來找我呀。\n艾琳達｜我會依照正式程序提出請求。之前並沒有其他約定，我也不能替領民擅自承諾。",
+      "WEAK": "艾琳達｜我知道殿下最近很忙。領地的事情，我會先自己處理；若超過權限，再送正式請求。\n奧莉薇雅｜好，有需要記得說。",
+      "STABLE": "艾琳達｜先前建立的聯絡還能使用。有幾件地方事務，我希望先聽聽您的意見。\n奧莉薇雅｜好啊，我們找個不吵的時間。",
+      "CORE": "艾琳達｜父親最近有些事想交代給我。等處理完，我想再和您談談領地的安排。\n奧莉薇雅｜這麼正式？\n艾琳達｜呃……我是不是應該先預約？\n奧莉薇雅｜不用啦，直接來就好。",
+      "UNKNOWN": "艾琳達｜具體安排還需要核對，我會循原有程序回報。"
+    },
+    "F": {
+      "ZERO": "奧莉薇雅｜學院的事情，你應該很清楚吧？\n芬利｜比您知道的多一些。不過替王室處理學院事務，需要相應的合作安排。\n奧莉薇雅｜你不能先幫我看看嗎？\n芬利｜我可以提供職務內的資料。至於各學派願意交出多少資訊，您不能只靠我一句話。您也不是學院唯一需要考慮的人。",
+      "WEAK": "芬利｜明天恐怕得麻煩您親自參與不少事情。既有合作還不足以涵蓋所有學派。\n奧莉薇雅｜至少先把你能確認的資料整理一下吧。",
+      "STABLE": "芬利｜我已整理目前能確認的學派關係。至少明天不需要從每一個名字重新問起。",
+      "CORE": "奧莉薇雅｜所以明天很麻煩？\n芬利｜對其他人來說，是滿麻煩的。\n奧莉薇雅｜對你呢？\n芬利｜我有一部分能用的聯絡管道。剩下的，要看我們明天怎麼處理。\n奧莉薇雅｜你什麼時候變得這麼勤勞了？\n芬利｜自從我發現重新解釋同一件事，比先整理資料更累之後。",
+      "UNKNOWN": "芬利｜學院的合作紀錄還需要核對，不能先假設各方都能配合。"
+    }
+  },
+  "summary": {
+    "intro": "芬利｜願意向您敬酒的人，跟願意替您承擔責任的人，是兩回事。",
+    "per_zero": {
+      "A": "芬利｜第六團會守它的領地，但我們沒有一條能額外協調邊境責任的管道。到了需要他們出面時，光是王命未必夠用。",
+      "F": "芬利｜學院與行政資訊並不會因為王室需要就自動匯集。若您一直沒建立合作，將來可能連自己的命令出了什麼問題都不會知道。",
+      "T": "芬利｜王都的人手與命令窗口沒有形成額外的協作。命令可以寫得很好看，送不到現場就沒有用。",
+      "S": "芬利｜第三團履行軍務，並不等於地方領主願意承擔您的政策。若沒有地方支持，王室的承諾便很難落地。"
+    },
+    "per_weak": {
+      "A": "芬利｜第六團的合作仍有限，別把一次接觸當成長久的承諾。",
+      "F": "芬利｜學院的合作還不夠深入，部分資訊仍得您親自核對。",
+      "T": "芬利｜王都已有聯絡窗口，但還不足以讓不同部門一起行動。",
+      "S": "芬利｜地方願意聽我們說話，不一定願意一起承擔成本。"
+    },
+    "aggregate": {
+      "MULTI_ZERO": [
+        "奧莉薇雅｜……有這麼糟嗎？",
+        "芬利｜至少兩處沒有建立能承擔責任的支柱。如果一直這樣，坐上那個位置也不會讓它們自己出現。"
+      ],
+      "SINGLE_ZERO": [
+        "奧莉薇雅｜這個缺口得想辦法處理。",
+        "芬利｜是啊，否則即使其他人都支持您，也未必能讓那一部分王權正常運作。"
+      ],
+      "ALL_WEAK": [
+        "芬利｜每個人都願意做一點事，但沒有一方願意多扛責任。",
+        "奧莉薇雅｜那我這個攝政倒是挺多餘的。",
+        "芬利｜如果王室只剩您這個名字，確實不值得慶祝。"
+      ],
+      "SOME_WEAK": [
+        "芬利｜這些合作不是沒有，只是還不足以承受更大的責任。",
+        "奧莉薇雅｜那就看看接下來還有什麼能做的吧。"
+      ],
+      "STABLE": [
+        "芬利｜看來即使您明天不來辦公，部分事務也能正常運作。",
+        "奧莉薇雅｜真的？那我明天休假。",
+        "芬利｜我只是形容一下。",
+        "奧莉薇雅｜話都說出口了，不可以反悔喔。",
+        "芬利｜……我收回剛才的評價。"
+      ],
+      "UNKNOWN": [
+        "芬利｜有些合作紀錄尚未核對完整，我不會用缺頁判定誰沒有合作。"
+      ]
+    },
+    "reverse_hint": [
+      "芬利｜有一處缺口，或許我能在授權範圍內暫時補上部分工作。",
+      "奧莉薇雅｜部分？",
+      "芬利｜學院的網絡不是騎士團，也不是地方領主。能補的終究有限。"
+    ],
+    "seal_missing_hint": [
+      "芬利｜至於能不能代表王室協調更多事務，還得等授權確認。"
+    ],
+    "close": [
+      "芬利｜若還有可處理的合作事項，就趁正式登基之前確認。已經錯過的事，不能靠今晚幾句話變成完成。",
+      "奧莉薇雅｜嗯，我知道了。"
+    ]
+  },
+  "evaluation_order": "If any unknown: emit known per-role gaps, UNKNOWN aggregate; do not infer total zeros/reverse. Otherwise emit each zero and weak once in A,F,T,S order; then aggregate priority MULTI_ZERO>SINGLE_ZERO>ALL_WEAK>SOME_WEAK>STABLE. For single zero of A/T/S, F>=6, seal true only: append reverse_hint. If same but seal false: append seal_missing_hint. Never select ending, never award points.",
+  "ending_risk_dev_only": {
+    "A=0": "XX / XVII reversed candidate",
+    "F=0": "IX",
+    "T=0": "XIX / XIX reversed candidate",
+    "S=0": "X / V reversed candidate",
+    "two_or_more_zero": "I",
+    "all_1_to_2": "XXI candidate subject to other gates",
+    "A>=4": "only a historical XI gate reference; separate Nils outcome and final gates required"
+  },
+  "writes": []
+}

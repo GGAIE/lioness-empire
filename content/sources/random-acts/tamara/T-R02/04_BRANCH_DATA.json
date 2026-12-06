@@ -1,0 +1,168 @@
+{
+  "event_id": "T-R02",
+  "title": "空崗事件",
+  "character": "T",
+  "eligible_window": "EP04～EP09（含首尾），塔馬拉仍可調度王都常規班表，須在正常交班轉場",
+  "version": "1.1-draft",
+  "choices": [
+    {
+      "id": "C01",
+      "scene": 2,
+      "prompt": "先怎麼穩住？",
+      "options": [
+        {
+          "id": "A",
+          "text": "派預備員補空崗，讓原接車人留原位。",
+          "reaction": "預備員領到明確的交還時間，接車人照常去候車。〔記錄：已補崗〕"
+        },
+        {
+          "id": "B",
+          "text": "請相鄰值班員短暫代看，延後非急件查驗。",
+          "reaction": "塔馬拉先確認急件通道和代看期限，再自己簽延後通知。〔記錄：已補崗〕"
+        },
+        {
+          "id": "C",
+          "text": "等原班回來再說。",
+          "reaction": "下一輛藥車在門外停住，車夫無法完成交接。〔記錄：未補崗〕"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "scene": 2,
+      "prompt": "用哪個方式查原因？",
+      "options": [
+        {
+          "id": "D",
+          "text": "把兩張調令調來比對。",
+          "reaction": "兩份調令都有效，其中一份竟又把原班派去接一趟急件。〔記錄：已查明〕"
+        },
+        {
+          "id": "E",
+          "text": "聽原班與接令文書當面對一次時間。",
+          "reaction": "原班與文書說出相同簽收時間，塔馬拉找出兩邊各自登記造成的重疊。〔記錄：已查明〕"
+        },
+        {
+          "id": "F",
+          "text": "先把原班名字圈起來。",
+          "reaction": "名單上有了紅圈，調令仍舊各走各的。〔記錄：未查明〕"
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "R01",
+      "condition": "A/B+D/E",
+      "result": "成功",
+      "reaction": "旁白｜藥車依約進城。下一次交班時，原班把兩份舊令指給接手的人看，新的班簿上只有一個去處。"
+    },
+    {
+      "id": "R02",
+      "condition": "A/B+F 或 C+D/E",
+      "result": "未完成",
+      "reaction": "旁白｜當晚的崗與調令只救回了一頭。塔馬拉留下同一本簿，等另一頭的人補完交接。"
+    },
+    {
+      "id": "R03",
+      "condition": "C+F",
+      "result": "未完成",
+      "reaction": "旁白｜藥車錯過交接，圈了人名的班簿也回答不了為什麼。奧莉薇雅留下來和塔馬拉等下一班。"
+    }
+  ],
+  "resolution_matrix": [
+    {
+      "C01": "A",
+      "C02": "D",
+      "result": "成功",
+      "ending_id": "R01",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "A",
+      "C02": "E",
+      "result": "成功",
+      "ending_id": "R01",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "A",
+      "C02": "F",
+      "result": "未完成",
+      "ending_id": "R02",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "B",
+      "C02": "D",
+      "result": "成功",
+      "ending_id": "R01",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "B",
+      "C02": "E",
+      "result": "成功",
+      "ending_id": "R01",
+      "completion_delta": 1,
+      "clear_delta_before_cap": 1
+    },
+    {
+      "C01": "B",
+      "C02": "F",
+      "result": "未完成",
+      "ending_id": "R02",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "C",
+      "C02": "D",
+      "result": "未完成",
+      "ending_id": "R02",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "C",
+      "C02": "E",
+      "result": "未完成",
+      "ending_id": "R02",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    },
+    {
+      "C01": "C",
+      "C02": "F",
+      "result": "未完成",
+      "ending_id": "R03",
+      "completion_delta": 0,
+      "clear_delta_before_cap": 0
+    }
+  ],
+  "cg_ids": [
+    "T-R02-SC01-CG01",
+    "T-R02-SC01-CG02",
+    "T-R02-SC02-CG01",
+    "T-R02-SC02-CG02",
+    "T-R02-SC03-CG01",
+    "T-R02-SC03-CG02"
+  ],
+  "eligible_episodes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "min_episode": 4,
+  "max_episode": 9,
+  "allow_interlude": false,
+  "pending_invitation_expires_after_episode": 9,
+  "finish_before_episode_transition": true
+}

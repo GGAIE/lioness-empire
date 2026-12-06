@@ -101,7 +101,7 @@ test('free reading can directly select Star ACT02 and reset a paid choice in its
   const frame = page.locator('.game-frame');
   await expect(frame).toHaveAttribute('data-scene-id', prefix + 'SC02');
   await expect(page.getByRole('navigation', { name: '遊戲選單' })).toContainText(
-    '自由閱讀 · 神聖線'
+    '自由閱讀 · 星星線'
   );
   const q = story.scenes[prefix + 'SC02'].choices[0].text,
     choice = page.getByRole('button', { name: q });

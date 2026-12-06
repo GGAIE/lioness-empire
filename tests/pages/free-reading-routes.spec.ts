@@ -126,7 +126,7 @@ test('opens Star directly in free reading before any Sacred campaign decision', 
     'EP10_STAR_ACT01_SC01'
   );
   await expect(page.getByRole('navigation', { name: '遊戲選單' })).toContainText(
-    '自由閱讀 · 神聖線'
+    '自由閱讀 · 星星線'
   );
   await expect(page.getByRole('alertdialog')).toHaveCount(0);
   await page.getByRole('button', { name: '返回標題' }).click();

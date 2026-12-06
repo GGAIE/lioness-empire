@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.35.0-ep10-star-act02.reader-v1",
+  "version": "0.37.0-ep10-act03.reader-v1",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -341,6 +341,13 @@
       "libraryOnly": true,
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/endings/chapter.json"
+    },
+    {
+      "id": "RANDOM_ACTS",
+      "title": "角色隨機事件",
+      "libraryOnly": true,
+      "status": "DRAFT_AVAILABLE",
+      "file": "episodes/random-acts/chapter.json"
     }
   ],
   "flags": {
@@ -1987,11 +1994,1086 @@
     "EP10_CHARIOT_HEBE_FAMILY_INTERVENTION": {
       "initial": false,
       "description": "赫碧已透過家族出面完成協調。"
+    },
+    "RANDOM_A_R01_C01": {
+      "initial": "UNSET",
+      "description": "A-R01 事件內部選擇。"
+    },
+    "RANDOM_A_R01_C02": {
+      "initial": "UNSET",
+      "description": "A-R01 事件內部選擇。"
+    },
+    "RANDOM_A_R02_C01": {
+      "initial": "UNSET",
+      "description": "A-R02 事件內部選擇。"
+    },
+    "RANDOM_A_R02_C02": {
+      "initial": "UNSET",
+      "description": "A-R02 事件內部選擇。"
+    },
+    "RANDOM_A_R03_C01": {
+      "initial": "UNSET",
+      "description": "A-R03 事件內部選擇。"
+    },
+    "RANDOM_A_R03_C02": {
+      "initial": "UNSET",
+      "description": "A-R03 事件內部選擇。"
+    },
+    "RANDOM_F_R01_C01": {
+      "initial": "UNSET",
+      "description": "F-R01 事件內部選擇。"
+    },
+    "RANDOM_F_R01_C02": {
+      "initial": "UNSET",
+      "description": "F-R01 事件內部選擇。"
+    },
+    "RANDOM_F_R02_C01": {
+      "initial": "UNSET",
+      "description": "F-R02 事件內部選擇。"
+    },
+    "RANDOM_F_R02_C02": {
+      "initial": "UNSET",
+      "description": "F-R02 事件內部選擇。"
+    },
+    "RANDOM_F_R03_C01": {
+      "initial": "UNSET",
+      "description": "F-R03 事件內部選擇。"
+    },
+    "RANDOM_F_R03_C02": {
+      "initial": "UNSET",
+      "description": "F-R03 事件內部選擇。"
+    },
+    "RANDOM_F_R04_C01": {
+      "initial": "UNSET",
+      "description": "F-R04 事件內部選擇。"
+    },
+    "RANDOM_F_R04_C02": {
+      "initial": "UNSET",
+      "description": "F-R04 事件內部選擇。"
+    },
+    "RANDOM_T_R01_C01": {
+      "initial": "UNSET",
+      "description": "T-R01 事件內部選擇。"
+    },
+    "RANDOM_T_R01_C02": {
+      "initial": "UNSET",
+      "description": "T-R01 事件內部選擇。"
+    },
+    "RANDOM_T_R02_C01": {
+      "initial": "UNSET",
+      "description": "T-R02 事件內部選擇。"
+    },
+    "RANDOM_T_R02_C02": {
+      "initial": "UNSET",
+      "description": "T-R02 事件內部選擇。"
+    },
+    "RANDOM_T_R03_C01": {
+      "initial": "UNSET",
+      "description": "T-R03 事件內部選擇。"
+    },
+    "RANDOM_T_R03_C02": {
+      "initial": "UNSET",
+      "description": "T-R03 事件內部選擇。"
+    },
+    "RANDOM_S_R01_C01": {
+      "initial": "UNSET",
+      "description": "S-R01 事件內部選擇。"
+    },
+    "RANDOM_S_R01_C02": {
+      "initial": "UNSET",
+      "description": "S-R01 事件內部選擇。"
+    },
+    "RANDOM_S_R02_C01": {
+      "initial": "UNSET",
+      "description": "S-R02 事件內部選擇。"
+    },
+    "RANDOM_S_R02_C02": {
+      "initial": "UNSET",
+      "description": "S-R02 事件內部選擇。"
+    },
+    "EP10_TOWER_ACT02_BRANCH": {
+      "initial": "UNSET",
+      "description": "高塔線第二幕確定分支"
+    },
+    "EP10_TOWER_ACT02_S": {
+      "initial": 0,
+      "description": "入幕莎莉雅 CLEAR 快照"
+    },
+    "EP10_TOWER_ACT02_F": {
+      "initial": 0,
+      "description": "入幕芬利 CLEAR 快照"
+    },
+    "TOWER_DELAY_SOURCE": {
+      "initial": "UNSET",
+      "description": "高塔線延緩敵軍的來源"
+    },
+    "TOWER_DELAY_SECURED": {
+      "initial": false,
+      "description": "已爭取撤離時間"
+    },
+    "SHALIA_SACRIFICE": {
+      "initial": false,
+      "description": "莎莉雅已在東方戰死"
+    },
+    "OLIVIA_CAPTURED": {
+      "initial": false,
+      "description": "奧莉薇雅被索爾瑪俘虜"
+    },
+    "DEATH_END_REASON": {
+      "initial": "UNSET",
+      "description": "直接死神結局原因"
+    },
+    "EP10_TOWER_ACT02_XIII_COMMITTED": {
+      "initial": false,
+      "description": "門關上後正式結算 XIII"
+    },
+    "EP_INTERLUDE_EAST_ALARM_TOWER_AUTONOMOUS_INTERCEPT": {
+      "initial": false,
+      "description": "莎莉雅未受正式增援令而自主攔截"
+    },
+    "EP10_CHARIOT_M03_01_PICK": {
+      "initial": "UNSET",
+      "description": "戰車線第三幕已存活的談判選擇 M03-01"
+    },
+    "EP10_CHARIOT_M03_02_PICK": {
+      "initial": "UNSET",
+      "description": "戰車線第三幕已存活的談判選擇 M03-02"
+    },
+    "EP10_CHARIOT_M03_03_PICK": {
+      "initial": "UNSET",
+      "description": "戰車線第三幕已存活的談判選擇 M03-03"
+    },
+    "EP10_CHARIOT_ANTI_CENTRALIZATION_PLEDGE": {
+      "initial": false,
+      "description": "第三幕奧莉薇雅與四位大領主實際議定維持地方治理。"
+    },
+    "EP10_CHARIOT_GREAT_LORDS_SUPPORT": {
+      "initial": false,
+      "description": "四位大領主有條件政治支持，非全國效忠。"
+    },
+    "STAR_EP10_FINLEY_RESOLUTION": {
+      "initial": "UNSET",
+      "description": "星星線第三幕芬利協調結果。"
+    },
+    "STAR_EP10_FINLEY_CLEAR": {
+      "initial": false,
+      "description": "星星線第三幕協調成功的一次性 CLEAR 收據。"
+    },
+    "STAR_MAGIC_SEATS_RESOLVED": {
+      "initial": false,
+      "description": "星星線第三幕協調實際完結。"
+    },
+    "EP10_STAR_ACT03_F_SNAPSHOT": {
+      "initial": -1,
+      "description": "星星線第三幕入幕芬利 CLEAR 快照。"
+    },
+    "EP10_STAR_ACT03_GRAVITZ": {
+      "initial": "UNSET",
+      "description": "第三幕各學派實際協調狀態：gravitz"
+    },
+    "EP10_STAR_ACT03_HEBI": {
+      "initial": "UNSET",
+      "description": "第三幕各學派實際協調狀態：hebi"
+    },
+    "EP10_STAR_ACT03_OTHER": {
+      "initial": "UNSET",
+      "description": "第三幕各學派實際協調狀態：other"
+    },
+    "EP10_TOWER_ACT03_A_SNAPSHOT": {
+      "initial": -1,
+      "description": "高塔線第三幕 SC03 完成時艾琳達 CLEAR 快照。"
+    },
+    "TOWER_RECEPTION": {
+      "initial": "UNSET",
+      "description": "高塔線第三幕接應安排。"
+    },
+    "TOWER_PLANNED_DEST": {
+      "initial": "UNSET",
+      "description": "高塔線預定撤離地點，未代表抵達。"
+    },
+    "EP10_TOWER_GERHARD_DEAD": {
+      "initial": false,
+      "description": "高塔線已收到格哈德死訊。"
+    },
+    "EP10_TOWER_ACT03_ELVIR_REMAINS_KING": {
+      "initial": false,
+      "description": "高塔線父王仍在位，未傳位。"
+    },
+    "EP10_TOWER_ACT03_OLIVIA_REMAINS_REGENT": {
+      "initial": false,
+      "description": "高塔線奧莉薇雅仍為攝政。"
+    },
+    "EP10_TOWER_ACT03_AIRSHIP_EXPECTED": {
+      "initial": "UNSET",
+      "description": "高塔線飛船預定抵達時間，尚未抵達。"
     }
   },
   "migrations": {
     "DEMO_OLD_START": "DEMO_ACT01_SC01"
   },
+  "randomActs": [
+    {
+      "id": "A-R01",
+      "title": "辛薩爾盜賊團事件",
+      "character": "alinda",
+      "entry": "RANDOM_A_R01_SC01",
+      "end": "RANDOM_A_R01_SC04",
+      "anchors": [
+        "EP04_ACT03_SC02_COMMON",
+        "EP06_ACT02_SC04_COMMON"
+      ],
+      "choices": [
+        "RANDOM_A_R01_C01",
+        "RANDOM_A_R01_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "M",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "M",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "M",
+          "second": "C",
+          "ending": "R04",
+          "success": false
+        },
+        {
+          "first": "W",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "W",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "W",
+          "second": "C",
+          "ending": "R04",
+          "success": false
+        },
+        {
+          "first": "P",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "P",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "P",
+          "second": "C",
+          "ending": "R04",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "A-R02",
+      "title": "阿洛尼斯家族的矛盾",
+      "character": "alinda",
+      "entry": "RANDOM_A_R02_SC01",
+      "end": "RANDOM_A_R02_SC04",
+      "anchors": [
+        "EP04_ACT03_SC02_COMMON",
+        "EP06_ACT02_SC05"
+      ],
+      "choices": [
+        "RANDOM_A_R02_C01",
+        "RANDOM_A_R02_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "H",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "H",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "H",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "C",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "C",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "C",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "A-R03",
+      "title": "卡森・羅伯卡特事件",
+      "character": "alinda",
+      "entry": "RANDOM_A_R03_SC01",
+      "end": "RANDOM_A_R03_SC03_C02_COMMON",
+      "anchors": [
+        "EP07_ACT05_SC01_W_A",
+        "EP08_ACT03_SC05_W_F10_COMMON",
+        "EP09_ACT03_SC07_S_C_F12_COMMON"
+      ],
+      "choices": [
+        "RANDOM_A_R03_C01",
+        "RANDOM_A_R03_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "T",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "T",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "T",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "R",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "F-R01",
+      "title": "魔法學院一團亂",
+      "character": "finley",
+      "entry": "RANDOM_F_R01_SC01",
+      "end": "RANDOM_F_R01_SC04",
+      "anchors": [
+        "EP05_ACT04_SC02_C1_COMMON",
+        "EP08_ACT05_SC04_W_ACADEMY_F13_COMMON"
+      ],
+      "choices": [
+        "RANDOM_F_R01_C01",
+        "RANDOM_F_R01_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "C",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "C",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "C",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "R",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "F-R02",
+      "title": "魔法學院廢塔事件",
+      "character": "finley",
+      "entry": "RANDOM_F_R02_SC01",
+      "end": "RANDOM_F_R02_SC04",
+      "anchors": [
+        "EP08_ACT05_SC04_W_ACADEMY_F13_COMMON",
+        "EP08_ACT05_SC05_W_ACADEMY_F15_COMMON"
+      ],
+      "choices": [
+        "RANDOM_F_R02_C01",
+        "RANDOM_F_R02_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "R",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "R",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "P",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "P",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "P",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "F-R03",
+      "title": "地脈研究節點",
+      "character": "finley",
+      "entry": "RANDOM_F_R03_SC01",
+      "end": "RANDOM_F_R03_SC04",
+      "anchors": [
+        "EP07_ACT03_SC06_S_C09_COMMON",
+        "EP07_ACT03_SC07_W_W10_COMMON",
+        "EP08_ACT05_SC05_W_ACADEMY_F15_COMMON"
+      ],
+      "choices": [
+        "RANDOM_F_R03_C01",
+        "RANDOM_F_R03_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "B",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "B",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "B",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "O",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "O",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "O",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "F-R04",
+      "title": "墮落者綱要事件",
+      "character": "finley",
+      "entry": "RANDOM_F_R04_SC01",
+      "end": "RANDOM_F_R04_SC04",
+      "anchors": [
+        "EP06_ACT03_SC04_FLAVOR_06A_COMMON",
+        "EP08_ACT05_SC05_W_ACADEMY_F15_COMMON"
+      ],
+      "choices": [
+        "RANDOM_F_R04_C01",
+        "RANDOM_F_R04_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "P",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "P",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "P",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "R",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "T-R01",
+      "title": "城防民兵請求",
+      "character": "tamara",
+      "entry": "RANDOM_T_R01_SC01",
+      "end": "RANDOM_T_R01_SC04",
+      "anchors": [
+        "EP04_ACT03_SC05",
+        "EP04_ACT04_SC05",
+        "EP06_ACT04_SC03_T2_A",
+        "EP06_ACT04_SC03_T2_B"
+      ],
+      "choices": [
+        "RANDOM_T_R01_C01",
+        "RANDOM_T_R01_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "I",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "I",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "I",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "R",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "R",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "T-R02",
+      "title": "空崗事件",
+      "character": "tamara",
+      "entry": "RANDOM_T_R02_SC01",
+      "end": "RANDOM_T_R02_SC03",
+      "anchors": [
+        "EP04_ACT04_SC05",
+        "EP06_ACT04_SC03_T2_A",
+        "EP06_ACT04_SC03_T2_B"
+      ],
+      "choices": [
+        "RANDOM_T_R02_C01",
+        "RANDOM_T_R02_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "A",
+          "second": "D",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "A",
+          "second": "E",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "A",
+          "second": "F",
+          "ending": "R02",
+          "success": false
+        },
+        {
+          "first": "B",
+          "second": "D",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "B",
+          "second": "E",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "B",
+          "second": "F",
+          "ending": "R02",
+          "success": false
+        },
+        {
+          "first": "C",
+          "second": "D",
+          "ending": "R02",
+          "success": false
+        },
+        {
+          "first": "C",
+          "second": "E",
+          "ending": "R02",
+          "success": false
+        },
+        {
+          "first": "C",
+          "second": "F",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "T-R03",
+      "title": "商業使節事件",
+      "character": "tamara",
+      "entry": "RANDOM_T_R03_SC01",
+      "end": "RANDOM_T_R03_SC04",
+      "anchors": [
+        "EP09_ACT03_SC04_S_A_F04_COMMON",
+        "EP09_ACT04_SC06_W_F25_COMMON"
+      ],
+      "choices": [
+        "RANDOM_T_R03_C01",
+        "RANDOM_T_R03_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "D",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "D",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "D",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "P",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "P",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "P",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "S-R01",
+      "title": "馬爾卡教派事件",
+      "character": "shalia",
+      "entry": "RANDOM_S_R01_SC01",
+      "end": "RANDOM_S_R01_SC04",
+      "anchors": [
+        "EP04_ACT04_SC04",
+        "EP05_ACT05_SC04_ACCEPT",
+        "EP06_ACT04_SC02_T_A",
+        "EP06_ACT04_SC02_F_A"
+      ],
+      "choices": [
+        "RANDOM_S_R01_C01",
+        "RANDOM_S_R01_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "B",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "B",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "B",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "W",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "W",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "W",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "F",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "F",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "F",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": "S-R02",
+      "title": "紅色薔薇十字會事件",
+      "character": "shalia",
+      "entry": "RANDOM_S_R02_SC01",
+      "end": "RANDOM_S_R02_SC04",
+      "anchors": [
+        "EP04_ACT04_SC04",
+        "EP05_ACT05_SC04_ACCEPT",
+        "EP06_ACT04_SC02_T_A",
+        "EP06_ACT04_SC02_F_A"
+      ],
+      "choices": [
+        "RANDOM_S_R02_C01",
+        "RANDOM_S_R02_C02"
+      ],
+      "outcomes": [
+        {
+          "first": "G",
+          "second": "A",
+          "ending": "R01",
+          "success": true
+        },
+        {
+          "first": "G",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "G",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "L",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "L",
+          "second": "B",
+          "ending": "R02",
+          "success": true
+        },
+        {
+          "first": "L",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "A",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "B",
+          "ending": "R03",
+          "success": false
+        },
+        {
+          "first": "N",
+          "second": "C",
+          "ending": "R03",
+          "success": false
+        }
+      ]
+    }
+  ],
   "resourceExhaustionEnding": {
     "scene": "ENDING-VI-TREATY",
     "ending": "ARCANA_06",

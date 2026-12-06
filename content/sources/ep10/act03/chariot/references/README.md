@@ -1,0 +1,2 @@
+# Kara reference
+Kara_Kazimir_Approved_Reference.jpeg is the exact user-provided visual sheet, including front/side/back, expressions, armor details, weapon, crest and palette. Use as image reference on every CG whose cast includes 卡拉. Do not reproduce the reference sheet as event artwork. The full canonical name is Kara Ilse Kazimir; short name on image is Kara Kazimir. Other characters require existing approved references, not included here.

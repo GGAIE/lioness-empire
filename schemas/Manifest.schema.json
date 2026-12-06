@@ -287,6 +287,97 @@
         "type": "string"
       }
     },
+    "randomActs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[AFTS]-R\\d{2}$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "character": {
+            "type": "string",
+            "enum": [
+              "alinda",
+              "finley",
+              "tamara",
+              "shalia"
+            ]
+          },
+          "entry": {
+            "type": "string"
+          },
+          "end": {
+            "type": "string"
+          },
+          "anchors": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "choices": {
+            "type": "array",
+            "items": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "additionalItems": false,
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "outcomes": {
+            "minItems": 9,
+            "maxItems": 9,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "first": {
+                  "type": "string"
+                },
+                "second": {
+                  "type": "string"
+                },
+                "ending": {
+                  "type": "string"
+                },
+                "success": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "first",
+                "second",
+                "ending",
+                "success"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "character",
+          "entry",
+          "end",
+          "anchors",
+          "choices",
+          "outcomes"
+        ],
+        "additionalProperties": false
+      }
+    },
     "resourceExhaustionEnding": {
       "type": "object",
       "properties": {

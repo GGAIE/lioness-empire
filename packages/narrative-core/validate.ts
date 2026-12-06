@@ -80,6 +80,12 @@ export function validateStory(story: Story) {
       ref(item.cg, 'cg|background');
     }
     if (scene.availableWhen) check(scene.availableWhen, scene.id);
+    if (scene.nextWhen) check(scene.nextWhen, scene.id);
+    if (
+      scene.entryClearSnapshot &&
+      story.manifest.flags[scene.entryClearSnapshot.flag]?.initial !== -1
+    )
+      errors.push(scene.id + ': entry CLEAR snapshot requires a declared -1 sentinel');
     if (scene.conditionalNext) {
       check(scene.conditionalNext.when, scene.id);
       if (!story.scenes[scene.conditionalNext.next])
@@ -107,6 +113,7 @@ export function validateStory(story: Story) {
           target.next,
           target.completion?.nextSceneId,
           target.completion?.alternateNext?.next,
+          ...(target.completion?.nextVariants ?? []).map((v) => v.next),
           ...target.choices.map((c) => c.next),
         ].some((next) => !!next && returns(next));
       };
@@ -182,19 +189,21 @@ export function validateStory(story: Story) {
       const target = story.scenes[scene.completion.nextSceneId];
       if (
         !target ||
-        target.chapter !== scene.completion.nextChapterId ||
+        target.chapter !== scene.completion?.nextChapterId ||
         (target.status === 'DEMO_ONLY') !== (scene.status === 'DEMO_ONLY')
       )
         errors.push(`${scene.id}: invalid completion target`);
     }
-    if (scene.completion?.alternateNext) {
-      const alternative = scene.completion.alternateNext;
+    for (const alternative of [
+      ...(scene.completion?.alternateNext ? [scene.completion.alternateNext] : []),
+      ...(scene.completion?.nextVariants ?? []),
+    ]) {
       check(alternative.when, scene.id);
       const target = story.scenes[alternative.next];
       if (
-        !scene.completion.nextSceneId ||
+        !scene.completion?.nextSceneId ||
         !target ||
-        target.chapter !== scene.completion.nextChapterId ||
+        target.chapter !== scene.completion?.nextChapterId ||
         (target.status === 'DEMO_ONLY') !== (scene.status === 'DEMO_ONLY')
       )
         errors.push(`${scene.id}: invalid alternate completion target`);
@@ -214,7 +223,7 @@ export function validateStory(story: Story) {
         errors.push(
           `${scene.id}: exhaustion choice requires a negative settlement and the global ending policy`
         );
-      for (const e of c.effects)
+      for (const e of [...c.effects, ...(c.survivalEffects ?? [])])
         if (
           e.type === 'flag' &&
           (!story.manifest.flags[e.key] ||
@@ -245,6 +254,31 @@ export function validateStory(story: Story) {
         (story.scenes[target].status === 'DEMO_ONLY') !== (scene.status === 'DEMO_ONLY')
       )
         errors.push(`${scene.id}: cross-boundary DEMO/Canon link`);
+  }
+  const randomIds = new Set<string>();
+  for (const e of story.manifest.randomActs ?? []) {
+    if (randomIds.has(e.id)) errors.push('Duplicate random event ' + e.id);
+    randomIds.add(e.id);
+    if (
+      story.scenes[e.entry]?.randomActId !== e.id ||
+      story.scenes[e.end]?.randomActId !== e.id ||
+      !story.scenes[e.end]?.randomActEnd
+    )
+      errors.push('Invalid random event entry/end ' + e.id);
+    for (const anchor of e.anchors) {
+      const origin = story.scenes[anchor];
+      const target =
+        origin?.next ??
+        (origin?.completion?.scope === 'ACT' ? origin.completion.nextSceneId : undefined);
+      const next = target ? story.scenes[target] : undefined;
+      if (!origin || !/^EP0[4-9]$/.test(origin.chapter) || !next || next.chapter !== origin.chapter)
+        errors.push('Invalid contextual anchor ' + e.id + ' ' + anchor);
+    }
+    if (
+      e.choices.some((k) => !story.manifest.flags[k]) ||
+      new Set(e.outcomes.map((x) => x.first + ':' + x.second)).size !== 9
+    )
+      errors.push('Invalid random event decision matrix ' + e.id);
   }
   const priorities = new Set<number>();
   for (const r of story.endings) {
@@ -303,12 +337,14 @@ export function validateStory(story: Story) {
     if (s.conditionalNext) visit(s.conditionalNext.next);
     if (s.completion?.nextSceneId) visit(s.completion.nextSceneId);
     if (s.completion?.alternateNext) visit(s.completion.alternateNext.next);
+    for (const v of s.completion?.nextVariants ?? []) visit(v.next);
     s.choices.forEach((c) => visit(c.next));
   };
   story.manifest.chapters.forEach((c) => {
     if (c.entry) visit(c.entry);
   });
   if (story.manifest.resourceExhaustionEnding) visit(story.manifest.resourceExhaustionEnding.scene);
+  for (const e of story.manifest.randomActs ?? []) visit(e.entry);
   for (const id of Object.keys(story.scenes))
     if (!reached.has(id)) warnings.push(`Unreachable scene ${id}`);
   // Detect scenes with no structural path to an end. Conditional feasibility is checked separately by exploration.

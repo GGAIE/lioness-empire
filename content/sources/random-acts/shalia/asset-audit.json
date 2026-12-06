@@ -1,0 +1,155 @@
+{
+  "archive": "Lioness_Empire_Shalia_Random_Acts_CG_16_1080p_v1.2.zip",
+  "scriptArchive": "Lioness_Empire_Shalia_Random_Acts_Startup_v1.2.zip",
+  "sourceChecksums": {
+    "00_START_HERE.md": "38dfc68e494d24e0c6428893c8914eb1bedd132fe2012b026f4e7634006928e5",
+    "S-R01/01_FULL_SCRIPT.md": "3ed399cde64105237d277cd69c701922cef44814c15950474b9bff334a39bac2",
+    "S-R01/02_CHOICES_AND_RESULTS.md": "9b0a7c224e4a8a65ed47c8f9caa916eba57c4a2532edd74cffa7d5332b8d7df8",
+    "S-R01/03_CG_PROMPTS_EN.md": "101aa27bd89deee38db445fa01560e4d2c23db64b6f9e0d852410ebc10398a7b",
+    "S-R01/04_BRANCH_DATA.json": "770824be3db81dda9f8862cdb4ea52047f05540db67e4e6d80f5706d611b54da",
+    "S-R02/01_FULL_SCRIPT.md": "aae87ec502b935103c17b5e7b67f7a5237c47a11f31efecd0a7b5c0666bdfb60",
+    "S-R02/02_CHOICES_AND_RESULTS.md": "0b77aa060f2bdfcd08424f009b99bb8d0bf68ff8bbf24f872f1a99c019a7e590",
+    "S-R02/03_CG_PROMPTS_EN.md": "d59151e4f81e8da10676a0b61697a27a7754e68d802151abb678626561972ec0",
+    "S-R02/04_BRANCH_DATA.json": "9936a498e7f40957e0e4b5671635eb9fdd0b8e28364b0b1e5eaa94ac568ded40",
+    "CHARACTER_REFERENCES/S1a_Turnarounds.png": "4fbb686de127d6ee5f0ed6384345c6f639945ee39daa661459d9bd043a5c32af",
+    "CHARACTER_REFERENCES/S1a_PROMPT_EN.txt": "53f26315db576332ce6c74f0f4cf6ad66fd1b0815f1fbf6857a0e76e2c6efcc7",
+    "CHARACTER_REFERENCES/S1b_Turnarounds.png": "d7bcb33641d961754a8ef8335bb03fd9769b7809558c34c8bbe143e81b77e016",
+    "CHARACTER_REFERENCES/S1b_PROMPT_EN.txt": "f654feca344ff79f296235815bd82dde6638241619431869760889932a6a8ca9",
+    "CHARACTER_REFERENCES/S2_Turnarounds.png": "59b9467b9b2b6ea5910b595d3c248add1d706db0e9f2300c038f4a4a0b6b0f74",
+    "CHARACTER_REFERENCES/S2_PROMPT_EN.txt": "d9b1b627617bd735f2d9298cd8a5ea82368ebe50ea529dfc36dc4c050b825c0c",
+    "CHARACTER_REFERENCES/00_CHARACTER_INDEX.md": "80d141bd2b87ba4fe0bc3fadd3acfac10720cbd9b58911998c798760381d39d0",
+    "CHARACTER_REFERENCES/CHARACTER_INDEX.json": "1207f676869fd79f27ed4a4a14dff164bc5f0e7d595d06c9dfb5220cc6bd2428",
+    "art-manifest/cg_manifest.csv": "7063ecc7b8b8303690df11c2d69eb839f2d1dadc81c09a6d83800cfb4954b2f3",
+    "art-manifest/README_疊加說明.txt": "8b37b5d37860156b2f33457583be7160f02e4e8ab500ce60de0bd249e1eddba6"
+  },
+  "images": [
+    {
+      "id": "S-R01-SC01-CG01",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc01-cg01.png",
+      "sha256": "7ab04a6cd722a7b76049f11321c9301d7efc099185446d70186572266d507dc7",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R01-SC01-CG02",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc01-cg02.png",
+      "sha256": "4ebc62bd788c5c77dc7b785bfd3b70bfcfd3e8dfefcb780c0d8a6f30578c2ac5",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R01-SC02-CG01",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc02-cg01.png",
+      "sha256": "56928c8f9b43a419bbf14c6917fe3ec0acc16e19770fba7385feb6a7caadecfe",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R01-SC02-CG02",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc02-cg02.png",
+      "sha256": "4b2c008e69acdbde61866dd5c928255714a0fdb6ddcebdb42713facec440977b",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R01-SC03-CG01",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc03-cg01.png",
+      "sha256": "ba8fd0dfe35fb13e33e541c267187f5568dddca0cbe25ba804fcb296263824be",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R01-SC03-CG02",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc03-cg02.png",
+      "sha256": "e1ab73af8dc3dcbb53cab46df015fea13126a2e2524a6b38aa268367c57c721a",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R01-SC04-CG01",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc04-cg01.png",
+      "sha256": "dd698fb31034fad5ba8b79ad830970d742f51a540084b900228a3d48aa026421",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R01-SC04-CG02",
+      "path": "assets/cg/random-acts/s-r01/s-r01-sc04-cg02.png",
+      "sha256": "1485a8aad3b73c37cae500566d6d1ec3f512dd22b8c9a1aa9ec93b2a0c108aae",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R01"
+    },
+    {
+      "id": "S-R02-SC01-CG01",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc01-cg01.png",
+      "sha256": "8e6e8e9f1afea4851c957c192ee2f5432c8f85f42278c46d3bd5ec2930522397",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    },
+    {
+      "id": "S-R02-SC01-CG02",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc01-cg02.png",
+      "sha256": "d9374e21e96bfa5b9646b1049f0ec34010848192a1a9e414f75bdbf30fff9b59",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    },
+    {
+      "id": "S-R02-SC02-CG01",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc02-cg01.png",
+      "sha256": "cbd4134ae5c0dad8dabdd6b94613963b40796e54c52170f637957636d7221002",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    },
+    {
+      "id": "S-R02-SC02-CG02",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc02-cg02.png",
+      "sha256": "dfb4f1f93cd4a182ffe30e4d73379844fe348bda627078ffaab1fb383c8a0695",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    },
+    {
+      "id": "S-R02-SC03-CG01",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc03-cg01.png",
+      "sha256": "4737986b5fade66c1217efb81e2a683d44a10cccfec62b2fe6d32201f956460a",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    },
+    {
+      "id": "S-R02-SC03-CG02",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc03-cg02.png",
+      "sha256": "a2e83cd3ef1e758925af7e1a9aa49992c985f19ff994ecde1ae222fa70a77cc8",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    },
+    {
+      "id": "S-R02-SC04-CG01",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc04-cg01.png",
+      "sha256": "2a00aa438e106ecf6f61021871181243b8acf5a8f15a54c3903d6ae5103268af",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    },
+    {
+      "id": "S-R02-SC04-CG02",
+      "path": "assets/cg/random-acts/s-r02/s-r02-sc04-cg02.png",
+      "sha256": "72850912f545b5d04df8b351eb823d64862bc913a4c9503f11eaec3085c8e890",
+      "width": 1920,
+      "height": 1080,
+      "event": "S-R02"
+    }
+  ]
+}

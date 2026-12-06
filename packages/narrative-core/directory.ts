@@ -37,9 +37,46 @@ export function sceneScripture(scene: Scene) {
 
 // Tower's common narrative has an independent free-reading session, not a new political route.
 export const readingRoutes = { SACRED: '神聖線', WORLD: '世界線', TOWER: '高塔線' } as const;
-export const isTowerScene = (scene: Scene) => scene.id.startsWith('EP10_TOWER_');
+export const tarotRouteLabels = { TOWER: '高塔線', CHARIOT: '戰車線', STAR: '星星線' } as const;
+export type StoryTarotRoute = keyof typeof tarotRouteLabels;
+
+// The labels change at EP10, not the underlying political allegiance or save values.
+export function usesTarotRouteNames(chapter: string): boolean {
+  const number = /^EP(\d+)$/.exec(chapter)?.[1];
+  return number !== undefined && Number(number) >= 10;
+}
+export function tarotRouteForReading(route: keyof typeof readingRoutes): StoryTarotRoute {
+  return route === 'TOWER' ? 'TOWER' : route === 'WORLD' ? 'CHARIOT' : 'STAR';
+}
+export function readingRouteForTarot(route: StoryTarotRoute): keyof typeof readingRoutes {
+  return route === 'TOWER' ? 'TOWER' : route === 'CHARIOT' ? 'WORLD' : 'SACRED';
+}
+export function sceneTarotRoute(
+  scene: Scene,
+  lockedRoute?: GameState['tarotRoute']
+): StoryTarotRoute | undefined {
+  if (!usesTarotRouteNames(scene.chapter)) return undefined;
+  const authored = /^EP\d+_(TOWER|CHARIOT|STAR)(?:_|$)/.exec(scene.id)?.[1] as
+    StoryTarotRoute | undefined;
+  return (
+    authored ??
+    scene.entryTarot ??
+    (lockedRoute && lockedRoute !== 'NONE' ? lockedRoute : undefined)
+  );
+}
+export function readingRouteLabel(route: keyof typeof readingRoutes, chapter?: string): string {
+  if (chapter === undefined && route !== 'TOWER')
+    return (
+      readingRoutes[route] + '／' + tarotRouteLabels[tarotRouteForReading(route)] + '（第十章起）'
+    );
+  return chapter && usesTarotRouteNames(chapter)
+    ? tarotRouteLabels[tarotRouteForReading(route)]
+    : readingRoutes[route];
+}
+export const isTowerScene = (scene: Scene) => sceneTarotRoute(scene) === 'TOWER';
 export function sceneActTitle(scene: Scene, politicalRoute: string) {
-  return actTitle(scene.chapter, scene.act, isTowerScene(scene) ? 'TOWER' : politicalRoute);
+  const tarot = sceneTarotRoute(scene);
+  return actTitle(scene.chapter, scene.act, tarot ? readingRouteForTarot(tarot) : politicalRoute);
 }
 export function sceneInCampaignEdition(story: Story, state: GameState, scene: Scene): boolean {
   if (scene.chapter !== 'EP10') return true;
@@ -302,6 +339,9 @@ export function openDirectorySection(
   unlocked = false,
   route?: ReadingRoute
 ): GameState {
+  if (state.randomActs?.active || state.randomActs?.offered)
+    throw Error('請先完成或延後角色事件。');
+  if (state.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true) throw Error('這段歷史已經結束。');
   if (
     story.manifest.resourceExhaustionEnding &&
     state.flags[story.manifest.resourceExhaustionEnding.flag] === true

@@ -54,6 +54,19 @@ export const ChoiceSchema = z
     next: z.string().min(1),
     when: ConditionSchema.optional(),
     effects: z.array(EffectSchema).default([]),
+    // Commit these factual flags only after payment survived the exhaustion ending.
+    survivalEffects: z
+      .array(
+        z
+          .object({
+            type: z.literal('flag'),
+            key: z.string().regex(/^[A-Z][A-Z0-9_]*$/),
+            value: Scalar,
+          })
+          .strict()
+      )
+      .min(1)
+      .optional(),
     // Authored narrative mistakes can exhaust resources even when unaffordable.
     pointCostPolicy: z.literal('ALLOW_EXHAUSTION').optional(),
     previewEffects: z
@@ -92,10 +105,22 @@ export const SceneSchema = z
     availableWhen: ConditionSchema.optional(),
     // An authored act entry can finalize its already selected political origin.
     entryTarot: z.enum(['STAR', 'CHARIOT', 'TOWER']).optional(),
+    entryClearSnapshot: z
+      .object({
+        flag: z.string().regex(/^[A-Z][A-Z0-9_]*$/),
+        character: z.enum(['alinda', 'finley', 'tamara', 'shalia']),
+      })
+      .strict()
+      .optional(),
+    nextWhen: ConditionSchema.optional(),
+    nextBlockedLabel: z.string().min(1).optional(),
+    randomActId: z.string().optional(),
+    randomActEnd: z.literal(true).optional(),
+    towerAct02Branch: z.enum(['A', 'B', 'C']).optional(),
     directoryVisibleWhenLocked: z.boolean().optional(),
     interlude: z.boolean().optional(),
     transient: z.boolean().optional(),
-    specialEnding: z.enum(['RETURN_TO_TITLE', 'ARCANA_06']).optional(),
+    specialEnding: z.enum(['RETURN_TO_TITLE', 'ARCANA_06', 'ARCANA_13']).optional(),
     completionEffects: z
       .object({ when: ConditionSchema, effects: z.array(EffectSchema).min(1) })
       .strict()
@@ -118,6 +143,9 @@ export const SceneSchema = z
         alternateNext: z
           .object({ when: ConditionSchema, next: z.string().min(1) })
           .strict()
+          .optional(),
+        nextVariants: z
+          .array(z.object({ when: ConditionSchema, next: z.string().min(1) }).strict())
           .optional(),
         pendingLabel: z.string().optional(),
         nextLabel: z.string().optional(),
@@ -165,7 +193,10 @@ export const SceneSchema = z
       c.addIssue({ code: 'custom', message: 'Choice mode requires a choice scene' });
     if (
       s.choiceMode === 'DIALOGUE_FLAVOR' &&
-      s.choices.some((choice) => choice.effects.length || choice.pointCostPolicy)
+      s.choices.some(
+        (choice) =>
+          choice.effects.length || choice.survivalEffects?.length || choice.pointCostPolicy
+      )
     )
       c.addIssue({ code: 'custom', message: 'Flavor choices must have no gameplay effects' });
     if (
@@ -194,6 +225,11 @@ export const SceneSchema = z
           message: 'Summed settlement unrest requires clamped unrest effects',
         });
     }
+    if ((s.nextWhen || s.nextBlockedLabel) && (!s.next || !s.nextWhen || !s.nextBlockedLabel))
+      c.addIssue({
+        code: 'custom',
+        message: 'Guarded continuation requires next, condition and blocked label',
+      });
     if (s.conditionalNext && !s.next)
       c.addIssue({ code: 'custom', message: 'Conditional next requires a fallback next' });
     if (s.kind === 'choice' && (s.pov !== 'OLIVIA' || s.chapter === 'EP12' || !s.choices.length))
@@ -210,6 +246,63 @@ export const SceneSchema = z
     if (['narrative', 'result'].includes(s.kind) && !s.next)
       c.addIssue({ code: 'custom', message: 'Scene requires next' });
   });
+const RandomActId = z.string().regex(/^[AFTS]-R\d{2}$/);
+const RandomWindow = z.string().regex(/^EP0[4-9]$/);
+const RandomOfferSchema = z
+  .object({
+    id: RandomActId,
+    chapter: RandomWindow,
+    anchor: z.string(),
+    resume: z.string(),
+  })
+  .strict();
+export const RandomStateSchema = z
+  .object({
+    offered: RandomOfferSchema.optional(),
+    active: RandomOfferSchema.extend({ preview: z.literal(true).optional() })
+      .strict()
+      .optional(),
+    deferred: z.record(z.string(), z.string()),
+    seenAnchors: z.array(z.string()),
+    records: z.record(
+      z.string(),
+      z
+        .object({
+          chapter: RandomWindow,
+          ending: z.string(),
+          success: z.boolean(),
+          first: z.string(),
+          second: z.string(),
+          clearAward: z.number().int().min(0).max(1),
+        })
+        .strict()
+    ),
+    expired: z.literal(true).optional(),
+  })
+  .strict();
+export const RandomActSchema = z
+  .object({
+    id: RandomActId,
+    title: z.string(),
+    character: z.enum(['alinda', 'finley', 'tamara', 'shalia']),
+    entry: z.string(),
+    end: z.string(),
+    anchors: z.array(z.string()).min(1),
+    choices: z.tuple([z.string(), z.string()]),
+    outcomes: z
+      .array(
+        z
+          .object({
+            first: z.string(),
+            second: z.string(),
+            ending: z.string(),
+            success: z.boolean(),
+          })
+          .strict()
+      )
+      .length(9),
+  })
+  .strict();
 export const StateSchema = z
   .object({
     campaign: CampaignStateSchema.optional(),
@@ -231,6 +324,7 @@ export const StateSchema = z
     flags: z.record(z.string(), Scalar),
     // Read-only legacy provenance, not an additional story flag or score.
     unverifiedHistoryFlags: z.array(z.string()).optional(),
+    randomActs: RandomStateSchema.optional(),
     decisionLog: z.array(z.string()),
     readSegments: z.array(z.string()),
     readChapters: z.array(z.string()),
@@ -304,6 +398,7 @@ export const ManifestSchema = z
     chapters: z.array(ChapterSchema),
     flags: z.record(z.string(), z.object({ initial: Scalar, description: z.string() }).strict()),
     migrations: z.record(z.string(), z.string()),
+    randomActs: z.array(RandomActSchema).optional(),
     resourceExhaustionEnding: z
       .object({ scene: z.string(), ending: z.string(), flag: z.string() })
       .strict()

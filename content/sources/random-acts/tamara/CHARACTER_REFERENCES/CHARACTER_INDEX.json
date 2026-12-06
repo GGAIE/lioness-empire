@@ -1,0 +1,156 @@
+[
+  {
+    "character_id": "T1-01",
+    "event_id": "T-R01",
+    "name": "城防民兵代表",
+    "reference_file": "CHARACTER_REFERENCES/T1_Turnarounds.png",
+    "row": 1,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "militia representative, broad adult male shopkeeper with sandy hair, cream linen tunic and brown leather work apron",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T1-02",
+    "event_id": "T-R01",
+    "name": "城門指揮官",
+    "reference_file": "CHARACTER_REFERENCES/T1_Turnarounds.png",
+    "row": 2,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "city gate commander, adult woman, short black hair, practical dark charcoal and navy uniform, subdued metal fasteners, no invented heraldry",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T1-03",
+    "event_id": "T-R01",
+    "name": "正規班長",
+    "reference_file": "CHARACTER_REFERENCES/T1_Turnarounds.png",
+    "row": 3,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "formal shift leader, adult man with close cropped dark red hair, matching practical charcoal navy uniform and leather belt",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T2-01",
+    "event_id": "T-R02",
+    "name": "預備巡防員",
+    "reference_file": "CHARACTER_REFERENCES/T2_Turnarounds.png",
+    "row": 1,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "reserve patrol guard, adult woman with dark brown bob and navy charcoal city guard uniform",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T2-02",
+    "event_id": "T-R02",
+    "name": "原班守衛",
+    "reference_file": "CHARACTER_REFERENCES/T2_Turnarounds.png",
+    "row": 2,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "returning original guard, adult man with short black hair and same practical city guard uniform",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T2-03",
+    "event_id": "T-R02",
+    "name": "相鄰值班員",
+    "reference_file": "CHARACTER_REFERENCES/T2_Turnarounds.png",
+    "row": 3,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "adjacent duty officer, adult man with cropped sandy hair and same practical city guard uniform",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T2-04",
+    "event_id": "T-R02",
+    "name": "接令文書",
+    "reference_file": "CHARACTER_REFERENCES/T2_Turnarounds.png",
+    "row": 4,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "duty clerk, adult woman with ash brown braid, plain grey-blue clerical coat with belt pouch",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T3-01",
+    "event_id": "T-R03",
+    "name": "商業使節",
+    "reference_file": "CHARACTER_REFERENCES/T3_Turnarounds.png",
+    "row": 1,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "commercial envoy, elegant mature adult man with dark brown hair, muted plum long coat and cream collar, no invented insignia",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T3-02",
+    "event_id": "T-R03",
+    "name": "使節隨員",
+    "reference_file": "CHARACTER_REFERENCES/T3_Turnarounds.png",
+    "row": 2,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "envoy attendant, adult woman with auburn hair in bun, light taupe coat and dark skirt",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T3-03",
+    "event_id": "T-R03",
+    "name": "城內承辦人／關務書記",
+    "reference_file": "CHARACTER_REFERENCES/T3_Turnarounds.png",
+    "row": 3,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "city customs clerk, adult man with round glasses, short sandy hair, plain olive-grey clerical vest",
+    "status": "provisional_visual_design"
+  },
+  {
+    "character_id": "T3-04",
+    "event_id": "T-R03",
+    "name": "貨車車夫",
+    "reference_file": "CHARACTER_REFERENCES/T3_Turnarounds.png",
+    "row": 4,
+    "views": [
+      "front",
+      "left_profile",
+      "back"
+    ],
+    "design_en": "freight coachman, adult man with black stubble and tousled hair, brown wool jacket and practical boots",
+    "status": "provisional_visual_design"
+  }
+]
