@@ -1,0 +1,63 @@
+{
+  "character_id": "ROY_ELVIR",
+  "reference_tag": "@ELVIR_ACT04_LOCK",
+  "status": "ACT04_BASELINE_AUTHORIZED",
+  "official_reference_expected": [
+    "LE_REF_ELVIR_TURNAROUND_v0.1.png",
+    "LE_REF_ELVIR_FACE_WARDROBE_v0.1.png"
+  ],
+  "note": "expected naming convention only; map actual approved files; not supplied here",
+  "anchor_cg_id": "EP10_STAR_ACT04_SC02_CG01",
+  "anchor_must_be_approved_before_other_elvir_shots": true,
+  "required_cg_ids": [
+    "EP10_STAR_ACT04_SC02_CG01",
+    "EP10_STAR_ACT04_SC02_CG02",
+    "EP10_STAR_ACT04_SC02_CG03",
+    "EP10_STAR_ACT04_SC03_CG01",
+    "EP10_STAR_ACT04_SC03_CG02",
+    "EP10_STAR_ACT04_SC03_CG03",
+    "EP10_STAR_ACT04_SC04_CG01",
+    "EP10_STAR_ACT04_SC04_CG02",
+    "EP10_STAR_ACT04_SC04_CG05",
+    "EP10_STAR_ACT04_SC04_CG06",
+    "EP10_STAR_ACT04_SC05_CG01",
+    "EP10_STAR_ACT04_SC05_CG02",
+    "EP10_STAR_ACT04_SC05_CG03"
+  ],
+  "fixed": [
+    "facial geometry",
+    "apparent age",
+    "hairline",
+    "hair color and length",
+    "facial hair",
+    "eyes",
+    "skin tone",
+    "body proportions",
+    "frailty and mobility",
+    "dark indoor royal robe",
+    "mantle",
+    "accessories and signet",
+    "same seated support"
+  ],
+  "variable": [
+    "camera angle",
+    "expression",
+    "hand pose",
+    "natural time-of-day light"
+  ],
+  "no_redesign": true,
+  "approval_required": true,
+  "approval_note": "User directed generation of one old king baseline and use it for all remaining CGs; authorized for ACT04, not a claim of independent global canon approval.",
+  "anchor_asset": "cg/EP10_STAR_ACT04_SC02_CG01.png",
+  "anchor_sha256": "482f8d2453de24ee9e81c532c0faa4c942234bd9c11f794475393a046c04d295",
+  "reference_assets": [
+    {
+      "path": "character_reference/LE_REF_ELVIR_TURNAROUND_v0.1.png",
+      "sha256": "87ae2c7e3ec60aa2145b68a6bc913cab0b6a28d36599845336a8f507154d73f7"
+    },
+    {
+      "path": "character_reference/LE_REF_ELVIR_FACE_WARDROBE_v0.1.png",
+      "sha256": "cac84e1bf7777d40611085abb1bcf84e06aeb67410f7b0eaef9f0bb5b4abd204"
+    }
+  ]
+}

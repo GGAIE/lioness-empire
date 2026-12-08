@@ -1,0 +1,1613 @@
+{
+  "scope": "EP10_STAR_ACT05_ONLY",
+  "status": "approved_direction_production_script",
+  "entry": "EP10_STAR_ACT05_SC01",
+  "route_gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "exit": "EP11_HANDOFF",
+  "scenes": [
+    {
+      "scene_id": "EP10_STAR_ACT05_SC01",
+      "title": "遠方的回信",
+      "branch": "COMMON",
+      "location": "Northeast Tower study, daytime",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利",
+        "莎莉雅",
+        "塔馬拉"
+      ],
+      "next": "EP10_STAR_ACT05_SC02",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC01_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "父親提出讓位意願之後，王都的公文換了一批。原本堆在桌上的軍務報告少了，典禮與交接的文件卻愈來愈多。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "芬利，這疊是今天的？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "這疊是昨天沒看完的。今天的在妳右手邊。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……我剛剛就不該問。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "另外，之前那封私人信件，有消息需要跟妳確認。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC01_CG02",
+          "when": "INTERMEDIARY_SHALIA"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC01_CG03",
+          "when": "INTERMEDIARY_TAMARA"
+        },
+        {
+          "type": "variant",
+          "id": "NILS_CONTACT",
+          "variants": {
+            "SHALIA": [
+              {
+                "speaker": "莎莉雅",
+                "text": "教會那邊幫我問到了，地方上有人願意轉信，也回了話。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "尼爾斯本人？"
+              },
+              {
+                "speaker": "莎莉雅",
+                "text": "還不知道啊。人家只答應傳信，我也沒有讓他們去搜人。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "先保留原來的管道。別讓轉信的人以為自己被捲進搜捕。"
+              },
+              {
+                "speaker": "莎莉雅",
+                "text": "放心啦，我也不想害人家惹麻煩。"
+              }
+            ],
+            "TAMARA": [
+              {
+                "speaker": "塔馬拉",
+                "text": "之前請民間熟人轉交的信有回應了，對方說願意接觸。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "能確認是尼爾斯嗎？"
+              },
+              {
+                "speaker": "塔馬拉",
+                "text": "不能。我答應的只是請人傳話，可沒答應要把人抓回來。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "那就照原來的方式聯繫，先確認身分。"
+              },
+              {
+                "speaker": "塔馬拉",
+                "text": "嗯，別讓那些幫忙的人承擔不必要的風險。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "芬利",
+                "text": "之前的聯絡紀錄還有缺漏。我不能確認究竟有沒有取得回應。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "那就先核對，不要替任何人答應新的事情。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "嗯，等資料對上再說。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC01_CG04"
+        },
+        {
+          "type": "choice",
+          "id": "D05_01",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "至少事情有進展了。",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "有能確認的消息才算進展，其他的先記著就好。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "希望這次不要太麻煩。",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "妳可以希望，文件通常不會配合。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "……也是。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "先讓艾琳達知道吧。",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "下次見面一起把已確認的部分說清楚。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "先整理好能確認的資料吧。艾琳達也應該知道目前的情況。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "好。至於還沒確認的，就別寫成結論。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅收起卷宗，打算在下一次見面時與艾琳達談談。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC02",
+      "title": "瓦肯家族的往事",
+      "branch": "COMMON",
+      "location": "Valken family reception room in the royal capital, afternoon (verify existing local background)",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "艾琳達",
+        "格哈德"
+      ],
+      "next": "EP10_STAR_ACT05_SC03",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC02_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "瓦肯家族的會客室不像王宮那樣華麗。窗邊擺著幾份地方公文，茶已經倒好了。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "殿下，請坐。父親正好也在。"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "攝政殿下，最近王都應該忙得很吧？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "還好啦。就是每天都有新的事情冒出來。"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "領地也是一樣。事情做完一件，後面還有兩件。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "看來您很了解我最近的生活。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC02_CG02"
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_A_FAMILY",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "格哈德",
+                "text": "第六團的事務，艾琳達會依照既有程序向王室報告。"
+              },
+              {
+                "speaker": "艾琳達",
+                "text": "是，父親。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯，有需要的話就照程序提出來吧。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "格哈德",
+                "text": "前些日子王室給第六團的協助，我有聽艾琳達提起。多謝殿下。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "應該的啦，她平常就夠忙了。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "格哈德",
+                "text": "她跟我說，近來幾件領地的事情都是與殿下商量的。"
+              },
+              {
+                "speaker": "艾琳達",
+                "text": "父親，有些地方確實需要王室協調。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "妳也幫我省了不少麻煩啊。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "格哈德",
+                "text": "艾琳達這段日子承擔的事情不少。殿下願意聽她說地方的情況，我很感謝。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "她說的話很有用啊。要不是她，有些事情我在王都根本不知道。"
+              },
+              {
+                "speaker": "艾琳達",
+                "text": "……殿下過獎了。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "格哈德",
+                "text": "第六團和領地還有不少事情等著處理。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "有需要就把資料整理好，我們再談。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "說到家族，馬提亞斯和康拉德的事情，想必妳也有聽過一些。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "父親……"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "過去家裡的事就不一件件說了。現在得想想，以後怎麼把領地照顧好。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "卡巴剛得的事情，確實不能只看王都的報告。"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "是啊。第六團的責任不是只有守住一面旗。道路、村落、受傷的人，都是活生生的事情。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "這些我會記得。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC02_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "她從小就是這樣，事情交給她，不管多小都要做完。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "父親，我想這些事情應該不必特別告訴殿下。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "喔？我倒是挺想聽的。"
+        },
+        {
+          "type": "choice",
+          "id": "D05_02",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "艾琳達小時候也是這樣嗎？",
+              "response": [
+                {
+                  "speaker": "格哈德",
+                  "text": "是啊，有時候叫她休息，她還會先問剩下的事情怎麼辦。"
+                },
+                {
+                  "speaker": "艾琳達",
+                  "text": "父親……"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "您有個很可靠的女兒呢。",
+              "response": [
+                {
+                  "speaker": "格哈德",
+                  "text": "這點我倒是很放心。"
+                },
+                {
+                  "speaker": "艾琳達",
+                  "text": "……謝謝殿下。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "難怪第六騎士團那麼有紀律。",
+              "response": [
+                {
+                  "speaker": "格哈德",
+                  "text": "她有她自己的方法，這個功勞我就不搶了。"
+                },
+                {
+                  "speaker": "艾琳達",
+                  "text": "我只是盡自己的責任。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC02_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "……殿下，我們是不是還有其他事情要談？"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "妳看，就是這樣。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "屋裡響起一陣笑聲。格哈德把茶杯放下，起身走向一旁的櫃子。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC03",
+      "title": "龍喉探針",
+      "branch": "COMMON",
+      "location": "Same Valken family reception room, continuous afternoon",
+      "pov": "Olivia",
+      "cast": [
+        "格哈德",
+        "艾琳達",
+        "奧莉薇雅"
+      ],
+      "next": "EP10_STAR_ACT05_SC04",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC03_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "艾琳達，妳過來一下。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "是，父親。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "格哈德取出龍喉探針，將它放在桌上。艾琳達看見那柄劍，愣了一下。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "您要把它交給我？"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "是啊。現在由妳保管比較合適。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "可是……現在就交給我，真的沒問題嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "我又不是要去哪裡。妳已經能自己處理第六團的事情了，這件事也該由妳接手。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC03_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達慎重地伸出雙手。格哈德等她握穩，才放開手。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "……我會好好保管。"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "嗯。不過妳要記得，拿著它不代表所有人就該聽妳的。"
+        },
+        {
+          "type": "commit",
+          "id": "ACT05_PROBE_HANDOVER",
+          "effects": {
+            "DRAGON_THROAT_PROBE_TRANSFERRED": true
+          },
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "clear_delta": 0,
+          "idempotent": true
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC03_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "瓦肯家族以後要怎麼走，妳得自己想清楚。第六團的人、領地上的人，都得有人照顧。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "我明白。"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "遇到不懂的事情就去問。別什麼都覺得自己非得一個人做完。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "……是。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC03_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達低頭看著龍喉探針。這並不是一份遺物，而是父親在世時親手交給她的責任。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC03_CG05"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯……看來最近的父親們都很喜歡交工作給女兒啊。"
+        },
+        {
+          "type": "line",
+          "speaker": "格哈德",
+          "text": "殿下也這麼覺得？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我父親前幾天才跟我談過類似的事情。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "殿下……"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好啦，不說這個了。妳就好好收著吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達點了點頭。這個下午，沒有任何人把這場交付當作告別。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC04",
+      "title": "尚未完成的談判",
+      "branch": "COMMON",
+      "location": "Northeast Tower study, subsequent day",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利",
+        "艾琳達"
+      ],
+      "next": "EP10_STAR_ACT05_SC05",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC04_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "過了幾天，奧莉薇雅請艾琳達來東北塔，將目前能確認的聯絡情況告訴她。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "現在能談的，只是接觸的條件。對方究竟有沒有資格代表尼爾斯，還不能確認。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "如果能和平處理，我沒有意見。不過我希望家族的人也能得到安全保障。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，這是合理的。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC04_CG02"
+        },
+        {
+          "type": "variant",
+          "id": "CONTACT_FOLLOWUP",
+          "variants": {
+            "SHALIA": [
+              {
+                "speaker": "芬利",
+                "text": "莎莉雅那條聯絡管道先保留，轉信的人不需要參與其他事。"
+              }
+            ],
+            "TAMARA": [
+              {
+                "speaker": "芬利",
+                "text": "塔馬拉找到的民間聯絡人先保持原來的安排，不要另外派人去找。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "芬利",
+                "text": "聯絡管道的紀錄還沒核對好，不能把它當成已經取得的接觸。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "有些與這件事有關的人的要求，和先前聽到的說法並不一致。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以他們未必是同一個立場？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "對。尤其不能把所有自稱支持尼爾斯的人，都當作在替他傳達意願。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC04_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "我希望先把誰能代表誰弄清楚。否則談妥了也未必有用。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那我們就先做到這裡。沒確認的事情，不要急著承諾。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "好，我把未決事項另外留一份。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "談判並未結束。卷宗被收回原來的位置，等待後續消息。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC05",
+      "title": "來自艾朗索的急報",
+      "branch": "COMMON",
+      "location": "Northeast Tower study, daytime, several days later",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利",
+        "信使"
+      ],
+      "next": "EP10_STAR_ACT05_SC06",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC05_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "幾天後，東北塔收到一份來自艾朗索的緊急軍報。"
+        },
+        {
+          "type": "line",
+          "speaker": "信使",
+          "text": "殿下，這是剛送抵王都的正式報告。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "我先確認一下。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利接過文件，閱讀到一半，原本翻頁的動作停了下來。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC05_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "這份報告已經確認過了？"
+        },
+        {
+          "type": "line",
+          "speaker": "信使",
+          "text": "是。第六騎士團那邊也早已收到消息。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "……好，你先下去吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "信使行禮離開。房間只剩下紙張摩擦的聲音。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "奧莉薇雅，有件事情妳得先知道。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯？怎麼了？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "格哈德大人在艾朗索遇伏，已經確認遇害了。"
+        },
+        {
+          "type": "commit",
+          "id": "ACT05_GERHARD_DEATH_REPORT",
+          "effects": {
+            "GERHARD_DEAD": true
+          },
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "clear_delta": 0,
+          "idempotent": true
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC05_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅停下手中的工作。前幾天，她才跟格哈德坐在同一張桌子前喝茶。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……艾琳達呢？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "第六騎士團比我們更早收到消息，她應該已經知道了。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "她現在在哪裡？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "第六騎士團的駐地。聽說她正在安排後續事宜。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC05_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅將手中的報告放下，起身拿起外套。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "妳要過去？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，今天剩下的事情先幫我延後吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "知道了。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利沒有再問。奧莉薇雅離開了東北塔。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC06",
+      "title": "還沒有時間悲傷",
+      "branch": "COMMON",
+      "location": "Sixth Knight Order headquarters, commander’s private office, subdued daytime",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "艾琳達"
+      ],
+      "next": "EP10_STAR_ACT05_SC07",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC06_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "第六騎士團的駐地比平常忙碌。有人在整理名冊，有人在確認往來文件。奧莉薇雅穿過迴廊，來到艾琳達的辦公室。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC06_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達正在安排父親遺體的迎回、家族人員的通知，以及第六騎士團接下來的勤務。她低著頭，將一份文件放到另一疊上。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "下一批文件等確認完再送……"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她抬頭，才發現站在門口的是奧莉薇雅。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC06_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "殿下？您怎麼過來了？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……我收到消息了。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "啊，是這件事情啊。抱歉，我原本打算等事情安排好之後，再向您正式報告。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "妳不用特地跟我報告這個啦。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "可是父親的事情可能會影響領地的運作，還有第六騎士團接下來的安排……"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "艾琳達。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "是？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我今天不是來找第六騎士團團長的。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達停下手中的工作。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我是來看看妳的。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "房間安靜下來。艾琳達低頭看著桌上的文件，一時不知道該怎麼回答。"
+        },
+        {
+          "type": "choice",
+          "id": "D05_03",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "我陪妳坐一會吧。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "如果妳想有人陪的話，我今天不趕時間。"
+                },
+                {
+                  "speaker": "艾琳達",
+                  "text": "……謝謝您。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "今天的事情先放著吧。",
+              "response": [
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "不急的文件就晚一點看，別急著全部處理完。"
+                },
+                {
+                  "speaker": "艾琳達",
+                  "text": "我會注意的。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "如果有什麼需要，儘管告訴我。",
+              "response": [
+                {
+                  "speaker": "艾琳達",
+                  "text": "謝謝殿下，我知道了。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC06_CG04"
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_A_GRIEF",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "艾琳達",
+                "text": "感謝殿下的關心。不過請您放心，我不會讓私人事務影響第六騎士團的運作。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "……好吧，有需要再告訴我。"
+              },
+              {
+                "speaker": "旁白",
+                "text": "奧莉薇雅沒有勉強她。艾琳達重新拿起文件，仍然維持著團長的禮節。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "艾琳達",
+                "text": "謝謝您特地過來……只是現在還有很多事情需要處理。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯，那妳也記得休息一下。"
+              },
+              {
+                "speaker": "艾琳達",
+                "text": "是，我會的。"
+              },
+              {
+                "speaker": "旁白",
+                "text": "奧莉薇雅沒有再追問。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "艾琳達",
+                "text": "其實……我到現在還是有點不敢相信。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯。"
+              },
+              {
+                "speaker": "艾琳達",
+                "text": "前幾天父親明明還好好的，我原本以為，以後還有很多時間。"
+              },
+              {
+                "speaker": "旁白",
+                "text": "奧莉薇雅拉過一張椅子，在她身旁坐下。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "艾琳達",
+                "text": "殿下，我可以……稍微休息一下嗎？"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "妳幹嘛問我啊？當然可以。"
+              },
+              {
+                "speaker": "艾琳達",
+                "text": "抱歉，我不知道為什麼，突然覺得好累……"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "不用道歉啦。"
+              },
+              {
+                "speaker": "旁白",
+                "text": "艾琳達終於放下手中的文件，低頭看著父親交給她的龍喉探針。"
+              },
+              {
+                "speaker": "艾琳達",
+                "text": "我好想再見他一次……"
+              },
+              {
+                "speaker": "旁白",
+                "text": "奧莉薇雅在她身旁坐下，沒有急著回答。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "艾琳達",
+                "text": "……謝謝您特地過來。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯，妳先照顧好自己。"
+              },
+              {
+                "speaker": "旁白",
+                "text": "奧莉薇雅讓她自己決定是否需要陪伴。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC06_CG05",
+          "when": "ALINDA_STABLE_OR_CORE"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "公務終究還在等著她們。但這段時間，奧莉薇雅沒有提出任何新的要求。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "稍後，她離開第六騎士團駐地。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC07",
+      "title": "尼爾斯的黨羽",
+      "branch": "COMMON",
+      "location": "Northeast Tower study, following days",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利",
+        "艾琳達"
+      ],
+      "next": "EP10_STAR_ACT05_SC08",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC07_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "後續軍報陸續送抵王都。芬利整理目前可以相互核對的資料，請奧莉薇雅與艾琳達一同聽取說明。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "艾朗索那件事，有新的消息。初步證據指向與尼爾斯有關的黨羽。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "……能確認到什麼程度？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "可以確認黨羽與伏擊有關，但還不能據此認定整條責任鏈。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC07_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那尼爾斯本人呢？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "目前沒有證據能確認他本人是否知情、指使，或參與其中。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "所以現在只能確認那些人的關係。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "對。還有一些事情得靠後續調查才能知道。"
+        },
+        {
+          "type": "commit",
+          "id": "ACT05_FACTION_PRELIMINARY",
+          "effects": {
+            "NILS_FACTION_INVOLVED": true
+          },
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "clear_delta": 0,
+          "idempotent": true
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC07_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "……我知道了。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "艾琳達，妳父親的事情不會因為繼承爭議就當作沒發生過。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "我也不希望為了處理繼承，就把還沒確認的事情直接寫成結論。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯。這兩件事要分開。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "我會把現有資料保留好。沒有證據的部分，就先標成未決。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC07_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達看著那幾份卷宗，沉默了很久。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "如果後續有消息，請告訴我。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "至於格哈德遇害的完整原因，這一天依然沒有答案。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC08",
+      "title": "瓦肯的新時代",
+      "branch": "COMMON",
+      "location": "Valken family reception room and adjacent Sixth Order duty area, royal capital",
+      "pov": "Olivia",
+      "cast": [
+        "艾琳達",
+        "奧莉薇雅",
+        "芬利",
+        "第六團代表"
+      ],
+      "next": "EP10_STAR_ACT05_SC09",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC08_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "格哈德遇害後，瓦肯家族需要處理的事情愈來愈多。繼承尚有未決事項，但第六騎士團原有的勤務不能停下。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "這一份先送回第六團，領地那邊的文件等核對過再交給我。"
+        },
+        {
+          "type": "line",
+          "speaker": "第六團代表",
+          "text": "是，團長。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC08_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅與芬利帶著整理過的行政資料前來。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "妳確定今天就要處理這些事情？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "第六騎士團還有很多人在等我。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯……至少不用全部一次做完吧？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "先把勤務和家族事務分開，待確認的權限另外列出來。不要讓臨時安排被誤當正式繼承。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "我明白。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC08_CG03"
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_A_GOVERNANCE",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "艾琳達",
+                "text": "家族事務我會先依原有安排處理。需要王室協助的部分，我會正式提出。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "好，照程序來。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "艾琳達",
+                "text": "有些行政文件需要王室協助，其他的我會先自己處理。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯，需要核對的就交給芬利。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "艾琳達",
+                "text": "領地和家族的事情，有些地方我希望能先跟您商量。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "好啊，先把需要一起處理的列出來。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "艾琳達",
+                "text": "如果殿下願意，我希望部分家族政治事務能請您一起協調。至於領地上的責任，我還是會自己確認。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "當然。妳覺得有問題就直接跟我說，不用什麼都同意。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "艾琳達",
+                "text": "目前先維持既有勤務。其他事情等資料核對完再決定。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "好。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "choice",
+          "id": "D05_04",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "有需要的地方，我會協助妳。",
+              "response": [
+                {
+                  "speaker": "艾琳達",
+                  "text": "謝謝殿下。我會先把需要確認的事項整理好。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "別把自己逼得太緊。",
+              "response": [
+                {
+                  "speaker": "艾琳達",
+                  "text": "……嗯，我會注意的。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "記得啊。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "第六騎士團還需要妳。",
+              "response": [
+                {
+                  "speaker": "艾琳達",
+                  "text": "是。我會好好履行自己的責任。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC08_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "第六團代表",
+          "text": "團長，大家都準備好了。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾琳達",
+          "text": "好，我們先把今天的勤務確認一遍。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾琳達走向等待她的部屬。她沒有忘記父親，也沒有因為開始工作，就已經不再悲傷。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅目送她離開。瓦肯家族的正式繼承與尼爾斯的處置，仍然等待下一次政治決定。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT05_SC09",
+      "title": "王冠之前",
+      "branch": "COMMON",
+      "location": "Northeast Tower study, night",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "EP11_HANDOFF",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC09_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "夜深了，東北塔的燈仍然亮著。桌上放著兩份卷宗：一份關於讓位與加冕的準備，另一份關於瓦肯家族與未完成的尼爾斯事件。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "妳今天要先處理哪一份？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……說真的，我前幾天還以為接下來會輕鬆一點。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "嗯，我記得。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "父親準備退休，哥哥也要回伊賽斯了。"
+        },
+        {
+          "type": "variant",
+          "id": "ACT03_CLOSING",
+          "variants": {
+            "AUTO_EXISTING_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院的協調，你也早就替我處理好了。"
+              }
+            ],
+            "AUTO_NEW_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "上次把印章交給你，學派那件事也談妥了。"
+              }
+            ],
+            "JOINT_SUCCESS": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學派的事情，我們好不容易也取得了共識。"
+              }
+            ],
+            "JOINT_FAILED": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院還有些事情沒談妥，本來想這幾天再處理。"
+              }
+            ],
+            "ROYAL_ONLY": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院那邊交給王室官署了，還得等他們的消息。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院的交接紀錄也還得核對。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "結果現在又多了這些事情。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "要先休息嗎？"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC09_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅看著兩份文件，沉默了一會。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "不用了……把文件給我吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "芬利將瓦肯家族的卷宗遞給她。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT05_SC09_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "王都已經安靜下來。東北塔的燈，卻還沒有熄。"
+        },
+        {
+          "type": "commit",
+          "id": "ACT05_EP11_HANDOFF",
+          "effects": {
+            "NILS_EVENT_PENDING_EP11": true
+          },
+          "political_delta": 0,
+          "unrest_delta": 0,
+          "clear_delta": 0,
+          "idempotent": true
+        },
+        {
+          "type": "transition",
+          "target": "EP11_HANDOFF",
+          "presentation": "chapter_end",
+          "title": "XVII — THE STAR",
+          "subtitle": "EP10 王權的讓位",
+          "note": "EP11 待續；不是結局，禁止呼叫 Ending Resolver（全域政治歸零例外）。"
+        }
+      ]
+    }
+  ]
+}

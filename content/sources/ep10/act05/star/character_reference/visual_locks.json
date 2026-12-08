@@ -1,0 +1,104 @@
+{
+  "GERHARD_ACT05_LOCK": {
+    "anchor": "EP10_STAR_ACT05_SC02_CG01",
+    "reference": "approved Gerhard model sheet",
+    "ids": [
+      "EP10_STAR_ACT05_SC02_CG01",
+      "EP10_STAR_ACT05_SC02_CG02",
+      "EP10_STAR_ACT05_SC02_CG03",
+      "EP10_STAR_ACT05_SC02_CG04",
+      "EP10_STAR_ACT05_SC03_CG01",
+      "EP10_STAR_ACT05_SC03_CG02",
+      "EP10_STAR_ACT05_SC03_CG03",
+      "EP10_STAR_ACT05_SC03_CG04",
+      "EP10_STAR_ACT05_SC03_CG05"
+    ],
+    "lock": [
+      "face",
+      "apparent age",
+      "hair",
+      "beard if any",
+      "costume",
+      "physique",
+      "accessories"
+    ],
+    "allowed": [
+      "expression",
+      "pose",
+      "camera",
+      "lighting"
+    ]
+  },
+  "ALINDA_ACT05_LOCK": {
+    "anchor": "EP10_STAR_ACT05_SC02_CG01",
+    "reference": "approved adult Alinda model sheets",
+    "ids": [
+      "EP10_STAR_ACT05_SC02_CG01",
+      "EP10_STAR_ACT05_SC02_CG02",
+      "EP10_STAR_ACT05_SC02_CG03",
+      "EP10_STAR_ACT05_SC02_CG04",
+      "EP10_STAR_ACT05_SC03_CG01",
+      "EP10_STAR_ACT05_SC03_CG02",
+      "EP10_STAR_ACT05_SC03_CG03",
+      "EP10_STAR_ACT05_SC03_CG04",
+      "EP10_STAR_ACT05_SC03_CG05",
+      "EP10_STAR_ACT05_SC04_CG01",
+      "EP10_STAR_ACT05_SC04_CG02",
+      "EP10_STAR_ACT05_SC04_CG03",
+      "EP10_STAR_ACT05_SC06_CG02",
+      "EP10_STAR_ACT05_SC06_CG03",
+      "EP10_STAR_ACT05_SC06_CG04",
+      "EP10_STAR_ACT05_SC06_CG05",
+      "EP10_STAR_ACT05_SC07_CG01",
+      "EP10_STAR_ACT05_SC07_CG02",
+      "EP10_STAR_ACT05_SC07_CG03",
+      "EP10_STAR_ACT05_SC07_CG04",
+      "EP10_STAR_ACT05_SC08_CG01",
+      "EP10_STAR_ACT05_SC08_CG02",
+      "EP10_STAR_ACT05_SC08_CG03",
+      "EP10_STAR_ACT05_SC08_CG04"
+    ],
+    "lock": [
+      "face",
+      "26-year-old adult proportions",
+      "ash-gold low ponytail",
+      "steel-blue eyes",
+      "navy light armor",
+      "approved heraldry",
+      "cloak"
+    ],
+    "allowed": [
+      "expression",
+      "pose",
+      "camera",
+      "lighting"
+    ]
+  },
+  "DRAGON_THROAT_PROBE_LOCK": {
+    "anchor": "EP10_STAR_ACT05_SC03_CG01",
+    "reference": "approved sword prop sheet",
+    "ids": [
+      "EP10_STAR_ACT05_SC03_CG01",
+      "EP10_STAR_ACT05_SC03_CG02",
+      "EP10_STAR_ACT05_SC03_CG03",
+      "EP10_STAR_ACT05_SC03_CG04",
+      "EP10_STAR_ACT05_SC06_CG04",
+      "EP10_STAR_ACT05_SC08_CG04"
+    ],
+    "lock": [
+      "silhouette",
+      "blade",
+      "hilt",
+      "guard",
+      "material",
+      "scale",
+      "markings"
+    ],
+    "allowed": [
+      "camera",
+      "lighting",
+      "approved carrying configuration"
+    ],
+    "note": "same object before and after death; no redesign"
+  }
+}

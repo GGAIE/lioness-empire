@@ -472,13 +472,13 @@
           "speakerLabel": "選擇",
           "kind": "narration",
           "visual": "SCENE",
-          "text": "政治態度"
+          "text": "她得想想，怎樣才能讓工會放行這些等候已久的貨物。"
         }
       ],
       "choices": [
         {
           "id": "A",
-          "text": "「看來我們得去安撫一下。」",
+          "text": "「先向工會說清楚，我們沒有下令裁撤他們。」",
           "next": "EP05_ACT01_SC02_C1_A",
           "effects": [
             {
@@ -490,7 +490,7 @@
         },
         {
           "id": "B",
-          "text": "「他們難道不怕貨主真的跑光嗎？」",
+          "text": "「貨不能一直卡在港口，先查查還有沒有別的航線。」",
           "next": "EP05_ACT01_SC02_C1_B",
           "effects": [
             {
@@ -14812,13 +14812,13 @@
           "speakerLabel": "選擇",
           "kind": "narration",
           "visual": "SCENE",
-          "text": "奧莉薇雅如何回應？"
+          "text": "兩個騎士團已談妥接收的方向，現在還得等奧莉薇雅答覆。"
         }
       ],
       "choices": [
         {
           "id": "A",
-          "text": "默認兩人的安排。",
+          "text": "同意由第三團接手願意移交的路恩貴族。",
           "next": "EP05_ACT05_SC04_ACCEPT_DIRECT",
           "effects": [
             {
@@ -14845,7 +14845,7 @@
         },
         {
           "id": "B",
-          "text": "提出質疑：「莎莉雅，妳為什麼願意接這個麻煩？」",
+          "text": "「莎莉雅，妳願意出錢安置他們，想從這些人身上得到什麼？」",
           "next": "EP05_ACT05_SC04_QUESTION",
           "effects": []
         }

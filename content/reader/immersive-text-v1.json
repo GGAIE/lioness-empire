@@ -1477,6 +1477,727 @@
       "from": "窗外的王都仍然亮著燈。今晚，至少有一件事不用再急著處理了。",
       "to": "王都的燈火還亮著。所幸這一夜，總算有一件事可以留待以後。",
       "reason": "生活感深化：依完整場景上下文調整敘述及情緒節奏，保持既有事實與CG"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC04",
+      "choiceId": "1",
+      "to": "「請您把官署設立、任命、改組與撤編的沿革列成索引。」",
+      "reason": "Political Choice Patch v2.0 — 戰時官署撤編後的任命與職務重疊",
+      "from": "「請您協助建立正式的官署沿革索引。」"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC04",
+      "choiceId": "2",
+      "to": "「先查任命和職務重疊最嚴重的幾個職位。」",
+      "reason": "Political Choice Patch v2.0 — 戰時官署撤編後的任命與職務重疊",
+      "from": "「先替我查幾個最難說清來歷的職位。」"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC04",
+      "segmentId": "L030",
+      "to": "「那您願意幫我查查，這些臨時職位究竟是怎麼留下來的嗎？」",
+      "reason": "Political Choice Patch v2.0 — 戰時官署撤編後的任命與職務重疊",
+      "from": "「那您願意幫我繼續往前查嗎？」"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC05",
+      "choiceId": "1",
+      "to": "「整理可公開查證的沿革，讓各方依席位與舉薦資格的依據協商。」",
+      "reason": "Political Choice Patch v2.0 — 復辦議會時的舊任命及舉薦資料",
+      "from": "「把可公開查證的沿革整理好，請各方依此協商。」"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC05",
+      "choiceId": "3",
+      "to": "「保留任命與舉薦紀錄，未查明的先不用。」",
+      "reason": "Political Choice Patch v2.0 — 復辦議會時的舊任命及舉薦資料",
+      "from": "「先保存資料，不急著運用。」"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC05",
+      "segmentId": "L035",
+      "to": "「而且不能把他們當成同一種人。這些任命和舉薦紀錄，殿下準備怎麼用在復辦議會上？」",
+      "reason": "Political Choice Patch v2.0 — 復辦議會時的舊任命及舉薦資料",
+      "from": "「而且不能把他們當成同一種人。殿下打算怎麼使用這些紀錄？」"
+    },
+    {
+      "sceneId": "EP05_ACT01_SC02",
+      "choiceId": "A",
+      "to": "「先向工會說清楚，我們沒有下令裁撤他們。」",
+      "reason": "Political Choice Patch v2.0 — 港口工會船期爭執",
+      "from": "「看來我們得去安撫一下。」"
+    },
+    {
+      "sceneId": "EP05_ACT01_SC02",
+      "choiceId": "B",
+      "to": "「貨不能一直卡在港口，先查查還有沒有別的航線。」",
+      "reason": "Political Choice Patch v2.0 — 港口工會船期爭執",
+      "from": "「他們難道不怕貨主真的跑光嗎？」"
+    },
+    {
+      "sceneId": "EP05_ACT01_SC02",
+      "segmentId": "L019",
+      "to": "她得想想，怎樣才能讓工會放行這些等候已久的貨物。",
+      "reason": "Political Choice Patch v2.0 — 港口工會船期爭執",
+      "from": "政治態度"
+    },
+    {
+      "sceneId": "EP05_ACT05_SC04",
+      "choiceId": "A",
+      "to": "同意由第三團接手願意移交的路恩貴族。",
+      "reason": "Political Choice Patch v2.0 — 第三團接收路恩流亡貴族",
+      "from": "默認兩人的安排。"
+    },
+    {
+      "sceneId": "EP05_ACT05_SC04",
+      "choiceId": "B",
+      "to": "「莎莉雅，妳願意出錢安置他們，想從這些人身上得到什麼？」",
+      "reason": "Political Choice Patch v2.0 — 第三團接收路恩流亡貴族",
+      "from": "提出質疑：「莎莉亞，妳為什麼願意接這個麻煩？」"
+    },
+    {
+      "sceneId": "EP05_ACT05_SC04",
+      "segmentId": "L015",
+      "to": "兩個騎士團已談妥接收的方向，現在還得等奧莉薇雅答覆。",
+      "reason": "Political Choice Patch v2.0 — 第三團接收路恩流亡貴族",
+      "from": "奧莉維亞如何回應？"
+    },
+    {
+      "sceneId": "EP06_ACT01_SC04",
+      "choiceId": "4",
+      "to": "「先擱住奧特丹的貨運追查，別讓艾拉那邊的事再鬧大。」",
+      "reason": "Political Choice Patch v2.0 — 第六團求援與奧特丹貨運異常",
+      "from": "「先把奧特丹那邊的事壓下來，別再刺激艾拉，免得把事情鬧大。」"
+    },
+    {
+      "sceneId": "EP06_ACT01_SC04",
+      "segmentId": "L051",
+      "to": "兩份文件擺在面前。奧莉薇雅得決定，先處理哪一邊。",
+      "reason": "Political Choice Patch v2.0 — 第六團求援與奧特丹貨運異常",
+      "from": "奧莉維亞接下來要怎麼做？"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC03_W",
+      "choiceId": "W-A",
+      "to": "只就轉任與交接必須解決的爭議作有限讓步。",
+      "reason": "Political Choice Patch v2.0 — 裁撤官署後的轉任、親屬安排與採購席位爭議",
+      "from": "有限讓步，收緊承諾範圍"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC03_W",
+      "choiceId": "W-B",
+      "to": "把轉任、親屬安排與採購席位的請求一併帶上談判桌，擴大交換。",
+      "reason": "Political Choice Patch v2.0 — 裁撤官署後的轉任、親屬安排與採購席位爭議",
+      "from": "擴大政治交換，換取各方協力"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC03_W",
+      "choiceId": "W-C",
+      "to": "盡量答應各方提出的轉任與新職務安排，儘快取得支持。",
+      "reason": "Political Choice Patch v2.0 — 裁撤官署後的轉任、親屬安排與採購席位爭議",
+      "from": "廣泛妥協，迅速換取支持"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC03_W",
+      "segmentId": "L008",
+      "to": "沒有人想讓已裁撤的辦公室復活。有人要保住原來的薪俸，有人要替親屬討差事，還有人盯著採購席位。奧莉薇雅得決定能談到哪一步，才能讓交接繼續。",
+      "reason": "Political Choice Patch v2.0 — 裁撤官署後的轉任、親屬安排與採購席位爭議",
+      "from": "沒有人想讓已裁撤的辦公室復活；他們要的是在新秩序裡，拿到比別人更好的位置。奧莉維亞只能把這場混戰轉成可執行的政治交換。"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC03_W",
+      "segmentId": "L009",
+      "to": "這些人爭著要新位置，奧莉薇雅打算讓步到什麼程度？",
+      "reason": "Political Choice Patch v2.0 — 裁撤官署後的轉任、親屬安排與採購席位爭議",
+      "from": "如何處理改革帶來的爭議？"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC03_W_W-B",
+      "segmentId": "L001",
+      "to": "更多代表簽下合作紀錄，帶著轉任和其他請託談出的不同承諾離開。",
+      "reason": "Political Choice Patch v2.0 — 裁撤官署後的轉任、親屬安排與採購席位爭議",
+      "from": "更多代表簽下合作紀錄，對立的人群各自帶著不同承諾離開。"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC03_W_F03_COMMON",
+      "choiceId": "A",
+      "to": "先讓各方提交可調度的貨運與救濟協作項目，爭議後續審議。",
+      "reason": "Political Choice Patch v2.0 — 新議會的貨運協作與救濟議程",
+      "from": "先整合各方政治資源，立即啟動聯合議程"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC03_W_F03_COMMON",
+      "choiceId": "B",
+      "to": "先核對貨運與救濟的承辦責任、費用和監督，再准聯合議程。",
+      "reason": "Political Choice Patch v2.0 — 新議會的貨運協作與救濟議程",
+      "from": "先明列責任邊界與公開監督，再批准聯合議程"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC03_W_F03_COMMON",
+      "segmentId": "L005",
+      "to": "第一次真正要議定的事已擺上桌：誰能先拿出人手和運輸資源，誰負擔費用，又要怎樣讓救濟早些送到需要的人手裡？",
+      "reason": "Political Choice Patch v2.0 — 新議會的貨運協作與救濟議程",
+      "from": "接著，議會需要決定一項真正能立即生效的問題：新議會應以何種方式建立第一階段的政策支持與履責順序？"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC03_W_F03_COMMON",
+      "segmentId": "L006",
+      "to": "一邊主張先把各方已能調度的貨運與救濟項目做起來；另一邊堅持先把各方承辦範圍、費用與監督寫清，免得地方再背上說不清的義務。",
+      "reason": "Political Choice Patch v2.0 — 新議會的貨運協作與救濟議程",
+      "from": "一邊主張先集中協調，讓王國立刻取得足以處理危機的政治支持；另一邊則希望先確認各方監督與費用承擔，避免地方再度背負沒有邊界的義務。"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC03_W_F03_COMMON",
+      "segmentId": "L012",
+      "to": "貨運與救濟，先動手還是先把責任寫清？",
+      "reason": "Political Choice Patch v2.0 — 新議會的貨運協作與救濟議程",
+      "from": "第一次議事：效率還是監督"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC03_W_P01_A",
+      "segmentId": "L001",
+      "to": "「諸位，商會的貨不能一直等，救濟也一樣。先請各位拿出今日就能辦的項目。」",
+      "reason": "Political Choice Patch v2.0 — 新議會的貨運協作與救濟議程",
+      "from": "「諸位，我們不能把每一項問題都留在籌備階段。議會從今日起，就要開始讓承諾發揮作用。」"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC04_S",
+      "choiceId": "C",
+      "to": "接受教區與慈善院協助地方聯絡、整理議程的過渡方案及其條件。",
+      "reason": "Political Choice Patch v2.0 — 議會未滿席時教會提出地方聯絡與議程前期整理",
+      "from": "接受聖光會的過渡保障方案。"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC04_S_M02_C",
+      "segmentId": "L002",
+      "to": "「議會椅子還沒有坐滿，各地的事卻不能等。教區與慈善院願意維持地方聯絡，也可以先替重要議程整理資料。」",
+      "reason": "Political Choice Patch v2.0 — 議會未滿席時教會提出地方聯絡與議程前期整理",
+      "from": "「新議會尚未滿席之際，教區與慈善院願意協助維持各地的聯絡秩序，並就重要議程提供前期整理。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC02_S_FL03_COMMON",
+      "choiceId": "A",
+      "to": "「安置與救濟能幫多少，我願意聽，但核定仍是另一回事。」",
+      "reason": "Political Choice Patch v2.0 — 米椰爾談安置、醫療轉介與異常通報",
+      "from": "「我感謝協助，但協助與決策權必須分開。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC02_S_FL03_COMMON",
+      "choiceId": "C",
+      "to": "「妳們能調多少人手和資源？希望王室怎麼配合？」",
+      "reason": "Political Choice Patch v2.0 — 米椰爾談安置、醫療轉介與異常通報",
+      "from": "「妳們願意負擔多少工作？又希望得到什麼？」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC02_S_FL03_COMMON",
+      "choiceId": "D",
+      "to": "「若能讓地方救濟早點辦起來，我當然樂意。」",
+      "reason": "Political Choice Patch v2.0 — 米椰爾談安置、醫療轉介與異常通報",
+      "from": "「能替王室分擔工作，自然再好不過。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC02_S_FL03_COMMON",
+      "segmentId": "L001",
+      "to": "「聖女大人希望我們能多分擔地方救濟的工作，別讓每次有人需要安置，都得等王宮來決定。」",
+      "reason": "Political Choice Patch v2.0 — 米椰爾談安置、醫療轉介與異常通報",
+      "from": "「聖女大人理解殿下近來承擔的壓力。她希望我們能分擔更多，而不是每件事都等王宮決定。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC02_S_P01_C",
+      "segmentId": "L001",
+      "to": "「既然要救人，就先談教會能拿出多少人手，王室又要負擔什麼。別光談善意。」",
+      "reason": "Political Choice Patch v2.0 — 米椰爾談安置、醫療轉介與異常通報",
+      "from": "「既然是合作，就請把雙方負擔放在同一張桌子上。不要只談善意。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC03_S_FL06_COMMON",
+      "choiceId": "A",
+      "to": "「安置、醫療轉介、異常通報各由誰提出、核定、負責？先寫清楚。」",
+      "reason": "Political Choice Patch v2.0 — 救濟站、安置、醫療轉介與地方協調的責任",
+      "from": "「可以討論，但請先逐項寫清楚誰能提議、誰能核定、誰承擔結果。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC03_S_FL06_COMMON",
+      "choiceId": "B",
+      "to": "「安置與醫療轉介先照原有救濟範圍做，其餘另談。」",
+      "reason": "Political Choice Patch v2.0 — 救濟站、安置、醫療轉介與地方協調的責任",
+      "from": "「可以先在既有救濟範圍內協作，其他另案商議。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC03_S_FL06_COMMON",
+      "choiceId": "C",
+      "to": "「為了少讓地方民眾等，妳們可以先多做些地方聯絡與協調。」",
+      "reason": "Political Choice Patch v2.0 — 救濟站、安置、醫療轉介與地方協調的責任",
+      "from": "「若能減少地方怨氣，妳們可以先多承擔一些協調工作。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC03_S_FL06_COMMON",
+      "segmentId": "L001",
+      "to": "米椰爾想讓教會更容易聯絡地方承辦人。這份救濟協作要怎麼答覆？",
+      "reason": "Political Choice Patch v2.0 — 救濟站、安置、醫療轉介與地方協調的責任",
+      "from": "如何對待米椰爾的合作條件？"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC04_S_FL08_COMMON",
+      "choiceId": "A",
+      "to": "「安置、醫療和地方聯絡只按個案協助，下次別拿今日的話當常設授權。」",
+      "reason": "Political Choice Patch v2.0 — 本次救濟與地方聯絡將來能否沿用",
+      "from": "「只允許個案協助，未來一概不得援引今天作為常設授權。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC04_S_FL08_COMMON",
+      "choiceId": "B",
+      "to": "「今日談好的救濟協作先辦，下次有需要再核對。」",
+      "reason": "Political Choice Patch v2.0 — 本次救濟與地方聯絡將來能否沿用",
+      "from": "「先照今日討論的方向辦，日後需要時再核對。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC04_S_FL08_COMMON",
+      "choiceId": "C",
+      "to": "「若這次救濟與地方聯絡順利，同樣的做法可繼續沿用。」",
+      "reason": "Political Choice Patch v2.0 — 本次救濟與地方聯絡將來能否沿用",
+      "from": "「未來若運作順利，可以讓相同方式持續使用。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC04_S_FL08_COMMON",
+      "segmentId": "L006",
+      "to": "今日談妥的救濟協作，是只辦這一次，還是下次也能照辦？",
+      "reason": "Political Choice Patch v2.0 — 本次救濟與地方聯絡將來能否沿用",
+      "from": "最後如何定義合作的持續性？"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F09_COMMON",
+      "choiceId": "A",
+      "to": "艾琳達自己問瓦肯家的事；我陪她來核對尼爾斯的舊線索。",
+      "reason": "Political Choice Patch v2.0 — 卡茲米爾舊投靠紀錄的查詢",
+      "from": "瓦肯家的事由艾琳達決定。我是陪她來，也想聽聽妳的意見。"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F09_COMMON",
+      "choiceId": "B",
+      "to": "我們先把手上的線索說一說，還有些事沒有確認。",
+      "reason": "Political Choice Patch v2.0 — 卡茲米爾舊投靠紀錄的查詢",
+      "from": "先談談看吧，事情還沒有那麼明朗。"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F09_COMMON",
+      "choiceId": "C",
+      "to": "既然尼爾斯的線索指向這裡，希望第九團配合王室查人。",
+      "reason": "Political Choice Patch v2.0 — 卡茲米爾舊投靠紀錄的查詢",
+      "from": "既然線索指向這裡，希望第九團能配合王室。"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F09_COMMON",
+      "segmentId": "L003",
+      "to": "來查尼爾斯舊事的人，該以瓦肯家客人的身分開口，還是以王室名義請第九團協助？",
+      "reason": "Political Choice Patch v2.0 — 卡茲米爾舊投靠紀錄的查詢",
+      "from": "奧莉維亞要如何表明來意？"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F10_COMMON",
+      "choiceId": "SUCCESS_B",
+      "to": "這次核對尼爾斯舊投靠紀錄，就由王室統籌吧。",
+      "reason": "Political Choice Patch v2.0 — 先前尋人交涉後重新核對舊紀錄",
+      "from": "接下來就由王室統籌吧。"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F10_COMMON",
+      "choiceId": "SELF_FAIL_B",
+      "to": "上次主要是來了解領地狀況，舊投靠紀錄還沒仔細談。",
+      "reason": "Political Choice Patch v2.0 — 先前尋人交涉後重新核對舊紀錄",
+      "from": "上次主要是來了解領地狀況的。"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F10_COMMON",
+      "choiceId": "PRESSURE_FAIL_B",
+      "to": "上次請第九團找人的說法有些誤會，這次先聽妳說。",
+      "reason": "Political Choice Patch v2.0 — 先前尋人交涉後重新核對舊紀錄",
+      "from": "前次措辭造成一些誤會，還是先聊聊吧。"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F10_COMMON",
+      "choiceId": "PRESSURE_FAIL_C",
+      "to": "上次請第九團查找尼爾斯的要求依然有效，請妳優先處理。",
+      "reason": "Political Choice Patch v2.0 — 先前尋人交涉後重新核對舊紀錄",
+      "from": "之前的要求依然有效，請妳優先處理。"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC03_W_F10_COMMON",
+      "segmentId": "L004",
+      "to": "卡拉願意查舊投靠紀錄，奧莉薇雅得先說清楚上次尋人的事。",
+      "reason": "Political Choice Patch v2.0 — 先前尋人交涉後重新核對舊紀錄",
+      "from": "奧莉維亞要怎麼提起上次的事？"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_S_F06_COMMON",
+      "choiceId": "A",
+      "to": "三份陳情各給可追蹤卷號，安置由教會協調、私產由法庭回覆。",
+      "reason": "Political Choice Patch v2.0 — 舊貴族三份陳情、安置與私產爭議",
+      "from": "王室設統一受理卷號，教會與司法同步回覆"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_S_F06_COMMON",
+      "choiceId": "B",
+      "to": "讓米椰爾依原聯絡清單轉介地方教會，按既定程序辦。",
+      "reason": "Political Choice Patch v2.0 — 舊貴族三份陳情、安置與私產爭議",
+      "from": "按照既定轉介程序低調辦理"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_S_F06_COMMON",
+      "choiceId": "C",
+      "to": "先口頭答應三位貴族儘快辦，陳情卷宗稍後再交。",
+      "reason": "Political Choice Patch v2.0 — 舊貴族三份陳情、安置與私產爭議",
+      "from": "先口頭答應快速解決，卷宗卻遲延交接"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_S_F06_COMMON",
+      "segmentId": "L009",
+      "to": "米椰爾能聯絡地方教會，但三份陳情還得有人正式受理。奧莉薇雅怎麼安排？",
+      "reason": "Political Choice Patch v2.0 — 舊貴族三份陳情、安置與私產爭議",
+      "from": "王室如何受理落單貴族的陳情？"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC02_S_F08_COMMON",
+      "choiceId": "A",
+      "to": "公開登記霍爾斯特的捐款，迅速依程序核定人事。",
+      "reason": "Political Choice Patch v2.0 — 霍爾斯特的重建捐款與王室人事資格",
+      "from": "將支持案公開記錄，迅速完成王室人事核定"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC02_S_F08_COMMON",
+      "choiceId": "B",
+      "to": "捐款走重建帳，議員資格另案審查並揭露利益。",
+      "reason": "Political Choice Patch v2.0 — 霍爾斯特的重建捐款與王室人事資格",
+      "from": "分案核定並完成必要利益揭露"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC02_S_F08_COMMON",
+      "choiceId": "C",
+      "to": "先收捐款，口頭答應額外席位影響力，文件日後再補。",
+      "reason": "Political Choice Patch v2.0 — 霍爾斯特的重建捐款與王室人事資格",
+      "from": "倉促承諾額外影響力，導致人事爭議"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC02_S_F08_COMMON",
+      "segmentId": "L004",
+      "to": "重建捐款和議員資格，該一起辦還是分開核定？",
+      "reason": "Political Choice Patch v2.0 — 霍爾斯特的重建捐款與王室人事資格",
+      "from": "霍爾斯特的政治交易如何辦理？"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC04_S_F16_COMMON",
+      "choiceId": "C",
+      "to": "今天就表決，不再延長議場詢答；原有司法途徑保留。",
+      "reason": "Political Choice Patch v2.0 — 議會承接結果與地方公告",
+      "from": "強勢壓縮議場詢答，雖仍保留司法途徑但引發不滿"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC04_S_F16_COMMON",
+      "segmentId": "L001",
+      "to": "議會已談到承接結果。接下來要怎麼向地方說明，誰負責、哪裡能申訴？",
+      "reason": "Political Choice Patch v2.0 — 議會承接結果與地方公告",
+      "from": "議會怎麼公布與執行承接結果？"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05",
+      "choiceId": "A",
+      "to": "請赫碧透過家族熟識的教會與其他家族，勸支持王儲的人暫緩表態。",
+      "reason": "Political Choice Patch v2.0 — 透過既有家族或攝政府暫緩王儲支持",
+      "from": "赫碧，麻煩妳請家裡的人幫忙吧。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05",
+      "choiceId": "B",
+      "to": "請艾拉找她熟識的人出面交涉，暫緩王儲的支持。",
+      "reason": "Political Choice Patch v2.0 — 透過既有家族或攝政府暫緩王儲支持",
+      "from": "艾拉，妳那邊應該有適合的人選吧？"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05",
+      "choiceId": "C",
+      "to": "直接以攝政府名義與準備支持王儲的人交涉。",
+      "reason": "Political Choice Patch v2.0 — 透過既有家族或攝政府暫緩王儲支持",
+      "from": "直接以攝政府的名義進行交涉。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05",
+      "segmentId": "L001",
+      "to": "「如果只是想請那些原本打算支持艾維斯殿下的人先別急著表態，我家裡應該有幾個人能幫上忙。」",
+      "reason": "Political Choice Patch v2.0 — 透過既有家族或攝政府暫緩王儲支持",
+      "from": "「如果只是希望那些人暫時不要有所行動，我想家裡應該有幾個人可以幫忙。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05",
+      "segmentId": "L005",
+      "to": "誰出面勸那些原本準備支持王儲的人等一等？",
+      "reason": "Political Choice Patch v2.0 — 透過既有家族或攝政府暫緩王儲支持",
+      "from": "先堵住哥哥的路"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_01_A",
+      "segmentId": "L001",
+      "to": "「赫碧，麻煩妳請家裡熟識教會和那些家族的人去談談吧。」",
+      "reason": "Political Choice Patch v2.0 — 透過既有家族或攝政府暫緩王儲支持",
+      "from": "「赫碧，麻煩妳請家裡的人幫忙吧。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_01_C",
+      "segmentId": "L001",
+      "to": "「那就由攝政府出面，請他們先等等再表態。」",
+      "reason": "Political Choice Patch v2.0 — 透過既有家族或攝政府暫緩王儲支持",
+      "from": "「直接以攝政府的名義進行交涉。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "choiceId": "A",
+      "to": "請芬利找熟悉的學派，逐一談研究資源與對安排的疑慮。",
+      "reason": "Political Choice Patch v2.0 — 未表態魔法學派的研究資源與商業合作",
+      "from": "讓芬利利用既有的學派關係完成協調。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "choiceId": "B",
+      "to": "請艾拉拿研究經費與商業合作方案去談。",
+      "reason": "Political Choice Patch v2.0 — 未表態魔法學派的研究資源與商業合作",
+      "from": "讓艾拉協調商業資源與學派利益。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "choiceId": "C",
+      "to": "由攝政府追加研究資源與行政支援。",
+      "reason": "Political Choice Patch v2.0 — 未表態魔法學派的研究資源與商業合作",
+      "from": "由攝政府提供額外的研究資源與行政支持。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_01_COMMON",
+      "segmentId": "L010",
+      "to": "還沒表態的兩成學派，誰去談研究資源與合作條件？",
+      "reason": "Political Choice Patch v2.0 — 未表態魔法學派的研究資源與商業合作",
+      "from": "剩下的二成"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_02_B",
+      "segmentId": "L001",
+      "to": "「艾拉，研究經費和商業合作這部分就請妳想辦法了。」",
+      "reason": "Political Choice Patch v2.0 — 未表態魔法學派的研究資源與商業合作",
+      "from": "「讓艾拉協調商業資源與學派利益。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "choiceId": "A",
+      "to": "讓已經往來的各機構增加合作項目，把共同利益留住。",
+      "reason": "Political Choice Patch v2.0 — 恢復運作的機構建立相互合作",
+      "from": "利用現有機構的共同利益，建立長期合作安排。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "choiceId": "B",
+      "to": "請各機構把彼此的合作事項寫成正式協議。",
+      "reason": "Political Choice Patch v2.0 — 恢復運作的機構建立相互合作",
+      "from": "推動各機構簽署正式的共同合作協議。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "choiceId": "C",
+      "to": "把現有機構的制度保障送交議會討論。",
+      "reason": "Political Choice Patch v2.0 — 恢復運作的機構建立相互合作",
+      "from": "透過議會正式提出制度保障方案。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_02_COMMON",
+      "segmentId": "L013",
+      "to": "如何讓已恢復運作的機構不願再被王儲拆散？",
+      "reason": "Political Choice Patch v2.0 — 恢復運作的機構建立相互合作",
+      "from": "把路做絕"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC05_M02_03_A",
+      "segmentId": "L001",
+      "to": "「有往來的那幾家就請他們多做幾筆合作吧。各自做生意，哪比得上彼此都有生意做？」",
+      "reason": "Political Choice Patch v2.0 — 恢復運作的機構建立相互合作",
+      "from": "「既然大家都已經在合作了，那就順便讓他們多做一些事情吧。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC05",
+      "choiceId": "A",
+      "to": "循現有外交管道談路恩貿易、安排赫碧家引介，東線工程優先由莎莉雅處理。",
+      "reason": "Political Choice Patch v2.0 — 卡拉請託路恩優先貿易與赫碧引介、莎莉雅請託東線工程",
+      "from": "利用現有外交、商業與建設管道。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC05",
+      "choiceId": "B",
+      "to": "由攝政府分別擬定路恩貿易、家族引介與東線工程方案。",
+      "reason": "Political Choice Patch v2.0 — 卡拉請託路恩優先貿易與赫碧引介、莎莉雅請託東線工程",
+      "from": "由攝政府另訂專案合作方案。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC05",
+      "choiceId": "C",
+      "to": "除三項原有請託，另研議財政補助與優惠。",
+      "reason": "Political Choice Patch v2.0 — 卡拉請託路恩優先貿易與赫碧引介、莎莉雅請託東線工程",
+      "from": "提供額外財政補助與優惠條件。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC05_M03_01_C",
+      "segmentId": "L001",
+      "to": "「路恩貿易、家族引介和東線工程照談。要是有需要，我們也可以研議額外補助或優惠。」",
+      "reason": "Political Choice Patch v2.0 — 卡拉請託路恩優先貿易與赫碧引介、莎莉雅請託東線工程",
+      "from": "「除了原本的要求，我們也可以研議一些額外的補助與優惠。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC05_M03_02_COMMON",
+      "choiceId": "A",
+      "to": "循既有戰後重整程序，提出由塔瑪拉接管第一團原領地的安排。",
+      "reason": "Political Choice Patch v2.0 — 塔瑪拉要求第一騎士團原領地",
+      "from": "透過既有戰後重整制度安排塔馬拉接管。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC05_M03_02_COMMON",
+      "choiceId": "B",
+      "to": "把第一團原領地重新分配方案送交議會。",
+      "reason": "Political Choice Patch v2.0 — 塔瑪拉要求第一騎士團原領地",
+      "from": "透過議會提出正式領地重新分配方案。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC05_M03_02_COMMON",
+      "choiceId": "C",
+      "to": "由攝政府擬第一團領地重整、行政與軍事整備的資源方案。",
+      "reason": "Political Choice Patch v2.0 — 塔瑪拉要求第一騎士團原領地",
+      "from": "由攝政府主導重整並投入額外資源。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT02_SC04",
+      "choiceId": "A",
+      "to": "請領主將已核定事項與新請求分開送件，讓承辦人逐項核對。",
+      "reason": "Political Choice Patch v2.0 — 宴會上領主遞交未定的新請求",
+      "from": "按照已核定的制度記錄各方進展。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT02_SC04",
+      "choiceId": "B",
+      "to": "今晚只聽領主的請求，正式批覆等官署核對。",
+      "reason": "Political Choice Patch v2.0 — 宴會上領主遞交未定的新請求",
+      "from": "今晚只接受意見，暫不增加承諾。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT02_SC04",
+      "choiceId": "C",
+      "to": "先口頭答應協助推進，細節再交承辦人談。",
+      "reason": "Political Choice Patch v2.0 — 宴會上領主遞交未定的新請求",
+      "from": "先口頭允諾協助，細節日後討論。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC03B",
+      "choiceId": "B",
+      "to": "與芬利一起談這次學院代表協議，王室決定由自己確認。",
+      "reason": "Political Choice Patch v2.0 — 學院代表協議的王室確認與芬利秘書印",
+      "from": "我們一起去談吧。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC03B",
+      "choiceId": "C",
+      "to": "由王室承辦官署接手這次學院代表協調。",
+      "reason": "Political Choice Patch v2.0 — 學院代表協議的王室確認與芬利秘書印",
+      "from": "這次由王室自行處理。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC03B",
+      "segmentId": "L011",
+      "to": "「您也可以跟我一起去見那些學派。研究資源與代表的意見由我整理，需要王室確認的部分由您決定。」",
+      "reason": "Political Choice Patch v2.0 — 學院代表協議的王室確認與芬利秘書印",
+      "from": "「您也可以跟我一起去談。需要王室決定的部分由您確認，我負責把各方意見整理起來。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC04B",
+      "choiceId": "A",
+      "to": "保障葛拉維茨既有合規的代表與研究合作安排，新增請求另審。",
+      "reason": "Political Choice Patch v2.0 — 葛拉維茨原設備、研究資源合作與代表窗口",
+      "from": "保障葛拉維茨既有的合規代表權。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC04B",
+      "choiceId": "B",
+      "to": "先帶回葛拉維茨的代表資格與合作提案核對。",
+      "reason": "Political Choice Patch v2.0 — 葛拉維茨原設備、研究資源合作與代表窗口",
+      "from": "先保留提案，確認相關資格。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC04B",
+      "choiceId": "C",
+      "to": "直接否決葛拉維茨本次提出的保障要求。",
+      "reason": "Political Choice Patch v2.0 — 葛拉維茨原設備、研究資源合作與代表窗口",
+      "from": "不經協商直接否決家族要求。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC04B_M03_02_A",
+      "segmentId": "L001",
+      "to": "「你們原有合規的代表權和研究合作不會因為這次安排失效。新要求另外送件。」",
+      "reason": "Political Choice Patch v2.0 — 葛拉維茨原設備、研究資源合作與代表窗口",
+      "from": "「合規的既有安排會受到保障。新增的要求就另外走程序，不混在一起。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC05B",
+      "choiceId": "A",
+      "to": "把赫碧家研究資料送入原有審查，依既有代表資格協調。",
+      "reason": "Political Choice Patch v2.0 — 赫碧家研究資料與代表資格核查",
+      "from": "依學術與既有代表資格協調。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC05B",
+      "choiceId": "B",
+      "to": "維持原代表安排，先核對赫碧家的研究資料。",
+      "reason": "Political Choice Patch v2.0 — 赫碧家研究資料與代表資格核查",
+      "from": "保留現有安排，先核對資料。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC05B",
+      "choiceId": "C",
+      "to": "直接口頭承諾赫碧家新的代表權。",
+      "reason": "Political Choice Patch v2.0 — 赫碧家研究資料與代表資格核查",
+      "from": "直接承諾未獲授權的代表權。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC06B",
+      "choiceId": "A",
+      "to": "讓各學派分別依既有代表與提案程序提交意見。",
+      "reason": "Political Choice Patch v2.0 — 其他學派各自提交研究經費、規範與技術意見",
+      "from": "保障各學派的代表與提案程序。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC06B",
+      "choiceId": "B",
+      "to": "先記下已談妥的代表與提案安排，研究經費等未決請求日後再談。",
+      "reason": "Political Choice Patch v2.0 — 其他學派各自提交研究經費、規範與技術意見",
+      "from": "先確認已達成的協議，延後爭議。"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC06B",
+      "choiceId": "C",
+      "to": "只談葛拉維茨與赫碧家兩大家族的代表權。",
+      "reason": "Political Choice Patch v2.0 — 其他學派各自提交研究經費、規範與技術意見",
+      "from": "只處理兩大家族的要求。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT04_SC07_M04_02_COMMON",
+      "choiceId": "A",
+      "to": "承諾回王都與赫碧家族協調七領地的教會據點。",
+      "reason": "Political Choice Patch v2.0 — 七領地教會據點交涉",
+      "from": "承諾擺平七領地的教會據點問題。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT04_SC07_M04_02_COMMON",
+      "choiceId": "B",
+      "to": "協調七領地據點，另由攝政府支援部分教會整備資源。",
+      "reason": "Political Choice Patch v2.0 — 七領地教會據點交涉",
+      "from": "在協調之外，由攝政府提供部分整備資源。"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT04_SC07_M04_02_COMMON",
+      "segmentId": "L004",
+      "to": "撒拉非尼亞等著奧莉薇雅答覆七領地教會據點的請託。",
+      "reason": "Political Choice Patch v2.0 — 七領地教會據點交涉",
+      "from": "撒拉非尼亞平靜地等待奧莉薇雅的答覆。"
     }
   ]
 }

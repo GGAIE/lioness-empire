@@ -1,0 +1,90 @@
+{
+  "F01": {
+    "id": "F01",
+    "cg": 2,
+    "type": "flavor",
+    "options": [
+      {"id":"A","label":"妳就把它當成一次散心旅行吧。","dialogue":"芬利：「如果結尾不是談判聖光會的支持，這句話會更有說服力。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"B","label":"至少這次不是去跟領主吵架。","dialogue":"芬利：「但很可能是去跟聖女談價格。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"C","label":"妳不要現在就開始嚇我啦。","dialogue":"芬利：「我只是在替您做心理準備。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null}
+    ],
+    "converges": true
+  },
+  "F02": {
+    "id": "F02",
+    "cg": 5,
+    "type": "flavor",
+    "options": [
+      {"id":"A","label":"哇，妳也太直接了吧？","dialogue":"撒拉非尼亞：「這樣能省去很多不必要的寒暄。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"B","label":"看來妳今天心情不錯呢。","dialogue":"撒拉非尼亞：「我只是直接切入重點。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"C","label":"嗯，那我也不跟妳繞圈子了。","dialogue":"芬利：「感謝兩位替紀錄官節省時間。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null}
+    ],
+    "converges": true
+  },
+  "F03": {
+    "id": "F03",
+    "cg": 13,
+    "type": "flavor",
+    "options": [
+      {"id":"A","label":"……妳還真的來了啊。","dialogue":"艾拉：「只要有人在談生意，我通常都來得很快。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"B","label":"妳是不是一直在旁邊偷聽？","dialogue":"艾拉：「哎呀，殿下怎麼可以這樣懷疑我呢？」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"C","label":"下次請先敲門再傳送。","dialogue":"艾拉：「那樣就不夠戲劇化啦。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null}
+    ],
+    "converges": true
+  },
+  "F04": {
+    "id": "F04",
+    "cg": 17,
+    "type": "flavor",
+    "options": [
+      {"id":"A","label":"妳今天居然真的在做善事耶。","dialogue":"艾拉：「我一直都很善良，只是妳們沒有發現。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"B","label":"我就知道妳不可能完全沒目的。","dialogue":"艾拉：「帶著目的做好事，還是做好事啊。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"C","label":"芬利，妳有沒有把這句話記下來？","dialogue":"芬利：「已經記錄為『葛拉維茨式的虔誠』。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null}
+    ],
+    "converges": true
+  },
+  "F05": {
+    "id": "F05",
+    "cg": 23,
+    "type": "flavor",
+    "options": [
+      {"id":"A","label":"私底下喜歡誰，跟我沒什麼關係。","dialogue":"撒拉非尼亞：「只要正式立場一致，確實就足夠了。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"B","label":"我總不能要求神官每天替我祈禱吧？","dialogue":"芬利：「那恐怕會增加很多不必要的宗教活動。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null},
+      {"id":"C","label":"政治是政治，信仰是信仰嘛。","dialogue":"撒拉非尼亞：「我很高興您能這樣理解。」","ps_cost":0,"unrest_delta":0,"clear_delta":0,"result":null}
+    ],
+    "converges": true
+  },
+  "M04-01": {
+    "id": "M04-01",
+    "cg": 19,
+    "type": "political",
+    "options": [
+      {"id":"A","label":"直接承認遺囑效力，完成王都莊園移交。","dialogue":"奧莉薇雅：「遺囑本身沒有問題，那就照它本來的意思辦吧。」\n芬利：「了解，我會啟動移交程序。」\n撒拉非尼亞：「我代表聖光會感謝您的決斷。」","ps_cost":15,"unrest_delta":0,"clear_delta":0,"result":"芬利：「王都莊園案將以既有遺囑為準，不另增設程序。」"},
+      {"id":"B","label":"重新審查莊園的行政與財產紀錄。","dialogue":"奧莉薇雅：「先把舊檔案重新核對一遍吧，免得之後又有人找麻煩。」\n芬利：「會花一些時間，但可以降低行政爭議。」\n撒拉非尼亞：「聖光會會配合提供相關文件。」","ps_cost":20,"unrest_delta":0,"clear_delta":0,"result":"芬利：「我會重新調閱莊園紀錄，再補上移交程序。」"},
+      {"id":"C","label":"透過議會正式確認莊園歸屬。","dialogue":"奧莉薇雅：「乾脆走議會程序，讓之後誰都沒話說。」\n芬利：「這會消耗更多政治資源。」\n撒拉非尼亞：「若您願意如此處理，聖光會會耐心等待。」","ps_cost":25,"unrest_delta":0,"clear_delta":0,"result":"芬利：「我會安排議會確認王都莊園歸屬，但成本與時間都會提高。」"}
+    ],
+    "converges": true
+  },
+  "M04-02": {
+    "id": "M04-02",
+    "cg": 20,
+    "type": "political",
+    "options": [
+      {"id":"A","label":"承諾替艾拉協調七領地的商行與倉儲據點。","dialogue":"奧莉薇雅：「我幫妳把門打開，讓妳去跟赫碧家裡的人談妥商行跟倉庫的事情。」\n艾拉：「呵呵，這樣就夠了。」\n芬利：「攝政府只負責促成合作，不承擔額外商業義務。」","ps_cost":20,"unrest_delta":0,"clear_delta":0,"result":"芬利：「七領地的商業據點，將由殿下出面協調，實際商業條件由兩家自行談妥。」"},
+      {"id":"B","label":"在協調據點之外，再提供一些商業整建資源。","dialogue":"奧莉薇雅：「如果赫碧家那邊有什麼需要，我們也可以提供一些整建資源。」\n艾拉：「哎呀，這樣談起來就更容易了呢。」\n芬利：「這些支出原本並非必要。」","ps_cost":25,"unrest_delta":0,"clear_delta":0,"result":"芬利：「我會連同部分整建資源一併納入與赫碧家族的談判條件。」"},
+      {"id":"C","label":"直接替赫碧答應，把七領地的商業據點交給艾拉。","dialogue":"奧莉薇雅：「放心吧，我直接請赫碧把適合的地方交給妳使用就好了。」\n芬利：「殿下，那些土地現在不是您的。」\n艾拉：「呵呵，不過殿下既然都答應我了，我可就記下來囉。」","ps_cost":35,"unrest_delta":0,"clear_delta":0,"result":"芬利：「我們之後必須為這項過早承諾，額外準備對赫碧家族的補償。」"}
+    ],
+    "converges": true
+  },
+  "M04-03": {
+    "id": "M04-03",
+    "cg": 21,
+    "type": "political",
+    "options": [
+      {"id":"A","label":"承諾擺平七領地的教會據點問題。","dialogue":"奧莉薇雅：「妳們先把需求整理給我，我回王都後去跟赫碧家裡談。」\n撒拉非尼亞：「只要能取得據點，後續整備可以由我們自行負責。」\n芬利：「這是一筆正常的協調交易。」","ps_cost":15,"unrest_delta":0,"clear_delta":0,"result":"芬利：「七領地教會據點案將由殿下回王都後協調，聖光會自行負責後續整備。」"},
+      {"id":"B","label":"在協調之外，由攝政府提供部分整備資源。","dialogue":"奧莉薇雅：「必要的話，攝政府也可以補一些整備資源。」\n撒拉非尼亞：「那確實能減輕不少負擔。」\n芬利：「聖光會原本是有能力負擔這些費用的。」","ps_cost":20,"unrest_delta":0,"clear_delta":0,"result":"芬利：「除了協調據點，我們還要額外編列一部分整備資源。」"},
+      {"id":"C","label":"直接替赫碧答應，免費提供教會需要的土地。","dialogue":"奧莉薇雅：「放心吧，我會請赫碧免費提供你們需要的土地。」\n芬利：「您剛才不是才說過，免費的東西最貴嗎？」\n艾拉：「哈哈，殿下這可是在拿別人的東西做善事耶！」","ps_cost":30,"unrest_delta":0,"clear_delta":0,"result":"芬利：「由於殿下已作出承諾，我們之後必須額外安撫並補償赫碧家族。」"}
+    ],
+    "converges": true
+  }
+}

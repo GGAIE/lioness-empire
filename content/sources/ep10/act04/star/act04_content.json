@@ -1,0 +1,1513 @@
+{
+  "scope": "EP10_STAR_ACT04_ONLY",
+  "status": "approved_direction_production_script",
+  "entry": "EP10_STAR_ACT04_SC01",
+  "route_gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "exit": "EP10_STAR_ACT05_SC01",
+  "scenes": [
+    {
+      "scene_id": "EP10_STAR_ACT04_SC01",
+      "title": "又是平凡的一天",
+      "branch": "COMMON",
+      "location": "Northeast Tower private bedroom and breakfast nook, morning",
+      "pov": "Olivia",
+      "cast": [
+        "奧莉薇雅",
+        "芬利"
+      ],
+      "next": "EP10_STAR_ACT04_SC02",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC01_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "王都的晨鐘響過一輪。東北塔的房門被輕輕敲了兩下，芬利得到一聲含糊的回應，才推門進來。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "窗簾一拉開，陽光便照進房裡。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "起床了，大公主。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……再五分鐘。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "你老爸找你。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……誰？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "你老爸。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "喔……等等，父親？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "不然妳還有幾個老爸？"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC01_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "他找我做什麼？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "不知道，他又不是我老爸。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……你今天一大早就很欠揍耶。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "謝謝，早餐已經準備好了。"
+        },
+        {
+          "type": "choice",
+          "id": "D04_01",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "我覺得攝政應該要有休假制度。",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "妳可以制定啊，反正最後也是妳自己批准。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "好，今天就列入議程。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "芬利，你就不能對我溫柔一點嗎？",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "起床了，尊貴、美麗且勤勉的大公主殿下。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "……算了，你還是照原來的方式叫我吧。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "今天的早餐是什麼？",
+              "response": [
+                {
+                  "speaker": "芬利",
+                  "text": "麵包、煎蛋、奶油，還有一份父親的邀請函。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "最後那個不能吃吧？"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "奧莉薇雅下床梳洗，換上端莊的晨間居家服。芬利已經把早餐放在窗邊的小桌上。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC01_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以是什麼時候？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "下午，私人邀請。我已經把妳下午的行程空出來了。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "就這樣？沒有其他文件？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "沒有。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "也沒有什麼需要我事先準備的東西？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "妳可以考慮帶點水果過去。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……也是啦。"
+        },
+        {
+          "type": "variant",
+          "id": "ACT03_MORNING",
+          "variants": {
+            "AUTO_EXISTING_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院那邊今天沒有事情嗎？"
+              },
+              {
+                "speaker": "芬利",
+                "text": "有，不過授權範圍內的事情我已經處理了。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我開始覺得那個印章給得很值得了。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "很高興妳終於發現這件事。"
+              }
+            ],
+            "AUTO_NEW_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "前幾天才把印章給你，今天就少了這疊文件？"
+              },
+              {
+                "speaker": "芬利",
+                "text": "學派協調的部分已經處理好了。其他國務還是妳的。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "好啦，至少少了一疊。"
+              }
+            ],
+            "JOINT_SUCCESS": [
+              {
+                "speaker": "芬利",
+                "text": "學派的協議已經整理好了，還需要妳走正式程序。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "放著吧，我吃完早餐就看看。"
+              },
+              {
+                "speaker": "芬利",
+                "text": "難得妳沒有說明天。"
+              }
+            ],
+            "JOINT_FAILED": [
+              {
+                "speaker": "芬利",
+                "text": "昨天那幾個學派的未決文件又送過來了。已經談好的部分還在。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "他們都不用做研究的嗎？"
+              },
+              {
+                "speaker": "芬利",
+                "text": "研究如何取得更多研究經費，也是研究的一部分嘛。"
+              }
+            ],
+            "ROYAL_ONLY": [
+              {
+                "speaker": "芬利",
+                "text": "學院方面的文件已經轉交王室官署，等他們回覆。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "今天會有消息嗎？"
+              },
+              {
+                "speaker": "芬利",
+                "text": "我很欣賞妳對王室行政效率的信任。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "芬利",
+                "text": "學院的交接紀錄還得核對，先把今天能確認的文件處理好吧。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯，別把未決事項當成已經辦完了。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC01_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "說起來，我也好久沒跟父親好好聊天了。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "那就去啊，剩下的事情下午再說。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你不跟我一起去嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "你們家的家庭聚會，我去幹嘛？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "也是……那你下午就好好休息吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "芬利",
+          "text": "放心，就算妳不說，我也有這個打算。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你還真不客氣啊。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她把邀請函收好。吃完早餐後，還有一個上午的事情要處理。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC02",
+      "title": "父親的邀請",
+      "branch": "COMMON",
+      "location": "Royal palace, Elvir private sitting room, afternoon",
+      "pov": "Olivia",
+      "cast": [
+        "艾爾維爾",
+        "奧莉薇雅",
+        "艾維斯"
+      ],
+      "next": "EP10_STAR_ACT04_SC03",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC02_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "下午，奧莉薇雅換上攝政常服，來到父親的私人房間。侍從替她開門後便退了出去。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "父親已經坐在靠窗的椅子上，艾維斯也在。茶桌上擺著點心，沒有待批公文。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "咦？哥哥也在啊？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "嗯，我跟父親談了一些關於未來的安排。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以……你們已經談完了？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "是啊，就剩妳了。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC02_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……我怎麼突然有種不太好的預感？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "先坐下吧，今天可是有好消息要告訴妳呢。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你每次這麼說，我就得多接一堆工作耶。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "怎麼？現在父親找女兒喝茶，都得先經過妳的秘書同意了？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "沒有啦，只是最近找我喝茶的人，通常都不是真的想喝茶。"
+        },
+        {
+          "type": "choice",
+          "id": "D04_02",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "今天真的只是喝茶嗎？",
+              "response": [
+                {
+                  "speaker": "艾爾維爾",
+                  "text": "先喝一口再問吧，茶都快涼了。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "好啦。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "那我就不客氣了。",
+              "response": [
+                {
+                  "speaker": "艾爾維爾",
+                  "text": "這才像妳嘛。"
+                },
+                {
+                  "speaker": "艾維斯",
+                  "text": "我特地留了一塊點心給妳。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "你最好不是吃不下才留的。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "哥哥，你有付茶錢嗎？",
+              "response": [
+                {
+                  "speaker": "艾維斯",
+                  "text": "父親親自招待，應當不在妳的收費範圍之內。"
+                },
+                {
+                  "speaker": "艾爾維爾",
+                  "text": "妳連哥哥的茶都要收錢啊？"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "他還欠我管理費呢。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC02_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "父親的手比以前瘦了些，端杯時也慢了些，但談起孩子的事，精神仍然很好。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "好啦，先告訴我，你們最近過得怎麼樣。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那可要講很久喔。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "今天有時間。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC03",
+      "title": "戰爭已經結束",
+      "branch": "COMMON",
+      "location": "Royal palace, same Elvir private sitting room, afternoon",
+      "pov": "Olivia",
+      "cast": [
+        "艾爾維爾",
+        "奧莉薇雅",
+        "艾維斯"
+      ],
+      "next": "EP10_STAR_ACT04_SC04",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC03_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "艾維斯，回來之後有沒有好好休息？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "有，父親。東線那邊最難熬的時候已經過去了。幸好莎莉雅帶著增援趕到了，王都送來的補給也幫了很大的忙。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "你當時在信上只寫了幾句話，我還以為你真的那麼輕鬆呢。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "總不能讓您在王都跟著我擔心吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "然後把麻煩的信全部寄給我。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "攝政殿下的責任重大嘛。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你看，他就是這樣。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC03_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "那妳呢？攝政的日子還習慣嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "一開始真的不太習慣啦。後來事情太多，也沒時間想習不習慣了。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "父親，妹妹這段期間做的事情，可比您當初交代給她的多了不少。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你這個說法聽起來像是在告狀耶。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "我是在向父親報告妳卓越的政治成就。地方領主的安排、國王議會，還有聖光會，現在都有新的合作方式了。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "喔？跟你原本想做的有什麼不同？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "簡單來說，她拆掉了不少我以前準備做的事情。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "那你打算怎麼辦？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "目前看來，倒也沒有全部裝回去的必要。我未必同意每一項安排，但王國確實還在運作。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "難得你肯這樣說。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "難得妳願意聽完。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "學院呢？那裡以前就不太容易協調。"
+        },
+        {
+          "type": "variant",
+          "id": "ACT03_FAMILY",
+          "variants": {
+            "AUTO_EXISTING_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "芬利之前有正式授權，這次學派的代表問題已經協調好了。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "能把事情交給有能力的人，也是本事。"
+              }
+            ],
+            "AUTO_NEW_SEAL": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "最近我正式授權芬利，他把學派代表的問題協調好了。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "授權之後也別忘了確認他需要什麼。"
+              }
+            ],
+            "JOINT_SUCCESS": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我跟芬利一起去談，三邊都取得了共識。接下來就是正式程序了。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "嗯，能讓各方願意坐下來談，不容易啊。"
+              }
+            ],
+            "JOINT_FAILED": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "有些談成了，有些還沒有。我們把未決事項另外留下來處理。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "那就別急著把它當成結束。"
+              }
+            ],
+            "ROYAL_ONLY": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "目前交給王室官署處理，還在等回報。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "好，記得追蹤，不要讓文件就這樣放著。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院的交接還有些紀錄要核對，我得先確認清楚。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "嗯，不確定的事情就不要急著作結論。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC03_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "我雖然沒有天天過問國務，送進來的報告倒還是有看一些。妳也跟我說說，那些替妳辦事的人最近如何？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯……各地的情況不太一樣。"
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_A",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "第六團目前還是按職責處理邊境事務，額外的合作管道沒建立起來。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "那就多去了解那些離王都很遠的地方。不能等需要人家的時候才想起他們。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "第六團有些聯絡，不過合作還有限。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "有機會再多聊聊吧，邊境的事情不是王都看幾份報告就全懂了。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "艾琳達那邊有能用的聯絡管道，遇到問題可以先談。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "那就好，記得也聽聽她的難處。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "跟艾琳達的合作滿穩定的，有些地方事務也能直接討論。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "好好維持這份關係吧。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "第六團的合作細節，我還得確認一下。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "嗯，確認了再說。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_F",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "王室跟學院之間，長期的合作基礎還沒建立起來。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "妳不能只靠王命要求學者替妳做事啊。先弄清楚人家為什麼願意幫妳。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院有些合作，但還不足以讓我放心交接更多事務。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "那就先把彼此能負責的事談清楚。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "芬利跟學院都有可用的合作管道。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "別忘了，人家也有自己的工作。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我和芬利在學院事務上已經有相當穩定的合作。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "能找到這樣的助手不容易，好好珍惜。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "學院長期合作的情況，還得另外確認。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "好。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_T",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "王都還是照正式程序辦事，額外的調度合作沒有建立。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "發命令的人，要知道下面的人有沒有辦法執行。別等事情出了問題才去問。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "王都已有一些聯絡窗口，不過跨部門還不太順。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "多問問實際在做事的人吧。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "塔馬拉那邊的聯絡與調度合作還算穩定。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "那很好，別讓人手一直超出負荷。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "塔馬拉跟王都方面的合作很穩，遇到事情也能先確認安排。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "這些人平日不顯眼，妳可別忘了他們。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "王都的合作紀錄還需要核對。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "好，先了解清楚。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_S",
+          "variants": {
+            "ZERO": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "莎莉雅的軍務沒有問題，但地方政治的合作還沒建立。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "領主服從王命，不表示他們願意支持妳的每一項決定。這方面不能不管。"
+              }
+            ],
+            "WEAK": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "地方願意談，不過有些事情還不願一起承擔。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "別急著把點頭當成承諾啊。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "透過莎莉雅能跟地方保持聯絡，也有一些穩定的合作。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "嗯，地方的意見要繼續聽。"
+              }
+            ],
+            "CORE": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "莎莉雅跟地方的合作已經很穩定，有問題也能互相商量。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "那可真是幫了王國不少忙。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "奧莉薇雅",
+                "text": "地方合作的細節還得核對。"
+              },
+              {
+                "speaker": "艾爾維爾",
+                "text": "那就不要先替他們作決定。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "variant",
+          "id": "CLEAR_SUMMARY",
+          "variants": {
+            "MULTI_ZERO": [
+              {
+                "speaker": "艾爾維爾",
+                "text": "有好幾處還沒建立合作啊。妳就算當上國王，也不可能一個人把整個王國扛起來。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯……我會看看還有哪些事能處理。"
+              }
+            ],
+            "SINGLE_ZERO": [
+              {
+                "speaker": "艾爾維爾",
+                "text": "那個缺口可不能放著不管。往後就算其他人都支持妳，少了那一方面，王國還是會有麻煩。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "我知道了，父親。"
+              }
+            ],
+            "SOME_WEAK": [
+              {
+                "speaker": "艾爾維爾",
+                "text": "看來有些事情已經開始了，只是還得花時間經營。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "嗯，我會留意。"
+              }
+            ],
+            "STABLE": [
+              {
+                "speaker": "艾爾維爾",
+                "text": "聽起來，妳已經找到不少願意跟妳一起做事的人。比我預想的還好啊。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "也不是我一個人的功勞啦。"
+              }
+            ],
+            "UNKNOWN": [
+              {
+                "speaker": "艾爾維爾",
+                "text": "還不清楚的部分就先確認吧，不要因為少了一份報告便判斷誰沒有做事。"
+              },
+              {
+                "speaker": "奧莉薇雅",
+                "text": "好。"
+              }
+            ]
+          }
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "艾爾維爾慢慢放下茶杯，歇了一會兒。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "父親，您不是還有件事情要跟她說嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "嗯，差點聊忘了。"
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC04",
+      "title": "父親的決定",
+      "branch": "COMMON",
+      "location": "Royal palace, same Elvir private sitting room, afternoon",
+      "pov": "Olivia",
+      "cast": [
+        "艾爾維爾",
+        "奧莉薇雅",
+        "艾維斯"
+      ],
+      "next": "EP10_STAR_ACT04_SC05",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC04_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "奧莉薇雅，這段時間妳做得很好。我跟妳哥哥已經商量過了。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "等相關的事情準備好，我就會正式讓位，由妳繼承王位。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……啊？"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC04_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "等一下，父親。您是認真的嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "當然。我還能自己作決定，這件事也不是誰替我決定的。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "那哥哥呢？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "我沒有異議。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC04_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "我準備回伊賽斯了。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "西北方的那塊封地？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "是啊，諾雷拉跟女兒已經先出發了。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……等等，什麼時候的事？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "就在這幾天。我還得留在王都，把繼承安排相關的事情處理完。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以你們連這個都安排好了，就剩下我不知道？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "這不是正在告訴妳嗎？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "父親，這種事情通常不是這個順序吧？"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC04_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "這些年來，我雖然有伊賽斯這塊封地，卻很少有時間真正治理它。現在東線戰爭也結束了，正好回去做些自己想做的事情。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你真的打算當個地方領主啊？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "怎麼？妳覺得我沒有這個能力？"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "倒不是啦，我比較擔心西北方的其他領主。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "妳對兄長的治理能力似乎存在某些不必要的誤解。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "我就是太了解你的治理能力了。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC04_CG05"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "其實，我以前覺得成為國王，就是我能替安度因做的最重要的一件事。打完這場仗之後，我也想了很多。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "既然妳有能力治理王國，我沒有必要再為了原本預定的位置，讓大家重新站隊。伊賽斯也有領民，有需要我處理的事情。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "而且，我想多花點時間陪家人。以前總是出門，一去就是很久。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "你能自己想清楚，我就放心了。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……你們真的都考慮好了啊。"
+        },
+        {
+          "type": "choice",
+          "id": "D04_03",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "父親，您真的考慮清楚了嗎？",
+              "response": [
+                {
+                  "speaker": "艾爾維爾",
+                  "text": "考慮清楚了。妳不必現在就把自己當成國王，該走的程序我們會慢慢準備。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "哥哥，你可不要過幾天又反悔喔。",
+              "response": [
+                {
+                  "speaker": "艾維斯",
+                  "text": "我對自己未來的生活已經有相當明確的期待，妳儘管放心。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "翻成普通話就是不會反悔，對吧？"
+                },
+                {
+                  "speaker": "艾維斯",
+                  "text": "……對。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "所以我的管理費要向誰收？",
+              "response": [
+                {
+                  "speaker": "艾維斯",
+                  "text": "那是妳與父親之間的王室行政問題。"
+                },
+                {
+                  "speaker": "艾爾維爾",
+                  "text": "可不是我答應要付的啊。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "你們兩個倒是很有默契。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC04_CG06"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好吧。既然父親跟哥哥都這麼決定了，我會好好準備的。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "奧莉薇雅，妳確實比我預想的還要擅長治理這個國家。不過，妳之所以能坐在這裡，不只是因為妳自己做得好。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "那些願意陪妳一起承擔責任的人，也要好好珍惜啊。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯，我記住了。"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "她握住父親的手。父親沒有交出任何印信，也沒有宣讀王命；他只是親口告訴了女兒，自己對未來的安排。"
+        },
+        {
+          "type": "commit",
+          "id": "ACT04_FAMILY_DECISION",
+          "rule": "fixed_story_intent_only",
+          "atomic": true,
+          "idempotent": true
+        }
+      ]
+    },
+    {
+      "scene_id": "EP10_STAR_ACT04_SC05",
+      "title": "難得的清閒",
+      "branch": "COMMON",
+      "location": "Royal palace, same Elvir private sitting room into palace corridor, late afternoon",
+      "pov": "Olivia",
+      "cast": [
+        "艾爾維爾",
+        "奧莉薇雅",
+        "艾維斯"
+      ],
+      "next": "EP10_STAR_ACT05_SC01",
+      "nodes": [
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC05_CG01"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "等那些事情準備好，我也想休息一下了。以前有幾本書一直沒時間讀完。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "等天氣好一點，父親也可以來伊賽斯走走。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "如果身體允許的話，我倒是想看看那裡。也能多陪陪孫子孫女。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "等一下，所以你們兩個都打算過清閒的生活？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "我可還得治理領地呢。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "至少不用每天處理整個王國的文件啊。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC05_CG02"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "我打算先從道路與商業開始。伊賽斯有不少值得開發的地方，以前實在沒時間好好處理。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "嗯……然後呢？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "當然，如果王室願意提供一些適當的財政支持——"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "沒有。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "妳甚至還沒有看過我的規劃。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "等你正式提出申請，我再讓芬利審核。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "……那我還是自己想辦法好了。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "你們兩個啊，連在我這裡喝茶都能談到錢。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "父親，這可是你兒子先提的。"
+        },
+        {
+          "type": "choice",
+          "id": "D04_04",
+          "kind": "cosmetic",
+          "owner": "Olivia",
+          "options": [
+            {
+              "id": "A",
+              "label": "我現在反悔還來得及嗎？",
+              "response": [
+                {
+                  "speaker": "艾爾維爾",
+                  "text": "準備程序還沒開始啊。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "您不要真的回答我啦，我開玩笑的。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "B",
+              "label": "你們至少偶爾要回來幫忙吧？",
+              "response": [
+                {
+                  "speaker": "艾維斯",
+                  "text": "若有需要，可以來信，我會看看能幫上什麼忙。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "好，我記下來了。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            },
+            {
+              "id": "C",
+              "label": "我覺得芬利應該也很適合當國王。",
+              "response": [
+                {
+                  "speaker": "艾維斯",
+                  "text": "我相信他會很高興聽到妳這個笑話。"
+                },
+                {
+                  "speaker": "艾爾維爾",
+                  "text": "妳先別把國王的工作塞給妳的秘書吧。"
+                },
+                {
+                  "speaker": "奧莉薇雅",
+                  "text": "唉，好啦。"
+                }
+              ],
+              "effect": {},
+              "political_delta": 0,
+              "unrest_delta": 0,
+              "clear_delta": 0
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "所以你是等王位交接的事情處理完，才回伊賽斯？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "嗯，等妳的加冕典禮結束，我就準備回去。先把王都該做的事情做完。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾爾維爾",
+          "text": "好了，你們今天也陪我夠久了。下次有空再來吧。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "好，父親。您也要好好休息喔。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC05_CG03"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "兄妹向父親道別，侍從在門外等候，但沒有加入三人的談話。奧莉薇雅最後回頭看了一眼，父親還坐在窗邊，向她輕輕揮了揮手。"
+        },
+        {
+          "type": "cg",
+          "cg_id": "EP10_STAR_ACT04_SC05_CG04"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "恭喜妳啦，未來的女王陛下。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你現在是不是很開心？"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "相當開心。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "……我就知道。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "有空記得來伊賽斯。到時候我請妳喝茶。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "這次你要付茶錢喔。"
+        },
+        {
+          "type": "line",
+          "speaker": "艾維斯",
+          "text": "我會將這項支出納入領地的適當預算。"
+        },
+        {
+          "type": "line",
+          "speaker": "奧莉薇雅",
+          "text": "你連這個都能講成公文啊？"
+        },
+        {
+          "type": "line",
+          "speaker": "旁白",
+          "text": "兩人沿著迴廊往外走，笑聲在夕陽裡漸漸遠去。今天的談話沒有對外公布。王國的國王依然是艾爾維爾，而奧莉薇雅仍然是攝政。"
+        }
+      ]
+    }
+  ]
+}

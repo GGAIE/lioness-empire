@@ -119,6 +119,83 @@
       ],
       "additionalProperties": false
     },
+    "entryClearSnapshots": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "flag": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]*$"
+          },
+          "character": {
+            "type": "string",
+            "enum": [
+              "alinda",
+              "finley",
+              "tamara",
+              "shalia"
+            ]
+          }
+        },
+        "required": [
+          "flag",
+          "character"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "entryFlagSettlements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "when": {
+            "$ref": "#/definitions/__schema0"
+          },
+          "effects": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "flag"
+                },
+                "key": {
+                  "type": "string",
+                  "pattern": "^[A-Z][A-Z0-9_]*$"
+                },
+                "value": {
+                  "type": [
+                    "boolean",
+                    "number",
+                    "string"
+                  ]
+                }
+              },
+              "required": [
+                "type",
+                "key",
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "when",
+          "effects"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "requirePositivePoliticalPoints": {
+      "type": "boolean",
+      "const": true
+    },
     "nextWhen": {
       "allOf": [
         {

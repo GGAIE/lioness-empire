@@ -1,0 +1,180 @@
+{
+  "version": "1.0",
+  "scope": "EP10_STAR_ACT04_ONLY",
+  "route_gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "entry": "EP10_STAR_ACT04_SC01",
+  "exit": "EP10_STAR_ACT05_SC01",
+  "resolution_flag": "STAR_EP10_FINLEY_RESOLUTION",
+  "resolution_enum": [
+    "AUTO_EXISTING_SEAL",
+    "AUTO_NEW_SEAL",
+    "JOINT_SUCCESS",
+    "JOINT_FAILED",
+    "ROYAL_ONLY",
+    "UNKNOWN"
+  ],
+  "seal_flag": "FINLEY_SECRETARY_SEAL",
+  "clear_mapping": {
+    "A": [
+      "ALINDA_CLEAR",
+      7
+    ],
+    "F": [
+      "FINLEY_CLEAR",
+      10
+    ],
+    "T": [
+      "TAMARA_CLEAR",
+      6
+    ],
+    "S": [
+      "SHALIA_CLEAR",
+      6
+    ]
+  },
+  "clear_tiers": {
+    "A": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        7
+      ]
+    },
+    "F": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        5
+      ],
+      "CORE": [
+        6,
+        10
+      ]
+    },
+    "T": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        6
+      ]
+    },
+    "S": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        6
+      ]
+    }
+  },
+  "clear_snapshot": "authoritative post-ACT03 values at ACT04 entry; persist local snapshot on resume; do not recalculate or award",
+  "variant_dispatch": {
+    "ACT03_MORNING": "resolution enum (UNKNOWN for missing/invalid or inconsistent seal)",
+    "ACT03_FAMILY": "same resolution snapshot",
+    "CLEAR_A": "A tier",
+    "CLEAR_F": "F tier",
+    "CLEAR_T": "T tier",
+    "CLEAR_S": "S tier",
+    "CLEAR_SUMMARY": "UNKNOWN if any unknown else MULTI_ZERO > SINGLE_ZERO > SOME_WEAK > STABLE"
+  },
+  "fixed_commit": {
+    "node": "ACT04_FAMILY_DECISION",
+    "scene": "EP10_STAR_ACT04_SC04",
+    "effects": {
+      "ELVIR_ABDICATION_INTENT": true,
+      "AIVIS_ACCEPTS_OLIVIA_SUCCESSION": true,
+      "AIVIS_FUTURE_DOMAIN": "ISEIS",
+      "AIVIS_DOMAIN_DEVELOPMENT_INTENT": true,
+      "AIVIS_WIFE_DAUGHTERS_DEPARTED": true,
+      "AIVIS_DEPARTED_CAPITAL": false
+    },
+    "mapping": "candidate flag names; reuse equivalent existing fields; idempotent and atomic; preserve previously committed later-act state on gallery/replay",
+    "political_delta": 0,
+    "unrest_delta": 0,
+    "clear_delta": 0
+  },
+  "preserve": [
+    "AIVIS_SUCCESSION_DEFERRED",
+    "FINLEY_SECRETARY_SEAL",
+    "STAR_EP10_FINLEY_RESOLUTION",
+    "STAR_MAGIC_SEATS_RESOLVED",
+    "STAR_EP10_FINLEY_CLEAR",
+    "ACT04_NILS_INTERMEDIARY",
+    "all existing route, CLEAR and event ledger states"
+  ],
+  "guards": {
+    "global_political_zero_ending_remains": true,
+    "no_chapter_start_cost_again": true,
+    "no_ending_resolution": true,
+    "no_coronation": true,
+    "no_formal_abdication_yet": true,
+    "no_formal_succession_rank_change": true,
+    "no_new_seats": true,
+    "no_clear_changes": true,
+    "no_wife_daughters_arrival_confirmation": true,
+    "no_other_children_itinerary": true,
+    "no_nils_or_valken_reveal": true,
+    "cosmetic_choices_no_persistent_effects": true
+  },
+  "migration": {
+    "old_scene_to_new": {
+      "EP10_STAR_ACT04_SC01": "EP10_STAR_ACT04_SC02",
+      "EP10_STAR_ACT04_SC02": "EP10_STAR_ACT04_SC03",
+      "EP10_STAR_ACT04_SC03": "EP10_STAR_ACT04_SC04",
+      "EP10_STAR_ACT04_SC04": "EP10_STAR_ACT04_SC05"
+    },
+    "old_cg_to_new": {
+      "EP10_STAR_ACT04_SC01_CG01": "EP10_STAR_ACT04_SC02_CG01",
+      "EP10_STAR_ACT04_SC01_CG02": "EP10_STAR_ACT04_SC02_CG02",
+      "EP10_STAR_ACT04_SC02_CG01": "EP10_STAR_ACT04_SC03_CG01",
+      "EP10_STAR_ACT04_SC02_CG02": "EP10_STAR_ACT04_SC03_CG02",
+      "EP10_STAR_ACT04_SC03_CG01": "EP10_STAR_ACT04_SC04_CG01",
+      "EP10_STAR_ACT04_SC03_CG02": "EP10_STAR_ACT04_SC04_CG02",
+      "EP10_STAR_ACT04_SC04_CG01": "EP10_STAR_ACT04_SC05_CG01",
+      "EP10_STAR_ACT04_SC04_CG02": "EP10_STAR_ACT04_SC05_CG03"
+    },
+    "note": "one-time versioned mapping only for old ACT04 records, simultaneous not cascading; ACT03 exit must point to NEW SC01, not migrated SC02; stage all asset renames before moving; do not overwrite unverified old art; preserve resume offsets only if semantic mapping verified, otherwise require explicit checkpoint migration; new saves never apply legacy map."
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "archive": "Lioness_Empire_Tower_EP10_ACT04_32CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_Tower_EP10_ACT04_Full_Startup_v1.1.zip",
+  "sourceChecksums": {
+    "03_CODEX_START.md": "294f4640e9a9d8645424d28ccaa7b86f55cfc9eecf7f75269079f0b8027da71e",
+    "02_CG_PROMPTS_EN.md": "9bfc7bfddf3ac527431868720a083e786d9ed834db06ae26d57f7b9bd797902e",
+    "00_README.md": "88035d439daf2799bfe38b5b9d67f15aa276b5d77c9ed679303a97bca82e8f4b",
+    "cg_manifest.csv": "cd29ed0fdbc4287174f9065698c6e8ea6a9ee0bc3c1248ebf10eb23076086ade",
+    "01_FULL_SCRIPT_ZH.md": "00beb90e1a618be5b6ce49749a615835d613c15058811cf077d3ea2fba4297d7",
+    "05_CANON_PATCH.md": "790f851610e75c8426b41217074adf07247653e90e58de545ceb49671071d9a6",
+    "04_QA.md": "3aedf18ac34753e61bada7f032cd4c0251ecc61e1634a13d252ab30d73ab44e0",
+    "references/LE_REF_ALICIA_OTDAN_TURNAROUND_v0.1.jpg": "d6a5e40e1952268aff449d5bcfc4aa753ea024471f27fc4f9bc1b77dbb341b02",
+    "references/LE_REF_DRAGON_EMPRESS_TURNAROUND_v0.1.jpg": "65d6e8e0b1793b18a34a991a7ad604e8158ded60df36514efb1831cb2a77817c"
+  },
+  "images": [
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC01_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC01_IMG01_v1.0.png",
+      "sha256": "e9aab97cdce0c829de53851ad9c8dcc56b71c633b102d65199f35ee89e49a866",
+      "width": 1920,
+      "height": 1080,
+      "title": "塔馬拉叫醒",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC01_IMG01_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC01_IMG02_v1.0.png",
+      "sha256": "6445a030ef007c778d2ee0f77e7ea2504c288ec672572d9bcc94949504338598",
+      "width": 1920,
+      "height": 1080,
+      "title": "飛船快到了",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC01_IMG02_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC01_IMG03_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC01_IMG03_v1.0.png",
+      "sha256": "1c2cf17d05397cc29649b78e5c91ea7eff9e4e6db4f056322c7532ef92230bf4",
+      "width": 1920,
+      "height": 1080,
+      "title": "向塔頂出發",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC01_IMG03_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC02_IMG01_v1.0.png",
+      "sha256": "c592d574f29468915cf8dc9a114363a6f9a13116c22f7275c942679f98867a8e",
+      "width": 1920,
+      "height": 1080,
+      "title": "螺旋階梯",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG01_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG02_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC02_IMG02_v1.0.png",
+      "sha256": "ad798b4d5fb2f9f3d87049a743371fbbcda442880cb1e565a40fb6063eeb99b7",
+      "width": 1920,
+      "height": 1080,
+      "title": "追兵逼近",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG02_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG03_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC02_IMG03_v1.0.png",
+      "sha256": "aa124c3e82ba05259dbb6d0537ea8687c4e288d091d26038a4d4ed51cdbc1de2",
+      "width": 1920,
+      "height": 1080,
+      "title": "龍女帝現身",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG03_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG04_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC02_IMG04_v1.0.png",
+      "sha256": "e612f2cc36d3457a2bf7b698c0291d0d4f92ff92f0d2ef35c46bb30e6080be5f",
+      "width": 1920,
+      "height": 1080,
+      "title": "射傷左眼",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC02_IMG04_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC03_IMG01_v1.0.png",
+      "sha256": "3f2a340e5089ad475d0a5f6cbf47631dfcf3560f6f96f3c57e7bad2eb7262a4e",
+      "width": 1920,
+      "height": 1080,
+      "title": "塔頂會合",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC03_IMG01_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC03_IMG02_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC03_IMG02_v1.0.png",
+      "sha256": "69e4635590e87ab22407c2f2ee2acc0a145c797400c25115546fa485b3a3786f",
+      "width": 1920,
+      "height": 1080,
+      "title": "登上飛船",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC03_IMG02_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC03_IMG03_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC03_IMG03_v1.0.png",
+      "sha256": "c440d11629a9dcced3d9255e2295b72362a0ea3c1bf73dcf64f33728c4053cd8",
+      "width": 1920,
+      "height": 1080,
+      "title": "剩下交給魔法守衛",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC03_IMG03_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC04_IMG01_v1.0.png",
+      "sha256": "6ae1a34f3a19aaeb46dae0d2d3f15e4f3258bcc6f287901a3d7e87c8e400ea12",
+      "width": 1920,
+      "height": 1080,
+      "title": "飛船升空",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG01_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG02_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC04_IMG02_v1.0.png",
+      "sha256": "bdc367b22ead9aafabe2104f00f484d5965a39ed4d08dd0a49ce29fd760feaea",
+      "width": 1920,
+      "height": 1080,
+      "title": "守衛阻敵",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG02_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG03_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC04_IMG03_v1.0.png",
+      "sha256": "54946b1b5ea724dc419b5a8f139c11b2ecc1abac1a0bd220c7033c0ba6f881a2",
+      "width": 1920,
+      "height": 1080,
+      "title": "因為很貴",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG03_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG04_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_A_SC04_IMG04_v1.0.png",
+      "sha256": "b9116c0438b6b35f6fa6ec4c36c54f4dd2a3226af728b17f24ce458a8903770a",
+      "width": 1920,
+      "height": 1080,
+      "title": "王都遠去",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_A_SC04_IMG04_v1.0",
+      "condition": "T>0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC01_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC01_IMG01_v1.0.png",
+      "sha256": "47318d0366f353e7b909477b9032c1b1511ba93d3b4b91973a3fd1c30d0021fb",
+      "width": 1920,
+      "height": 1080,
+      "title": "芬利叫醒",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC01_IMG01_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC01_IMG02_v1.0.png",
+      "sha256": "14f514bb1a8d0082949ab88da7a4d28a17e0297efbf912b4b14dbb96fbdab297",
+      "width": 1920,
+      "height": 1080,
+      "title": "飛船過不來",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC01_IMG02_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC01_IMG03_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC01_IMG03_v1.0.png",
+      "sha256": "8d561ff376999be0b1bf04b4300fdd915d50f07b4a0691d8ad6e1e8d5d17acfc",
+      "width": 1920,
+      "height": 1080,
+      "title": "窗外的龍女帝",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC01_IMG03_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC02_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC02_IMG01_v1.0.png",
+      "sha256": "d4c69bcb51f18fc90cc4027ec1fa019915fd474c73536314672a7c8c0dca16a6",
+      "width": 1920,
+      "height": 1080,
+      "title": "一樓會面",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC02_IMG01_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC02_IMG02_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC02_IMG02_v1.0.png",
+      "sha256": "b2180d2eab7b19bffb283a9fda01078e8cc8a144429e097a6c83d89dc8605728",
+      "width": 1920,
+      "height": 1080,
+      "title": "背叛貴族",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC02_IMG02_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC02_IMG03_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC02_IMG03_v1.0.png",
+      "sha256": "a8869eba00a02bbae8f4dcb565ae7ef3ef01434cd3a7916d6ae3bf2d4ec28835",
+      "width": 1920,
+      "height": 1080,
+      "title": "談判開始",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC02_IMG03_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC03_IMG01_v1.0.png",
+      "sha256": "7dfdadac0a0515411e12f42185cfc40a6b5a94e07fb001eb3eebeea4958ee220",
+      "width": 1920,
+      "height": 1080,
+      "title": "沒有意義的談判",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG01_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG02_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC03_IMG02_v1.0.png",
+      "sha256": "137e0967eca0c0b32d6e2bd68f8ae1a175e1d1c4b54327772e5dcc6a0d8e536f",
+      "width": 1920,
+      "height": 1080,
+      "title": "龍女帝失去耐性",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG02_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG03_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC03_IMG03_v1.0.png",
+      "sha256": "765c54a6cb211fc25be2c6699b2ac129fc11beeda7234ef10149cbb3459285c3",
+      "width": 1920,
+      "height": 1080,
+      "title": "塞紙條",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG03_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG04_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC03_IMG04_v1.0.png",
+      "sha256": "60a21c851929b4676632d17be9f5b4d2cd9c28f33698fd8d595453b374ef379d",
+      "width": 1920,
+      "height": 1080,
+      "title": "揮劍",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG04_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG05_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC03_IMG05_v1.0.png",
+      "sha256": "b176e1c0404b7ffaeabeedd005ba869803ee43c8012fdc71cbe1aae7ca53d13e",
+      "width": 1920,
+      "height": 1080,
+      "title": "緊急傳送",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC03_IMG05_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG01_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC04_IMG01_v1.0.png",
+      "sha256": "b7346536e6096ccec2b5aaaaf6d3d263a9f900b8136b06d52097dfcd67a33557",
+      "width": 1920,
+      "height": 1080,
+      "title": "抵達奧特丹",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG01_v1.0",
+      "condition": "T=0"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG02_S_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC04_IMG02_S_v1.0.png",
+      "sha256": "9dbae83cc70e5e3289e3daf19170414f2106f11c79377e52624b3f549114b847",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾莉西亞接應（神聖）",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG02_v1.0",
+      "condition": "T=0;ROUTE_06=SACRED"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG02_W_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC04_IMG02_W_v1.0.png",
+      "sha256": "aac247bfad4f3745e73b85c462fd8d32eef3370d2093f6fd7209a8458cc63045",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾拉接應（世界）",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG02_v1.0",
+      "condition": "T=0;ROUTE_06=WORLD"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG03_S_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC04_IMG03_S_v1.0.png",
+      "sha256": "8e96822ab8d00029d8fb04874419b37b053ec1953995d175549d5436e5eb3f8f",
+      "width": 1920,
+      "height": 1080,
+      "title": "安全屋對話（Sacred／艾莉西亞）",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG03_v1.0",
+      "condition": "T=0;ROUTE_06=SACRED"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG03_W_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC04_IMG03_W_v1.0.png",
+      "sha256": "204083ddbbc4b4148e4ca9f7bfd58d2af27f27c3e225e5457272a6a10d9f670c",
+      "width": 1920,
+      "height": 1080,
+      "title": "安全屋對話（World／艾拉）",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG03_v1.0",
+      "condition": "T=0;ROUTE_06=WORLD"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG04_S_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC04_IMG04_S_v1.0.png",
+      "sha256": "75642266d8f58e11aff0668849dd46b931b4a9d781eed8ca32693c55782c83f0",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧特丹收尾（Sacred／艾莉西亞）",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG04_v1.0",
+      "condition": "T=0;ROUTE_06=SACRED"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG04_W_v1.0",
+      "path": "assets/cg/ep10/act04/tower/LE_CG_EP10_TOWER_ACT04_B_SC04_IMG04_W_v1.0.png",
+      "sha256": "5b3df5cfc66c81e94ea81211a0cee99998c3369f2447efbb6953b4680f70f744",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧特丹收尾（World／艾拉）",
+      "sourceCgId": "LE_CG_EP10_TOWER_ACT04_B_SC04_IMG04_v1.0",
+      "condition": "T=0;ROUTE_06=WORLD"
+    }
+  ]
+}

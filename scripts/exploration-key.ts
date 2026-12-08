@@ -38,6 +38,7 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       ...scene.choices.map((c) => c.when),
       ...(scene.cgWhen ?? []).map((c) => c.when),
       ...(scene.settlements ?? []).map((s) => s.when),
+      ...(scene.entryFlagSettlements ?? []).map((s) => s.when),
       ...scene.choices.flatMap((c) => c.previewEffects?.map((p) => p.when) ?? []),
     ])
       if (c) refs(c, set);
@@ -47,9 +48,12 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
         if (rule.when && (!scene.specialEnding || rule.id === scene.specialEnding))
           refs(rule.when, set);
     }
-    if (scene.entryClearSnapshot) {
-      set.add('clear.' + scene.entryClearSnapshot.character);
-      set.add('flags.' + scene.entryClearSnapshot.flag);
+    for (const snapshot of [
+      ...(scene.entryClearSnapshot ? [scene.entryClearSnapshot] : []),
+      ...(scene.entryClearSnapshots ?? []),
+    ]) {
+      set.add('clear.' + snapshot.character);
+      set.add('flags.' + snapshot.flag);
     }
     live.set(scene.id, set);
     chapters.set(scene.id, new Set([scene.chapter]));
@@ -62,8 +66,10 @@ export function explorationKey(story: Story, options: { independentChapters?: Se
       ]),
       ...(scene.completionEffects?.effects ?? []),
       ...(scene.settlements ?? []).flatMap((s) => s.effects),
+      ...(scene.entryFlagSettlements ?? []).flatMap((s) => s.effects),
     ];
     const reads = new Set<string>();
+    if (scene.requirePositivePoliticalPoints) reads.add('points');
     if (effects.some((e) => e.type === 'political' || e.type === 'reinforce'))
       set.add('politicalRoute');
     if (effects.some((e) => e.type === 'reinforce')) set.add('tarotRoute');

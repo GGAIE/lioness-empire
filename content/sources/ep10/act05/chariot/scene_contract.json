@@ -1,0 +1,45 @@
+{
+  "route": "CHARIOT",
+  "entry": "EP10_CHARIOT_ACT05_SC01",
+  "previous": "EP10_CHARIOT_ACT04_SC09",
+  "next": "EP10_CHARIOT_ACT06_SC01",
+  "political_choices": [],
+  "flavor_choices": [
+    "F01",
+    "F02",
+    "F03"
+  ],
+  "ps_cost_range": [
+    0,
+    0
+  ],
+  "unrest_delta": 0,
+  "clear_delta": 0,
+  "entry_guard": "existing alive state and PS>0; completed ACT04 negotiation; never revive failed state",
+  "events": {
+    "CHURCH_PUBLIC_SUPPORT": {
+      "at": {
+        "scene": "EP10_CHARIOT_ACT05_SC03",
+        "cg": 8
+      },
+      "candidate_key": "CHURCH_PUBLIC_SUPPORT_OLIVIA",
+      "write": "true, idempotent, after public statement",
+      "not": "legal succession or personal allegiance"
+    },
+    "CHARIOT_EP10_REWARD": {
+      "at": {
+        "scene": "EP10_CHARIOT_ACT05_SC06",
+        "cg": 18
+      },
+      "candidate_key": "CHARIOT_EP10_REWARD_PAID",
+      "require": "alive and PS>0 and public support and not paid",
+      "ps_delta": 160,
+      "atomic": "credit and persist paid together; no repeat on reload; use existing PS bounds, report cap if present"
+    }
+  },
+  "prior_flags": "preserve; no auto Nils flags, no new CLEAR, no private-property mechanic",
+  "departure": "Aivis returns to Ises, retains legal crown-prince status and military prestige; no automatic WON/LOST",
+  "old_king": "original ACT05 SC05 retirement-intent scene deferred; no retirement declaration or flag added here; preserve established old king agency for later authorized scene",
+  "handoff": "ACT06 SC01; Nils unresolved; no invented kinship, proof, location or success",
+  "flag_mapping": "candidate only; verify repository names and semantics; if unavailable report, do not invent permanent keys"
+}

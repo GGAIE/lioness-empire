@@ -1,0 +1,143 @@
+{
+  "target": "EP10_CHARIOT_ACT04 v1.1",
+  "source_archive_sha256": "8b8b1c7a49acf4d5dab3718de414e75e3893f5fba161a27a222bccafdd389706",
+  "scope": "replace only CG07,08,09,19 dialogue blocks and choices.M04-01; preserve CG IDs, manifest, images, saved choices and costs; no replay or re-deduction",
+  "beats": [
+    {
+      "cg": 7,
+      "scene_id": "EP10_CHARIOT_ACT04_SC03",
+      "blocks": [
+        {
+          "type": "line",
+          "text": "撒拉非尼亞將一份老舊的遺囑放在桌上。"
+        },
+        {
+          "type": "line",
+          "text": "撒拉非尼亞：「王都那座大型莊園，殿下應該還記得吧？」"
+        },
+        {
+          "type": "line",
+          "text": "奧莉薇雅：「嗯？那不是我以前買下來的那座嗎？」"
+        },
+        {
+          "type": "line",
+          "text": "撒拉非尼亞：「正是。原莊園主在多年前過世，留下遺囑，希望將莊園及附屬土地奉獻給聖光會。」"
+        },
+        {
+          "type": "line",
+          "text": "芬利將原來的買賣紀錄與遺囑並排放好。"
+        }
+      ]
+    },
+    {
+      "cg": 8,
+      "scene_id": "EP10_CHARIOT_ACT04_SC03",
+      "blocks": [
+        {
+          "type": "line",
+          "text": "芬利：「買賣是在原莊園主過世以前完成的。莊園是殿下的私產，但後續遺囑的執行程序一直擱著。」"
+        },
+        {
+          "type": "line",
+          "text": "撒拉非尼亞：「您的兄長當時另有用途上的安排，因此這件事情始終沒有處理完。」"
+        },
+        {
+          "type": "line",
+          "text": "奧莉薇雅：「嗯，我記得。」"
+        },
+        {
+          "type": "line",
+          "text": "芬利：「若要完成奉獻，仍須由您同意處分自己的財產。」"
+        }
+      ]
+    },
+    {
+      "cg": 9,
+      "scene_id": "EP10_CHARIOT_ACT04_SC03",
+      "blocks": [
+        {
+          "type": "line",
+          "text": "奧莉薇雅將兩份文件合上。"
+        },
+        {
+          "type": "line",
+          "text": "奧莉薇雅：「好吧，那我同意把莊園交給聖光會，遺囑的事情也一起辦了吧。」"
+        },
+        {
+          "type": "line",
+          "text": "撒拉非尼亞：「您願意如此處理，我代表聖光會感謝您。」"
+        },
+        {
+          "type": "line",
+          "text": "芬利：「我會整理正式文件。後續仍須依您決定的方式辦理移交。」"
+        }
+      ]
+    },
+    {
+      "cg": 19,
+      "scene_id": "EP10_CHARIOT_ACT04_SC07",
+      "blocks": [
+        {
+          "type": "line",
+          "text": "芬利將莊園的買賣紀錄及遺囑放在桌上。"
+        },
+        {
+          "type": "line",
+          "text": "撒拉非尼亞：「那麼，這座莊園的移交，就麻煩殿下了。」"
+        },
+        {
+          "type": "choice",
+          "id": "M04-01"
+        },
+        {
+          "type": "result",
+          "id": "M04-01"
+        },
+        {
+          "type": "line",
+          "text": "芬利：「這部分以您的私產處分同意為基礎，不涉及赫碧家族，也不是將王室公產直接轉給聖光會。」"
+        },
+        {
+          "type": "line",
+          "text": "奧莉薇雅：「嗯，那就麻煩妳了。」"
+        }
+      ]
+    }
+  ],
+  "choice_replacement": {
+    "id": "M04-01",
+    "cg": 19,
+    "type": "political",
+    "options": [
+      {
+        "id": "A",
+        "label": "直接同意奉獻私產，辦理遺囑執行及移交。",
+        "dialogue": "奧莉薇雅：「這座莊園是我的，我同意把它奉獻給聖光會。遺囑的事情也一起處理吧。」\n芬利：「了解，我會依您的同意辦理移交。」\n撒拉非尼亞：「感謝殿下。」",
+        "ps_cost": 15,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「以殿下的私產處分同意，依原遺囑完成奉獻方向，不另增設程序。」"
+      },
+      {
+        "id": "B",
+        "label": "重新核對買賣紀錄與遺囑，再辦理奉獻。",
+        "dialogue": "奧莉薇雅：「我同意奉獻，不過先把當初的買賣紀錄跟遺囑一起核對一遍吧。」\n芬利：「會多花一些行政資源。」\n撒拉非尼亞：「聖光會會配合提供資料。」",
+        "ps_cost": 20,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「我會重新調閱資料，再辦理殿下同意的移交。」"
+      },
+      {
+        "id": "C",
+        "label": "同意奉獻，另經議會確認爭議處理。",
+        "dialogue": "奧莉薇雅：「莊園我願意奉獻，不過還是請議會確認一下這件事情的處理方式吧。」\n芬利：「這會增加不必要的程序與政治支出。」\n撒拉非尼亞：「我們會配合。」",
+        "ps_cost": 25,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": "芬利：「依殿下同意的方向，安排議會確認程序，再辦理移交。不是由議會另行處分您的私產。」"
+      }
+    ],
+    "converges": true
+  },
+  "continuity": "For all later references, describe voluntary donation of Olivia private estate; do not imply previous owner could independently dispose of property after sale. No exact dates, legal ruling or added mechanic. No private complaint before Aivis or anyone other than Finley. Existing pending procedures stay pending."
+}

@@ -1,0 +1,24 @@
+{
+  "route": "CHARIOT",
+  "entry": "EP10_CHARIOT_ACT04_SC01",
+  "next": "EP10_CHARIOT_ACT05_SC01",
+  "political_choices": ["M04-01", "M04-02", "M04-03"],
+  "flavor_choices": ["F01", "F02", "F03", "F04", "F05"],
+  "ps_cost_range": [50, 90],
+  "unrest_delta": 0,
+  "clear_delta": 0,
+  "reward": 0,
+  "death_check": "after each atomic deduction, PS<=0 -> existing VI 被寫回條約; no later scenes or success flags",
+  "branch_logic": {
+    "SC09_HEBE_OUTCOME": "GOOD if M04-02=A and M04-03=A; WARN if M04-02=C or M04-03=C; otherwise MIXED"
+  },
+  "candidate_flags": {
+    "HOLY_LIGHT_PUBLIC_SUPPORT_PROMISED": "SC08 CG24 after all three political choices survive and Seraphenia agrees official support",
+    "ROYAL_MANOR_WILL_EXECUTION_STARTED": "SC07 after M04-01 resolution",
+    "OTTEDAN_CHURCH_PROJECT_ALIGNED": "SC07 after M04-02 resolution",
+    "SEVEN_LANDS_NEGOTIATION_PENDING": "SC08/SC09 indicates Seven Lands church & commerce negotiations routed back to capital"
+  },
+  "act05_reward": 160,
+  "act05_reward_location": "SC06 after public support and survival; once only",
+  "notes": "Do not mark Seven Lands legal transfer as complete in ACT04. Preserve all existing flags."
+}

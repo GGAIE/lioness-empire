@@ -224,6 +224,10 @@ function applySettlement(story: Story, state: GameState, effects: Effect[]): Gam
 }
 export function markRead(story: Story, state: GameState): GameState {
   let n = clone(state);
+  if (story.scenes[n.currentSceneId].requirePositivePoliticalPoints) {
+    n = finalizePointSettlement(story, n, true);
+    if (n.currentSceneId !== state.currentSceneId) return n;
+  }
   const segment = visibleSegments(story, n)[n.currentSegmentIndex],
     key = segmentKey(story, n);
   if (!segment) return n;
@@ -425,15 +429,26 @@ export function positionAtScene(story: Story, state: GameState, id: string): Gam
       n.flags.EP10_TOWER_ACT02_F = n.clear.finley;
     }
   }
-  if (target.entryClearSnapshot && n.flags[target.entryClearSnapshot.flag] === -1) {
-    const { flag, character } = target.entryClearSnapshot;
-    n.flags[flag] = n.clear[character];
-  }
   n = expireRandomInvitations(n, target.chapter);
   n.currentSceneId = id;
   n.currentSegmentIndex = 0;
   if (n.campaign?.mode === 'PLAYER')
     Object.assign(n.campaign, campaignPositionForScene(story, target));
+  if (target.requirePositivePoliticalPoints) {
+    n = finalizePointSettlement(story, n, true);
+    if (n.currentSceneId !== id) return n;
+  }
+  const caps = { alinda: 7, finley: 10, tamara: 6, shalia: 6 };
+  for (const { flag, character } of [
+    ...(target.entryClearSnapshot ? [target.entryClearSnapshot] : []),
+    ...(target.entryClearSnapshots ?? []),
+  ]) {
+    if (n.flags[flag] !== -1) continue;
+    const value = n.clear[character];
+    n.flags[flag] = Number.isInteger(value) && value >= 0 && value <= caps[character] ? value : -2;
+  }
+  for (const item of target.entryFlagSettlements ?? [])
+    if (evaluate(n, item.when)) n = applyEffects(n, item.effects);
   return n;
 }
 export function continueChapter(

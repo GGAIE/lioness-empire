@@ -1,0 +1,160 @@
+{
+  "archive": "Lioness_Empire_Tower_EP10_ACT05_18CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_Tower_EP10_ACT05_Full_Startup_v1.0.zip",
+  "sourceChecksums": {
+    "01_FULL_SCRIPT_ZH.md": "1b7cd250c21a663af71722b1616e8dbf46e520a5d093e53a844a34e73aa3d6c2",
+    "04_QA.md": "ea7680efd610bd5760fab94e18adf706aa18745c4dcfe6e415b69dd80f6f2f4d",
+    "03_CODEX_START.md": "43cbd60ac63fb550ba5c5d79dbc197f497dbc31218469a254e7f2e913802500d",
+    "05_CANON_PATCH.md": "c8990a023976d1a4b7f13937e376d3b1078cde1fca3f942b9f55a7b26542bf90",
+    "00_README.md": "70a124997e01ebbe8c39cb3945162645a6f5bae4814a8220b7cdc5e0fce099e0",
+    "02_CG_PROMPTS_EN.md": "a8ccbe2ef963ed3102cc0d6471bde21bc3c55e2651e00f71f9311d9671dbddb0",
+    "cg_manifest.csv": "e11a9f69c6ab34ded238bc169bec77a4e7d957baa1589d061667aac14fe90801",
+    "references/LE_REF_ALICIA_OTDAN_TURNAROUND_v0.1.jpg": "d6a5e40e1952268aff449d5bcfc4aa753ea024471f27fc4f9bc1b77dbb341b02"
+  },
+  "images": [
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_A_SC01_IMG01_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_A_SC01_IMG01_v1.0.png",
+      "sha256": "1cebe4ef69721ec304acd2123e6f2ab7bcf5e057cbfd1220c65221c4a6dfb051",
+      "width": 1920,
+      "height": 1080,
+      "title": "暫時安全了"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_A_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_A_SC01_IMG02_v1.0.png",
+      "sha256": "1f9ace5152d0b3d7fc288b13790f5d2c76b2e6dd2e437e5f480ba4985b923752",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達的提醒／航向確認"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_A_SC02_IMG01_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_A_SC02_IMG01_v1.0.png",
+      "sha256": "337452bbeb495c886d103fc18cfb500c28923d21432868e685e564709c13d0ae",
+      "width": 1920,
+      "height": 1080,
+      "title": "討論反攻"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_A_SC02_IMG02_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_A_SC02_IMG02_v1.0.png",
+      "sha256": "146ce829958392c0fe2b50f077461a0d5e7456e25a74647e8f81bed98cb9f62f",
+      "width": 1920,
+      "height": 1080,
+      "title": "要我表態嗎"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_A_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_A_SC03_IMG01_v1.0.png",
+      "sha256": "5275ab473a9ba23755d677172f0815edaa0ca1493090178d07c38e859f383cfc",
+      "width": 1920,
+      "height": 1080,
+      "title": "讓我休息一下"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_A_SC03_IMG02_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_A_SC03_IMG02_v1.0.png",
+      "sha256": "dc9565835bb0940d0648a14c1c4814e6d176c7582abd0d865647c6c805225f11",
+      "width": 1920,
+      "height": 1080,
+      "title": "飛船繼續前進"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC01_IMG01_S_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC01_IMG01_S_v1.0.png",
+      "sha256": "62dc24b25fbe5eeecf3735553fac745d894abc24e967ffd00fec10de99efa5b9",
+      "width": 1920,
+      "height": 1080,
+      "title": "暫時的藏身處（神聖）"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC01_IMG01_W_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC01_IMG01_W_v1.0.png",
+      "sha256": "3d3eeb39757e451b4471e25f1ed5c79863ecdbb460be2cd5f3bd325ef2f0615d",
+      "width": 1920,
+      "height": 1080,
+      "title": "秘密住所（世界）"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC01_IMG02_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC01_IMG02_v1.0.png",
+      "sha256": "282005e3f36484d8b18dd26302934442404d59028b29ff0b95e80ad19c1f9adc",
+      "width": 1920,
+      "height": 1080,
+      "title": "安頓下來"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC02_IMG01_S_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC02_IMG01_S_v1.0.png",
+      "sha256": "99d31ba93505d3aa18cd3411f369e70abeaa310d8b4ec0adaef33f4b575c62b2",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾莉西亞的提議"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC02_IMG01_W_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC02_IMG01_W_v1.0.png",
+      "sha256": "89e167483e8cb102cdd13be214bc83f7a85f3c3476cb8d5ece634a9212b1ab3c",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾拉的分析"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC02_IMG02_S_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC02_IMG02_S_v1.0.png",
+      "sha256": "56297c9c9d3512c372d31f5bfb0073c19e9782a6267eea28222bf02958fdec92",
+      "width": 1920,
+      "height": 1080,
+      "title": "否決方案（神聖）"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC02_IMG02_W_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC02_IMG02_W_v1.0.png",
+      "sha256": "229c5c77813bf03cb2c09795dfa1c217b09d7ec7600b27bd58556d9626a548ea",
+      "width": 1920,
+      "height": 1080,
+      "title": "否決方案（世界）"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC02_IMG04_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC02_IMG04_v1.0.png",
+      "sha256": "7c0b208dc0a333f317f8c79323612e9283af98d3f965d417cb971913226133ca",
+      "width": 1920,
+      "height": 1080,
+      "title": "世界線收尾反應"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC03_IMG01_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC03_IMG01_v1.0.png",
+      "sha256": "cfbcdc2e65b945f77c39a04ecb4d98ef5fbbc003647fc018c453a50ea944ebb9",
+      "width": 1920,
+      "height": 1080,
+      "title": "今天先到這裡吧"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC03_IMG02_S_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC03_IMG02_S_v1.0.png",
+      "sha256": "da4c859f95763bace55cc7449bc5301760dc7a438c76113f1a579f8257842f19",
+      "width": 1920,
+      "height": 1080,
+      "title": "神聖線收尾"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC03_IMG02_W_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC03_IMG02_W_v1.0.png",
+      "sha256": "9130e70b3d667f5da63d5256aa521888479c4128fcaee07991169b0c03752af3",
+      "width": 1920,
+      "height": 1080,
+      "title": "世界線收尾"
+    },
+    {
+      "id": "LE_CG_EP10_TOWER_ACT05_B_SC03_IMG04_v1.0",
+      "path": "assets/cg/ep10/act05/tower/LE_CG_EP10_TOWER_ACT05_B_SC03_IMG04_v1.0.png",
+      "sha256": "891631c548c1e87223dafdb8a2a154f37169f667bbfbcf89db35c75b355520e4",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧特丹夜景"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "EP10_CHARIOT_ACT04_SC01",
+    "title": "前往聖安奴",
+    "next": "EP10_CHARIOT_ACT04_SC02",
+    "beats": [
+      {"cg": 1, "file": "EP10_CHARIOT_ACT04_SC01_CG01.png", "cast": ["奧莉薇雅", "芬利"], "summary": "離開王都前往聖安奴，建立本幕『最後一塊政治拼圖』的氣氛。"},
+      {"cg": 2, "file": "EP10_CHARIOT_ACT04_SC01_CG02.png", "cast": ["奧莉薇雅", "芬利"], "summary": "途中談及聖光會支持恐怕比前幾幕都昂貴。", "choice": "F01"},
+      {"cg": 3, "file": "EP10_CHARIOT_ACT04_SC01_CG03.png", "cast": ["奧莉薇雅", "芬利"], "summary": "兩人抵達聖安奴接待處，準備與撒拉非尼亞會面。"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC02",
+    "title": "聖女的接待",
+    "next": "EP10_CHARIOT_ACT04_SC03",
+    "beats": [
+      {"cg": 4, "file": "EP10_CHARIOT_ACT04_SC02_CG04.png", "cast": ["奧莉薇雅", "芬利", "撒拉非尼亞"], "summary": "撒拉非尼亞在會客室迎接兩人。"},
+      {"cg": 5, "file": "EP10_CHARIOT_ACT04_SC02_CG05.png", "cast": ["奧莉薇雅", "芬利", "撒拉非尼亞"], "summary": "撒拉非尼亞直接切入王位問題。", "choice": "F02"},
+      {"cg": 6, "file": "EP10_CHARIOT_ACT04_SC02_CG06.png", "cast": ["奧莉薇雅", "芬利", "撒拉非尼亞"], "summary": "雙方確認：今天就是一場明確的政治交易。"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC03",
+    "title": "一份過期的遺囑",
+    "next": "EP10_CHARIOT_ACT04_SC04",
+    "beats": [
+      {"cg": 7, "file": "EP10_CHARIOT_ACT04_SC03_CG07.png", "cast": ["撒拉非尼亞", "奧莉薇雅", "芬利"], "summary": "撒拉非尼亞取出多年擱置的遺囑文件。"},
+      {"cg": 8, "file": "EP10_CHARIOT_ACT04_SC03_CG08.png", "cast": ["奧莉薇雅", "芬利"], "summary": "奧莉薇雅與芬利確認：遺囑本身沒問題，只是被艾維斯卡住。"},
+      {"cg": 9, "file": "EP10_CHARIOT_ACT04_SC03_CG09.png", "cast": ["撒拉非尼亞", "奧莉薇雅", "芬利"], "summary": "奧莉薇雅表示願意處理王都大型莊園的移交。"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC04",
+    "title": "以淚洗面的神父",
+    "next": "EP10_CHARIOT_ACT04_SC05",
+    "beats": [
+      {"cg": 10, "file": "EP10_CHARIOT_ACT04_SC04_CG10.png", "cast": ["撒拉非尼亞", "奧莉薇雅", "芬利"], "summary": "奧特丹教堂建設案的厚厚文件登場。"},
+      {"cg": 11, "file": "EP10_CHARIOT_ACT04_SC04_CG11.png", "cast": ["奧莉薇雅", "芬利"], "summary": "眾人發現該案被當地家族以各種合約與道路權卡死。"},
+      {"cg": 12, "file": "EP10_CHARIOT_ACT04_SC04_CG12.png", "cast": ["撒拉非尼亞", "奧莉薇雅", "芬利"], "summary": "撒拉非尼亞描述奧特丹負責神職人員幾乎每天以淚洗面。"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC05",
+    "title": "原來是這些人啊",
+    "next": "EP10_CHARIOT_ACT04_SC06",
+    "beats": [
+      {"cg": 13, "file": "EP10_CHARIOT_ACT04_SC05_CG13.png", "cast": ["奧莉薇雅", "芬利", "撒拉非尼亞", "艾拉"], "summary": "聽見名字後，艾拉直接以傳送魔法出現在會客室。", "choice": "F03"},
+      {"cg": 14, "file": "EP10_CHARIOT_ACT04_SC05_CG14.png", "cast": ["艾拉", "奧莉薇雅", "芬利", "撒拉非尼亞"], "summary": "艾拉翻閱文件，認出奧特丹擋案的幾個家族與合約網。"},
+      {"cg": 15, "file": "EP10_CHARIOT_ACT04_SC05_CG15.png", "cast": ["艾拉", "撒拉非尼亞"], "summary": "艾拉表示自己能處理教堂建設案與相關麻煩人物。"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC06",
+    "title": "虔誠的葛拉維茨",
+    "next": "EP10_CHARIOT_ACT04_SC07",
+    "beats": [
+      {"cg": 16, "file": "EP10_CHARIOT_ACT04_SC06_CG16.png", "cast": ["艾拉", "奧莉薇雅", "芬利", "撒拉非尼亞"], "summary": "艾拉說明願意奉獻奧特丹幾處閒置空殼地產給聖光會。"},
+      {"cg": 17, "file": "EP10_CHARIOT_ACT04_SC06_CG17.png", "cast": ["艾拉", "奧莉薇雅", "芬利"], "summary": "艾拉提出交換條件：七領地的商行、倉儲、商業切入機會。", "choice": "F04"},
+      {"cg": 18, "file": "EP10_CHARIOT_ACT04_SC06_CG18.png", "cast": ["撒拉非尼亞", "奧莉薇雅", "艾拉", "芬利"], "summary": "撒拉非尼亞順勢提出：聖光會也希望在赫碧家族新獲得的七領地設立教會據點；奧莉薇雅承諾擺平，但不能直接替赫碧家族無償答應。"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC07",
+    "title": "三份政治交易",
+    "next": "EP10_CHARIOT_ACT04_SC08",
+    "beats": [
+      {"cg": 19, "file": "EP10_CHARIOT_ACT04_SC07_CG19.png", "cast": ["奧莉薇雅", "芬利", "撒拉非尼亞"], "summary": "處理王都莊園遺囑。", "choice": "M04-01"},
+      {"cg": 20, "file": "EP10_CHARIOT_ACT04_SC07_CG20.png", "cast": ["奧莉薇雅", "芬利", "艾拉"], "summary": "決定如何回應艾拉對七領地商業利益的要求。", "choice": "M04-02"},
+      {"cg": 21, "file": "EP10_CHARIOT_ACT04_SC07_CG21.png", "cast": ["奧莉薇雅", "芬利", "撒拉非尼亞", "艾拉"], "summary": "決定如何安排聖光會在七領地設點。", "choice": "M04-03"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC08",
+    "title": "聖女的承諾",
+    "next": "EP10_CHARIOT_ACT04_SC09",
+    "beats": [
+      {"cg": 22, "file": "EP10_CHARIOT_ACT04_SC08_CG22.png", "cast": ["撒拉非尼亞", "奧莉薇雅", "芬利", "艾拉"], "summary": "撒拉非尼亞確認交換內容：王都莊園、奧特丹教堂、奧特丹地產、七領地協調。"},
+      {"cg": 23, "file": "EP10_CHARIOT_ACT04_SC08_CG23.png", "cast": ["撒拉非尼亞", "奧莉薇雅", "芬利"], "summary": "撒拉非尼亞說明：聖光會會正式支持奧莉薇雅，但私下仍會有人支持艾維斯。", "choice": "F05"},
+      {"cg": 24, "file": "EP10_CHARIOT_ACT04_SC08_CG24.png", "cast": ["奧莉薇雅", "撒拉非尼亞", "艾拉", "芬利"], "summary": "眾人達成共識，奧莉薇雅取得聖光會的正式政治承諾。"}
+    ]
+  },
+  {
+    "id": "EP10_CHARIOT_ACT04_SC09",
+    "title": "免費的東西最貴",
+    "next": "EP10_CHARIOT_ACT05_SC01",
+    "beats": [
+      {"cg": 25, "file": "EP10_CHARIOT_ACT04_SC09_CG25.png", "cast": ["奧莉薇雅", "芬利", "赫碧"], "summary": "返回王都後，奧莉薇雅立刻與赫碧見面，說明七領地的兩筆合作。"},
+      {"cg": 26, "file": "EP10_CHARIOT_ACT04_SC09_CG26.png", "cast": ["奧莉薇雅", "芬利", "赫碧"], "summary": "依 M04-02 / M04-03 進入 GOOD、MIXED、WARN 三種回應。"},
+      {"cg": 27, "file": "EP10_CHARIOT_ACT04_SC09_CG27.png", "cast": ["奧莉薇雅", "芬利"], "summary": "芬利與奧莉薇雅總結本幕：最後一塊政治拼圖完成，進入 ACT05。"}
+    ]
+  }
+]

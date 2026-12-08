@@ -17,7 +17,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
   test.setTimeout(80_000);
   const story = await loadReaderContent();
   await page.goto('/');
-  await page.getByRole('button', { name: /更新日誌 ALINDA2026\.12\.06/ }).click();
+  await page.getByRole('button', { name: /更新日誌 MIEL2026\.12\.09/ }).click();
   await expect(page.getByRole('dialog')).toContainText('幕間〈東線告急〉');
   await expect(page.getByRole('dialog')).toContainText('王國的新席位');
   await page.getByRole('button', { name: '關閉視窗', exact: true }).click();

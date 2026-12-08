@@ -1,0 +1,33 @@
+{
+  "field": "ALINDA_CLEAR",
+  "read_only": true,
+  "tiers": {
+    "ZERO": [
+      0,
+      0
+    ],
+    "WEAK": [
+      1,
+      2
+    ],
+    "STABLE": [
+      3,
+      4
+    ],
+    "CORE": [
+      5,
+      7
+    ]
+  },
+  "unknown": "missing, noninteger, bool, out of range; no substitution with 0",
+  "snapshot": "Read authoritative ACT05 entry state; persist only local presentation snapshot for resume; no scoring or invented migration. UNKNOWN is not zero.",
+  "variants": [
+    "CLEAR_A_FAMILY",
+    "CLEAR_A_GRIEF",
+    "CLEAR_A_GOVERNANCE"
+  ],
+  "cg05_gate": "STABLE or CORE",
+  "no_automatic_points": true,
+  "no_nils_entry_override": true,
+  "note": "分級沿用ACT02/04演出門檻，僅改變關係演出，不是結局門檻。"
+}

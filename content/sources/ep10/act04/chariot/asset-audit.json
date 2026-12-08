@@ -1,0 +1,239 @@
+{
+  "archive": "Lioness_Empire_EP10_Chariot_ACT04_27CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_EP10_Chariot_ACT04_Full_Startup_v1.1.zip",
+  "sourceChecksums": {
+    "06_SOURCE_AND_MIGRATION.md": "9c6a8b7893b52d8262fa8e17688896bfeb8e733c6dd105acbba21ca5fdc49b4f",
+    "choices.json": "14209246280a5e581a061b334b5de0e86744c41cf772c24c4e117a965a9ed48b",
+    "01_FULL_SCRIPT.md": "4eb2091a1d14b36a84d34d7c87b049360f0b0dbae67d76dd44a78e7f4be26514",
+    "02_CHOICES_AND_FLAGS.md": "d370dd08d98aec52dcda0c5261f733b18417778adeea695afb02fdd8f49f3eb4",
+    "scene_manifest.csv": "fe8f0de36bd9d4a687945191ece57bcc1cb5d6254e573b6160194a7e4f6f55a7",
+    "cg_manifest.csv": "8e6914dcc718b9dfe14dd8951883e2c298f85f0b35d7bf8d4ba9c6b53f86d8f8",
+    "scenes.json": "9e58f45ccdd984378d2f96f585d37fbbd11440cbea1ed30e4c9e3ca9cf866c87",
+    "00_README.md": "17af3e0a11fea6d0177b9310c4e8ea73be9cbc17a7cd7769c84bc64fd5256405",
+    "03_CG_PROMPTS.md": "d5801ff65d6e965c3f94e43c17d82458c997f46dc7759ab8d22035ab7db6845a",
+    "references/Seraphenia_Approved_Reference.jpg": "327a20aa98062d0887b4c8fcfcd2427b358446f9161727547d74d20889fc46c9",
+    "references/README.md": "a1e49522e64e6b6b40ef4768b16b1f49bb23120fde944a5cff1b48ef7cb8a47a",
+    "references/Hebe_Approved_Reference.jpg": "85bf53be203f955582640cf8cba2f5105781cc38ef0a2e8e2ed99783bb753277",
+    "04_CODEX_START_PROMPT.md": "1d09129c9fc8b55010f466e8993d0c7e65a0075da667a86ff0817306a23b830e",
+    "05_QA_REPORT.md": "d4fe6636435f6ed6a8933c56ee8c339543e96aa9fabdef0cfa3246b6bafb2e6f",
+    "scene_contract.json": "1bd89f5d667760465c7694ab665342a5ef44226b6797cc130008cdc2358cab20"
+  },
+  "images": [
+    {
+      "id": "EP10_CHARIOT_ACT04_SC01_CG01",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC01_CG01.png",
+      "sha256": "b3e82094e9708fd3207558baba6f2ce2b85dffb3002438691cf18b49c6efdb4b",
+      "width": 1920,
+      "height": 1080,
+      "title": "離開王都"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC01_CG02",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC01_CG02.png",
+      "sha256": "1e57aaa70c35049ffd1914914144d06a69af3e107b4adbe17ae38c78363ff116",
+      "width": 1920,
+      "height": 1080,
+      "title": "途中交談"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC01_CG03",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC01_CG03.png",
+      "sha256": "7403b2fa8d2310329bb0045709d7f1ff4b59df5dc3570bba943e62584001f916",
+      "width": 1920,
+      "height": 1080,
+      "title": "抵達聖安奴"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC02_CG04",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC02_CG04.png",
+      "sha256": "5f01346d268afed60ad836934476ceedc1fb7311fa2fd297d31cd7df725bdabc",
+      "width": 1920,
+      "height": 1080,
+      "title": "聖女迎接"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC02_CG05",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC02_CG05.png",
+      "sha256": "e95a0a64a718c5fcae091c3de4aac7e162014e6ef4479c708b1ea55f53d109a0",
+      "width": 1920,
+      "height": 1080,
+      "title": "切入王位問題"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC02_CG06",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC02_CG06.png",
+      "sha256": "4eda1ab05a35ba70801eaee95103bb552ca279b8b0102e8a94974e4f3c9885e3",
+      "width": 1920,
+      "height": 1080,
+      "title": "交易定調"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC03_CG07",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC03_CG07.png",
+      "sha256": "fe4b73cfa052b74e711137cd2155d67abfaa556b13c83d44b0c1b5eb7eaa5a9b",
+      "width": 1920,
+      "height": 1080,
+      "title": "老舊遺囑"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC03_CG08",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC03_CG08.png",
+      "sha256": "3428653c9f281b55153e46a8a00d6087e493c8a189a7b3281328687dc0cd8c26",
+      "width": 1920,
+      "height": 1080,
+      "title": "查閱檔案"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC03_CG09",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC03_CG09.png",
+      "sha256": "a87b9ca15d24da72a0f77b5839614562541b6d40ab89dac0c9e434f7f30300e8",
+      "width": 1920,
+      "height": 1080,
+      "title": "願意執行遺囑"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC04_CG10",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC04_CG10.png",
+      "sha256": "d3b09b1353c43b1a850d4fda6caf9e98d32af4d0ab8fbf678c35b0296d97c672",
+      "width": 1920,
+      "height": 1080,
+      "title": "建案文件堆"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC04_CG11",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC04_CG11.png",
+      "sha256": "dcda62995a58c0fba6f49f5a907b67e0a913fca3ce78576f6d950cd68e6b230b",
+      "width": 1920,
+      "height": 1080,
+      "title": "合約迷宮"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC04_CG12",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC04_CG12.png",
+      "sha256": "e17a46e415a106ae7919afebcc09a5e03b1236884d65a5315247b3cce36c9647",
+      "width": 1920,
+      "height": 1080,
+      "title": "以淚洗面的神父"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC05_CG13",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC05_CG13.png",
+      "sha256": "bcc84927066a0ee875f3b5ce67dbecaa3cfccdaad86889792ccf2dc76f3fea7d",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾拉傳送登場"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC05_CG14",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC05_CG14.png",
+      "sha256": "799ee9261593969820085cfcde4518ac959e94ddcdad4994a03178c8b482ff7e",
+      "width": 1920,
+      "height": 1080,
+      "title": "看懂卡案的人"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC05_CG15",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC05_CG15.png",
+      "sha256": "848effc104ab363a070e2837dc3025cc295bd6a32a4b77777fdeef36e4a7f9e8",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾拉接手教堂案"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC06_CG16",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC06_CG16.png",
+      "sha256": "c20182582eedfc67a9b4f3e747fb100bde83aaeb0c4ead4279b0437a2af9ce2d",
+      "width": 1920,
+      "height": 1080,
+      "title": "奉獻奧特丹地產"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC06_CG17",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC06_CG17.png",
+      "sha256": "22065ba31dc844cbbe3543489e1b4ede193a17d6fe0e95d19846f0cfb0b2483f",
+      "width": 1920,
+      "height": 1080,
+      "title": "七領地價碼"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC06_CG18",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC06_CG18.png",
+      "sha256": "f100c09fb6a705ccbcc95e6cfecf5a78d9ebfa4ea8c5a16769d844a2ea4c8c97",
+      "width": 1920,
+      "height": 1080,
+      "title": "不能免費答應"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC07_CG19",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC07_CG19.png",
+      "sha256": "88e32d8cad1834c544e153f86bb04ed188275c06e172ee3793bb4365f03f116e",
+      "width": 1920,
+      "height": 1080,
+      "title": "王都莊園選擇"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC07_CG20",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC07_CG20.png",
+      "sha256": "23a213ce6a3f61bb27299e1968a6225b786cf558e97e52b413426bc6a92b38d1",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾拉價碼選擇"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC07_CG21",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC07_CG21.png",
+      "sha256": "c34ea0f9d18e02edf062d09205b86fd17c664ed8cdfd540c33548bb004e5f570",
+      "width": 1920,
+      "height": 1080,
+      "title": "教會據點選擇"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC08_CG22",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC08_CG22.png",
+      "sha256": "991fd847ab4267cba0c5a96eb483cf88425578bee1e77599b5fcb46408d1a4be",
+      "width": 1920,
+      "height": 1080,
+      "title": "確認交易"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC08_CG23",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC08_CG23.png",
+      "sha256": "6da970fa2aff9474debadca72e5d926045527b5cbbf6177fa34da9b6c3c67343",
+      "width": 1920,
+      "height": 1080,
+      "title": "公開與私下"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC08_CG24",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC08_CG24.png",
+      "sha256": "f747b2450ba7739e47a43f61a45c5b5e0c6c4e15efb6f0f5527e5db2d85b6758",
+      "width": 1920,
+      "height": 1080,
+      "title": "正式承諾成立"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC09_CG25",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC09_CG25.png",
+      "sha256": "9f2a0c7a913896cdb58988e1434474520a84fcc660950d1fd34f567db814a86d",
+      "width": 1920,
+      "height": 1080,
+      "title": "回王都見赫碧"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC09_CG26",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC09_CG26.png",
+      "sha256": "65a32752941880becd4f03c8703b8946806f676a620bb94c877c39233dffaccb",
+      "width": 1920,
+      "height": 1080,
+      "title": "赫碧的回應"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT04_SC09_CG27",
+      "path": "assets/cg/ep10/act04/chariot/EP10_CHARIOT_ACT04_SC09_CG27.png",
+      "sha256": "71a88bf1c258ad7eff7bceb9604642cdbfdd91380a11517fc7bedb6fd8b4f4bb",
+      "width": 1920,
+      "height": 1080,
+      "title": "最後總結"
+    }
+  ]
+}

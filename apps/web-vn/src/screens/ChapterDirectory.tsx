@@ -27,6 +27,8 @@ export function ChapterDirectory({
   onRandomPreview,
   onTowerPreview,
   onAct03Preview,
+  onAct04Preview,
+  onAct05Preview,
 }: {
   story: Story;
   meta: Meta;
@@ -41,6 +43,26 @@ export function ChapterDirectory({
   onRandomPreview?: (id: string) => void;
   onTowerPreview?: (branch: 'A' | 'B' | 'C') => void;
   onAct03Preview?: (branch: 'STAR_SEAL' | 'STAR_NO_SEAL' | 'TOWER_A' | 'TOWER_B') => void;
+  onAct04Preview?: (
+    branch:
+      | 'CHARIOT'
+      | 'STAR_AUTO'
+      | 'STAR_JOINT'
+      | 'TOWER_A_HIGH'
+      | 'TOWER_A_LOW'
+      | 'TOWER_B_SACRED'
+      | 'TOWER_B_WORLD'
+  ) => void;
+  onAct05Preview?: (
+    branch:
+      | 'CHARIOT'
+      | 'STAR_SHALIA'
+      | 'STAR_TAMARA'
+      | 'TOWER_A_HIGH'
+      | 'TOWER_A_LOW'
+      | 'TOWER_B_SACRED'
+      | 'TOWER_B_WORLD'
+  ) => void;
 }) {
   const [filter, setFilter] = useState<ReadingRoute | 'CURRENT'>();
   const route = unlocked && filter !== 'CURRENT' ? filter : undefined;
@@ -151,6 +173,42 @@ export function ChapterDirectory({
           <button onClick={() => onAct03Preview?.('STAR_NO_SEAL')}>星星線 · 尚無秘書印</button>
           <button onClick={() => onAct03Preview?.('TOWER_A')}>高塔線 · 艾琳達 CLEAR 5</button>
           <button onClick={() => onAct03Preview?.('TOWER_B')}>高塔線 · 艾琳達 CLEAR 4</button>
+        </details>
+      )}
+      {unlocked && story.scenes.EP10_TOWER_ACT04_A_SC01 && (
+        <details className="directory-chapter">
+          <summary>第十章第四幕 · 分歧試閱</summary>
+          <p className="muted">獨立試閱，不改正式存檔；戰車試閱備有 120 點政治資源。</p>
+          <button onClick={() => onAct04Preview?.('CHARIOT')}>戰車線 · 三項談判</button>
+          <button onClick={() => onAct04Preview?.('STAR_AUTO')}>星星線 · 已持秘書印</button>
+          <button onClick={() => onAct04Preview?.('STAR_JOINT')}>星星線 · 共同協調成功</button>
+          <button onClick={() => onAct04Preview?.('TOWER_A_HIGH')}>
+            高塔線 · 飛船前往卡巴剛得
+          </button>
+          <button onClick={() => onAct04Preview?.('TOWER_A_LOW')}>
+            高塔線 · 飛船前往卡拉丁・德羅格
+          </button>
+          <button onClick={() => onAct04Preview?.('TOWER_B_SACRED')}>
+            高塔線 · 奧特丹／艾莉西亞
+          </button>
+          <button onClick={() => onAct04Preview?.('TOWER_B_WORLD')}>高塔線 · 奧特丹／艾拉</button>
+        </details>
+      )}
+      {unlocked && story.scenes.EP10_CHARIOT_ACT05_SC01 && (
+        <details className="directory-chapter">
+          <summary>第十章第五幕 · 分歧試閱</summary>
+          <p className="muted">獨立歷史條件試閱，不變更正式存檔與結算。</p>
+          <button onClick={() => onAct05Preview?.('CHARIOT')}>戰車線 · 公開支持</button>
+          <button onClick={() => onAct05Preview?.('STAR_SHALIA')}>星星線 · 莎莉雅聯絡</button>
+          <button onClick={() => onAct05Preview?.('STAR_TAMARA')}>星星線 · 塔瑪拉聯絡</button>
+          <button onClick={() => onAct05Preview?.('TOWER_A_HIGH')}>高塔線 · 飛船／卡巴剛得</button>
+          <button onClick={() => onAct05Preview?.('TOWER_A_LOW')}>
+            高塔線 · 飛船／卡拉丁・德羅格
+          </button>
+          <button onClick={() => onAct05Preview?.('TOWER_B_SACRED')}>
+            高塔線 · 藏身處／艾莉西亞
+          </button>
+          <button onClick={() => onAct05Preview?.('TOWER_B_WORLD')}>高塔線 · 藏身處／艾拉</button>
         </details>
       )}
       {unlocked && story.manifest.randomActs?.length ? (

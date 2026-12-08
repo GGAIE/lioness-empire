@@ -1,0 +1,111 @@
+{
+  "scope": "ACT04_READ_ONLY",
+  "mapping": {
+    "A": [
+      "ALINDA_CLEAR",
+      7
+    ],
+    "F": [
+      "FINLEY_CLEAR",
+      10
+    ],
+    "T": [
+      "TAMARA_CLEAR",
+      6
+    ],
+    "S": [
+      "SHALIA_CLEAR",
+      6
+    ]
+  },
+  "tiers": {
+    "A": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        7
+      ]
+    },
+    "F": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        5
+      ],
+      "CORE": [
+        6,
+        10
+      ]
+    },
+    "T": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        6
+      ]
+    },
+    "S": {
+      "ZERO": [
+        0,
+        0
+      ],
+      "WEAK": [
+        1,
+        2
+      ],
+      "STABLE": [
+        3,
+        4
+      ],
+      "CORE": [
+        5,
+        6
+      ]
+    }
+  },
+  "variants": [
+    "CLEAR_A",
+    "CLEAR_F",
+    "CLEAR_T",
+    "CLEAR_S",
+    "CLEAR_SUMMARY"
+  ],
+  "unknown_policy": "missing/invalid/out-of-range stays UNKNOWN, never zero; known warnings still shown; no totals or reverse candidate inference if any unknown",
+  "order": [
+    "A",
+    "F",
+    "T",
+    "S",
+    "CLEAR_SUMMARY"
+  ],
+  "writes": []
+}

@@ -1,0 +1,50 @@
+{
+  "character_id": "ROY_ELVIR",
+  "reference_tag": "@ELVIR_ACT04_LOCK",
+  "status": "REFERENCE_REQUIRED",
+  "official_reference_expected": [
+    "LE_REF_ELVIR_TURNAROUND_v0.1.png",
+    "LE_REF_ELVIR_FACE_WARDROBE_v0.1.png"
+  ],
+  "note": "expected naming convention only; map actual approved files; not supplied here",
+  "anchor_cg_id": "EP10_STAR_ACT04_SC02_CG01",
+  "anchor_must_be_approved_before_other_elvir_shots": true,
+  "required_cg_ids": [
+    "EP10_STAR_ACT04_SC02_CG01",
+    "EP10_STAR_ACT04_SC02_CG02",
+    "EP10_STAR_ACT04_SC02_CG03",
+    "EP10_STAR_ACT04_SC03_CG01",
+    "EP10_STAR_ACT04_SC03_CG02",
+    "EP10_STAR_ACT04_SC03_CG03",
+    "EP10_STAR_ACT04_SC04_CG01",
+    "EP10_STAR_ACT04_SC04_CG02",
+    "EP10_STAR_ACT04_SC04_CG05",
+    "EP10_STAR_ACT04_SC04_CG06",
+    "EP10_STAR_ACT04_SC05_CG01",
+    "EP10_STAR_ACT04_SC05_CG02",
+    "EP10_STAR_ACT04_SC05_CG03"
+  ],
+  "fixed": [
+    "facial geometry",
+    "apparent age",
+    "hairline",
+    "hair color and length",
+    "facial hair",
+    "eyes",
+    "skin tone",
+    "body proportions",
+    "frailty and mobility",
+    "dark indoor royal robe",
+    "mantle",
+    "accessories and signet",
+    "same seated support"
+  ],
+  "variable": [
+    "camera angle",
+    "expression",
+    "hand pose",
+    "natural time-of-day light"
+  ],
+  "no_redesign": true,
+  "approval_required": true
+}

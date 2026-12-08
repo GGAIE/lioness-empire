@@ -1,0 +1,107 @@
+{
+  "F01": {
+    "id": "F01",
+    "cg": 6,
+    "type": "flavor",
+    "converges": true,
+    "options": [
+      {
+        "id": "A",
+        "label": "嗯，我知道啊，這不影響你來喝茶。",
+        "dialogue": "米椰爾：「感謝您的理解。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "你私底下支持誰，本來就是你的自由嘛。",
+        "dialogue": "米椰爾：「我會公私分明。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "你不用特地為了這件事情向我道歉啦。",
+        "dialogue": "米椰爾：「……謝謝您，殿下。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ]
+  },
+  "F02": {
+    "id": "F02",
+    "cg": 11,
+    "type": "flavor",
+    "converges": true,
+    "options": [
+      {
+        "id": "A",
+        "label": "欸，哥哥能多休息一陣子，不是挺好的嗎？",
+        "dialogue": "艾維斯：「妳還真是體貼呢。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "我只是做了父王交代的事情嘛。",
+        "dialogue": "艾維斯：「妳做得可比我預想的還多呢。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "呵呵，哥哥不高興嗎？",
+        "dialogue": "艾維斯：「怎麼會呢？」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ]
+  },
+  "F03": {
+    "id": "F03",
+    "cg": 18,
+    "type": "flavor",
+    "converges": true,
+    "options": [
+      {
+        "id": "A",
+        "label": "總算不用再到處找人談條件了。",
+        "dialogue": "芬利：「至少今天不用。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "B",
+        "label": "這個國家的政治還真貴呢。",
+        "dialogue": "芬利：「您的私人財產清冊恐怕也有相同意見。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      },
+      {
+        "id": "C",
+        "label": "哥哥現在應該也到伊塞斯了吧？",
+        "dialogue": "芬利：「若行程順利，應該快到了。」",
+        "ps_cost": 0,
+        "unrest_delta": 0,
+        "clear_delta": 0,
+        "result": null
+      }
+    ]
+  }
+}

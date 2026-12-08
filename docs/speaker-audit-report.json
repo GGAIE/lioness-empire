@@ -1,9 +1,9 @@
 {
   "errors": [],
   "counts": {
-    "dialogue": 13334,
+    "dialogue": 14267,
     "thoughts": 84,
-    "narration": 4846,
+    "narration": 5029,
     "fixed": 137
   },
   "retainedQuotes": [
@@ -323,6 +323,18 @@
       "sceneId": "EP09_ACT05_SC06_W_N30_COMMON",
       "segmentId": "L007",
       "text": "軍務官把支援方案的空白欄位依次填上：軍隊、運輸、補給、王都防務底線、財政負擔。沒有一個欄位可以只靠「應該還行吧」帶過。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT04_SC05",
+      "segmentId": "L001",
+      "text": "一道傳送光亮起，艾拉帶著一副「我果然被叫來做生意」的表情出現。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT04_B_SC03",
+      "segmentId": "L001",
+      "text": "談判開始。龍女帝要求王都停止無謂抵抗，交出統治正當性的承認。貴族們則附和「保存王國」與「減少傷亡」的說詞。",
       "reason": "NARRATIVE_REFERENCE"
     }
   ]

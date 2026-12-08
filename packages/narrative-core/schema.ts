@@ -112,6 +112,39 @@ export const SceneSchema = z
       })
       .strict()
       .optional(),
+    entryClearSnapshots: z
+      .array(
+        z
+          .object({
+            flag: z.string().regex(/^[A-Z][A-Z0-9_]*$/),
+            character: z.enum(['alinda', 'finley', 'tamara', 'shalia']),
+          })
+          .strict()
+      )
+      .min(1)
+      .optional(),
+    // Read-only historical dispatch receipts are evaluated on entry, not replayed per paragraph.
+    entryFlagSettlements: z
+      .array(
+        z
+          .object({
+            when: ConditionSchema,
+            effects: z
+              .array(
+                z
+                  .object({
+                    type: z.literal('flag'),
+                    key: z.string().regex(/^[A-Z][A-Z0-9_]*$/),
+                    value: Scalar,
+                  })
+                  .strict()
+              )
+              .min(1),
+          })
+          .strict()
+      )
+      .optional(),
+    requirePositivePoliticalPoints: z.literal(true).optional(),
     nextWhen: ConditionSchema.optional(),
     nextBlockedLabel: z.string().min(1).optional(),
     randomActId: z.string().optional(),

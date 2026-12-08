@@ -64,6 +64,7 @@ export function validateStory(story: Story) {
   for (const scene of Object.values(story.scenes)) {
     for (const item of [
       ...(scene.settlements ?? []),
+      ...(scene.entryFlagSettlements ?? []),
       ...scene.choices.flatMap((c) => c.previewEffects ?? []),
     ]) {
       check(item.when, scene.id);
@@ -81,11 +82,12 @@ export function validateStory(story: Story) {
     }
     if (scene.availableWhen) check(scene.availableWhen, scene.id);
     if (scene.nextWhen) check(scene.nextWhen, scene.id);
-    if (
-      scene.entryClearSnapshot &&
-      story.manifest.flags[scene.entryClearSnapshot.flag]?.initial !== -1
-    )
-      errors.push(scene.id + ': entry CLEAR snapshot requires a declared -1 sentinel');
+    for (const snapshot of [
+      ...(scene.entryClearSnapshot ? [scene.entryClearSnapshot] : []),
+      ...(scene.entryClearSnapshots ?? []),
+    ])
+      if (story.manifest.flags[snapshot.flag]?.initial !== -1)
+        errors.push(scene.id + ': entry CLEAR snapshot requires a declared -1 sentinel');
     if (scene.conditionalNext) {
       check(scene.conditionalNext.when, scene.id);
       if (!story.scenes[scene.conditionalNext.next])

@@ -1,0 +1,322 @@
+{
+  "archive": "Lioness_Empire_EP10_Star_ACT05_36CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_EP10_Star_ACT05_Full_Startup_v1.0.zip",
+  "sourceChecksums": {
+    "00_README.md": "03aa6f0b38dddc10cb72b60a6e8beedf4340bc165d44d3a4bacb6a68ca321d5a",
+    "01_FULL_SCRIPT.md": "1c069b7192a2ab7fac1219dfaa072e299bce86ddd702e9c7a9b22c32dfcbf28d",
+    "02_CG_PROMPTS_EN.md": "fc78785e96ccf90c87378ec30865909009b158c12648c8794587a6d6488cd4fd",
+    "03_CODEX_IMPORT.md": "a77eae4ca5c71743c8f2fc425060cd78a23915513a6c760fbe427a370998b120",
+    "04_QA.txt": "a5c38e8cebdbcc47a85c415ede15663c71bc9a9c619317929baefecce95567b0",
+    "act05_content.json": "964f30c7d1f6f163e2860de743265fc3eb73c4a275660acac614ba7912469b78",
+    "cg_manifest.csv": "9482c003962df0f4ca253c445d4c85f2ad7ad99a6db102724c100632b2ea60bb",
+    "character_clear_check.json": "88859318d7483d38278634be4ec32e35ff629d15361d26851730a7c79d937aa1",
+    "character_reference/ALINDA_ACT05_LOCK.md": "6940c89df38b4e631e88bbd5486246a44c2cf0eb1e6d6cc4f764d4ce6e9c10dc",
+    "character_reference/DRAGON_THROAT_PROBE_LOCK.md": "4b21676a0f4c494b6d9081abbf0dcdcc58a5d86498bb65fffa54ffd49e6334ef",
+    "character_reference/GERHARD_ACT05_LOCK.md": "584f40a74a82b89f264a197a36884281f68ee7b211fa5fe3c57f00163debf7ff",
+    "character_reference/REFERENCE_REQUIRED.md": "a748e0e3121e1d666c459e7206297ce282f97889fffea596938b105d8260a6d4",
+    "character_reference/visual_locks.json": "c0d7d418163a01ec9241307379955a47a13e18da2bf2ba09d4aef569d0214a56",
+    "character_reference/visual_qa.csv": "c84e5cfc0914a54e91e95ca8d2c3aa916ba73b0e00b65f809c318925a9df062e",
+    "scene_contract.json": "e55adc80d08ecbb2e604665b190ec55c2448bb473c5a32a1ca7303b87c4c13bf",
+    "source_reference/00_最新決議與版本治理.md": "dc993d2fccc63de0d8c0f7b53d339f19be8d36624944e662d0edc8951c5562fe",
+    "source_reference/01_CANON_PATCH.md": "04b0cedca2b7f5ae31dded331e01473ae18446f93be58c8417476b4d620da4c0",
+    "source_reference/01_逐章主線與角色支線.md": "9a31db910e8b1e44af61c6b0326a895e304797dfdc59883653748f178a95d983",
+    "source_reference/02_EP10_SCENE_PLAN.md": "dbff9908670a1b2b9347224d3f557af962ba3d6acb42b3f776be3d6c05c38f5b",
+    "source_reference/02_世界觀人物與命名聖經.md": "43b57811299ccbfee806f6db8714887f6876f1e12264f73653e308b9483ac0ea",
+    "source_reference/03_CHOICES_AND_FLAGS.md": "d96f3a923b861bb86bc3213b1753436014919e454e50b3212fcaac4d44b59516",
+    "source_reference/ACT04_character_clear_check.json": "0406bd8b0768914d8db95f9083dc2b172be7cd25c0e5078a4e890ef6598b27cb",
+    "source_reference/ACT04_scene_contract.json": "7bfd3fe0a5d7a021f8abc4c42c1e437e4437f674be8b0c38bd1820a120ac520e",
+    "source_reference/ACT05_APPROVED_DIRECTION.md": "b7f7599a78f57de1e64ed5dea8f7da8ca5030d841f600b9db6dd50cc0d38fd24",
+    "source_reference/star_ep10_contract.json": "b9c61b38495cef2f582c2cd4382b58f92da428ef5445b4c5e29feaed86230c29",
+    "test_contract.py": "0af5ed45c089c69fb8dcb82c26dcd52008dcb7b6fbfeda6d2ba3d6f872ddced2"
+  },
+  "images": [
+    {
+      "id": "EP10_STAR_ACT05_SC01_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC01_CG01.png",
+      "sha256": "650b195f3d4be8415ce9cba60f191ebdd9e7b939a19de8fb78fe17470d228153",
+      "width": 1920,
+      "height": 1080,
+      "title": "芬利交付封存信件"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC01_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC01_CG02.png",
+      "sha256": "6220c5937f13a614c7c550f259ff530c0ee416bccad67d8f534e9a3284db7ab7",
+      "width": 1920,
+      "height": 1080,
+      "title": "莎莉雅報告聯絡進度"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC01_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC01_CG03.png",
+      "sha256": "adb8eeafb4a75be0c7aaf0b74e15e1d4f8e78c3bced330df93d83ca30c6db130",
+      "width": 1920,
+      "height": 1080,
+      "title": "塔馬拉報告聯絡進度"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC01_CG04",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC01_CG04.png",
+      "sha256": "29410c8bb70b8fbb5af63ba106cfd354f4ef4fb38d04ebc1f8c4fbac02309e58",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅閱讀私人聯絡卷宗"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC02_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC02_CG01.png",
+      "sha256": "3bdc6b8a532c6112f7e36b189457ab1043a80b04145e709edf8a20b67028e559",
+      "width": 1920,
+      "height": 1080,
+      "title": "格哈德與艾琳達會談"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC02_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC02_CG02.png",
+      "sha256": "590b7ed9b0bf4f9ead7134ebbf6c2379522b095b334c64c76da2f9607c2737c6",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅坐在父女面前"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC02_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC02_CG03.png",
+      "sha256": "4a080b04010104742ced56dcaeb7e7d512bee6501534ea7b5f3ee37ae8886470",
+      "width": 1920,
+      "height": 1080,
+      "title": "格哈德溫和談論女兒"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC02_CG04",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC02_CG04.png",
+      "sha256": "5c092dcd1d32d20c1e0122caece3ad62df6541752d869d502ad67e25a64733b3",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達略顯尷尬"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC03_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC03_CG01.png",
+      "sha256": "d3fd1809773eb7789e549c744acc42b4195a767e8ff6149e71c529eb712310e6",
+      "width": 1920,
+      "height": 1080,
+      "title": "格哈德取出龍喉探針"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC03_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC03_CG02.png",
+      "sha256": "775d299516204e79ea1cc5f5de8b3c9eb409cf02d6103661b19562a7f1697857",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達雙手接過龍喉探針"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC03_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC03_CG03.png",
+      "sha256": "5e5dab6657fecf4d350558ef970277065b6d2f393e14fba04ba604c6d367071c",
+      "width": 1920,
+      "height": 1080,
+      "title": "格哈德交代家族責任"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC03_CG04",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC03_CG04.png",
+      "sha256": "068278a8a275cb8c84627dfcde6a535a86cc3281267faef5597ee1fc150a8964",
+      "width": 1920,
+      "height": 1080,
+      "title": "龍喉探針傳承特寫"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC03_CG05",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC03_CG05.png",
+      "sha256": "80395f7e12652641092b1d671e7684722750aaa10dd97e291a7673fc0db18067",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅看著父女"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC04_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC04_CG01.png",
+      "sha256": "5c1b487f1d22e0d6878cdcbed92d9ae960fb4b2bd566e3c26a4479d35beaa1af",
+      "width": 1920,
+      "height": 1080,
+      "title": "三人討論私人聯絡資料"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC04_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC04_CG02.png",
+      "sha256": "fb193cc11992cf003a6959a6dee081a19e7ca707cb21131688c11de2dff12bcc",
+      "width": 1920,
+      "height": 1080,
+      "title": "多封密信與待確認文件"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC04_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC04_CG03.png",
+      "sha256": "a5208a9a1df5ce86e2d337b04e786ab0c00033e316aa9e59b187ead2ac450f03",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達嚴肅聽取說明"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC05_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC05_CG01.png",
+      "sha256": "f3f87543f49ffbcdd7086104853668997475fd113bed4afbeda4cbb61e7e06b8",
+      "width": 1920,
+      "height": 1080,
+      "title": "信使送來艾朗索急報"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC05_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC05_CG02.png",
+      "sha256": "d828dea176f98a4bdc75ea1b100553444d464d06275e2fbcacda8be3fd743ba0",
+      "width": 1920,
+      "height": 1080,
+      "title": "芬利核對軍報"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC05_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC05_CG03.png",
+      "sha256": "b98094e9f36ec1611357194d817a7c09379d430733b8b51a4ebdac4cea3df511",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅得知死訊"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC05_CG04",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC05_CG04.png",
+      "sha256": "91a4af10059610eccf1786552a8dc6f38231f1b83c210704040e2727b6afabd5",
+      "width": 1920,
+      "height": 1080,
+      "title": "急報與加冕準備文件"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC06_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC06_CG01.png",
+      "sha256": "91d4d96127ebef3edd373ced38c7592818c4e3d42b8a464799d4bb5d63cd2d96",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅抵達第六騎士團駐地"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC06_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC06_CG02.png",
+      "sha256": "2c23e0a30ece3126667eecc03d01d4ffe185a7e142ab2652eee4d341d6abe187",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達處理家族與軍務文件"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC06_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC06_CG03.png",
+      "sha256": "ba1e6ca72645091be488f269de1caf10d056c51643eca89c0d78257542620aa7",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅站在桌前，艾琳達抬頭"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC06_CG04",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC06_CG04.png",
+      "sha256": "77e3128d3db489132e8aba29ec5e0bb1cdae7178ce11c3748658bc917171a67d",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達低頭看龍喉探針"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC06_CG05",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC06_CG05.png",
+      "sha256": "2185cb1ae26407834e962d6d49ca70451ccec848f0d210919dbdf1e2e44ede82",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅安靜陪伴艾琳達"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC07_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC07_CG01.png",
+      "sha256": "13efd9006511f39fe42bce4cffa1ad9de2754801dde4ec75fac535dfe35391a1",
+      "width": 1920,
+      "height": 1080,
+      "title": "芬利帶來新的調查資料"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC07_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC07_CG02.png",
+      "sha256": "78bb0f3853b3bae2580d3aed9d7362e1d514cecb823f9d06aa697ebf6e56b71d",
+      "width": 1920,
+      "height": 1080,
+      "title": "三人核對卷宗"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC07_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC07_CG03.png",
+      "sha256": "4eb418a2365a55d6ab7c9e267065ed937352d6d9bef5db7c3cdffb02da43d8d7",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達得知黨羽涉案"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC07_CG04",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC07_CG04.png",
+      "sha256": "9af9d75f858e7630cf4633f05adbe829e7edd5b12e600916be30349436de3314",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達沉默看著證據"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC08_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC08_CG01.png",
+      "sha256": "095e001d0e8a1b7c209f4023da553f6d4b84eb3da86902a8e296387389e14937",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達面對家族及軍務文件"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC08_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC08_CG02.png",
+      "sha256": "ff7902d2add94bdb3d89d9acf00297e74270a40b77397f254898ad85392db59b",
+      "width": 1920,
+      "height": 1080,
+      "title": "第六團代表等候指示"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC08_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC08_CG03.png",
+      "sha256": "3712eb151eeeb04ef651232ab6336b165cbbb99bf7aeec1007ef288729f914c3",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅與艾琳達討論安排"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC08_CG04",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC08_CG04.png",
+      "sha256": "ab750ac3ec5147eb562a62091f5bd476412c3f59220e3ed0ecd6809227f7f559",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾琳達帶著龍喉探針走向部屬"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC09_CG01",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC09_CG01.png",
+      "sha256": "c3148170985af7f761d70e45638dae3fafdc7baa77e15aa61ab66286a43b62a7",
+      "width": 1920,
+      "height": 1080,
+      "title": "夜晚東北塔兩份卷宗"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC09_CG02",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC09_CG02.png",
+      "sha256": "da90974dd94f6abc9dbc8cf802f81f5e82888324e2712e1a2253a96294a0e676",
+      "width": 1920,
+      "height": 1080,
+      "title": "芬利遞交瓦肯家族卷宗"
+    },
+    {
+      "id": "EP10_STAR_ACT05_SC09_CG03",
+      "path": "assets/cg/ep10/act05/star/EP10_STAR_ACT05_SC09_CG03.png",
+      "sha256": "db156391ec21976340e206d1d630d36f420fa5876e7fe50beb5378df3a74ecea",
+      "width": 1920,
+      "height": 1080,
+      "title": "無冠奧莉薇雅繼續國務"
+    }
+  ]
+}

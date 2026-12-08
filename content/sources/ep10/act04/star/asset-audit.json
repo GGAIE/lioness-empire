@@ -1,0 +1,190 @@
+{
+  "archive": "Lioness_Empire_EP10_Star_ACT04_20CG_1080p_v1.0.zip",
+  "scriptArchive": "Lioness_Empire_EP10_Star_ACT04_Full_Startup_v1.0.zip",
+  "sourceChecksums": {
+    "00_README.md": "e729f64caaf3a9f6878b74092420958b07a4c0509df5262ecfd21e172a3aaa8a",
+    "01_FULL_SCRIPT.md": "f1046d451c453137c46e66435e760e7acbf5792dc132e30c67090e1be600026a",
+    "02_CG_PROMPTS_EN.md": "f88df9922e5f2cda8ab5b4d75d1964cedb2507e18228813b7bf4499aa6fb52c1",
+    "03_CODEX_IMPORT.md": "64e2b9288ecaf83d4da5d854c85267a703b416ccccc50bf80eda65cf2c82bff4",
+    "04_QA.txt": "1938004342f48d94784ff305a4af0f5098d7a0ee96680331483dbc189edce78a",
+    "act04_content.json": "1751e83d4f652c21d98f385f4e63bbe895c86e5bf551636c22393f83c42ac92b",
+    "cg_manifest.csv": "fdb51b8cda2d9485e669e09f4953bc6eeed46817ae9c7867df74605ffc0b5631",
+    "character_clear_check.json": "0406bd8b0768914d8db95f9083dc2b172be7cd25c0e5078a4e890ef6598b27cb",
+    "character_reference/ELVIR_ACT04_LOCK.md": "d057ec4d9f6cfe3c63b3a562e09d463206f769ef9e3fe6405706592179c36e56",
+    "character_reference/REFERENCE_REQUIRED.md": "55a80fe81d6d93b175de5771c7d3a93cd84f5920cb2439ca116b9c81a2635fe3",
+    "character_reference/elvir_lock.json": "54bcd4fb48704bf31813d72b4bce94e22e8d0baccac0c4119f20f3317370e3b6",
+    "character_reference/elvir_visual_qa.csv": "2faa71282114efed3c6f9c1812e3d61a0c4f27128ba6ed3e4fa9a2b03b8b0276",
+    "id_migration.csv": "4c356a91d19efce69a32984266100b6b7a04af5728d4f257d6f12cdc03838d7d",
+    "scene_contract.json": "7bfd3fe0a5d7a021f8abc4c42c1e437e4437f674be8b0c38bd1820a120ac520e",
+    "source_reference/01_CANON_PATCH.md": "04b0cedca2b7f5ae31dded331e01473ae18446f93be58c8417476b4d620da4c0",
+    "source_reference/02_EP10_SCENE_PLAN.md": "dbff9908670a1b2b9347224d3f557af962ba3d6acb42b3f776be3d6c05c38f5b",
+    "source_reference/03_CHOICES_AND_FLAGS.md": "d96f3a923b861bb86bc3213b1753436014919e454e50b3212fcaac4d44b59516",
+    "source_reference/ACT02_character_clear_check.json": "340e44d95293c213c28e1bbc139b3e5e0be53109e75ac579f2f7248f36e23eb4",
+    "source_reference/ACT03_scene_contract.json": "c82a55f4de7049d3158c1ce127bfd923b7891b72881cc9de27c07d36ed1289e1",
+    "source_reference/ACT04_APPROVED_DIRECTION.md": "3348ae2d24a1b26122658466199f173db7f2ba6ee98185db36f0979723303107",
+    "source_reference/star_ep10_contract.json": "b9c61b38495cef2f582c2cd4382b58f92da428ef5445b4c5e29feaed86230c29",
+    "test_contract.py": "9fe463e5839acd230b509139f2bc00486b2a345bafe5708ebfbe23b0c5f48794"
+  },
+  "images": [
+    {
+      "id": "EP10_STAR_ACT04_SC03_CG03",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC03_CG03.png",
+      "sha256": "2c45801ecfbdfebc821c3db0637f11035cb7350dd424030e604bfea54db8652f",
+      "width": 1920,
+      "height": 1080,
+      "title": "父親欣慰看著兄妹"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC01_CG02",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC01_CG02.png",
+      "sha256": "9eeb0e9c4a6ad636fee2ad412b703d69809801f91b7d3e70e82204528bc13a9a",
+      "width": 1920,
+      "height": 1080,
+      "title": "抱著棉被賴床"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC04_CG06",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC04_CG06.png",
+      "sha256": "8a37edf8338c7f2dfe19e065c3e243e763f800312d7a9d32af7fdbfa56f2fe84",
+      "width": 1920,
+      "height": 1080,
+      "title": "父親握住女兒的手"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC05_CG01",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC05_CG01.png",
+      "sha256": "535aa4c1081186bf0123ca379869fc8185734bc5d0cb092c2a3d4b98e971f1ea",
+      "width": 1920,
+      "height": 1080,
+      "title": "談退休後生活"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC01_CG01",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC01_CG01.png",
+      "sha256": "e3f497f76890f37d07c260a827dfe9248a6fc8c11f2fa6c5a18bc4c3ad8ac4e2",
+      "width": 1920,
+      "height": 1080,
+      "title": "清晨拉開窗簾"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC01_CG04",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC01_CG04.png",
+      "sha256": "faa4829e753f929a9c3e77fc11e72d0d3600feea521e8c2c0915ff1e61225769",
+      "width": 1920,
+      "height": 1080,
+      "title": "閱讀父親邀請函"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC04_CG04",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC04_CG04.png",
+      "sha256": "27dd076ba4df3ceb443e7879c5927ae7b49ed2e426084ade0e4bad7bcfde3882",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾維斯從容談領地未來"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC05_CG04",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC05_CG04.png",
+      "sha256": "c76d3cc7979bec3301903628536f22e73214e113f37887ad6ee390ae7ad1d028",
+      "width": 1920,
+      "height": 1080,
+      "title": "夕陽下兄妹並肩離開"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC04_CG05",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC04_CG05.png",
+      "sha256": "757ecdfe306b828705bf1e4ae1b1db14623de575dc00ed149f79a3ec4c0caf98",
+      "width": 1920,
+      "height": 1080,
+      "title": "父親欣慰望著兒子"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC02_CG01",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC02_CG01.png",
+      "sha256": "482f8d2453de24ee9e81c532c0faa4c942234bd9c11f794475393a046c04d295",
+      "width": 1920,
+      "height": 1080,
+      "title": "老王私人房間暖光全景"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC03_CG02",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC03_CG02.png",
+      "sha256": "ff7c20af14eed566eb1f6475c5d9c42de03c7c9dd22f27d8c17a2a4b7f3b372b",
+      "width": 1920,
+      "height": 1080,
+      "title": "兄妹說明攝政經歷"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC04_CG03",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC04_CG03.png",
+      "sha256": "e12c392585e21d2a9ab9c2abb4330ab6eec549a768a1b1ead658ecb7bd59cd67",
+      "width": 1920,
+      "height": 1080,
+      "title": "艾維斯說明返回伊賽斯"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC04_CG02",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC04_CG02.png",
+      "sha256": "88be92cb15c810d6bdc12cec61bc87335d8ab87e49c826f1d0cf6fb7a2f5ebb9",
+      "width": 1920,
+      "height": 1080,
+      "title": "奧莉薇雅轉頭看向兄長"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC01_CG03",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC01_CG03.png",
+      "sha256": "3f35495356bcc20d5f8f031e1c3146a239518f4fa8d14c82b2174b5f35aeee3c",
+      "width": 1920,
+      "height": 1080,
+      "title": "早餐與公文"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC02_CG02",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC02_CG02.png",
+      "sha256": "a4e80a48e08d965da79176dc8fbc84adb1dec281b63f96837b8cff0bafb5ab4c",
+      "width": 1920,
+      "height": 1080,
+      "title": "兄妹坐在父親面前"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC05_CG02",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC05_CG02.png",
+      "sha256": "d46963ca2819dffe4890a44c7739211d265d0512abbb3a854b0b3dac31b5e0de",
+      "width": 1920,
+      "height": 1080,
+      "title": "兄妹查看伊賽斯領地地圖"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC03_CG01",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC03_CG01.png",
+      "sha256": "f0dd03cbf5fbb6fc5a6c948af5ed5d8dd7fe7dcee7ec6c6c32999f87960b358f",
+      "width": 1920,
+      "height": 1080,
+      "title": "老王聽東線戰後情況"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC02_CG03",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC02_CG03.png",
+      "sha256": "99799213f07d827c60ba92286dbf228b4ce9c7bdb916754a3b743b766c31b4fe",
+      "width": 1920,
+      "height": 1080,
+      "title": "父子女三人喝茶"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC05_CG03",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC05_CG03.png",
+      "sha256": "6821d6f325b296c6522745e4804ced119c18d011316331dfa3ea31e5735c1705",
+      "width": 1920,
+      "height": 1080,
+      "title": "兄妹告別父親"
+    },
+    {
+      "id": "EP10_STAR_ACT04_SC04_CG01",
+      "path": "assets/cg/ep10/act04/star/EP10_STAR_ACT04_SC04_CG01.png",
+      "sha256": "5f6177c641b78eab1e266ee9b8ec45560cb9a9bba20be7da4e793f90b6f2fe2c",
+      "width": 1920,
+      "height": 1080,
+      "title": "老王平靜宣布讓位意願"
+    }
+  ]
+}

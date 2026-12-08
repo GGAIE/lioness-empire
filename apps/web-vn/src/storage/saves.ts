@@ -11,6 +11,7 @@ import {
   visibleSegments,
   evaluate,
   markRead,
+  finalizePointSettlement,
 } from '../../../../packages/narrative-core/engine';
 import { createCampaign } from '../../../../packages/narrative-core/campaign';
 import { validateRandomSave } from '../../../../packages/narrative-core/random-acts';
@@ -238,8 +239,8 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   )
     throw Error('存檔世界線與劇情不一致，請載入對應路線的進度。');
   if (restoredScene.availableWhen && !evaluate(state, restoredScene.availableWhen)) {
-    if (/^EP10_(STAR|CHARIOT|TOWER)_ACT03_/.test(restoredScene.id))
-      throw Error('存檔缺少第三幕所需的歷史前情，請返回先前存檔。');
+    if (/^EP10_(STAR|CHARIOT|TOWER)_ACT0[345]_/.test(restoredScene.id))
+      throw Error('存檔缺少本幕所需的歷史前情，請返回先前存檔。');
     if (!restoredScene.next || !story.scenes[restoredScene.next])
       throw Error('找不到可閱讀的接續位置。');
     state.currentSceneId = restoredScene.next;
@@ -262,6 +263,23 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
     notices.push(
       `已補入序幕初始狀態：政治點數 ${state.campaign.politicalPoints}、動盪 ${state.campaign.unrest}。此過場無計分。`
     );
+  }
+  if (restoredScene.requirePositivePoliticalPoints && state.campaign?.politicalPoints === 0) {
+    const settled = finalizePointSettlement(story, state, true);
+    if (settled.currentSceneId !== state.currentSceneId)
+      notices.push('政治點數已耗盡，接續既有結局。');
+    state = settled;
+  }
+  if (state.contentVersion.startsWith('0.38.0-ep10-act04')) {
+    const oldPosition = state.currentSegmentIndex;
+    if (state.currentSceneId === 'EP10_CHARIOT_ACT04_SC03') {
+      const map = [0, 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 12];
+      state.currentSegmentIndex = map[Math.min(oldPosition, map.length - 1)];
+      notices.push('王都莊園的所有權正文已修正，依原圖位接續；既有選擇與扣點保留。');
+    } else if (state.currentSceneId === 'EP10_CHARIOT_ACT04_SC07') {
+      state.currentSegmentIndex = 1;
+      notices.push('王都莊園的移交選項正文已修正，既有選擇與扣點保留。');
+    }
   }
   state.contentVersion = story.manifest.version;
   // Imported mid-result saves must be able to honor their already chosen, deferred ledger.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.37.0-ep10-act03",
+  "version": "0.39.0-ep10-act05",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -2206,6 +2206,158 @@
     "EP10_TOWER_ACT03_AIRSHIP_EXPECTED": {
       "initial": "UNSET",
       "description": "高塔線飛船預定抵達時間，尚未抵達。"
+    },
+    "EP10_CHARIOT_M04_01_PICK": {
+      "initial": "UNSET",
+      "description": "戰車第四幕已存活並支付之政治選擇 M04-01"
+    },
+    "EP10_CHARIOT_M04_02_PICK": {
+      "initial": "UNSET",
+      "description": "戰車第四幕已存活並支付之政治選擇 M04-02"
+    },
+    "EP10_CHARIOT_M04_03_PICK": {
+      "initial": "UNSET",
+      "description": "戰車第四幕已存活並支付之政治選擇 M04-03"
+    },
+    "HOLY_LIGHT_PUBLIC_SUPPORT_PROMISED": {
+      "initial": false,
+      "description": "戰車線撒拉非尼亞於聖安奴實際承諾正式公開支持，非公開表態已發生。"
+    },
+    "ROYAL_MANOR_WILL_EXECUTION_STARTED": {
+      "initial": false,
+      "description": "王都莊園遺囑移交程序確定開始，未提前宣稱移交完成。"
+    },
+    "OTTEDAN_CHURCH_PROJECT_ALIGNED": {
+      "initial": false,
+      "description": "艾拉接手協調奧特丹聖光教堂建設案。"
+    },
+    "SEVEN_LANDS_NEGOTIATION_PENDING": {
+      "initial": false,
+      "description": "七領地商業與據點條件尚待協調，未完成法律讓渡。"
+    },
+    "HEBE_SC09_OUTCOME": {
+      "initial": "UNSET",
+      "description": "戰車第四幕赫碧已實際回應的話語差分。"
+    },
+    "EP10_STAR_ACT04_RES_SNAPSHOT": {
+      "initial": "UNSET",
+      "description": "星星第四幕入幕：核對秘書印而得出的前幕協調結果快照。"
+    },
+    "EP10_STAR_ACT04_A_SNAPSHOT": {
+      "initial": -1,
+      "description": "星星第四幕入幕 alinda CLEAR，只供演出。"
+    },
+    "EP10_STAR_ACT04_F_SNAPSHOT": {
+      "initial": -1,
+      "description": "星星第四幕入幕 finley CLEAR，只供演出。"
+    },
+    "EP10_STAR_ACT04_T_SNAPSHOT": {
+      "initial": -1,
+      "description": "星星第四幕入幕 tamara CLEAR，只供演出。"
+    },
+    "EP10_STAR_ACT04_S_SNAPSHOT": {
+      "initial": -1,
+      "description": "星星第四幕入幕 shalia CLEAR，只供演出。"
+    },
+    "EP10_STAR_ACT04_FAMILY_COMMITTED": {
+      "initial": false,
+      "description": "父子與奧莉薇雅當面談妥未來安排的固定收據。"
+    },
+    "ELVIR_ABDICATION_INTENT": {
+      "initial": false,
+      "description": "艾爾維爾表達未來退位意向，尚未正式退位。"
+    },
+    "AIVIS_ACCEPTS_OLIVIA_SUCCESSION": {
+      "initial": false,
+      "description": "艾維斯同意未來由奧莉薇雅繼位。"
+    },
+    "AIVIS_FUTURE_DOMAIN": {
+      "initial": "UNSET",
+      "description": "艾維斯未來計畫回西北王子封地伊賽斯。"
+    },
+    "AIVIS_DOMAIN_DEVELOPMENT_INTENT": {
+      "initial": false,
+      "description": "艾維斯表示發展封地意向。"
+    },
+    "AIVIS_WIFE_DAUGHTERS_DEPARTED": {
+      "initial": false,
+      "description": "艾維斯妻女已先行出發，未確認抵達。"
+    },
+    "AIVIS_DEPARTED_CAPITAL": {
+      "initial": false,
+      "description": "艾維斯尚留王都，後續實際離開時才設真。"
+    },
+    "EP10_TOWER_ACT04_T_SNAPSHOT": {
+      "initial": -1,
+      "description": "高塔第四幕黎明入場時塔馬拉 CLEAR 快照，分流不檢查芬利。"
+    },
+    "EP10_TOWER_ACT04_BRANCH": {
+      "initial": "UNSET",
+      "description": "高塔第四幕 T>0 的飛船撤離 A；T=0 的緊急傳送 B。"
+    },
+    "EP10_TOWER_ACT04_AIRSHIP_STATUS": {
+      "initial": "UNSET",
+      "description": "飛船實際接應、離開或遭封鎖的狀態。"
+    },
+    "EP10_TOWER_ACT04_DRAGON_EMPRESS_LEFT_EYE_WOUNDED": {
+      "initial": false,
+      "description": "A 線龍女帝追擊時左眼受傷。"
+    },
+    "EP10_TOWER_ACT04_ALINDA_LEFT_BEFORE_DAWN": {
+      "initial": false,
+      "description": "接應方為艾琳達時，在黎明前先行回領地。"
+    },
+    "EP10_TOWER_ACT04_ESCAPE_METHOD": {
+      "initial": "UNSET",
+      "description": "高塔第四幕實際逃脫方式。"
+    },
+    "EP10_TOWER_ACT04_ESCAPE_DEST": {
+      "initial": "UNSET",
+      "description": "飛船航向或傳送抵達之地，不覆蓋前幕預定撤離點。"
+    },
+    "EP10_TOWER_ACT04_OTTEDAN_ARRIVED": {
+      "initial": false,
+      "description": "B 線已實際安全抵達奧特丹。"
+    },
+    "EP10_TOWER_ACT04_OTTEDAN_RECEIVER": {
+      "initial": "UNSET",
+      "description": "奧特丹接應者依原政治世界線。"
+    },
+    "CHURCH_PUBLIC_SUPPORT_OLIVIA": {
+      "initial": false,
+      "description": "戰車第五幕 CG08 已公開宣讀聖光會正式立場；非法定繼承結果。"
+    },
+    "CHARIOT_EP10_REWARD_PAID": {
+      "initial": false,
+      "description": "公開支持成立後 CG18 固定政治資源 160 一次性收據。"
+    },
+    "DRAGON_THROAT_PROBE_TRANSFERRED": {
+      "initial": false,
+      "description": "星星線格哈德生前實際交付龍喉探針。"
+    },
+    "GERHARD_DEAD": {
+      "initial": false,
+      "description": "星星線已確認格哈德死亡；與高塔線既有歷史分開。"
+    },
+    "NILS_FACTION_INVOLVED": {
+      "initial": false,
+      "description": "星星線初步證據僅指尼爾斯黨羽涉案，非尼爾斯本人定罪。"
+    },
+    "NILS_EVENT_PENDING_EP11": {
+      "initial": false,
+      "description": "星星線尼爾斯事件留待第十一章，不代表入場資格或成功。"
+    },
+    "EP10_STAR_ACT05_INTERMEDIARY_SNAPSHOT": {
+      "initial": "UNSET",
+      "description": "入幕讀取既有 EP09 尼爾斯聯絡人紀錄。"
+    },
+    "EP10_STAR_ACT05_A_SNAPSHOT": {
+      "initial": -1,
+      "description": "入幕權威艾琳達 CLEAR，只供演出。"
+    },
+    "EP10_STAR_ACT05_RES_SNAPSHOT": {
+      "initial": "UNSET",
+      "description": "入幕核對前幕協調、印章與成功紀錄的只讀演出快照。"
     }
   },
   "migrations": {

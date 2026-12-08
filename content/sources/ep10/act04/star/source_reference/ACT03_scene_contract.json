@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "scope": "EP10_STAR_ACT03_ONLY",
+  "route_gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "seal_gate": {
+    "true": "EP10_STAR_ACT03_SC03A",
+    "false": "EP10_STAR_ACT03_SC03B",
+    "unknown": "BLOCK_AND_MAP_EXISTING_SAVE"
+  },
+  "seal_flag": "FINLEY_SECRETARY_SEAL",
+  "clear_field": "FINLEY_CLEAR",
+  "event_marker": "STAR_EP10_FINLEY_CLEAR",
+  "event_id": "MAP_EXISTING_EVENT_ID",
+  "resolution_flag": "STAR_EP10_FINLEY_RESOLUTION",
+  "resolved_flag": "STAR_MAGIC_SEATS_RESOLVED",
+  "joint_success_rule": {
+    "gravitz": "ACCEPTED",
+    "hebi": "ACCEPTED",
+    "other": "ACCEPTED"
+  },
+  "rule_status": "user_approved_direction_2026-12-06",
+  "political_deltas": null,
+  "production_blockers": [
+    "map existing event ID and authoritative CLEAR ledger",
+    "map existing seal flag and save schema",
+    "approve political/unrest costs and affordability for each effective option",
+    "verify approved Ella and Hebi reference images"
+  ],
+  "clear_tiers": {
+    "ZERO": [
+      0,
+      0
+    ],
+    "WEAK": [
+      1,
+      2
+    ],
+    "STABLE": [
+      3,
+      5
+    ],
+    "CORE": [
+      6,
+      10
+    ],
+    "UNKNOWN": "missing or invalid"
+  },
+  "exit_relation": {
+    "CORE_WITH_SEAL": "F>=6 and seal=true",
+    "CORE_NO_SEAL": "F>=6 and seal=false",
+    "LOW_WITH_SEAL": "1<=F<=5 and seal=true",
+    "LOW_NO_SEAL": "1<=F<=5 and seal=false",
+    "ZERO_WITH_SEAL": "F=0 and seal=true",
+    "ZERO_NO_SEAL": "F=0 and seal=false",
+    "UNKNOWN": "F or seal missing/invalid"
+  },
+  "variant_dispatch": {
+    "ENTRY_F_TIER": "snapshot at entry",
+    "AUTO_TIMING": "resolution",
+    "JOINT_RESULT": "three accepted statuses",
+    "UNRESOLVED_PARTY_NOTES": "MULTI: emit each matched nonaccepted party in gravitz, hebi, other order; NONE only if all accepted",
+    "RESOLUTION_RECAP": "resolution after settlement",
+    "EXIT_RELATION": "authoritative post-settlement F and seal"
+  },
+  "guards": {
+    "no_ending_resolution": true,
+    "no_coronation": true,
+    "no_new_seats": true,
+    "no_other_clear_changes": true,
+    "cosmetic_no_persistent_effects": true,
+    "no_retroactive_event_changes": true,
+    "preserve_ACT02_flags": true
+  },
+  "exit": "EP10_STAR_ACT04_SC01"
+}

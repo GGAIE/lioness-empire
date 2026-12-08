@@ -1,0 +1,191 @@
+{
+  "archive": "Lioness_Empire_EP10_Chariot_ACT05_21CG_1080p_v1.1.zip",
+  "scriptArchive": "Lioness_Empire_EP10_Chariot_ACT05_Full_Startup_v1.0.zip",
+  "sourceChecksums": {
+    "00_README.md": "6db3df2a4dfaf6d4eea4a8fdf914c9b4c2018e64dda209986a98e7fe7391cd2d",
+    "01_FULL_SCRIPT.md": "e807f879f35abded8060f7b525d3737c08f742655af777f80597e4b9f38a8f7e",
+    "02_CHOICES_AND_FLAGS.md": "515d8021ff287a5d0f7449d41ce05a849aae63cf08b598de47a2ace0ff0ae423",
+    "03_CG_PROMPTS.md": "4bccd335c59d2dc6dd7f0eccde5e5c38a1766a2891a457e2df28f88dca18c07d",
+    "04_CODEX_START_PROMPT.md": "a11fd27e1836187cfe5685d12c0a6043e0130f5ec8acbb8bbca0d80bd94712d4",
+    "05_QA_REPORT.md": "46dd6307bcbd86bbaf88f583fc71bc5a5290fdf172bf08af583e6d23b38f048b",
+    "06_SOURCE_AND_MIGRATION.md": "6aa0baa74d3de0ab6ff120061f8085a6208a6d6fef81e8125fadc6a2fdb18283",
+    "07_REFERENCE_REQUIREMENTS.md": "0ec04face9c0507c95be281f325f2cb8716c0631e15eda4772ffc137c748f0a0",
+    "cg_manifest.csv": "a8ad3747903630c7342339faa2ff900e1a715482b001fb4d4ca82f4481e7c110",
+    "choices.json": "53417fe05e015a5bef1170529ffca9a2efada0ba7e74c1e818e636565f64524a",
+    "patches/ACT04_MANOR_CANON_PATCH.json": "ef553546308be0196e7a9df2a1bec36d586009160cb420453a4e6062ee27b3e7",
+    "patches/ACT04_MANOR_CANON_PATCH.md": "df935f5d4f05e9cadb23761c664500ba4046ae1dea1af1607fa601ae98e979b6",
+    "scene_contract.json": "9ea3561a84a7a3f7513228313ce7a6376abbe29fda4903218291b7a3381c9864",
+    "scene_manifest.csv": "fe7188f6d6da92dfa44168cbf1940ae4d16c66647918cfd42c1c6ae7b5957745",
+    "scenes.json": "a09594cac0b293fc05a9d3ed03218a6edcb31d0acad95e2e38539fada7f4801f"
+  },
+  "images": [
+    {
+      "id": "EP10_CHARIOT_ACT05_SC01_CG01",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC01_CG01.png",
+      "sha256": "ae51c647ae204000517128ff1e7d34918be9d55f3cfa7e49ce5397019b6ac033",
+      "width": 1920,
+      "height": 1080,
+      "title": "送抵的文書"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC01_CG02",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC01_CG02.png",
+      "sha256": "79309b8ba20d25cdb586a2fc02d23889dfdc41c52770b9cd485048c1bda7e7f6",
+      "width": 1920,
+      "height": 1080,
+      "title": "新的立場"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC01_CG03",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC01_CG03.png",
+      "sha256": "91368a75d0a3f2b465c1597be2c2f8d2a00391cdb0bd17ff1c07324a350137c7",
+      "width": 1920,
+      "height": 1080,
+      "title": "職責與個人立場"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC02_CG04",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC02_CG04.png",
+      "sha256": "9c70ad1b266f8dfd2392972e5481f9243e4d81d34b1323392b741ba0b7e48d84",
+      "width": 1920,
+      "height": 1080,
+      "title": "意料之中的訪客"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC02_CG05",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC02_CG05.png",
+      "sha256": "6907d63c3961db8e67f83fcdfb6d28eef39061821f891b1b3045e4b0f17135f8",
+      "width": 1920,
+      "height": 1080,
+      "title": "正式傳達"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC02_CG06",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC02_CG06.png",
+      "sha256": "dc475cfce39791945b0fb83e0fcc85db30cc41f15c4948b86096038f0f5565b3",
+      "width": 1920,
+      "height": 1080,
+      "title": "公事與私事"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC03_CG07",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC03_CG07.png",
+      "sha256": "4fce77d3c918697277d46cd6a15376a48f715550041ac6a9e24eb77856879312",
+      "width": 1920,
+      "height": 1080,
+      "title": "公開會場"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC03_CG08",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC03_CG08.png",
+      "sha256": "c69194bef62fe5623221d8724233ffe866d2c887b8af5cdb9ed92de3a1d8830a",
+      "width": 1920,
+      "height": 1080,
+      "title": "公開表態"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC03_CG09",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC03_CG09.png",
+      "sha256": "3ef951b9c481fd2c94250c39a7ec960c453bff336fec5271211b918ff5759055",
+      "width": 1920,
+      "height": 1080,
+      "title": "接受支持"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC04_CG10",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC04_CG10.png",
+      "sha256": "0b803e488e3481cdbf1538aa4d7f92d510381fcd7b8f5b44d267b60665bb9a66",
+      "width": 1920,
+      "height": 1080,
+      "title": "哥哥的邀請"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC04_CG11",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC04_CG11.png",
+      "sha256": "2bdb658f1f8c0e5038e093ba4a08d4de462b502fafe1e7558a8939d69b2b65d5",
+      "width": 1920,
+      "height": 1080,
+      "title": "心照不宣"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC04_CG12",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC04_CG12.png",
+      "sha256": "55f3eb6d040634d61067f5bf345a1e980f9e197619a6c41b69bbb0645002558a",
+      "width": 1920,
+      "height": 1080,
+      "title": "哥哥也不是國王"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC05_CG13",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC05_CG13.png",
+      "sha256": "f5340d667656cdc8d37347dd3b24d94becf87d5186a757f35f9a89e3e4f58b57",
+      "width": 1920,
+      "height": 1080,
+      "title": "準備回去"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC05_CG14",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC05_CG14.png",
+      "sha256": "dc782917c60377911a1e8e61c74c3eb7a47b1cd24253df1bcdca05633b0ed6f6",
+      "width": 1920,
+      "height": 1080,
+      "title": "兄妹告別"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC05_CG15",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC05_CG15.png",
+      "sha256": "5eab1fcdadf0de871b12d9d2fd45254f27fd8e6ec950f351f34e03e6bf52742e",
+      "width": 1920,
+      "height": 1080,
+      "title": "車隊遠去"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC06_CG16",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC06_CG16.png",
+      "sha256": "a420fb5887d565e2d7381a97d525148cd49e7f10527e68f9cde817669fbeaab5",
+      "width": 1920,
+      "height": 1080,
+      "title": "總算弄完了"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC06_CG17",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC06_CG17.png",
+      "sha256": "9e0983332483620b9451dd574f2fe03850c8bb1d18f527331d746f3c6c171e91",
+      "width": 1920,
+      "height": 1080,
+      "title": "私人的帳單"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC06_CG18",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC06_CG18.png",
+      "sha256": "a522083978a313154dac7392b80ef8186962143e82fb1c21118561e7bcb23218",
+      "width": 1920,
+      "height": 1080,
+      "title": "收成"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC07_CG19",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC07_CG19.png",
+      "sha256": "83d2c668da0279ce43f13a959464a2d8eb85b2352f2d4fd4ccf928d1ea7bd976",
+      "width": 1920,
+      "height": 1080,
+      "title": "短暫休息"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC07_CG20",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC07_CG20.png",
+      "sha256": "2a943714d9eb25f1bbc6eccf1ef6d1abb9ded53cc84e99d836b74ef94808d2a4",
+      "width": 1920,
+      "height": 1080,
+      "title": "尼爾斯的卷宗"
+    },
+    {
+      "id": "EP10_CHARIOT_ACT05_SC07_CG21",
+      "path": "assets/cg/ep10/act05/chariot/EP10_CHARIOT_ACT05_SC07_CG21.png",
+      "sha256": "b6f8d2b547445daecc70254b024113bad35e9886a4dcdae8658079a345436b29",
+      "width": 1920,
+      "height": 1080,
+      "title": "下一件工作"
+    }
+  ]
+}

@@ -72,6 +72,7 @@ const effectsOf = (s: Scene): Effect[] => [
     ...(c.previewEffects ?? []).flatMap((p) => p.effects),
   ]),
   ...(s.settlements ?? []).flatMap((p) => p.effects),
+  ...(s.entryFlagSettlements ?? []).flatMap((p) => p.effects),
   ...(s.completionEffects?.effects ?? []),
   ...Object.entries(s.completionFlags ?? {}).map(([key, value]) => ({
     type: 'flag' as const,
@@ -246,6 +247,23 @@ export function independentChapters(story: Story): Set<string> {
             'STAR_MAGIC_SEATS_RESOLVED',
             'TOWER_RECEPTION',
             'TOWER_PLANNED_DEST',
+            'HOLY_LIGHT_PUBLIC_SUPPORT_PROMISED',
+            'ROYAL_MANOR_WILL_EXECUTION_STARTED',
+            'OTTEDAN_CHURCH_PROJECT_ALIGNED',
+            'SEVEN_LANDS_NEGOTIATION_PENDING',
+            'HEBE_SC09_OUTCOME',
+            'ELVIR_ABDICATION_INTENT',
+            'AIVIS_ACCEPTS_OLIVIA_SUCCESSION',
+            'AIVIS_FUTURE_DOMAIN',
+            'AIVIS_DOMAIN_DEVELOPMENT_INTENT',
+            'AIVIS_WIFE_DAUGHTERS_DEPARTED',
+            'AIVIS_DEPARTED_CAPITAL',
+            'CHURCH_PUBLIC_SUPPORT_OLIVIA',
+            'CHARIOT_EP10_REWARD_PAID',
+            'DRAGON_THROAT_PROBE_TRANSFERRED',
+            'GERHARD_DEAD',
+            'NILS_FACTION_INVOLVED',
+            'NILS_EVENT_PENDING_EP11',
           ].includes(key))) &&
       !!story.manifest.flags[key];
     const ownCondition = (c?: Condition): boolean =>
@@ -262,6 +280,10 @@ export function independentChapters(story: Story): Set<string> {
               (!!clearInput && c.path === `clear.${clearInput}`) ||
               (chapter.id === 'EP10' &&
                 c.path === 'clear.finley' &&
+                ['eq', 'gt'].includes(c.op) &&
+                c.value === 0) ||
+              (chapter.id === 'EP10' &&
+                c.path === 'clear.tamara' &&
                 ['eq', 'gt'].includes(c.op) &&
                 c.value === 0) ||
               (chapter.id === 'EP10' &&
@@ -339,18 +361,58 @@ export function independentChapters(story: Story): Set<string> {
                 (s.id.startsWith('EP10_TOWER_ACT02_') && s.entryTarot === 'TOWER') ||
                 (s.id.startsWith('EP10_STAR_ACT03_') && s.entryTarot === 'STAR') ||
                 (s.id.startsWith('EP10_CHARIOT_ACT03_') && s.entryTarot === 'CHARIOT') ||
-                (s.id.startsWith('EP10_TOWER_ACT03_') && s.entryTarot === 'TOWER')))) &&
+                (s.id.startsWith('EP10_TOWER_ACT03_') && s.entryTarot === 'TOWER') ||
+                s.id.startsWith('EP10_' + s.entryTarot + '_ACT04_') ||
+                s.id.startsWith('EP10_' + s.entryTarot + '_ACT05_')))) &&
           (!s.entryClearSnapshot ||
             (chapter.id === 'EP10' &&
-              s.id.startsWith('EP10_STAR_ACT03_') &&
-              s.entryClearSnapshot.flag === 'EP10_STAR_ACT03_F_SNAPSHOT' &&
-              s.entryClearSnapshot.character === 'finley')) &&
+              ((s.id.startsWith('EP10_STAR_ACT03_') &&
+                s.entryClearSnapshot.flag === 'EP10_STAR_ACT03_F_SNAPSHOT' &&
+                s.entryClearSnapshot.character === 'finley') ||
+                (s.id.startsWith('EP10_TOWER_ACT04_') &&
+                  s.entryClearSnapshot.flag === 'EP10_TOWER_ACT04_T_SNAPSHOT' &&
+                  s.entryClearSnapshot.character === 'tamara') ||
+                (s.id.startsWith('EP10_STAR_ACT05_') &&
+                  s.entryClearSnapshot.flag === 'EP10_STAR_ACT05_A_SNAPSHOT' &&
+                  s.entryClearSnapshot.character === 'alinda')))) &&
+          (!s.entryClearSnapshots ||
+            (chapter.id === 'EP10' &&
+              s.id.startsWith('EP10_STAR_ACT04_') &&
+              s.entryClearSnapshots.every(
+                (x) =>
+                  x.flag ===
+                  'EP10_STAR_ACT04_' +
+                    { alinda: 'A', finley: 'F', tamara: 'T', shalia: 'S' }[x.character] +
+                    '_SNAPSHOT'
+              ))) &&
+          (s.entryFlagSettlements ?? []).every(
+            (p) =>
+              p.effects.every(ownWrite) &&
+              (ownCondition(p.when) ||
+                // A prior contact is presentation-only on Star ACT05, never a
+                // new Nils eligibility or graph edge. Targeted tests cover both contacts.
+                (s.id.startsWith('EP10_STAR_ACT05_') &&
+                  p.effects.every((e) => e.key === 'EP10_STAR_ACT05_INTERMEDIARY_SNAPSHOT') &&
+                  'all' in p.when &&
+                  p.when.all.every(
+                    (c) =>
+                      ownCondition(c) ||
+                      ('path' in c &&
+                        c.path === 'historicalFlags.EP09_S4_NILS_INTERMEDIARY' &&
+                        c.op === 'eq' &&
+                        ['SHALIA', 'TAMARA'].includes(String(c.value)))
+                  )))
+          ) &&
           Object.keys(s.completionFlags ?? {}).every(ownFlag) &&
           (!s.completionEffects || onceWrite(s.completionEffects)) &&
           (s.settlements ?? []).every(onceWrite) &&
           ownCondition(s.conditionalNext?.when) &&
           ownCondition(s.nextWhen) &&
           local(s.conditionalNext?.next) &&
+          (s.completion?.nextChapterId !== chapter.id ||
+            (s.completion?.nextVariants ?? []).every(
+              (v) => ownCondition(v.when) && local(v.next)
+            )) &&
           ownCondition(s.imageWhen) &&
           (s.cgWhen ?? []).every((p) => ownCondition(p.when)) &&
           ownCondition(s.availableWhen) &&
@@ -501,41 +563,46 @@ export function independentEntryStates(story: Story, chapter: string) {
               for (const finley of chapter === 'EP10' ? [0, 1] : [undefined])
                 for (const alinda of chapter === 'EP10' && scene.id.startsWith('EP10_TOWER_')
                   ? [0, 1, 2, 3, 4, 5, 6, 7]
-                  : [undefined]) {
-                  const state = initialState({
-                    ...story,
-                    manifest: { ...story.manifest, start: scene.id },
-                  });
-                  state.politicalRoute = entryRoute;
-                  state.campaign!.politicalRoute = entryRoute;
-                  state.campaign!.politicalPoints = points;
-                  state.campaign!.unrest = unrest;
-                  Object.assign(state.flags, flags);
-                  if (clearInput && clear !== undefined) state.clear[clearInput] = clear;
-                  if (finley !== undefined) state.clear.finley = finley;
-                  if (alinda !== undefined) state.clear.alinda = alinda;
-                  if (parent) state.readChapters.push(parent);
-                  if (
-                    !chapterEntryAllowed(story, state, chapter) ||
-                    (condition && !evaluate(state, condition))
-                  )
-                    continue;
-                  if (chapter === 'EP10') {
-                    const matching = incoming.find(
-                      (from) =>
-                        from.completion?.nextChapterId === chapter &&
-                        (!from.availableWhen || evaluate(state, from.availableWhen)) &&
-                        completionTarget(story, { ...state, currentSceneId: from.id }) === scene.id
+                  : [undefined])
+                  for (const tamara of chapter === 'EP10' && scene.id.startsWith('EP10_TOWER_')
+                    ? [0, 1]
+                    : [undefined]) {
+                    const state = initialState({
+                      ...story,
+                      manifest: { ...story.manifest, start: scene.id },
+                    });
+                    state.politicalRoute = entryRoute;
+                    state.campaign!.politicalRoute = entryRoute;
+                    state.campaign!.politicalPoints = points;
+                    state.campaign!.unrest = unrest;
+                    Object.assign(state.flags, flags);
+                    if (clearInput && clear !== undefined) state.clear[clearInput] = clear;
+                    if (finley !== undefined) state.clear.finley = finley;
+                    if (alinda !== undefined) state.clear.alinda = alinda;
+                    if (tamara !== undefined) state.clear.tamara = tamara;
+                    if (parent) state.readChapters.push(parent);
+                    if (
+                      !chapterEntryAllowed(story, state, chapter) ||
+                      (condition && !evaluate(state, condition))
+                    )
+                      continue;
+                    if (chapter === 'EP10') {
+                      const matching = incoming.find(
+                        (from) =>
+                          from.completion?.nextChapterId === chapter &&
+                          (!from.availableWhen || evaluate(state, from.availableWhen)) &&
+                          completionTarget(story, { ...state, currentSceneId: from.id }) ===
+                            scene.id
+                      );
+                      if (!matching) continue;
+                    }
+                    const opening = entry?.entryEffects;
+                    states.push(
+                      opening && evaluate(state, opening.when)
+                        ? applyEffects(state, opening.effects)
+                        : state
                     );
-                    if (!matching) continue;
                   }
-                  const opening = entry?.entryEffects;
-                  states.push(
-                    opening && evaluate(state, opening.when)
-                      ? applyEffects(state, opening.effects)
-                      : state
-                  );
-                }
     return states;
   });
 }

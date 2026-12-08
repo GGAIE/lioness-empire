@@ -1540,6 +1540,112 @@ function Game({
                 );
                 setPanel(null);
               }}
+              onAct04Preview={(branch) => {
+                if (!settings.storyUnlocked) return;
+                const tower = branch.startsWith('TOWER_');
+                const route = tower ? 'TOWER' : branch === 'CHARIOT' ? 'WORLD' : 'SACRED';
+                const seed = initialReadingState(story, route);
+                let sceneId = 'EP10_STAR_ACT04_SC01';
+                if (tower) {
+                  const fly = branch.startsWith('TOWER_A_');
+                  const world = branch === 'TOWER_B_WORLD';
+                  const high = branch === 'TOWER_A_HIGH';
+                  seed.tarotRoute = seed.campaign!.tarotRoute = 'TOWER';
+                  if (world) {
+                    seed.politicalRoute = seed.campaign!.politicalRoute = 'WORLD';
+                    seed.clear.shalia = 0;
+                  }
+                  seed.clear.tamara = fly ? 1 : 0;
+                  seed.clear.alinda = high ? 5 : 4;
+                  seed.flags.TOWER_DELAY_SECURED = true;
+                  seed.flags.TOWER_DELAY_SOURCE = world ? 'FINLEY' : 'SHALIA';
+                  seed.flags.EP10_TOWER_ACT02_BRANCH = world ? 'B' : 'A';
+                  seed.flags.EP10_TOWER_ACT02_S = seed.clear.shalia;
+                  seed.flags.EP10_TOWER_ACT02_F = seed.clear.finley;
+                  seed.flags.SHALIA_SACRIFICE = !world;
+                  seed.flags.EP10_TOWER_ACT03_A_SNAPSHOT = seed.clear.alinda;
+                  seed.flags.TOWER_RECEPTION = high ? 'ALINDA' : 'KAZIMIR_LETTER';
+                  seed.flags.TOWER_PLANNED_DEST = high ? 'KABAGANDE' : 'KALADIN_DROG';
+                  seed.flags.EP10_TOWER_ACT03_AIRSHIP_EXPECTED = 'NEXT_MORNING';
+                  sceneId = 'EP10_TOWER_ACT04_' + (fly ? 'A' : 'B') + '_SC01';
+                } else if (branch === 'CHARIOT') {
+                  seed.campaign!.politicalPoints = 120;
+                  sceneId = 'EP10_CHARIOT_ACT04_SC01';
+                } else {
+                  const auto = branch === 'STAR_AUTO';
+                  seed.flags.FINLEY_SECRETARY_SEAL = auto;
+                  seed.flags.STAR_EP10_FINLEY_RESOLUTION = auto
+                    ? 'AUTO_EXISTING_SEAL'
+                    : 'JOINT_SUCCESS';
+                  seed.flags.STAR_EP10_FINLEY_CLEAR = true;
+                  seed.flags.STAR_MAGIC_SEATS_RESOLVED = true;
+                  seed.clear.finley = 6;
+                }
+                choiceCheckpoints.current[route] = [];
+                applyLoaded(openDirectorySection(story, seed, sceneId, true, route), route);
+                setPanel(null);
+              }}
+              onAct05Preview={(branch) => {
+                if (!settings.storyUnlocked) return;
+                const route = branch.startsWith('TOWER_')
+                  ? 'TOWER'
+                  : branch === 'CHARIOT'
+                    ? 'WORLD'
+                    : 'SACRED';
+                const seed = initialReadingState(story, route);
+                let id = 'EP10_STAR_ACT05_SC01';
+                if (route === 'WORLD') {
+                  seed.campaign!.politicalPoints = 100;
+                  seed.flags.HOLY_LIGHT_PUBLIC_SUPPORT_PROMISED = true;
+                  seed.flags.HEBE_SC09_OUTCOME = 'GOOD';
+                  for (const i of ['01', '02', '03'])
+                    seed.flags['EP10_CHARIOT_M04_' + i + '_PICK'] = 'A';
+                  id = 'EP10_CHARIOT_ACT05_SC01';
+                } else if (route === 'SACRED') {
+                  seed.flags.ELVIR_ABDICATION_INTENT = true;
+                  seed.flags.EP10_STAR_ACT04_FAMILY_COMMITTED = true;
+                  seed.flags.EP09_S4_NILS_INTERMEDIARY =
+                    branch === 'STAR_SHALIA' ? 'SHALIA' : 'TAMARA';
+                  seed.flags.STAR_EP10_FINLEY_RESOLUTION = 'JOINT_SUCCESS';
+                  seed.flags.STAR_EP10_FINLEY_CLEAR = true;
+                  seed.flags.STAR_MAGIC_SEATS_RESOLVED = true;
+                  seed.clear.alinda = branch === 'STAR_SHALIA' ? 3 : 5;
+                } else {
+                  const fly = branch.startsWith('TOWER_A_'),
+                    high = branch === 'TOWER_A_HIGH',
+                    world = branch === 'TOWER_B_WORLD';
+                  seed.tarotRoute = seed.campaign!.tarotRoute = 'TOWER';
+                  if (world) {
+                    seed.politicalRoute = seed.campaign!.politicalRoute = 'WORLD';
+                    seed.clear.shalia = 0;
+                  }
+                  seed.clear.tamara = fly ? 1 : 0;
+                  seed.clear.alinda = high ? 5 : 4;
+                  seed.flags.TOWER_DELAY_SECURED = true;
+                  seed.flags.TOWER_DELAY_SOURCE = world ? 'FINLEY' : 'SHALIA';
+                  seed.flags.TOWER_RECEPTION = high ? 'ALINDA' : 'KAZIMIR_LETTER';
+                  seed.flags.TOWER_PLANNED_DEST = high ? 'KABAGANDE' : 'KALADIN_DROG';
+                  seed.flags.EP10_TOWER_ACT04_BRANCH = fly ? 'A' : 'B';
+                  seed.flags.EP10_TOWER_ACT04_T_SNAPSHOT = seed.clear.tamara;
+                  seed.flags.EP10_TOWER_ACT04_AIRSHIP_STATUS = fly ? 'DEPARTED' : 'BLOCKED';
+                  seed.flags.EP10_TOWER_ACT04_ESCAPE_METHOD = fly ? 'AIRSHIP' : 'TELEPORT';
+                  seed.flags.EP10_TOWER_ACT04_ESCAPE_DEST = fly
+                    ? high
+                      ? 'KABAGANDE'
+                      : 'KALADIN_DROG'
+                    : 'OTTEDAN';
+                  seed.flags.EP10_TOWER_ACT04_OTTEDAN_ARRIVED = !fly;
+                  seed.flags.EP10_TOWER_ACT04_OTTEDAN_RECEIVER = fly
+                    ? 'UNSET'
+                    : world
+                      ? 'ELLA'
+                      : 'ALYSSIA';
+                  id = 'EP10_TOWER_ACT05_' + (fly ? 'A' : 'B') + '_SC01';
+                }
+                choiceCheckpoints.current[route] = [];
+                applyLoaded(openDirectorySection(story, seed, id, true, route), route);
+                setPanel(null);
+              }}
               onRandomPreview={(id) => {
                 if (!settings.storyUnlocked) return;
                 choiceCheckpoints.current.SHARED = [];

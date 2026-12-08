@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "scope": "EP10_STAR_ACT05_ONLY",
+  "route_gate": {
+    "ROUTE_06": "SACRED",
+    "TAROT_ROUTE": "STAR"
+  },
+  "entry": "EP10_STAR_ACT05_SC01",
+  "exit": "EP11_HANDOFF",
+  "entry_requirements": {
+    "previous_scene": "EP10_STAR_ACT04_SC05",
+    "ELVIR_ABDICATION_INTENT": true,
+    "note": "Validate existing chapter progression. Missing flags require migration/review, never fabricate prior events."
+  },
+  "intermediary_flag": "ACT04_NILS_INTERMEDIARY",
+  "intermediary_enum": [
+    "SHALIA",
+    "TAMARA",
+    "UNKNOWN"
+  ],
+  "clear_field": "ALINDA_CLEAR",
+  "clear_tiers": {
+    "ZERO": [
+      0,
+      0
+    ],
+    "WEAK": [
+      1,
+      2
+    ],
+    "STABLE": [
+      3,
+      4
+    ],
+    "CORE": [
+      5,
+      7
+    ]
+  },
+  "resolution_flag": "STAR_EP10_FINLEY_RESOLUTION",
+  "resolution_enum": [
+    "AUTO_EXISTING_SEAL",
+    "AUTO_NEW_SEAL",
+    "JOINT_SUCCESS",
+    "JOINT_FAILED",
+    "ROYAL_ONLY",
+    "UNKNOWN"
+  ],
+  "snapshot": "Read authoritative ACT05 entry state; persist only local presentation snapshot for resume; no scoring or invented migration. UNKNOWN is not zero.",
+  "variant_dispatch": {
+    "NILS_CONTACT": "intermediary",
+    "CONTACT_FOLLOWUP": "intermediary",
+    "CLEAR_A_FAMILY": "alinda_tier",
+    "CLEAR_A_GRIEF": "alinda_tier",
+    "CLEAR_A_GOVERNANCE": "alinda_tier",
+    "ACT03_CLOSING": "finley_resolution"
+  },
+  "cg_conditions": {
+    "ALWAYS": "true",
+    "INTERMEDIARY_SHALIA": "intermediary == SHALIA",
+    "INTERMEDIARY_TAMARA": "intermediary == TAMARA",
+    "ALINDA_STABLE_OR_CORE": "alinda_tier in STABLE, CORE"
+  },
+  "fixed_commits": [
+    {
+      "scene": "EP10_STAR_ACT05_SC03",
+      "type": "commit",
+      "id": "ACT05_PROBE_HANDOVER",
+      "effects": {
+        "DRAGON_THROAT_PROBE_TRANSFERRED": true
+      },
+      "political_delta": 0,
+      "unrest_delta": 0,
+      "clear_delta": 0,
+      "idempotent": true
+    },
+    {
+      "scene": "EP10_STAR_ACT05_SC05",
+      "type": "commit",
+      "id": "ACT05_GERHARD_DEATH_REPORT",
+      "effects": {
+        "GERHARD_DEAD": true
+      },
+      "political_delta": 0,
+      "unrest_delta": 0,
+      "clear_delta": 0,
+      "idempotent": true
+    },
+    {
+      "scene": "EP10_STAR_ACT05_SC07",
+      "type": "commit",
+      "id": "ACT05_FACTION_PRELIMINARY",
+      "effects": {
+        "NILS_FACTION_INVOLVED": true
+      },
+      "political_delta": 0,
+      "unrest_delta": 0,
+      "clear_delta": 0,
+      "idempotent": true
+    },
+    {
+      "scene": "EP10_STAR_ACT05_SC09",
+      "type": "commit",
+      "id": "ACT05_EP11_HANDOFF",
+      "effects": {
+        "NILS_EVENT_PENDING_EP11": true
+      },
+      "political_delta": 0,
+      "unrest_delta": 0,
+      "clear_delta": 0,
+      "idempotent": true
+    }
+  ],
+  "preserve": [
+    "ROUTE_06",
+    "TAROT_ROUTE",
+    "all political points and unrest",
+    "all four CLEAR values and event ledger",
+    "FINLEY_SECRETARY_SEAL",
+    "STAR_EP10_FINLEY_RESOLUTION",
+    "STAR_MAGIC_SEATS_RESOLVED",
+    "STAR_EP10_FINLEY_CLEAR",
+    "ELVIR_ABDICATION_INTENT",
+    "AIVIS_SUCCESSION_DEFERRED",
+    "AIVIS_ACCEPTS_OLIVIA_SUCCESSION",
+    "AIVIS_FUTURE_DOMAIN",
+    "AIVIS_DOMAIN_DEVELOPMENT_INTENT",
+    "AIVIS_WIFE_DAUGHTERS_DEPARTED",
+    "AIVIS_DEPARTED_CAPITAL",
+    "ACT04_NILS_INTERMEDIARY",
+    "existing Nils eligibility and previous progress, do not create an entry entitlement"
+  ],
+  "guards": {
+    "global_political_zero_immediate_bad_end": true,
+    "no_chapter_start_cost_again": true,
+    "no_effective_choices": true,
+    "no_clear_award": true,
+    "no_nils_settlement": true,
+    "no_new_nils_entry_entitlement": true,
+    "no_nils_personal_culpability": true,
+    "no_nils_bloodline_conclusion": true,
+    "no_full_gerhard_investigation": true,
+    "no_legal_valken_succession": true,
+    "no_coronation_or_formal_abdication": true,
+    "no_ending_resolution_except_global_zero": true,
+    "alinda_notified_before_olivia": true,
+    "probe_transfer_before_death": true,
+    "cosmetic_choices_no_persistent_effects": true,
+    "gallery_and_replay_read_only": true
+  },
+  "scene_order": [
+    "EP10_STAR_ACT05_SC01",
+    "EP10_STAR_ACT05_SC02",
+    "EP10_STAR_ACT05_SC03",
+    "EP10_STAR_ACT05_SC04",
+    "EP10_STAR_ACT05_SC05",
+    "EP10_STAR_ACT05_SC06",
+    "EP10_STAR_ACT05_SC07",
+    "EP10_STAR_ACT05_SC08",
+    "EP10_STAR_ACT05_SC09"
+  ]
+}

@@ -1,0 +1,2 @@
+# Codex 實裝指令
+請讀 00、01、02、03、scene_contract.json、scenes.json、choices.json 與兩份 manifest。對照 ACT04 SC09 出口及 ACT06 SC01 入口，只在 Chariot 安裝 ACT05，另按 patches/ 指令修正 ACT04 莊園背景；不可套用到 Star/Tower。採用既有 VN 引擎、路徑與命名；manifest 檔名唯一，以原 CG ID 映射。scenes.json 每個 beat 的 blocks 依序實作：line 為正文（【】控制提示不朗讀）；choice 查 choices.json，播放奧莉薇雅 label 和差分；event 查契約，CG08 公開支持、CG18 固定收益。以 route+act+choice ID 作作用域，避免與其他 ACT 的 F01 重名。既有零點失敗規則優先；不得發點復活。發點與 paid 狀態同一交易持久化；重入和讀檔不重領。若 repo 已有相同語義鍵沿用；未核對時不另造永久鍵。舊版 ACT05 的老王談話不再於此播放；檢查後續讓位前置，不自動補寫或刪歷史。缺圖依現有缺圖處理，不以人設圖或其他路線圖代替。保留無冠奧莉薇雅、芬利完全人類、米椰爾金髮神職。完成後回報實際修改、測試與未解映射。
