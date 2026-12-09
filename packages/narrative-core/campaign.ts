@@ -46,7 +46,7 @@ export function openingCost(
 ): number | null {
   if (!plan.chapters.some((c) => c.id === chapter)) throw Error('Unknown chapter');
   if (chapter === 'PROLOGUE') return 0;
-  if (chapter === 'EP12') return null; // Exemption is a proposal, not an approved zero-cost rule.
+  if (chapter === 'EP12') return 0; // v4.6: ending performance never charges upkeep.
   if (unrest === null) return null;
   if (!Number.isInteger(unrest) || unrest < 0 || unrest > 100)
     throw Error('Unrest must be an integer in 0–100');
@@ -62,7 +62,11 @@ export function enterChapter(state: CampaignState, plan: CampaignPlan, id: strin
   if (ch.order !== index + 1 || (state.chapter && !state.completedChapters.includes(state.chapter)))
     return result('BLOCKED', state, '請先完成目前章節，再依順序承接下一章。');
   if (id === 'EP12')
-    return result('UNRESOLVED', state, 'EP12 免扣點例外仍待確認；EP11 封存結果保持原樣。');
+    return result(
+      'UNRESOLVED',
+      state,
+      'EP12 不扣點；正式結局演出尚未實裝，EP11 封存結果保持原樣。'
+    );
   const cost = openingCost(plan, id, state.unrest);
   if (cost === null || (id !== 'PROLOGUE' && state.politicalPoints === null))
     return result('UNRESOLVED', state, '政治點數或動盪初始值尚未設定。');

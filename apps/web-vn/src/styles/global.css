@@ -2353,18 +2353,210 @@ input[type='range'] {
   background: #101822e8;
   text-shadow: none;
 }
-.tarot-route-badge--star { color: #b8d4fa; }
-.tarot-route-badge--chariot { color: #efd094; }
-.tarot-route-badge--tower { color: #edb0b8; }
+.tarot-route-badge--star {
+  color: #b8d4fa;
+}
+.tarot-route-badge--chariot {
+  color: #efd094;
+}
+.tarot-route-badge--tower {
+  color: #edb0b8;
+}
 .scene-heading .tarot-route-badge {
   font-size: 11px;
   letter-spacing: 0.06em;
   margin-inline-start: 8px;
 }
-.scene-heading .tarot-route-badge--star { color: #b8d4fa; }
-.scene-heading .tarot-route-badge--chariot { color: #efd094; }
-.scene-heading .tarot-route-badge--tower { color: #edb0b8; }
-.directory-chapter summary .tarot-route-badge { margin-top: 5px; }
-.gallery-grid article .tarot-route-badge { margin: 2px 10px 8px; }
+.scene-heading .tarot-route-badge--star {
+  color: #b8d4fa;
+}
+.scene-heading .tarot-route-badge--chariot {
+  color: #efd094;
+}
+.scene-heading .tarot-route-badge--tower {
+  color: #edb0b8;
+}
+.directory-chapter summary .tarot-route-badge {
+  margin-top: 5px;
+}
+.gallery-grid article .tarot-route-badge {
+  margin: 2px 10px 8px;
+}
 
-.directory-tarot-routes { display: flex; flex-wrap: wrap; gap: 5px; }
+.directory-tarot-routes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+/* v4.6 Major Arcana: typographic card backs, not fabricated final artwork. */
+.arcana-library-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ad8a4a55;
+  background: linear-gradient(110deg, #202b3b, #121923);
+}
+.arcana-library-intro h3 {
+  margin: 0.35rem 0;
+  font-size: 1.3rem;
+  color: #f1dfb7;
+}
+.arcana-library-intro p {
+  margin: 0;
+  color: #c2c6ce;
+  font-size: 0.9rem;
+}
+.arcana-eyebrow {
+  color: #cbac70;
+  letter-spacing: 0.16em;
+  font-size: 0.68rem;
+}
+.arcana-count {
+  flex-shrink: 0;
+  min-width: 115px;
+  text-align: right;
+  color: #e4d3a8;
+}
+.arcana-count strong {
+  font-size: 1.9rem;
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.arcana-count span {
+  font-size: 0.8rem;
+}
+.arcana-count progress {
+  width: 100%;
+  display: block;
+  height: 5px;
+  margin-top: 0.35rem;
+  accent-color: #bfa16b;
+}
+.arcana-grid {
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 0.7rem;
+}
+.arcana-card {
+  padding: 0.55rem;
+  opacity: 1 !important;
+  background: #171e29;
+  border: 1px solid #84714866;
+  text-align: center;
+  min-width: 0;
+}
+.arcana-card .arcana-face {
+  aspect-ratio: 3 / 4;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem;
+  overflow: hidden;
+  color: #b9a06c;
+  border: 1px solid #aa8b5266;
+  background: radial-gradient(ellipse at center, #29364a, #101722 75%);
+}
+.arcana-face::before,
+.arcana-face::after {
+  content: '';
+  position: absolute;
+  inset: 8%;
+  border: 1px solid #a98c5050;
+  pointer-events: none;
+}
+.arcana-face::after {
+  inset: 14%;
+  border-radius: 50%;
+  border-color: #a98c5035;
+}
+.arcana-card .arcana-roman {
+  z-index: 1;
+  font:
+    1rem Georgia,
+    serif;
+  letter-spacing: 0.08em;
+  color: #e0c590;
+}
+.arcana-card .arcana-emblem {
+  font:
+    2.2rem Georgia,
+    serif;
+  color: #b7a16d;
+  z-index: 1;
+}
+.arcana-card .arcana-card-no {
+  font:
+    0.64rem Georgia,
+    serif;
+  color: #a99670;
+}
+.arcana-card h4 {
+  margin: 0.55rem 0 0.05rem;
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: #e3d8bc;
+}
+.arcana-card .arcana-en {
+  font-size: 0.68rem;
+  color: #a6adba;
+  line-height: 1.2;
+  min-height: 2.4em;
+  margin: 0.1rem 0 0.5rem;
+}
+.arcana-outcome {
+  border-top: 1px solid #ad8a4a30;
+  padding-top: 0.4rem;
+}
+.arcana-outcome h3 {
+  font-size: 0.85rem;
+  margin: 0.1rem 0;
+  color: #aab3c2;
+}
+.arcana-outcome small {
+  font-size: 0.67rem;
+  color: #9aa2b0;
+}
+.arcana-unlocked {
+  border-color: #d2b783;
+  background: #252c36;
+}
+.arcana-unlocked .arcana-face {
+  background: radial-gradient(ellipse at center, #5b4b35, #1c2636 78%);
+  border-color: #c7ac79;
+}
+.arcana-unlocked .arcana-outcome h3 {
+  color: #f3deb3;
+}
+.arcana-note {
+  margin-top: 1rem;
+  font-size: 0.82rem;
+}
+.arcana-archives {
+  padding: 0.75rem;
+  color: #b7bdc7;
+  border: 1px solid #ad8a4a33;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+@media (max-width: 600px) {
+  .arcana-library-intro {
+    flex-wrap: wrap;
+    padding: 0.75rem;
+    gap: 0.7rem;
+  }
+  .arcana-count {
+    text-align: left;
+    width: 100%;
+  }
+  .arcana-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .arcana-face {
+    max-height: 180px;
+  }
+}

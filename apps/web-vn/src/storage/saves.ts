@@ -18,6 +18,10 @@ import { validateRandomSave } from '../../../../packages/narrative-core/random-a
 import { sceneInCampaignEdition } from '../../../../packages/narrative-core/directory';
 import { reviewedHistoryText } from '../../../../packages/narrative-core/reader-text';
 import { CoverIdSchema, CoverRouteSchema } from '../engine/covers';
+import {
+  GAME_OVER_SCENE,
+  RETIRED_RESOURCE_SCENE,
+} from '../../../../packages/narrative-core/ending-v46';
 export const SettingsSchema = z
   .object({
     speed: z.number().min(0).max(100),
@@ -213,6 +217,49 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
       '新版高塔世界線改為第三團未出征；尚未核准出征的幕間進度可接續短過場，原存檔與已讀歷史保留。'
     );
   }
+  // Exact legacy VI terminal migration, never by old tarot card number.
+  if (
+    story.manifest.resourceExhaustionEnding?.ending === 'GAME_OVER' &&
+    (state.currentSceneId === RETIRED_RESOURCE_SCENE ||
+      state.currentSceneId === GAME_OVER_SCENE ||
+      (state.campaign?.sealed && state.flags.POLITICAL_POINTS_EXHAUSTED === true))
+  ) {
+    if (!state.campaign) throw Error('舊耗盡存檔缺少玩家數值。原檔保持不變。');
+    state.currentSceneId = GAME_OVER_SCENE;
+    state.currentSegmentIndex = 0;
+    state.campaign.politicalPoints = 0;
+    state.campaign.sealed = true;
+    state.flags.POLITICAL_POINTS_EXHAUSTED = true;
+    if (state.endingSnapshotV46) delete state.endingSnapshotV46;
+    state.contentVersion = story.manifest.version;
+    if (!obj.currentSceneId || obj.currentSceneId !== GAME_OVER_SCENE)
+      notices.push('舊政治點數耗盡結局已轉為不收藏的 Game Over；原存檔仍保留。');
+    return { state, notices };
+  }
+  if (state.endingSnapshotV46) {
+    const v = state.endingSnapshotV46,
+      source = story.scenes[v.sourceSceneId];
+    if (
+      !source ||
+      source.chapter !== 'EP11' ||
+      source.kind !== 'end' ||
+      source.completion?.nextChapterId !== 'EP12' ||
+      !state.campaign?.sealed ||
+      state.campaign.chapter !== 'EP11' ||
+      !state.readChapters.includes('EP11') ||
+      state.currentSceneId !== v.sourceSceneId ||
+      state.tarotRoute !== v.route ||
+      state.politicalRoute !== v.origin ||
+      state.campaign.politicalPoints !== v.PS ||
+      state.campaign.unrest !== v.UNREST ||
+      state.clear.alinda !== v.A ||
+      state.clear.shalia !== v.S ||
+      state.clear.tamara !== v.T ||
+      state.clear.finley !== v.F ||
+      (v.route === 'TOWER' && source.endingV46TowerOutcome !== v.towerOutcome)
+    )
+      throw Error('終局快照與已完成的 EP11 劇情不符；原存檔仍可匯出。');
+  }
   const restoredScene = story.scenes[state.currentSceneId];
   validateRandomSave(story, state);
   if (
@@ -267,7 +314,7 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   if (restoredScene.requirePositivePoliticalPoints && state.campaign?.politicalPoints === 0) {
     const settled = finalizePointSettlement(story, state, true);
     if (settled.currentSceneId !== state.currentSceneId)
-      notices.push('政治點數已耗盡，接續既有結局。');
+      notices.push('政治點數已耗盡，返回主畫面。');
     state = settled;
   }
   if (state.contentVersion.startsWith('0.38.0-ep10-act04')) {

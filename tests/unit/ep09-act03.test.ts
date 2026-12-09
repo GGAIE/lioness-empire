@@ -108,7 +108,7 @@ it('settles each Sacred investigation and both contracts once, including refusal
   }
   expect(images.size).toBe(32);
   const exhausted = play(start('SACRED', 50), ['A', 'A']).state;
-  expect(story.scenes[exhausted.currentSceneId].specialEnding).toBe('ARCANA_06');
+  expect(story.scenes[exhausted.currentSceneId].specialEnding).toBe('GAME_OVER');
   expect(exhausted.flags.EP09_S_ACT04_SECOND_HALF_UNLOCKED).toBe(false);
 });
 
@@ -163,7 +163,7 @@ it('stops World investigation and follow-up at exhaustion boundaries', () => {
     [62, ['A', 'A', 'B', 'B', 'C', 'C']],
   ] as const) {
     const { state } = play(start('WORLD', points), [...answers]);
-    expect(story.scenes[state.currentSceneId].specialEnding).toBe('ARCANA_06');
+    expect(story.scenes[state.currentSceneId].specialEnding).toBe('GAME_OVER');
     expect(state.campaign!.politicalPoints).toBe(0);
   }
 });

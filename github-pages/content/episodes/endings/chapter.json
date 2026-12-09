@@ -79,6 +79,39 @@
         }
       ],
       "choices": []
+    },
+    {
+      "id": "GAME_OVER_RESOURCE_EXHAUSTED",
+      "chapter": "ENDINGS",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "政治點數耗盡",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "specialEnding": "GAME_OVER",
+      "source": "sources/endings/v4.6/01_ENDING_RULES_ZH.md",
+      "version": "4.6.0",
+      "knowledge": {
+        "knows": [
+          "政治點數已耗盡；非收藏結局。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "caption",
+          "visual": "BLACK",
+          "text": " "
+        }
+      ],
+      "choices": []
     }
   ]
 }

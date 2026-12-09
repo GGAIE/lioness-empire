@@ -40,7 +40,7 @@ function play(route: 'SACRED' | 'WORLD', pick: string, flavor = 'A', points = 10
     ended = false;
   for (let turn = 0; turn < 110; turn++) {
     const scene = story.scenes[state.currentSceneId];
-    if (scene.specialEnding === 'ARCANA_06') {
+    if (scene.specialEnding === 'GAME_OVER') {
       ended = true;
       break;
     }
@@ -183,7 +183,7 @@ it('allows authored mistakes below their hidden cost and gives the existing VI e
       const { state } = play(route, pick, 'A', points);
       expect(state.campaign!.politicalPoints).toBe(Math.max(0, points - cost));
       if (points <= cost) {
-        expect(state.currentSceneId).toBe('ENDING-VI-TREATY');
+        expect(state.currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
         expect(state.currentSegmentIndex).toBe(0);
         expect(state.campaign!.sealed).toBe(true);
         expect(currentCg(story, state)).toBeUndefined();

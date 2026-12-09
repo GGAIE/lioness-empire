@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.39.0-ep10-act05.reader-v1",
+  "version": "0.40.0-ending-framework-v4.6.reader-v1",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -3227,8 +3227,8 @@
     }
   ],
   "resourceExhaustionEnding": {
-    "scene": "ENDING-VI-TREATY",
-    "ending": "ARCANA_06",
+    "scene": "GAME_OVER_RESOURCE_EXHAUSTED",
+    "ending": "GAME_OVER",
     "flag": "POLITICAL_POINTS_EXHAUSTED"
   },
   "planningFile": "planning/part-one.json"

@@ -57,7 +57,7 @@ it('keeps route covers locked for old preferences, chapter progress and unrelate
       expect(coverAvailable(c.id, meta)).toBe(c.id.startsWith(route.toLowerCase()));
   }
 });
-it('awards both covers only at the final caption of an approved route ending and keeps the award', async () => {
+it('never unlocks covers from historical rules or synthetic endings; preserves existing earned covers', async () => {
   const original = await loadContent();
   const state = initialState(original);
   const scene = {
@@ -98,7 +98,8 @@ it('awards both covers only at the final caption of an approved route ending and
         endings: [{ ...story.endings[0], status }],
       })
     ).toBe(emptyMeta);
-  const earned = recordRouteCompletion(emptyMeta, completed, story);
+  expect(recordRouteCompletion(emptyMeta,completed,story)).toBe(emptyMeta);
+  const earned = {...emptyMeta, completedRoutes:['STAR' as const]};
   expect(earned.completedRoutes).toEqual(['STAR']);
   expect(coverAvailable('star-character', earned)).toBe(true);
   expect(coverAvailable('star-abstract', earned)).toBe(true);

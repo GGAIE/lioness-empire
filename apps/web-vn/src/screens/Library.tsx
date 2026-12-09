@@ -9,6 +9,11 @@ import {
   usesTarotRouteNames,
 } from '../../../../packages/narrative-core/directory';
 import { TarotRouteBadge } from '../components/TarotRouteBadge';
+import {
+  endingCatalogV46,
+  collectedEndingIdsV46,
+  isEndingIdV46,
+} from '../../../../packages/narrative-core/ending-v46';
 export function Library({
   story,
   meta,
@@ -52,51 +57,95 @@ export function Library({
     setCollection('ALL');
     setPage(0);
   };
-  if (mode === 'endings')
-    return (
-      <>
-        <p className="muted">二十二個正位、八個逆位，記錄你走過的不同歷史。</p>
-        <div className="ending-grid">
-          {meta.specialEndings?.includes('RETURN_TO_TITLE') && (
-            <article className="ending">
-              <span>特殊結局</span>
-              <h3>回主畫面</h3>
-              <small>已記錄的片刻</small>
-            </article>
-          )}
-          {[...story.endings]
-            .sort((a, b) =>
-              a.orientation === b.orientation
-                ? a.id.localeCompare(b.id)
-                : a.orientation === 'UPRIGHT'
-                  ? -1
-                  : 1
-            )
-            .map((r) => {
-              const unlocked = meta.endings.includes(r.id) && r.status === 'APPROVED';
-              return (
-                <article className={`ending${unlocked ? '' : ' locked'}`} key={r.id}>
-                  <span>
-                    {r.id === 'ARCANA_06'
-                      ? 'VI · 戀人'
-                      : r.orientation === 'UPRIGHT'
-                        ? `正位 · ${r.id.replace('ARCANA_', '')}`
-                        : '逆位'}
-                  </span>
-                  <h3>{unlocked ? r.title : '尚未解鎖'}</h3>
-                  <small>
-                    {unlocked
-                      ? '已記錄的歷史'
-                      : r.status === 'APPROVED'
-                        ? '等待你的選擇'
-                        : '尚未解鎖'}
-                  </small>
-                </article>
-              );
-            })}
-        </div>
-      </>
+  if (mode === 'endings') {
+    const collected = new Set<string>(collectedEndingIdsV46(meta.endings));
+    const historic = meta.endings.filter(
+      (id) => !isEndingIdV46(id) && id !== 'ARCANA_13' && id !== 'ARCANA_06'
     );
+    const quality: Record<string, string> = {
+      EARLY_BAD: '提前壞結局',
+      BAD: '壞結局',
+      SPECIAL_NORMAL: '特殊普通結局',
+      NORMAL: '普通結局',
+      GOOD: '好結局',
+      TRUE: '正史',
+    };
+    const routeName: Record<string, string> = {
+      STAR: '星星線',
+      CHARIOT: '戰車線',
+      TOWER: '高塔線',
+    };
+    return (
+      <div className="arcana-library">
+        <div className="arcana-library-intro">
+          <div>
+            <span className="arcana-eyebrow">MAJOR ARCANA · 0–XXI</span>
+            <h3>命運的二十二張牌</h3>
+            <p>每一張正位牌，記錄一種真正抵達的歷史。結局須完成正式劇情後解鎖。</p>
+          </div>
+          <div className="arcana-count" role="status">
+            <strong>{collected.size}</strong>
+            <span> / 22 已收藏</span>
+            <progress value={collected.size} max={22} aria-label="結局收藏進度" />
+          </div>
+        </div>
+        <div className="ending-grid arcana-grid" aria-label="大阿爾克納結局圖鑑">
+          {endingCatalogV46.map((e) => {
+            const unlocked = collected.has(e.id);
+            return (
+              <article
+                className={`ending arcana-card ${unlocked ? 'arcana-unlocked' : 'locked'}`}
+                key={e.id}
+                data-ending-id={e.id}
+                data-arcana-number={e.arcana.number}
+                data-unlocked={unlocked}
+              >
+                <div className="arcana-face">
+                  <span className="arcana-roman">{e.arcana.roman}</span>
+                  <div className="arcana-emblem" aria-hidden="true">
+                    {unlocked ? '✦' : '◇'}
+                  </div>
+                  <span className="arcana-card-no">{String(e.arcana.number).padStart(2, '0')}</span>
+                </div>
+                <h4>{e.arcana.name_zh}</h4>
+                <p className="arcana-en">{e.arcana.name_en}</p>
+                <div className="arcana-outcome">
+                  {unlocked ? (
+                    <>
+                      <h3>{e.title_zh}</h3>
+                      <small>
+                        {routeName[e.route]} · {quality[e.quality]}
+                      </small>
+                    </>
+                  ) : (
+                    <>
+                      <h3>尚未解鎖</h3>
+                      <small>正位 · 未收藏</small>
+                    </>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+        <p className="muted arcana-note">
+          圖鑑框架已建立；正式獨立卡面及未完成的結局演出將隨後續劇情開放。政治點數耗盡不計入收藏。
+        </p>
+        {(historic.length > 0 ||
+          meta.specialEndings?.includes('RETURN_TO_TITLE') ||
+          meta.endings.includes('ARCANA_06')) && (
+          <details className="arcana-archives">
+            <summary>舊版本紀錄（不計入 22 張收藏）</summary>
+            {historic.map((id) => (
+              <p key={id}>{story.endings.find((r) => r.id === id)?.title ?? id}</p>
+            ))}
+            {meta.specialEndings?.includes('RETURN_TO_TITLE') && <p>回主畫面 · 歷史特殊紀錄</p>}
+            {meta.endings.includes('ARCANA_06') && <p>被寫回條約 · 舊版政治點數耗盡紀錄</p>}
+          </details>
+        )}
+      </div>
+    );
+  }
   return (
     <>
       <p className="muted">

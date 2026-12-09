@@ -450,6 +450,83 @@
       ],
       "additionalProperties": false
     },
+    "endingSnapshotV46": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "const": "4.6"
+        },
+        "sourceSceneId": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string",
+          "enum": [
+            "STAR",
+            "CHARIOT",
+            "TOWER"
+          ]
+        },
+        "origin": {
+          "type": "string",
+          "enum": [
+            "SACRED",
+            "WORLD"
+          ]
+        },
+        "PS": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "UNREST": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "A": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "S": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "T": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "F": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "towerOutcome": {
+          "type": "string",
+          "enum": [
+            "RESTORATION",
+            "SOUTHERN_REGIME"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "sourceSceneId",
+        "route",
+        "origin",
+        "PS",
+        "UNREST",
+        "A",
+        "S",
+        "T",
+        "F"
+      ],
+      "additionalProperties": false
+    },
     "decisionLog": {
       "type": "array",
       "items": {

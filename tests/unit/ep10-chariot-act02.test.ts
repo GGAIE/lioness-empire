@@ -196,8 +196,9 @@ it('settles one debit at a time and stops before any reply, including equal bala
           expect(n.campaign!.sealed).toBe(true);
           expect(currentCg(story, n)).toBeUndefined();
           const final = visibleSegments(story, n).at(-1)!;
-          expect(final.speaker).toBe('FINLEY');
-          expect(final.text).toContain('遊戲結束了，你該回主畫面了。');
+          expect(final.speaker).toBeUndefined();
+          expect(final.text.trim()).toBe('');
+          expect(story.scenes[n.currentSceneId].specialEnding).toBe('GAME_OVER');
         } else {
           expect(n.currentSceneId).toBe(prefix + 'SC05_M02_0' + (i + 1) + '_' + letter);
           expect(markRead(story, endOf(n)).flags[pickKeys[i]]).toBe(letter);

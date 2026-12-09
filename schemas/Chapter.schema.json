@@ -262,7 +262,15 @@
             "enum": [
               "RETURN_TO_TITLE",
               "ARCANA_06",
-              "ARCANA_13"
+              "ARCANA_13",
+              "GAME_OVER"
+            ]
+          },
+          "endingV46TowerOutcome": {
+            "type": "string",
+            "enum": [
+              "RESTORATION",
+              "SOUTHERN_REGIME"
             ]
           },
           "completionEffects": {

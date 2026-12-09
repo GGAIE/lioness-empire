@@ -1,0 +1,552 @@
+{
+  "schema_version": "4.6",
+  "status": "planning_not_deployed",
+  "candidate_count": 22,
+  "field_names_are_logical_not_repo_bindings": true,
+  "route_entry": {
+    "priority": [
+      {
+        "if": "S_at_interlude == 0 OR send_shalia == false",
+        "route": "TOWER"
+      },
+      {
+        "if": "origin == SACRED",
+        "route": "STAR"
+      },
+      {
+        "if": "origin == WORLD",
+        "route": "CHARIOT"
+      }
+    ],
+    "lock": true,
+    "preserve_origin": true
+  },
+  "global_game_over": {
+    "trigger": "PS <= 0",
+    "timing": "after each committed political point change; existing engine order to verify",
+    "result": "MAIN_MENU",
+    "collectible": false
+  },
+  "world": {
+    "contest_result_flag": null,
+    "planning_ps_reference": 250,
+    "entry_gate": false,
+    "ep10_end_recovery": "existing choice values; do not invent",
+    "success": "complete contest without PS depletion"
+  },
+  "political_routes": {
+    "required_nonzero": [
+      "A",
+      "T",
+      "F"
+    ],
+    "multi_zero_result": "BAD_UNRESOLVED",
+    "multi_zero_priority": null,
+    "ps_bands": {
+      "low": {
+        "min_exclusive": 0,
+        "max_exclusive": 45,
+        "F_reverse_min_exclusive": 7
+      },
+      "normal": {
+        "min_inclusive": 45,
+        "max_inclusive": 100
+      },
+      "good": {
+        "min_exclusive": 100
+      }
+    },
+    "boundary_status": "working interpretation",
+    "canon": {
+      "route": "STAR",
+      "requirements": null,
+      "ps_minimum": null,
+      "priority": null,
+      "status": "TBD"
+    },
+    "unrest_gate": {
+      "logical_field": "UNREST",
+      "snapshot": "EP11_FINAL",
+      "operator": ">",
+      "by_route": {
+        "STAR": "S09",
+        "CHARIOT": "C08"
+      },
+      "applies_to_tower": false,
+      "priority_status": "DRAFT",
+      "proposed_priority": "after terminal/game over, before missing pillars, PS bands, Finley reversal and canon",
+      "actual_field": null,
+      "threshold": 90
+    }
+  },
+  "tower": {
+    "ps_quality_bands": false,
+    "act02": {
+      "if": "S == 0 AND F == 0",
+      "ending": "T01",
+      "script_status": "SOURCE_REQUIRED"
+    },
+    "act04": {
+      "if": "T == 0 AND ACT02 passed",
+      "by_origin": {
+        "SACRED": "T02",
+        "WORLD": "T03"
+      }
+    },
+    "ep11_branch": {
+      "event_count_field": null,
+      "threshold": null,
+      "if_meets": "RESTORATION",
+      "else": "SOUTHERN_REGIME",
+      "result_requires_ep11_complete": true
+    },
+    "ep12": {
+      "RESTORATION": "T05",
+      "SOUTHERN_REGIME": "T04"
+    }
+  },
+  "endings": [
+    {
+      "id": "S01",
+      "route": "STAR",
+      "title_zh": "被供奉的人",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 0<PS<45; F<=7",
+      "story_status": "CONFIRMED",
+      "story_summary": "權臣因政治資本不足而動亂；聖光會出面平亂，趁機取得實權，奧莉維亞保留王位但被架空。",
+      "arcana": {
+        "number": 5,
+        "roman": "V",
+        "name_zh": "教皇",
+        "name_en": "The Hierophant",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "聖光會平亂並取得實際政治權力。"
+      }
+    },
+    {
+      "id": "S02",
+      "route": "STAR",
+      "title_zh": "諸侯之王",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "A=0; T,F>0",
+      "story_status": "CONFIRMED",
+      "story_summary": "各地領主逐步掌握實權，安度因出現類似春秋戰國的諸侯割據；女王只剩名義共主。聖光會如何在諸侯間活動尚未定案。",
+      "arcana": {
+        "number": 7,
+        "roman": "VII",
+        "name_zh": "戰車",
+        "name_en": "The Chariot",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "失去駕馭各方勢力的能力，諸侯割據。"
+      }
+    },
+    {
+      "id": "S03",
+      "route": "STAR",
+      "title_zh": "最後的聖母",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "F=0; A,T>0",
+      "story_status": "CONFIRMED",
+      "story_summary": "魔法學派失去制衡聖光會的能力；聖光會逐步掌權，奧莉維亞遭架空。不同於 S01，此線是制度性失衡，不靠權臣動亂平亂。",
+      "arcana": {
+        "number": 2,
+        "roman": "II",
+        "name_zh": "女祭司",
+        "name_en": "The High Priestess",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "宗教權威取代失去制衡的王權。"
+      }
+    },
+    {
+      "id": "S04",
+      "route": "STAR",
+      "title_zh": "遺落的王冠",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "T=0; A,F>0",
+      "story_status": "CONFIRMED",
+      "story_summary": "王都起義，奧莉維亞被迫停止議會；聖光會趁機奪權，建立政教合一政權，奧莉維亞流亡。流亡地未定。",
+      "arcana": {
+        "number": 16,
+        "roman": "XVI",
+        "name_zh": "高塔",
+        "name_en": "The Tower",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "王都起義與制度崩解，女王流亡。"
+      }
+    },
+    {
+      "id": "S05",
+      "route": "STAR",
+      "title_zh": "必要之惡",
+      "quality": "SPECIAL_NORMAL",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 0<PS<45; F>7",
+      "story_status": "CONFIRMED",
+      "story_summary": "面對權臣動亂，芬利設局除掉相關權臣，建議奧莉維亞嫁禍聖光會；聖光會略微失勢，各方權力回到平衡，奧莉維亞保有實權。不要寫成聖光會被消滅。",
+      "arcana": {
+        "number": 17,
+        "roman": "XVII",
+        "name_zh": "星星",
+        "name_en": "The Star",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "芬利使政治危機逆轉、重建平衡；不代表手段光彩。"
+      }
+    },
+    {
+      "id": "S06",
+      "route": "STAR",
+      "title_zh": "安度因女王",
+      "quality": "NORMAL",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 45<=PS<=100",
+      "story_status": "DRAFT",
+      "story_summary": "女王維持王室、聖光會、魔法學派、騎士團與地方的平衡；國家穩定，但需要持續協商。具體治理成果待審。",
+      "arcana": {
+        "number": 4,
+        "roman": "IV",
+        "name_zh": "皇帝",
+        "name_en": "The Emperor",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "以制度與秩序維持穩定統治。"
+      }
+    },
+    {
+      "id": "S07",
+      "route": "STAR",
+      "title_zh": "母獅的時代",
+      "quality": "GOOD",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; PS>100; noncanon",
+      "story_status": "DRAFT",
+      "story_summary": "各政治勢力有效整合，女王有實權，安度因長期穩定；不等於正史。具體政策與角色後日談待審。",
+      "arcana": {
+        "number": 19,
+        "roman": "XIX",
+        "name_zh": "太陽",
+        "name_en": "The Sun",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "王權整合與繁榮的好結局。"
+      }
+    },
+    {
+      "id": "S08",
+      "route": "STAR",
+      "title_zh": "獅王編年史",
+      "quality": "TRUE",
+      "stage": "EP12",
+      "condition_summary": "STAR; special canon requirements TBD",
+      "story_status": "CONFIRMED_POSITION_ONLY",
+      "story_summary": "唯一正史，最難達成，銜接第二部；具體特殊條件與演出尚待獨立規劃，不自行恢復舊結局規則。",
+      "arcana": {
+        "number": 11,
+        "roman": "XI",
+        "name_zh": "正義",
+        "name_en": "Justice",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "唯一正史，歷史責任與統治成果的收束。"
+      }
+    },
+    {
+      "id": "S09",
+      "route": "STAR",
+      "title_zh": "神所遺棄之人",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "EP11 UNREST>90; PS>0; priority proposed",
+      "story_status": "CONFIRMED",
+      "story_summary": "王都起義推翻奧莉維亞；聖光會假裝收留，卻把她交給起義民眾當眾羞辱，最後獨自在街邊哭泣。政體與後續命運未定。",
+      "arcana": {
+        "number": 9,
+        "roman": "IX",
+        "name_zh": "隱者",
+        "name_en": "The Hermit",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "遭昔日盟友背叛，孤身流落街頭。"
+      }
+    },
+    {
+      "id": "C01",
+      "route": "CHARIOT",
+      "title_zh": "權力的鴆毒",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 0<PS<45; F<=7",
+      "story_status": "CONFIRMED",
+      "story_summary": "政爭已成功。奧莉維亞缺乏資本推動改革，不得不重走中央集權老路，引發民眾怒火；停在反抗爆發的壞開放結局，不交代革命勝負與女王命運。",
+      "arcana": {
+        "number": 15,
+        "roman": "XV",
+        "name_zh": "惡魔",
+        "name_en": "The Devil",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "重回集權束縛，民怨累積至反抗。"
+      }
+    },
+    {
+      "id": "C02",
+      "route": "CHARIOT",
+      "title_zh": "諸侯之王",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "A=0; T,F>0",
+      "story_status": "CONFIRMED",
+      "story_summary": "與 S02 同為領主架空中央、諸侯割據；不因政爭重新判負。學派與諸侯的關係可作版本差異，尚未核准。",
+      "arcana": {
+        "number": 8,
+        "roman": "VIII",
+        "name_zh": "力量",
+        "name_en": "Strength",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "地方力量凌駕王權；並非良善或勝利的判定。"
+      }
+    },
+    {
+      "id": "C03",
+      "route": "CHARIOT",
+      "title_zh": "王冠之下",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "T=0; A,F>0",
+      "story_status": "CONFIRMED",
+      "story_summary": "女王被王都權臣主導的議會架空，外表尊貴風光，實權掌握在權臣手中；借鑑英國象徵性君主的外在處境，但不是複製英國制度。",
+      "arcana": {
+        "number": 12,
+        "roman": "XII",
+        "name_zh": "吊人",
+        "name_en": "The Hanged Man",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "保留榮耀卻受制於王都權臣與議會。"
+      }
+    },
+    {
+      "id": "C04",
+      "route": "CHARIOT",
+      "title_zh": "理性之國",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "F=0; A,T>0",
+      "story_status": "CONFIRMED",
+      "story_summary": "EP11 已登基；EP12 被魔法學派主導的議會架空，最後正式廢黜。是否取消整個君主制、流亡地等未定。",
+      "arcana": {
+        "number": 18,
+        "roman": "XVIII",
+        "name_zh": "月亮",
+        "name_en": "The Moon",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "議會權力變化使女王失去王位。"
+      }
+    },
+    {
+      "id": "C05",
+      "route": "CHARIOT",
+      "title_zh": "地脈之恩",
+      "quality": "SPECIAL_NORMAL",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 0<PS<45; F>7",
+      "story_status": "CONFIRMED",
+      "story_summary": "芬利完成地脈研究，使民眾資源變得充足，消除原本會引起反抗的問題。奧莉維亞不必走回高壓集權老路。不是外交救援，也不是替她贏得政爭。",
+      "arcana": {
+        "number": 1,
+        "roman": "I",
+        "name_zh": "魔術師",
+        "name_en": "The Magician",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "芬利將研究轉化為充足的民生資源。"
+      }
+    },
+    {
+      "id": "C06",
+      "route": "CHARIOT",
+      "title_zh": "黃金與魔法",
+      "quality": "NORMAL",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 45<=PS<=100",
+      "story_status": "DRAFT",
+      "story_summary": "魔法研究應用於民生與經濟，技術及商業穩定發展；政治改革仍有局限。具體產業和改革程度待審。",
+      "arcana": {
+        "number": 3,
+        "roman": "III",
+        "name_zh": "女皇",
+        "name_en": "The Empress",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "民生、經濟與技術帶來穩定繁榮。"
+      }
+    },
+    {
+      "id": "C07",
+      "route": "CHARIOT",
+      "title_zh": "世界理論",
+      "quality": "GOOD",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; PS>100",
+      "story_status": "DRAFT",
+      "story_summary": "女王整合學派、騎士團、地方及行政機構，建立新治理方式，技術、教育與經濟發展；不是再次贏得政爭。具體制度成果待審。",
+      "arcana": {
+        "number": 21,
+        "roman": "XXI",
+        "name_zh": "世界",
+        "name_en": "The World",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "新治理模式與國家改革的成果。"
+      }
+    },
+    {
+      "id": "C08",
+      "route": "CHARIOT",
+      "title_zh": "無家可歸的女王",
+      "quality": "BAD",
+      "stage": "EP12",
+      "condition_summary": "EP11 UNREST>90; PS>0; priority proposed",
+      "story_status": "CONFIRMED",
+      "story_summary": "奧莉維亞完成政爭後遭起義民眾推翻，逃難並投靠赫碧家族。接納方式、地點與後續身分未定。",
+      "arcana": {
+        "number": 10,
+        "roman": "X",
+        "name_zh": "命運之輪",
+        "name_en": "Wheel of Fortune",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "女王被民眾推翻，命運翻轉而投靠赫碧家族。"
+      }
+    },
+    {
+      "id": "T01",
+      "route": "TOWER",
+      "title_zh": "王國的最後一天",
+      "quality": "EARLY_BAD",
+      "stage": "EP10_ACT02",
+      "condition_summary": "S=0 AND F=0",
+      "story_status": "SOURCE_REQUIRED",
+      "story_summary": "ACT02 已有提前結束劇情，條件確認。未取得正文，不擅自補寫死亡、被俘或流亡結果。",
+      "arcana": {
+        "number": 13,
+        "roman": "XIII",
+        "name_zh": "死神",
+        "name_en": "Death",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "主線提前終止；牌意不等於角色死亡。"
+      }
+    },
+    {
+      "id": "T02",
+      "route": "TOWER",
+      "title_zh": "奧特丹的異鄉人",
+      "quality": "EARLY_BAD",
+      "stage": "EP10_ACT04",
+      "condition_summary": "passed ACT02; T=0; origin=SACRED",
+      "story_status": "CONFIRMED",
+      "story_summary": "與龍女帝談判，龍女帝建立傀儡政權；奧莉維亞流亡奧特丹，投靠艾莉西亞。後續職業與生活待定。",
+      "arcana": {
+        "number": 0,
+        "roman": "0",
+        "name_zh": "愚者",
+        "name_en": "The Fool",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "離開故國，踏入未知的人生。"
+      }
+    },
+    {
+      "id": "T03",
+      "route": "TOWER",
+      "title_zh": "政治家的第二人生",
+      "quality": "EARLY_BAD",
+      "stage": "EP10_ACT04",
+      "condition_summary": "passed ACT02; T=0; origin=WORLD",
+      "story_status": "CONFIRMED",
+      "story_summary": "與龍女帝談判，龍女帝建立傀儡政權；奧莉維亞流亡奧特丹，投靠艾拉。政治掮客生涯只是提案，不是已定案。",
+      "arcana": {
+        "number": 6,
+        "roman": "VI",
+        "name_zh": "戀人",
+        "name_en": "The Lovers",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "流亡後由過往政治關係帶來新人生；不是戀愛結局。"
+      }
+    },
+    {
+      "id": "T04",
+      "route": "TOWER",
+      "title_zh": "南方的王冠",
+      "quality": "NORMAL",
+      "stage": "EP12",
+      "condition_summary": "passed ACT02/04; A event count below threshold; EP11 completed",
+      "story_status": "CONFIRMED",
+      "story_summary": "艾琳達事件不足，逃難到卡拉丁・德羅格，接受路恩王國協助；EP11 真正完成偏安南方的政權重建，EP12 演出結果。具體疆界、條約與幕次待審。",
+      "arcana": {
+        "number": 14,
+        "roman": "XIV",
+        "name_zh": "節制",
+        "name_en": "Temperance",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "接受外援，完成南方偏安與政權重建。"
+      }
+    },
+    {
+      "id": "T05",
+      "route": "TOWER",
+      "title_zh": "母獅歸來",
+      "quality": "GOOD",
+      "stage": "EP12",
+      "condition_summary": "passed ACT02/04; A event count meets threshold; EP11 completed",
+      "story_status": "CONFIRMED",
+      "story_summary": "艾琳達事件足夠，接走奧莉維亞至卡巴剛得；EP11 真正完成復國，EP12 演出復國後安度因。復國方式、戰役與時間跨度尚待審。",
+      "arcana": {
+        "number": 20,
+        "roman": "XX",
+        "name_zh": "審判",
+        "name_en": "Judgement",
+        "orientation": "UPRIGHT",
+        "symbolism_zh": "完成復國，國家重新建立。"
+      }
+    }
+  ],
+  "pending": [
+    "MULTI_ZERO_PRIORITY",
+    "CANON_REQUIREMENTS_AND_PRIORITY",
+    "ALINDA_EVENT_THRESHOLD_AND_BINDING",
+    "EXACT_TOWER_BRANCH_SC",
+    "ACT02_EXISTING_SCRIPT",
+    "PS_BOUNDARY_CONFIRMATION",
+    "ENDING_COLLECTION_IDS",
+    "CG_APPROVAL",
+    "ORDINARY_GOOD_STORY_APPROVAL",
+    "UNREST_PRIORITY_APPROVAL",
+    "UNREST_REPO_FIELD_AND_SNAPSHOT_BINDING",
+    "ENDING_TITLES_FINAL_APPROVAL"
+  ],
+  "collection_target": {
+    "count": 22,
+    "tarot": "Major Arcana upright",
+    "numbering": "Rider-Waite-Smith (VIII Strength, XI Justice)",
+    "mapping": {
+      "0": "T02",
+      "1": "C05",
+      "2": "S03",
+      "3": "C06",
+      "4": "S06",
+      "5": "S01",
+      "6": "T03",
+      "7": "S02",
+      "8": "C02",
+      "9": "S09",
+      "10": "C08",
+      "11": "S08",
+      "12": "C03",
+      "13": "T01",
+      "14": "T04",
+      "15": "C01",
+      "16": "S04",
+      "17": "S05",
+      "18": "C04",
+      "19": "S07",
+      "20": "T05",
+      "21": "C07"
+    },
+    "status": "CONFIRMED_MAPPING_2026-12-07",
+    "id_policy": "Existing S/C/T ending IDs retained; actual repo adapter and save migration TBD; card number never selects story.",
+    "game_over_collectible": false
+  }
+}

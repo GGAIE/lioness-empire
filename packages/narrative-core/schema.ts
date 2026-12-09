@@ -1,3 +1,4 @@
+import { EndingSnapshotV46Schema } from './ending-schema-v46';
 import { z } from 'zod';
 import { CampaignStateSchema, type CampaignPlan } from './campaign-schema';
 export const Scalar = z.union([z.boolean(), z.number().finite(), z.string()]);
@@ -153,7 +154,9 @@ export const SceneSchema = z
     directoryVisibleWhenLocked: z.boolean().optional(),
     interlude: z.boolean().optional(),
     transient: z.boolean().optional(),
-    specialEnding: z.enum(['RETURN_TO_TITLE', 'ARCANA_06', 'ARCANA_13']).optional(),
+    specialEnding: z.enum(['RETURN_TO_TITLE', 'ARCANA_06', 'ARCANA_13', 'GAME_OVER']).optional(),
+    // Future authored EP11 finale only; not a generic eligibility flag.
+    endingV46TowerOutcome: z.enum(['RESTORATION', 'SOUTHERN_REGIME']).optional(),
     completionEffects: z
       .object({ when: ConditionSchema, effects: z.array(EffectSchema).min(1) })
       .strict()
@@ -239,6 +242,26 @@ export const SceneSchema = z
       c.addIssue({ code: 'custom', message: 'Flavor choices must not impose future costs' });
     if (s.playback === 'CUTSCENE' && (s.kind === 'choice' || s.choices.length))
       c.addIssue({ code: 'custom', message: 'Cutscenes forbid player choices' });
+    if (
+      s.endingV46TowerOutcome &&
+      (s.chapter !== 'EP11' ||
+        s.kind !== 'end' ||
+        s.completion?.nextChapterId !== 'EP12' ||
+        s.completion.scope === 'ACT')
+    )
+      c.addIssue({ code: 'custom', message: 'Tower outcome requires an authored EP11 finale' });
+    if (
+      s.chapter === 'EP12' &&
+      (s.choices.length ||
+        s.completionEffects ||
+        s.settlements?.length ||
+        s.completionFlags ||
+        s.entryFlagSettlements?.length ||
+        s.entryClearSnapshot ||
+        s.entryClearSnapshots?.length ||
+        s.requirePositivePoliticalPoints)
+    )
+      c.addIssue({ code: 'custom', message: 'EP12 is performance only; no effects or choices' });
     if (s.completion && s.kind !== 'end')
       c.addIssue({ code: 'custom', message: 'Chapter completion requires end scene' });
     if (s.completionFlags && s.kind === 'choice')
@@ -358,6 +381,7 @@ export const StateSchema = z
     // Read-only legacy provenance, not an additional story flag or score.
     unverifiedHistoryFlags: z.array(z.string()).optional(),
     randomActs: RandomStateSchema.optional(),
+    endingSnapshotV46: EndingSnapshotV46Schema.optional(),
     decisionLog: z.array(z.string()),
     readSegments: z.array(z.string()),
     readChapters: z.array(z.string()),

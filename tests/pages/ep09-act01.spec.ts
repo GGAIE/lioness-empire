@@ -151,13 +151,8 @@ test('allows an underfunded narrative mistake and immediately enters the existin
     await page
       .getByRole('button', { name: story.scenes[id].choices.find((c) => c.id === pick)!.text })
       .click();
-    await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', 'ENDING-VI-TREATY');
-    await expect(page.getByTestId('scene-cg')).toHaveCount(0);
-    await expect(page.locator('.speaker-line')).toContainText('芬利');
-    await expect(page.locator('.dialogue')).toContainText('停一下。你是不是玩錯了？');
-    for (let line = 0; line < 5; line++)
-      await page.getByRole('button', { name: '繼續 →', exact: true }).click();
-    await page.getByRole('button', { name: '返回主畫面 →', exact: true }).click();
     await expect(page.getByRole('navigation', { name: '主選單' })).toBeVisible();
+    await expect(page.getByRole('button', { name: '繼續遊戲', exact: true })).toBeDisabled();
+    await expect(page.getByTestId('dialogue-text')).toHaveCount(0);
   }
 });

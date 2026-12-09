@@ -1,0 +1,900 @@
+{
+  "status": "specification_examples_not_repo_execution",
+  "note": "PENDING/BLOCK results are developer test outcomes, not collectible endings. Test numeric boundaries provisional. Canon case is an explicit check of undefined gate, not a normal gameplay outcome. ALINDA_MEETS abstract only. UNREST=EP11 final snapshot. Existing examples default to UNREST=0 for political routes. New overlap tests assume proposed priority, not approved.",
+  "cases": [
+    {
+      "id": "ENTRY_SACRED",
+      "stage": "INTERLUDE",
+      "input": {
+        "origin": "SACRED",
+        "S": 1,
+        "send": true
+      },
+      "expected": "STAR",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "FORCED_SACRED",
+      "stage": "INTERLUDE",
+      "input": {
+        "origin": "SACRED",
+        "S": 0,
+        "send": true
+      },
+      "expected": "TOWER",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "REFUSE_SACRED",
+      "stage": "INTERLUDE",
+      "input": {
+        "origin": "SACRED",
+        "S": 1,
+        "send": false
+      },
+      "expected": "TOWER",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "ENTRY_WORLD",
+      "stage": "INTERLUDE",
+      "input": {
+        "origin": "WORLD",
+        "S": 1,
+        "send": true
+      },
+      "expected": "CHARIOT",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "FORCED_WORLD",
+      "stage": "INTERLUDE",
+      "input": {
+        "origin": "WORLD",
+        "S": 0,
+        "send": true
+      },
+      "expected": "TOWER",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "REFUSE_WORLD",
+      "stage": "INTERLUDE",
+      "input": {
+        "origin": "WORLD",
+        "S": 1,
+        "send": false
+      },
+      "expected": "TOWER",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "S_low1",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 1,
+        "A": 1,
+        "T": 1,
+        "F": 7,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "S01",
+      "expected_arcana_number": 5
+    },
+    {
+      "id": "S_low44",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 44,
+        "A": 1,
+        "T": 1,
+        "F": 7,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "S01",
+      "expected_arcana_number": 5
+    },
+    {
+      "id": "S_reverse44",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 44,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "S05",
+      "expected_arcana_number": 17
+    },
+    {
+      "id": "S_normal45",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 45,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "S06",
+      "expected_arcana_number": 4
+    },
+    {
+      "id": "S_normal100",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 100,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "S06",
+      "expected_arcana_number": 4
+    },
+    {
+      "id": "S_good101",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 101,
+        "A": 1,
+        "T": 1,
+        "F": 1,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "S07",
+      "expected_arcana_number": 19
+    },
+    {
+      "id": "S_missing_a",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 150,
+        "A": 0,
+        "T": 1,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "S02",
+      "expected_arcana_number": 7
+    },
+    {
+      "id": "S_missing_t",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 150,
+        "A": 1,
+        "T": 0,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "S04",
+      "expected_arcana_number": 16
+    },
+    {
+      "id": "S_missing_f",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 150,
+        "A": 1,
+        "T": 1,
+        "F": 0,
+        "UNREST": 0
+      },
+      "expected": "S03",
+      "expected_arcana_number": 2
+    },
+    {
+      "id": "S_missing_a_low",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 44,
+        "A": 0,
+        "T": 1,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "S02",
+      "expected_arcana_number": 7
+    },
+    {
+      "id": "S_multi",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 150,
+        "A": 0,
+        "T": 0,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "BAD_UNRESOLVED",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "S_all_zero",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 1,
+        "A": 0,
+        "T": 0,
+        "F": 0,
+        "UNREST": 0
+      },
+      "expected": "BAD_UNRESOLVED",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "S_game_over",
+      "stage": "PS_CHANGE",
+      "input": {
+        "route": "STAR",
+        "PS": 0,
+        "A": 1,
+        "T": 1,
+        "F": 10
+      },
+      "expected": "MAIN_MENU",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "C_low1",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 1,
+        "A": 1,
+        "T": 1,
+        "F": 7,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "C01",
+      "expected_arcana_number": 15
+    },
+    {
+      "id": "C_low44",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 44,
+        "A": 1,
+        "T": 1,
+        "F": 7,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "C01",
+      "expected_arcana_number": 15
+    },
+    {
+      "id": "C_reverse44",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 44,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "C05",
+      "expected_arcana_number": 1
+    },
+    {
+      "id": "C_normal45",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 45,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "C06",
+      "expected_arcana_number": 3
+    },
+    {
+      "id": "C_normal100",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 100,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "C06",
+      "expected_arcana_number": 3
+    },
+    {
+      "id": "C_good101",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 101,
+        "A": 1,
+        "T": 1,
+        "F": 1,
+        "canon_eligible": false,
+        "UNREST": 0
+      },
+      "expected": "C07",
+      "expected_arcana_number": 21
+    },
+    {
+      "id": "C_missing_a",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 150,
+        "A": 0,
+        "T": 1,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "C02",
+      "expected_arcana_number": 8
+    },
+    {
+      "id": "C_missing_t",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 150,
+        "A": 1,
+        "T": 0,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "C03",
+      "expected_arcana_number": 12
+    },
+    {
+      "id": "C_missing_f",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 150,
+        "A": 1,
+        "T": 1,
+        "F": 0,
+        "UNREST": 0
+      },
+      "expected": "C04",
+      "expected_arcana_number": 18
+    },
+    {
+      "id": "C_missing_a_low",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 44,
+        "A": 0,
+        "T": 1,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "C02",
+      "expected_arcana_number": 8
+    },
+    {
+      "id": "C_multi",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 150,
+        "A": 0,
+        "T": 0,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "BAD_UNRESOLVED",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "C_all_zero",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 1,
+        "A": 0,
+        "T": 0,
+        "F": 0,
+        "UNREST": 0
+      },
+      "expected": "BAD_UNRESOLVED",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "C_game_over",
+      "stage": "PS_CHANGE",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 0,
+        "A": 1,
+        "T": 1,
+        "F": 10
+      },
+      "expected": "MAIN_MENU",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "WORLD_RECOVERY",
+      "stage": "EP10_END",
+      "input": {
+        "route": "CHARIOT",
+        "PS_before": 10,
+        "delta": 20,
+        "PS_after": 30
+      },
+      "expected": "CONTINUE",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "WORLD_ZERO_THEN_RECOVERY",
+      "stage": "PS_CHANGE",
+      "input": {
+        "route": "CHARIOT",
+        "PS_sequence": [
+          10,
+          0,
+          20
+        ],
+        "note": "20 must never execute after Game Over"
+      },
+      "expected": "MAIN_MENU",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_ZERO",
+      "stage": "PS_CHANGE",
+      "input": {
+        "route": "TOWER",
+        "PS": 0
+      },
+      "expected": "MAIN_MENU",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_DOUBLE_ZERO",
+      "stage": "EP10_ACT02",
+      "input": {
+        "S": 0,
+        "F": 0,
+        "T": 0,
+        "PS": 200
+      },
+      "expected": "T01",
+      "expected_arcana_number": 13
+    },
+    {
+      "id": "TOWER_S_ONLY",
+      "stage": "EP10_ACT02",
+      "input": {
+        "S": 0,
+        "F": 1,
+        "T": 1,
+        "PS": 10
+      },
+      "expected": "CONTINUE",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_F_ONLY",
+      "stage": "EP10_ACT02",
+      "input": {
+        "S": 1,
+        "F": 0,
+        "T": 1,
+        "PS": 10
+      },
+      "expected": "CONTINUE",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_BOTH_NONZERO",
+      "stage": "EP10_ACT02",
+      "input": {
+        "S": 1,
+        "F": 1,
+        "T": 0,
+        "PS": 100
+      },
+      "expected": "CONTINUE",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_SACRED_EXILE",
+      "stage": "EP10_ACT04",
+      "input": {
+        "act02_passed": true,
+        "T": 0,
+        "origin": "SACRED",
+        "PS": 10
+      },
+      "expected": "T02",
+      "expected_arcana_number": 0
+    },
+    {
+      "id": "TOWER_WORLD_EXILE",
+      "stage": "EP10_ACT04",
+      "input": {
+        "act02_passed": true,
+        "T": 0,
+        "origin": "WORLD",
+        "PS": 150
+      },
+      "expected": "T03",
+      "expected_arcana_number": 6
+    },
+    {
+      "id": "TOWER_T_NONZERO",
+      "stage": "EP10_ACT04",
+      "input": {
+        "act02_passed": true,
+        "T": 1,
+        "origin": "WORLD",
+        "PS": 10
+      },
+      "expected": "CONTINUE",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_RESTORE_BRANCH",
+      "stage": "BEFORE_EP11",
+      "input": {
+        "act02_passed": true,
+        "act04_passed": true,
+        "ALINDA_MEETS": true
+      },
+      "expected": "RESTORATION",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_SOUTH_BRANCH",
+      "stage": "BEFORE_EP11",
+      "input": {
+        "act02_passed": true,
+        "act04_passed": true,
+        "ALINDA_MEETS": false
+      },
+      "expected": "SOUTHERN_REGIME",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TOWER_RESTORE_EP12",
+      "stage": "EP12",
+      "input": {
+        "ep11_completed": true,
+        "branch": "RESTORATION",
+        "PS": 1
+      },
+      "expected": "T05",
+      "expected_arcana_number": 20
+    },
+    {
+      "id": "TOWER_SOUTH_EP12",
+      "stage": "EP12",
+      "input": {
+        "ep11_completed": true,
+        "branch": "SOUTHERN_REGIME",
+        "PS": 200
+      },
+      "expected": "T04",
+      "expected_arcana_number": 14
+    },
+    {
+      "id": "TOWER_EP11_NOT_DONE",
+      "stage": "EP12",
+      "input": {
+        "ep11_completed": false,
+        "branch": "RESTORATION",
+        "PS": 100
+      },
+      "expected": "BLOCK_EP12",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "TERMINATED_SKIP",
+      "stage": "EP12",
+      "input": {
+        "terminal": "T01"
+      },
+      "expected": "SKIP_ALREADY_TERMINATED",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "CANON_UNDEFINED",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 200,
+        "A": 7,
+        "T": 6,
+        "F": 10,
+        "request_canon_check": true,
+        "UNREST": 0
+      },
+      "expected": "CANON_GATE_TBD",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "S_UNREST_90",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 80,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 90,
+        "canon_eligible": false
+      },
+      "expected": "S06",
+      "priority_status": "boundary_or_existing_rule",
+      "expected_arcana_number": 4
+    },
+    {
+      "id": "S_UNREST_91",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 80,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 91,
+        "canon_eligible": false
+      },
+      "expected": "S09",
+      "priority_status": "boundary_or_existing_rule",
+      "expected_arcana_number": 9
+    },
+    {
+      "id": "S_UNREST_100",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 150,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 100,
+        "canon_eligible": false
+      },
+      "expected": "S09",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 9
+    },
+    {
+      "id": "S_UNREST_low_reverse",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 30,
+        "A": 1,
+        "T": 1,
+        "F": 9,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "S09",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 9
+    },
+    {
+      "id": "S_UNREST_missing",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 150,
+        "A": 0,
+        "T": 1,
+        "F": 8,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "S09",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 9
+    },
+    {
+      "id": "S_UNREST_multiple_missing",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 150,
+        "A": 0,
+        "T": 0,
+        "F": 8,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "S09",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 9
+    },
+    {
+      "id": "S_UNREST_zero_ps",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 0,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "MAIN_MENU",
+      "priority_status": "boundary_or_existing_rule",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "C_UNREST_90",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 80,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 90,
+        "canon_eligible": false
+      },
+      "expected": "C06",
+      "priority_status": "boundary_or_existing_rule",
+      "expected_arcana_number": 3
+    },
+    {
+      "id": "C_UNREST_91",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 80,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 91,
+        "canon_eligible": false
+      },
+      "expected": "C08",
+      "priority_status": "boundary_or_existing_rule",
+      "expected_arcana_number": 10
+    },
+    {
+      "id": "C_UNREST_100",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 150,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 100,
+        "canon_eligible": false
+      },
+      "expected": "C08",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 10
+    },
+    {
+      "id": "C_UNREST_low_reverse",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 30,
+        "A": 1,
+        "T": 1,
+        "F": 9,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "C08",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 10
+    },
+    {
+      "id": "C_UNREST_missing",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 150,
+        "A": 0,
+        "T": 1,
+        "F": 8,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "C08",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 10
+    },
+    {
+      "id": "C_UNREST_multiple_missing",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 150,
+        "A": 0,
+        "T": 0,
+        "F": 8,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "C08",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 10
+    },
+    {
+      "id": "C_UNREST_zero_ps",
+      "stage": "EP12",
+      "input": {
+        "route": "CHARIOT",
+        "PS": 0,
+        "A": 1,
+        "T": 1,
+        "F": 8,
+        "UNREST": 95,
+        "canon_eligible": false
+      },
+      "expected": "MAIN_MENU",
+      "priority_status": "boundary_or_existing_rule",
+      "expected_arcana_number": null
+    },
+    {
+      "id": "S_UNREST_CANON",
+      "stage": "EP12",
+      "input": {
+        "route": "STAR",
+        "PS": 200,
+        "A": 7,
+        "T": 6,
+        "F": 10,
+        "UNREST": 95,
+        "request_canon_check": true
+      },
+      "expected": "S09",
+      "priority_status": "DRAFT",
+      "expected_arcana_number": 9
+    },
+    {
+      "id": "TOWER_UNREST_100",
+      "stage": "EP12",
+      "input": {
+        "route": "TOWER",
+        "branch": "RESTORATION",
+        "ep11_completed": true,
+        "PS": 100,
+        "UNREST": 100
+      },
+      "expected": "T05",
+      "expected_arcana_number": 20
+    }
+  ],
+  "arcana_note": "expected_arcana_number is the collection metadata for expected ending ID, not an additional gameplay trigger; null means no ending card."
+}

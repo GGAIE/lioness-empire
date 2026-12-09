@@ -76,7 +76,7 @@ function play(route: 'SACRED' | 'WORLD', picks: string[], flavor = 'A', points =
     text: string[] = [];
   for (let turn = 0; turn < 200; turn++) {
     const scene = story.scenes[state.currentSceneId];
-    if (scene.specialEnding === 'ARCANA_06') {
+    if (scene.specialEnding === 'GAME_OVER') {
       ended = true;
       break;
     }
@@ -192,7 +192,7 @@ it('keeps the two World branches exclusive, records four policy outcomes and nev
 });
 it('dispatches VI on the exact deferred debit boundary but leaves the same political result playable above it', () => {
   const exact = play('SACRED', ['A', 'D', 'C', 'C'], 'A', 40);
-  expect(exact.state.currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(exact.state.currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
   expect(exact.state.campaign!.politicalPoints).toBe(0);
   expect(exact.state.flags.EP08_SACRED_ACT05_POLITICAL_TIER).toBe(6);
   expect(exact.state.readChapters).not.toContain('EP08');

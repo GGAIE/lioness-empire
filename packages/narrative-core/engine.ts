@@ -8,6 +8,7 @@ import {
   type Scene,
 } from './schema';
 import { createCampaign, enterChapter } from './campaign';
+import { captureEp11EndingSnapshot, interludeRoute, isResourceGameOver } from './ending-v46';
 import { offerRandomAtTransition, settleRandomAct, expireRandomInvitations } from './random-acts';
 export const clone = <T>(value: T): T => structuredClone(value);
 export function valueAt(state: GameState, path: string): unknown {
@@ -93,6 +94,8 @@ export function initialState(story: Story): GameState {
 }
 export function applyEffects(state: GameState, effects: Effect[]): GameState {
   const n = clone(state);
+  if (n.endingSnapshotV46 || (n.campaign?.sealed && n.flags.POLITICAL_POINTS_EXHAUSTED === true))
+    return n;
   for (const e of effects) {
     if (e.type === 'flag') {
       if (!Object.hasOwn(n.flags, e.key) || typeof n.flags[e.key] !== typeof e.value)
@@ -133,7 +136,7 @@ export function applyEffects(state: GameState, effects: Effect[]): GameState {
     if (e.type === 'reinforce') {
       if (n.tarotRoute !== 'NONE' || n.politicalRoute === 'NONE')
         throw Error('Invalid historical route transition');
-      n.tarotRoute = e.value ? (n.politicalRoute === 'SACRED' ? 'STAR' : 'CHARIOT') : 'TOWER';
+      n.tarotRoute = interludeRoute(n.politicalRoute, n.clear.shalia, e.value);
       if (n.campaign?.mode === 'PLAYER') n.campaign.tarotRoute = n.tarotRoute;
     }
   }
@@ -189,6 +192,7 @@ export function finalizePointSettlement(
   settled: boolean
 ): GameState {
   const rule = story.manifest.resourceExhaustionEnding;
+  if (isResourceGameOver(story, state) || state.campaign?.sealed) return state;
   if (
     !rule ||
     !settled ||
@@ -213,6 +217,7 @@ export function finalizePointSettlement(
 // Sum a formal batch before checking exhaustion: -10 followed by +10 in one
 // settlement is not a bankruptcy in the middle of that same transaction.
 function applySettlement(story: Story, state: GameState, effects: Effect[]): GameState {
+  if (isResourceGameOver(story, state) || state.endingSnapshotV46) return state;
   if (!story.manifest.resourceExhaustionEnding || !effects.some((e) => e.type === 'points'))
     return applyEffects(state, effects);
   const delta = effects.reduce((sum, e) => sum + (e.type === 'points' ? e.delta : 0), 0);
@@ -223,8 +228,13 @@ function applySettlement(story: Story, state: GameState, effects: Effect[]): Gam
   return n;
 }
 export function markRead(story: Story, state: GameState): GameState {
+  if (isResourceGameOver(story, state) || state.endingSnapshotV46) return state;
   let n = clone(state);
-  if (story.scenes[n.currentSceneId].requirePositivePoliticalPoints) {
+  if (
+    story.scenes[n.currentSceneId].requirePositivePoliticalPoints ||
+    story.scenes[n.currentSceneId].specialEnding === 'ARCANA_13' ||
+    story.scenes[n.currentSceneId].chapter === 'EP11'
+  ) {
     n = finalizePointSettlement(story, n, true);
     if (n.currentSceneId !== state.currentSceneId) return n;
   }
@@ -316,11 +326,20 @@ export function markRead(story: Story, state: GameState): GameState {
       story.scenes[n.currentSceneId].completion?.scope !== 'ACT'
     )
       n.readChapters.push(ch);
+    // EP11 ends only after the final, effective settlement and last visible line.
+    const snapshot = captureEp11EndingSnapshot(story, n, segment.id);
+    if (snapshot) {
+      n.endingSnapshotV46 = snapshot;
+      n.campaign!.sealed = true;
+      if (!n.campaign!.completedChapters.includes('EP11'))
+        n.campaign!.completedChapters.push('EP11');
+    }
   }
   return n;
 }
 export function advance(story: Story, state: GameState, offerRandom = false): GameState {
-  if (state.randomActs?.offered) return state;
+  if (state.randomActs?.offered || isResourceGameOver(story, state) || state.endingSnapshotV46)
+    return state;
   const scene = story.scenes[state.currentSceneId];
   let n = markRead(story, state);
   if (n.currentSceneId !== state.currentSceneId) return n;
@@ -333,6 +352,8 @@ export function advance(story: Story, state: GameState, offerRandom = false): Ga
   return n;
 }
 export function choose(story: Story, state: GameState, id: string): GameState {
+  if (state.campaign?.sealed || isResourceGameOver(story, state) || state.endingSnapshotV46)
+    throw Error('這段歷史已經結束。');
   if (state.randomActs?.offered) throw Error('請先處理角色邀請。');
   const scene = story.scenes[state.currentSceneId];
   if (scene.kind !== 'choice' || scene.pov !== 'OLIVIA' || scene.chapter === 'EP12')
@@ -402,6 +423,9 @@ export function completionTarget(story: Story, state: GameState) {
   return id;
 }
 export function positionAtScene(story: Story, state: GameState, id: string): GameState {
+  if (isResourceGameOver(story, state) || state.endingSnapshotV46) return state;
+  if (story.scenes[id]?.chapter === 'EP12' && story.scenes[id]?.status !== 'DEMO_ONLY')
+    throw Error('正式結局演出尚未開放。');
   const target = story.scenes[id];
   const entry =
     target.chapter !== story.scenes[state.currentSceneId].chapter
@@ -495,6 +519,9 @@ export function continueChapter(
 }
 // Charge a new chapter once; return visits use its existing receipt.
 export function enterPlayerChapter(story: Story, state: GameState, chapterId: string): GameState {
+  if (isResourceGameOver(story, state)) return state;
+  if (chapterId === 'EP12') throw Error('EP12 僅演出，不扣點；正式結局正文尚未開放。');
+  if (state.endingSnapshotV46) throw Error('EP11 終局已封存。');
   if (state.randomActs?.active || state.randomActs?.offered)
     throw Error('請先完成或延後目前的角色事件。');
   if (!state.campaign || state.campaign.mode !== 'PLAYER') {
@@ -536,6 +563,8 @@ export function enterPlayerChapter(story: Story, state: GameState, chapterId: st
       (entered.state.upkeep.at(-1)?.cost ?? 0) > 0
   );
 }
+// Historical resolver retained for legacy rule regression/author tools ONLY.
+// Formal collection is written by completedEndingV46, never these old rules.
 export function resolveEnding(state: GameState, rules: EndingRule[]) {
   const evaluated = [...rules]
     .sort((a, b) => a.priority - b.priority)

@@ -196,7 +196,7 @@ describe('political resources and carried unrest', () => {
     expect(s.politicalPoints).toBe(50);
     expect(s.unrest).toBe(30);
     expect(openingCost(plan, 'PROLOGUE', null)).toBe(0);
-    expect(openingCost(plan, 'EP12', 100)).toBeNull();
+    expect(openingCost(plan, 'EP12', 100)).toBe(0);
     expect(plan.rules.resource.initial).toBe(50);
     expect(plan.rules.resource.maximum).toBeNull();
   });

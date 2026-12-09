@@ -10,12 +10,15 @@ import {
   initialState,
   markRead,
   nextSceneId,
-  resolveEnding,
   segmentKey,
   visibleChoices,
   visibleSegments,
 } from '../../../packages/narrative-core/engine';
 import { loadStory, assetUrl } from './engine/load';
+import {
+  completedEndingV46,
+  isResourceGameOver,
+} from '../../../packages/narrative-core/ending-v46';
 import {
   resolveRandomInvitation,
   returnFromRandomAct,
@@ -214,7 +217,8 @@ function Game({
       notices: string[];
       original?: SaveRecord;
     } | null>(null);
-  const started = playing || !!readingSession;
+  const gameOver = isResourceGameOver(story, state);
+  const started = (playing || !!readingSession) && !gameOver;
   const campaignReturnRef = useRef<GameState | null>(null);
   const readingReturnRef = useRef<GameState | null>(null);
   const specialReturnRef = readingSession ? readingReturnRef : campaignReturnRef;
@@ -477,30 +481,16 @@ function Game({
       current.readChapters.length !== marked.readChapters.length ||
       JSON.stringify(current.randomActs) !== JSON.stringify(marked.randomActs) ||
       JSON.stringify(current.clear) !== JSON.stringify(marked.clear) ||
-      current.campaign?.sealed !== marked.campaign?.sealed
+      current.campaign?.sealed !== marked.campaign?.sealed ||
+      current.endingSnapshotV46 !== marked.endingSnapshotV46
     )
       setState(marked);
     if (readingSession) return;
     setMeta((m) => {
-      const direct =
-        last &&
-        scene.specialEnding === 'ARCANA_13' &&
-        marked.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true
-          ? 'ARCANA_13'
-          : undefined;
-      const ending =
-        !direct && last && scene.kind === 'end' && !scene.completion && !scene.randomActEnd
-          ? resolveEnding(marked, story.endings)
-          : null;
-      const result = mergeMeta(
-        m,
-        marked,
-        undefined,
-        direct ??
-          (ending && (ending.status === 'RESOLVED' || ending.status === 'DEMO_ONLY')
-            ? ending.candidate?.id
-            : undefined)
-      );
+      // A real terminal scene completion is the sole source of collection awards.
+      // The old 30-slot resolver is never consulted by formal play.
+      const ending = last ? completedEndingV46(story, marked) : undefined;
+      const result = mergeMeta(m, marked, undefined, ending);
       const completed = recordRouteCompletion(result, marked, story);
       return JSON.stringify(m) === JSON.stringify(completed) ? m : completed;
     });
@@ -625,6 +615,26 @@ function Game({
       setDialogueHidden(false);
     }
   }, [started, scene.specialEnding, specialReturnRef]);
+  // Resource exhaustion is not a collectible ending. Hide the stage immediately,
+  // persist the sealed outcome, return to the ordinary title menu.
+  useEffect(() => {
+    if (!gameOver || (!playing && !readingSession)) return;
+    setAuto(false);
+    setSkip(false);
+    setDialogueHidden(false);
+    setPanel(null);
+    setPending(null);
+    setSettlement(null);
+    const snapshot = stateRef.current;
+    if (readingSession) {
+      endRouteReading();
+      notify('政治點數已耗盡，本次自由閱讀結束。');
+      return;
+    }
+    void returnToTitle(snapshot).then(() =>
+      notify('政治點數已耗盡。遊戲結束，請開始新遊戲或載入先前存檔。')
+    );
+  }, [gameOver, playing, readingSession]);
   function handleInvitation(accept: boolean) {
     try {
       setAuto(false);
@@ -679,6 +689,7 @@ function Game({
         if (
           before.campaign &&
           next.campaign &&
+          !isResourceGameOver(story, next) &&
           story.scenes[next.currentSceneId].specialEnding !== 'ARCANA_06'
         ) {
           const notice = chapterStartNotice(before.campaign, next.campaign);
@@ -1022,6 +1033,17 @@ function Game({
     ['music', '背景音樂'],
     ['settings', '設定'],
   ] as const;
+  const autoRecord = records.find((r) => r.slot === 'auto');
+  const canContinue = (() => {
+    if (!autoRecord) return false;
+    const parsed = autoRecord.state as Partial<GameState> | undefined;
+    return (
+      !!parsed &&
+      parsed.currentSceneId !== 'ENDING-VI-TREATY' &&
+      parsed.currentSceneId !== 'GAME_OVER_RESOURCE_EXHAUSTED' &&
+      !(parsed.campaign?.sealed && parsed.flags?.POLITICAL_POINTS_EXHAUSTED === true)
+    );
+  })();
   return (
     <main
       className={`shell${started ? '' : ' shell--title'}${dialogueHidden ? ' shell--dialogue-hidden' : ''}${started && scene.specialEnding === 'ARCANA_06' ? ' shell--resource-ending' : ''}`}
@@ -1075,8 +1097,8 @@ function Game({
               <TitleCover selected={selectedCover}>
                 <nav className="title-actions" aria-label="主選單">
                   <button
-                    className={records.some((r) => r.slot === 'auto') ? 'primary' : undefined}
-                    disabled={!records.some((r) => r.slot === 'auto') || directoryBusy}
+                    className={canContinue ? 'primary' : undefined}
+                    disabled={!canContinue || directoryBusy}
                     onClick={() => {
                       const r = records.find((r) => r.slot === 'auto');
                       if (r) requestLoad(r);
@@ -1085,7 +1107,7 @@ function Game({
                     繼續遊戲
                   </button>
                   <button
-                    className={records.some((r) => r.slot === 'auto') ? undefined : 'primary'}
+                    className={canContinue ? undefined : 'primary'}
                     disabled={directoryBusy}
                     onClick={() => {
                       if (records.some((r) => r.slot === 'auto')) open('restart');

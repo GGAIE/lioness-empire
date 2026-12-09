@@ -54,7 +54,7 @@ it('keeps unknown initial values and the EP12 exception explicit', () => {
   expect(chapterEndNotice(plan, unknown).severity).toBe('UNRESOLVED');
   const sealed = { ...state(100, 80), chapter: 'EP11', sealed: true };
   const n = chapterEndNotice(plan, sealed);
-  expect(n.severity).toBe('UNRESOLVED');
-  expect(n.lines.join()).toContain('EP12');
+  expect(n.severity).toBe('INFO');
+  expect(n.lines.join()).toContain('EP12 僅演出結局，不再扣點');
   expect(sealed.politicalPoints).toBe(100);
 });

@@ -106,8 +106,8 @@ test('opens Tower C from the existing act boundary, plays the closed door, then 
   await expect(page.getByRole('navigation', { name: '主選單' })).toBeVisible();
   await page.getByRole('button', { name: '結局', exact: true }).click();
   await expect(
-    page.getByRole('dialog').locator('.ending').filter({ hasText: '女王沒有明天' })
-  ).not.toHaveClass(/locked/);
+    page.getByRole('dialog').locator('.ending').filter({ hasText: '王國的最後一天' })
+  ).toHaveAttribute('data-unlocked','true');
 });
 
 test('free mode lists the twelve optional stories and explicit three Tower previews without modifying a campaign', async ({
@@ -134,3 +134,5 @@ test('free mode lists the twelve optional stories and explicit three Tower previ
   await page.getByRole('button', { name: '返回標題' }).click();
   await expect(page.getByRole('button', { name: '繼續遊戲' })).toBeDisabled();
 });
+
+

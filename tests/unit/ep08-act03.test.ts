@@ -89,7 +89,7 @@ function play(
     ended = false;
   for (let turn = 0; turn < 160; turn++) {
     const scene = story.scenes[state.currentSceneId];
-    if (scene.specialEnding === 'ARCANA_06') { ended = true; break; }
+    if (scene.specialEnding === 'GAME_OVER') { ended = true; break; }
     expect(evaluate(state, scene.availableWhen!)).toBe(true);
     const segments = visibleSegments(story, state);
     segments.forEach((p, i) => {

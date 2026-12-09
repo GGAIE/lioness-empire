@@ -67,14 +67,9 @@ test('ACT01 saves continue to ACT02, twenty-one web CGs and immediate political 
   await page
     .getByRole('button', { name: story.scenes[next.currentSceneId].choices[0].text })
     .click();
-  await expect(frame).toHaveAttribute('data-scene-id', 'ENDING-VI-TREATY');
-  await expect(cg).toHaveCount(0);
-  await expect(page.locator('.stage-blackout')).toHaveCSS('background-color', 'rgb(0, 0, 0)');
-  await expect(page.locator('.speaker-line')).toContainText('芬利');
-  for (let i = 1; i < story.scenes['ENDING-VI-TREATY'].segments.length; i++)
-    await page.getByRole('button', { name: '繼續 →', exact: true }).click();
-  await expect(page.getByTestId('dialogue-text')).toContainText('遊戲結束了，你該回主畫面了。');
-  await expect(page.getByRole('button', { name: '返回主畫面 →', exact: true })).toBeVisible();
+  await expect(page.getByRole('navigation', { name: '主選單' })).toBeVisible();
+  await expect(page.getByRole('button', { name: '繼續遊戲', exact: true })).toBeDisabled();
+  await expect(page.getByTestId('dialogue-text')).toHaveCount(0);
 });
 test('free reading opens the new World act directly and preserves the separate normal-save session', async ({
   page,

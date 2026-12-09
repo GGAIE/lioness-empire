@@ -198,7 +198,7 @@ it('guards insufficient costs, clamps unrest, and never pays again on committed 
   expect(chosen.campaign!.unrest).toBe(0);
   const saved = restoreSave(chosen, story).state;
   expect(saved.campaign).toEqual(chosen.campaign);
-  expect(saved.currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(saved.currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
   expect(() => openDirectorySection(story, saved, scene.id, true)).toThrow('結束');
   const replayState = at(scene.id, 11);
   replayState.currentSegmentIndex = visibleSegments(story, replayState).length - 1;

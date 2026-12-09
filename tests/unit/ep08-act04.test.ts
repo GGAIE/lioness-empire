@@ -69,7 +69,7 @@ function play(route: 'SACRED' | 'WORLD', picks: string, flavor = 'A', points = 1
     text: string[] = [];
   for (let turn = 0; turn < 200; turn++) {
     const scene = story.scenes[state.currentSceneId];
-    if (scene.specialEnding === 'ARCANA_06') { ended = true; break; }
+    if (scene.specialEnding === 'GAME_OVER') { ended = true; break; }
     expect(evaluate(state, scene.availableWhen!)).toBe(true);
     const segments = visibleSegments(story, state);
     for (let i = 0; i < segments.length; i++) {

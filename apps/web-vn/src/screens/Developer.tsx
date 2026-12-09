@@ -4,7 +4,11 @@ import {
   type GameState,
   type Story,
 } from '../../../../packages/narrative-core/schema';
-import { resolveEnding } from '../../../../packages/narrative-core/engine';
+import {
+  assessFinalEndingV46,
+  alindaEventEvidence,
+  towerExileCandidateV46,
+} from '../../../../packages/narrative-core/ending-v46';
 export default function Developer({
   story,
   state,
@@ -66,7 +70,11 @@ export default function Developer({
           try {
             setResult(
               JSON.stringify(
-                resolveEnding(StateSchema.parse(JSON.parse(sandbox)), story.endings),
+                ((s: GameState) => ({
+                  final: assessFinalEndingV46(s.endingSnapshotV46),
+                  towerExile: towerExileCandidateV46(s),
+                  alinda: alindaEventEvidence(story, s),
+                }))(StateSchema.parse(JSON.parse(sandbox))),
                 null,
                 2
               )
@@ -76,9 +84,9 @@ export default function Developer({
           }
         }}
       >
-        測試 Canon 草案判定
+        檢查 v4.6 結局框架
       </button>
-      <pre>{result || '可修改沙盒中的路線、CLEAR 與旗標，再測試。'}</pre>
+      <pre>{result || '檢查真實 EP11 快照與已記錄的前情；不解鎖結局。'}</pre>
     </div>
   );
 }

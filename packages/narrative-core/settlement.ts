@@ -25,18 +25,23 @@ export function chapterEndNotice(plan: CampaignPlan, state: CampaignState): Sett
       severity: 'INFO',
       lines: [...lines, '已到尾聲，沒有下一章扣點。'],
     };
+  if (next === 'EP12')
+    return {
+      phase: 'CHAPTER_END',
+      title: '章末結算提醒',
+      severity: 'INFO',
+      lines: [
+        ...lines,
+        'EP11 結果封存；EP12 僅演出結局，不再扣點、加點或變動旗標。正式演出依已核准劇本開放。',
+      ],
+    };
   const cost = openingCost(plan, next, unrest);
   if (cost === null)
     return {
       phase: 'CHAPTER_END',
       title: '章末結算警告',
       severity: 'UNRESOLVED',
-      lines: [
-        ...lines,
-        next === 'EP12'
-          ? '下一章 EP12 的免扣點例外尚待確認；EP11 終局保持封存，不自動扣點。'
-          : '下一章的扣點尚無法計算，需先設定劇情初始數值。',
-      ],
+      lines: [...lines, '下一章的扣點尚無法計算，需先設定劇情初始數值。'],
     };
   lines.push(`下一章 ${next} 開局將依目前動盪扣除 ${cost} 點政治點數。`);
   if (points === null)

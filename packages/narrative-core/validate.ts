@@ -308,8 +308,7 @@ export function validateStory(story: Story) {
     )
       errors.push('Invalid resource-exhaustion scene');
     if (
-      !rule ||
-      rule.status !== 'APPROVED' ||
+      (exhaustion.ending !== 'GAME_OVER' && (!rule || rule.status !== 'APPROVED')) ||
       !story.manifest.flags[exhaustion.flag] ||
       story.manifest.flags[exhaustion.flag].initial !== false
     )

@@ -293,4 +293,6 @@ def main():
    assert vr in vs,vr;sections.setdefault('EP10_ACT05_SC'+str(n['sceneNumber']).zfill(2),{})[n['title']]=vs[vr]
  write(p,d)
  for b in bs:print(b.route,len(b.nodes),'nodes',sum(len(n['segments']) for n in b.nodes),'segments',sum(len(n['choices']) for n in b.nodes),'options',len(b.shots),'CG')
+ if (C/'sources/endings/v4.6/ending_contract.json').is_file():
+  runpy.run_path(str(ROOT/'scripts/import-ending-v46.py'),run_name='__main__')
 if __name__=='__main__':main()

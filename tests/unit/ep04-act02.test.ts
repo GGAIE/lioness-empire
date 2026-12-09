@@ -151,7 +151,7 @@ it('charges F1 once, preserves committed replay and rejects insufficient points 
   expect(choiceUnavailableReason(state, scene.choices[0])).toBeUndefined();
   const chosen = choose(reader, state, '1');
   expect(chosen.campaign!.politicalPoints).toBe(0);
-  expect(chosen.currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(chosen.currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
   expect(() => openDirectorySection(reader, chosen, scene.id, true)).toThrow('結束');
   const enough = structuredClone(state);
   enough.campaign!.politicalPoints = 11;

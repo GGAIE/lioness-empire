@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import library from '../../../../content/covers/library.json' with { type: 'json' };
 import type { GameState, Story } from '../../../../packages/narrative-core/schema';
-import { resolveEnding, visibleSegments } from '../../../../packages/narrative-core/engine';
+import { completedEndingV46 } from '../../../../packages/narrative-core/ending-v46';
 import type { Meta } from '../storage/saves';
 
 export const CoverIdSchema = z.enum([
@@ -33,19 +33,10 @@ export function availableCover(id: string, meta: Meta) {
 // Only the final caption of an awarded, official ending proves route completion.
 // Chapter settlements, route selection, drafts and free reading do not count.
 export function recordRouteCompletion(meta: Meta, state: GameState, story: Story): Meta {
-  const scene = story.scenes[state.currentSceneId];
-  if (
-    !scene ||
-    scene.kind !== 'end' ||
-    scene.specialEnding === 'ARCANA_06' ||
-    scene.specialEnding === 'ARCANA_13' ||
-    scene.randomActEnd ||
-    scene.completion ||
-    scene.status === 'DEMO_ONLY' ||
-    state.currentSegmentIndex !== visibleSegments(story, state).length - 1 ||
-    resolveEnding(state, story.endings).status !== 'RESOLVED'
-  )
-    return meta;
+  const ending = completedEndingV46(story, state);
+  // Early bad endings can be collected but do not certify completing a whole route.
+  // The v4.6 EP12 playback bindings are intentionally not yet present.
+  if (!ending || ending === 'T01' || ending === 'T02' || ending === 'T03') return meta;
   const route = CoverRouteSchema.safeParse(state.tarotRoute);
   if (!route.success || meta.completedRoutes?.includes(route.data)) return meta;
   return { ...meta, completedRoutes: [...(meta.completedRoutes ?? []), route.data] };

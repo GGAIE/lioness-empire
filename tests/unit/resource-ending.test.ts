@@ -9,10 +9,10 @@ import {
   enterPlayerChapter,
   initialState,
   markRead,
-  resolveEnding,
   visibleSegments,
 } from '../../packages/narrative-core/engine';
 import { restoreSave } from '../../apps/web-vn/src/storage/saves';
+import { completedEndingV46 } from '../../packages/narrative-core/ending-v46';
 import {
   openDirectorySection,
   continueCommittedChoice,
@@ -57,7 +57,7 @@ function fixture(
   state.campaign!.politicalPoints = points;
   return { content, state, scene };
 }
-it('redirects exactly once after a real zero settlement, including Tower, and preserves all six verbatim units', () => {
+it('redirects exactly once to a noncollectible Game Over, including Tower, and preserves the retired script', () => {
   for (const route of ['NONE', 'STAR', 'CHARIOT', 'TOWER'] as const) {
     const { content, state } = fixture();
     state.tarotRoute = route;
@@ -65,22 +65,23 @@ it('redirects exactly once after a real zero settlement, including Tower, and pr
     state.campaign!.politicalRoute = state.politicalRoute;
     state.campaign!.tarotRoute = route;
     let result = choose(content, state, 'A');
-    expect(result.currentSceneId).toBe('ENDING-VI-TREATY');
+    expect(result.currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
     expect(result.currentSegmentIndex).toBe(0);
     expect(result.campaign!.politicalPoints).toBe(0);
     expect(result.campaign!.sealed).toBe(true);
-    expect(resolveEnding(result, content.endings).candidate?.id).toBe('ARCANA_06');
+    expect(completedEndingV46(content, result)).toBeUndefined();
     const ending = content.scenes[result.currentSceneId];
-    expect(ending.segments).toHaveLength(6);
-    expect(ending.segments.every((p) => p.visual === 'BLACK' && p.speaker === 'FINLEY')).toBe(true);
-    expect(ending.segments.at(-1)!.text).toBe('遊戲結束了，你該回主畫面了。');
-    for (let i = 0; i < 6; i++) {
-      expect(result.currentSegmentIndex).toBe(i);
-      expect(markRead(content, result).campaign).toEqual(result.campaign);
-      result = advance(content, result);
-    }
-    expect(result.currentSceneId).toBe(ending.id);
-    expect(result.currentSegmentIndex).toBe(5);
+    expect(ending.specialEnding).toBe('GAME_OVER');
+    expect(ending.segments).toHaveLength(1);
+    expect(ending.segments[0].text.trim()).toBe('');
+    const retired = content.scenes['ENDING-VI-TREATY'];
+    expect(retired.segments).toHaveLength(6);
+    expect(retired.segments.every((p) => p.visual === 'BLACK' && p.speaker === 'FINLEY')).toBe(
+      true
+    );
+    expect(advance(content, result)).toEqual(result);
+    expect(markRead(content, result)).toEqual(result);
+    expect(applyEffects(result, [{ type: 'points', delta: 160 }])).toEqual(result);
     expect(result.readChapters).not.toContain('ENDINGS');
     expect(restoreSave(result, content).state.currentSceneId).toBe(ending.id);
     expect(() => openDirectorySection(content, result, 'EP08_ACT01_SC01_S', true)).toThrow('結束');
@@ -111,10 +112,12 @@ it('uses the final sum of a formal batch, including completion plus conditional 
   const second = fixture(10, [{ type: 'points', delta: -20 }], 'narrative');
   second.scene.settlements = [{ when: zero, effects: [{ type: 'points', delta: 10 }] }];
   const result = markRead(second.content, second.state);
-  expect(result.currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(result.currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
   expect(result.campaign!.politicalPoints).toBe(0);
   const negative = fixture(5, [{ type: 'points', delta: -20 }], 'narrative');
-  expect(markRead(negative.content, negative.state).currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(markRead(negative.content, negative.state).currentSceneId).toBe(
+    'GAME_OVER_RESOURCE_EXHAUSTED'
+  );
   const positive = fixture(10, [{ type: 'points', delta: -9 }], 'narrative');
   expect(advance(positive.content, positive.state).currentSceneId).toBe('RESOURCE_AFTER');
 });
@@ -128,24 +131,28 @@ it('takes priority over all continuation APIs and exact chapter-entry upkeep', (
     nextSceneId: 'RESOURCE_AFTER',
     policy: 'NO_SCORING',
   };
-  expect(continueChapter(content, state, true).currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(continueChapter(content, state, true).currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
   scene.kind = 'choice';
   scene.completion = undefined;
   scene.choices = [{ id: 'A', text: 'Chosen', next: 'RESOURCE_AFTER', effects: [] }];
   state.decisionLog = [scene.id + ':A'];
-  expect(continueCommittedChoice(content, state).currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(continueCommittedChoice(content, state).currentSceneId).toBe(
+    'GAME_OVER_RESOURCE_EXHAUSTED'
+  );
   const opening = initialState(story);
   opening.campaign!.chapter = 'EP07';
   opening.campaign!.politicalPoints = 10;
   opening.campaign!.unrest = 70;
   opening.readChapters = ['EP07'];
-  expect(enterPlayerChapter(story, opening, 'EP08').currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(enterPlayerChapter(story, opening, 'EP08').currentSceneId).toBe(
+    'GAME_OVER_RESOURCE_EXHAUSTED'
+  );
 });
 it('keeps zero versus positive balances distinct in verification, even for a zero-delta transaction', () => {
   const { content, state } = fixture(0, [{ type: 'points', delta: 0 }]);
   const other = { ...state, campaign: { ...state.campaign!, politicalPoints: 1 } };
   const key = explorationKey(content);
   expect(key(state)).not.toBe(key(other));
-  expect(choose(content, state, 'A').currentSceneId).toBe('ENDING-VI-TREATY');
+  expect(choose(content, state, 'A').currentSceneId).toBe('GAME_OVER_RESOURCE_EXHAUSTED');
   expect(choose(content, other, 'A').currentSceneId).toBe('RESOURCE_AFTER');
 }, 20000);
