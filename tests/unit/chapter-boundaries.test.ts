@@ -97,11 +97,11 @@ it('seeds up to the maximum acyclic debit path without adding exclusive branches
 
 it('checks every unrest value and both affordability sides for each independent worldline entry', () => {
   const chapters = independentChapters(story);
-  expect([...chapters]).toEqual(['EP08', 'EP09', 'EP_INTERLUDE_EAST_ALARM', 'EP10']);
+  expect([...chapters]).toEqual(['EP08', 'EP09', 'EP_INTERLUDE_EAST_ALARM', 'EP10', 'EP11']);
   const report = verifyChapterBoundaries(story, chapters);
   expect(report.errors).toEqual([]);
   expect(report.checks).toBeGreaterThan(600);
-}, 60000);
+}, 120000);
 
 it('refuses historical flag dependencies, character changes and external continuations', () => {
   const id = 'EP08_ACT01_SC01_S',
@@ -203,7 +203,7 @@ it('isolates only certified chapter-entry dependencies while the ordinary key pr
 }, 40000);
 
 it('certifies chained chapter boundaries only while every destination remains independent', () => {
-  expect([...independentChapters(story)]).toEqual(['EP08', 'EP09', 'EP_INTERLUDE_EAST_ALARM', 'EP10']);
+  expect([...independentChapters(story)]).toEqual(['EP08', 'EP09', 'EP_INTERLUDE_EAST_ALARM', 'EP10', 'EP11']);
   const opening = story.scenes.EP09_ACT01_SC01_W;
   const changed = {
     ...story,

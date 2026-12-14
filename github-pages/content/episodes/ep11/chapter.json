@@ -1,0 +1,4562 @@
+{
+  "schemaVersion": 1,
+  "id": "EP11",
+  "version": "1.0.0",
+  "status": "DRAFT",
+  "source": "第十一章三條路線第一幕，含高塔線四個分支及 CG v1.1。",
+  "scenes": [
+    {
+      "id": "EP11_CHARIOT_ACT01_SC01",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "還沒結束的工作",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "昨晚翻開的卷宗，今天還攤在辦公桌上。",
+          "cg": "EP11_CHARIOT_ACT01_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「芬利，妳昨天說的退休方案，還有效嗎？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當然。只要您願意把剩下的工作留給下一任攝政。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……那還是算了吧。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我想也是。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「第六騎士團那邊有回覆了。艾琳達大人今天可以見您。」",
+          "cg": "EP11_CHARIOT_ACT01_SC01_CG02"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯。尼爾斯的事情還得跟她確認一下。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「另外，格哈德大人的事情也有新的調查回報。」"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅收起笑容。"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「一起帶上吧。先聽聽她怎麼說。」"
+        },
+        {
+          "id": "L011",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅起身，將桌上的其他公文交給芬利暫時收好。",
+          "cg": "EP11_CHARIOT_ACT01_SC01_CG03"
+        },
+        {
+          "id": "L012",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「今天剩下的會面能往後挪嗎？」"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「已經挪了。」"
+        },
+        {
+          "id": "L014",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「謝啦。那我們走吧。」"
+        },
+        {
+          "id": "L015",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "兩人離開東北塔，前往第六騎士團在王都的駐地。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC02",
+      "cg": "EP11_CHARIOT_ACT01_SC01_CG01",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC02",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "瓦肯家族的變故",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "choiceMode": "DIALOGUE_FLAVOR",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "第六騎士團的駐地照常運作，艾琳達正在與團內文書確認一批待處理的事務。",
+          "cg": "EP11_CHARIOT_ACT01_SC02_CG04"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這些先照原來的安排辦，有問題再送回來給我。」"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "文書人員離開後，她才抬起頭。"
+        },
+        {
+          "id": "L004",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，芬利小姐。抱歉，讓兩位久等了。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「沒事啦，妳先忙完就好。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「格哈德大人的事情……我很遺憾。」",
+          "cg": "EP11_CHARIOT_ACT01_SC02_CG05"
+        },
+        {
+          "id": "L007",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「謝謝您。家裡還有不少事情得處理，暫時也沒什麼時間想別的。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……」"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "要是妳需要幫忙，就跟我說喔。",
+          "next": "EP11_CHARIOT_ACT01_SC02_F01_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "不過，妳也得記得休息啊。",
+          "next": "EP11_CHARIOT_ACT01_SC02_F01_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "嗯……不用急著把所有事情都弄好啦。",
+          "next": "EP11_CHARIOT_ACT01_SC02_F01_C",
+          "effects": []
+        }
+      ],
+      "cg": "EP11_CHARIOT_ACT01_SC02_CG04",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC02_F01_A",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "瓦肯家族的變故",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「要是妳需要幫忙，就跟我說喔。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，謝謝您。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC02_F01_COMMON",
+      "cg": "EP11_CHARIOT_ACT01_SC02_CG05",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC02_F01_B",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "瓦肯家族的變故",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，妳也得記得休息啊。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是，我會注意的。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC02_F01_COMMON",
+      "cg": "EP11_CHARIOT_ACT01_SC02_CG05",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC02_F01_C",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "瓦肯家族的變故",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……不用急著把所有事情都弄好啦。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我明白您的意思。謝謝。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC02_F01_COMMON",
+      "cg": "EP11_CHARIOT_ACT01_SC02_CG05",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC02_F01_COMMON",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "瓦肯家族的變故",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「領地上的事情還是得有人處理。總不能因為父親不在了，就讓所有人停下來等我吧。」",
+          "cg": "EP11_CHARIOT_ACT01_SC02_CG06"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，那我們也別耽誤妳太多時間。」"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利將兩份資料放在桌上。"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先從最近收到的調查報告開始吧。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC03",
+      "cg": "EP11_CHARIOT_ACT01_SC02_CG05",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC03",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "父親留下的仇人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「目前調查人員認為，格哈德大人遇害，很可能與艾朗索盜賊團有關。」",
+          "cg": "EP11_CHARIOT_ACT01_SC03_CG07"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……又是他們。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「格哈德大人以前清剿過那個盜賊團，對吧？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是。當時沒有把他們全部抓到，後來也陸續有他們的消息。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以，目前認為是餘黨的仇殺？」",
+          "cg": "EP11_CHARIOT_ACT01_SC03_CG08"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是初步判斷。還不能確認具體是哪些人動的手。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……明白了。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「現有資料可以繼續保留，不能把推測當成已經查明的事。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，這點我同意。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，既然這群人還在活動，也不能一直放著不管吧。」",
+          "cg": "EP11_CHARIOT_ACT01_SC03_CG09"
+        },
+        {
+          "id": "L011",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是。我會配合處理剩下的盜賊團勢力。只是父親的案子還得另外查。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣比較妥當。」"
+        },
+        {
+          "id": "L013",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "門外忽然傳來一個熟悉的聲音。"
+        },
+        {
+          "id": "L014",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉（畫外）",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哦？聽起來好像有什麼有趣的事情耶。」"
+        },
+        {
+          "id": "L015",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……我怎麼覺得又有人要來添亂了？」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC04",
+      "cg": "EP11_CHARIOT_ACT01_SC03_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC04",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "有必要做到這種程度嗎？",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，各位好啊！怎麼都一臉嚴肅的樣子？」",
+          "cg": "EP11_CHARIOT_ACT01_SC04_CG10"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……妳怎麼又跑來了？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「剛好有事過來嘛。欸，你們在談艾朗索盜賊團？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果您有什麼情報，倒是很歡迎。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，我有個更有意思的提議喔。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「既然這個毒瘤存在這麼久了，要不要試試看戰略魔法啊？」",
+          "cg": "EP11_CHARIOT_ACT01_SC04_CG11"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哦？拿戰略魔法去打盜賊團？」"
+        },
+        {
+          "id": "L008",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對啊！難得有這麼好的機會，不試試看多可惜啊。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不行！」"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「欸？」"
+        },
+        {
+          "id": "L011",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那只是一個盜賊團！根本沒有必要動用戰略魔法吧！」"
+        },
+        {
+          "id": "L012",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哎呀，妳就不好奇效果嗎？」"
+        },
+        {
+          "id": "L013",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「請不要把我的領地當成實驗場！」"
+        },
+        {
+          "id": "L014",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……既然如此，那就由我來處理吧。」",
+          "cg": "EP11_CHARIOT_ACT01_SC04_CG12"
+        },
+        {
+          "id": "L015",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳有辦法？」"
+        },
+        {
+          "id": "L016",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「區區一個盜賊團而已，又不是要跟龍女帝打仗。」"
+        },
+        {
+          "id": "L017",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳打算怎麼做？」"
+        },
+        {
+          "id": "L018",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「用魔法守衛就好。剩下的事情再跟第六團交接，不用戰略魔法。」"
+        },
+        {
+          "id": "L019",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……那樣就可以。請注意附近的人。」"
+        },
+        {
+          "id": "L020",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，麻煩妳了。」"
+        },
+        {
+          "id": "L021",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嘖，真沒意思。」"
+        },
+        {
+          "id": "L022",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳到底是來做什麼的啊……」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC05",
+      "cg": "EP11_CHARIOT_ACT01_SC04_CG10",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC05",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "區區一個盜賊團",
+      "pov": "FINLEY",
+      "cast": [
+        "FINLEY",
+        "MAGIC_GUARD",
+        "EP11_CHARIOT_BANDIT"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "稍後，芬利依據既有調查資料來到盜賊團據點附近。",
+          "cg": "EP11_CHARIOT_ACT01_SC05_CG13"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，就是這裡了吧。」"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她確認附近沒有無關人員需要避讓，抬起手。"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "數名魔法守衛出現在她身旁。"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就麻煩你們了。」"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "盜賊們很快便發現了魔法守衛。",
+          "cg": "EP11_CHARIOT_ACT01_SC05_CG14"
+        },
+        {
+          "id": "L007",
+          "speaker": "EP11_CHARIOT_BANDIT",
+          "speakerLabel": "盜賊",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那、那是什麼東西！？」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "抵抗沒有持續多久。守衛迅速壓制了據點內的盜賊，仍能行動的人紛紛丟下武器。"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利在外面等了一會兒。"
+        },
+        {
+          "id": "L010",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「比想像中還快呢。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC05_OLIVIA",
+      "cg": "EP11_CHARIOT_ACT01_SC05_CG13",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC05_OLIVIA",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 5,
+      "title": "區區一個盜賊團",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ALINDA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "據點遭到控制，相關人員與物證由第六騎士團接手。芬利解除魔法守衛，返回王都。稍後，在東北塔——",
+          "cg": "EP11_CHARIOT_ACT01_SC05_CG15"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「處理完了。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯？什麼處理完了？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「盜賊團啊。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……這麼快？」"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不然您還希望他們撐多久？」"
+        },
+        {
+          "id": "L007",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「早知道就應該讓我試試戰略魔法了。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳還沒放棄啊！？」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，好啦，至少這件事解決了嘛。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，父親的案子還沒有結束。」"
+        },
+        {
+          "id": "L011",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是啊。討伐歸討伐，調查歸調查。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC06",
+      "cg": "EP11_CHARIOT_ACT01_SC05_CG14",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC06",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 6,
+      "title": "早已不存在的繼承人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ALINDA",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好吧，那我就不打擾你們辦正事了。下次有好玩的事情，記得找我喔。」",
+          "cg": "EP11_CHARIOT_ACT01_SC06_CG16"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾拉離開後，芬利取出原先的卷宗。"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那麼，接下來是尼爾斯的事情。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，調查結果出來了嗎？」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是的。已經確認了。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「尼爾斯早就已經死亡了。涉及他的繼承資格，也早已失效。」",
+          "cg": "EP11_CHARIOT_ACT01_SC06_CG17"
+        },
+        {
+          "id": "L007",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……已經死了？」"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是。這一點已經確認，現在沒有必要再以他仍然具有繼承資格為前提處理。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「原來如此。讓我們查了這麼久的事情，原來早就不存在了啊。」"
+        },
+        {
+          "id": "L010",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達沉默了一會兒。"
+        },
+        {
+          "id": "L011",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……我明白了。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那……父親的事情，跟尼爾斯有關嗎？」",
+          "cg": "EP11_CHARIOT_ACT01_SC06_CG18"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「目前不能這麼說。兩件事得分開看。」"
+        },
+        {
+          "id": "L014",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，不能因為兩件事剛好都涉及瓦肯家，就把它們當成同一件事。」"
+        },
+        {
+          "id": "L015",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是。那尼爾斯的事情，就先到這裡吧。」"
+        },
+        {
+          "id": "L016",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好。不過，整理家族資料的時候，我還注意到了一件事。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC07",
+      "cg": "EP11_CHARIOT_ACT01_SC06_CG16",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC07",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 7,
+      "title": "阿拉卡・布魯克",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY",
+        "ALAKA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「艾琳達大人，您目前並沒有後代，對吧？」",
+          "cg": "EP11_CHARIOT_ACT01_SC07_CG19"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……是，怎麼了嗎？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果未來仍然沒有後代，瓦肯家的繼承可能就得往旁系去考慮了。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「哦？已經有可能的人選了嗎？」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有一個名字值得留意，不過現在還不是繼承人。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「阿拉卡・布魯克。目前十三歲，居住在卡茲米爾家族的領地內。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "卡茲米爾家族的領地，另一處平常的街道。",
+          "cg": "EP11_CHARIOT_ACT01_SC07_CG20"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "遠方的王都正在討論一個名字。此時的阿拉卡，並不知道這場談話。"
+        },
+        {
+          "id": "L009",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……也就是說，現在不需要做任何安排？」",
+          "cg": "EP11_CHARIOT_ACT01_SC07_CG21"
+        },
+        {
+          "id": "L010",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對。只是未來可能會碰上的問題。」"
+        },
+        {
+          "id": "L011",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就把資料留著吧。現在去找人家，恐怕只會把人家嚇一跳。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，我也這麼想。」"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好，那就先保留這份紀錄。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC08",
+      "cg": "EP11_CHARIOT_ACT01_SC07_CG19",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC08",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 8,
+      "title": "各自的責任",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "choiceMode": "DIALOGUE_FLAVOR",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「今天麻煩兩位了。第六團那邊還有工作，我差不多該回去了。」",
+          "cg": "EP11_CHARIOT_ACT01_SC08_CG22"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，也辛苦妳了。妳還好嗎？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「說實話，還有些不太習慣。不過……總得慢慢來吧。」"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "那就慢慢來吧，急也沒有用嘛。",
+          "next": "EP11_CHARIOT_ACT01_SC08_F02_A",
+          "effects": []
+        },
+        {
+          "id": "B",
+          "text": "至少今天先好好吃頓飯吧。",
+          "next": "EP11_CHARIOT_ACT01_SC08_F02_B",
+          "effects": []
+        },
+        {
+          "id": "C",
+          "text": "有空的時候，再一起喝杯茶吧。",
+          "next": "EP11_CHARIOT_ACT01_SC08_F02_C",
+          "effects": []
+        }
+      ],
+      "cg": "EP11_CHARIOT_ACT01_SC08_CG22",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC08_F02_A",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 8,
+      "title": "各自的責任",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就慢慢來吧，急也沒有用嘛。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，也是。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC08_F02_COMMON",
+      "cg": "EP11_CHARIOT_ACT01_SC08_CG22",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC08_F02_B",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 8,
+      "title": "各自的責任",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「至少今天先好好吃頓飯吧。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，我會的。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC08_F02_COMMON",
+      "cg": "EP11_CHARIOT_ACT01_SC08_CG22",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC08_F02_C",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 8,
+      "title": "各自的責任",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有空的時候，再一起喝杯茶吧。」"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好啊。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_CHARIOT_ACT01_SC08_F02_COMMON",
+      "cg": "EP11_CHARIOT_ACT01_SC08_CG22",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_CHARIOT_ACT01_SC08_F02_COMMON",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 8,
+      "title": "各自的責任",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY",
+        "PALACE_ATTENDANT"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "entryTarot": "CHARIOT",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "第一幕完 · A Few Good Men",
+        "nextChapterId": "EP11",
+        "policy": "NO_SCORING",
+        "scope": "ACT",
+        "pendingLabel": "第二幕 · 敬請期待"
+      },
+      "source": "sources/ep11/act01/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「父親的事情，我之後還會再繼續了解。現在至少先把手上的事做好。」",
+          "cg": "EP11_CHARIOT_ACT01_SC08_CG23"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯。別什麼事情都一個人扛喔。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……我會注意的。謝謝您。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達向她行禮，轉身離開。"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "稍後，王宮的侍從送來一則口信。",
+          "cg": "EP11_CHARIOT_ACT01_SC08_CG24"
+        },
+        {
+          "id": "L006",
+          "speaker": "PALACE_ATTENDANT",
+          "speakerLabel": "侍從",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，陛下希望與您見面。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「父王？嗯，我知道了。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看來今天還有最後一件事。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳可不要再說什麼『理論上』了喔。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，了解。」"
+        },
+        {
+          "id": "L011",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅沿著王宮的迴廊，向父王所在的地方走去。"
+        },
+        {
+          "id": "L012",
+          "kind": "caption",
+          "visual": "BLACK",
+          "text": " "
+        }
+      ],
+      "choices": [],
+      "cg": "EP11_CHARIOT_ACT01_SC08_CG22",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_STAR_ACT01_SC01",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "還沒排完的名單",
+      "pov": "ALINDA",
+      "cast": [
+        "ALINDA",
+        "EP11_STAR_ORDER_OFFICER",
+        "EP11_STAR_SECOND_ORDER_OFFICER"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "entryTarot": "STAR",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/star/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "第六騎士團駐地的議事室。桌上的任命名單已經換過好幾次。",
+          "cg": "EP11_STAR_ACT01_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "EP11_STAR_ORDER_OFFICER",
+          "speakerLabel": "將領",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「大人，阿洛尼斯家族那邊還在等您的回覆。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我知道。先把有異議的地方留下來。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "EP11_STAR_SECOND_ORDER_OFFICER",
+          "speakerLabel": "另一名將領",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「卡馬喬那邊呢？還有先鋒者的人，他們也在等消息。」",
+          "cg": "EP11_STAR_ACT01_SC01_CG02"
+        },
+        {
+          "id": "L005",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「討伐艾朗索時，他們確實出了不少力。這些我都記得。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，先別急著發新的任命令。等我把這幾份名單都看完再說。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "會議告一段落。",
+          "cg": "EP11_STAR_ACT01_SC01_CG03"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達把文件重新疊好，揉了揉眉心。"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "門外傳來通報：奧莉薇雅與芬利已經到了。"
+        },
+        {
+          "id": "L010",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……請她們進來吧。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_STAR_ACT01_SC02",
+      "cg": "EP11_STAR_ACT01_SC01_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_STAR_ACT01_SC02",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "太遲的消息",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "entryTarot": "STAR",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/star/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「抱歉，挑了個妳最忙的時候過來。」",
+          "cg": "EP11_STAR_ACT01_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「沒關係。是尼爾斯的事嗎？」"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利把卷宗放在桌上。"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯。找到他的下落了。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「他幾年前就病逝了，在奧辛姆。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……幾年前？」"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「他原本投靠卡茲米爾家族。後來換了家主，他就又離開了。」",
+          "cg": "EP11_STAR_ACT01_SC02_CG02"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「大概一直以為瓦肯家族會找他算帳吧。最後也沒有人陪在他身邊。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「可是……我又沒有要殺他。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看來，他對妳有些誤會呢。」"
+        },
+        {
+          "id": "L011",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達低頭看著那份卷宗。"
+        },
+        {
+          "id": "L012",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果早點知道就好了。」"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「總之，這件事可以結案了。他的繼承資格早就失效了。」",
+          "cg": "EP11_STAR_ACT01_SC02_CG03"
+        },
+        {
+          "id": "L014",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯……知道了。」"
+        },
+        {
+          "id": "L015",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她沒有再說什麼。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_STAR_ACT01_SC03",
+      "cg": "EP11_STAR_ACT01_SC02_CG01",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_STAR_ACT01_SC03",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "還沒結束的事",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "entryTarot": "STAR",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/star/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不過，妳目前還沒有子嗣。如果一直是這樣，將來可能會輪到旁系。」",
+          "cg": "EP11_STAR_ACT01_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「旁系？有合適的人選嗎？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「卡茲米爾領地有個孩子，叫阿拉卡・布魯克，今年十三歲。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「只是有這個可能，現在還不用急著處理。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好，我會留意。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「對了，妳父親的案子……有新消息嗎？」",
+          "cg": "EP11_STAR_ACT01_SC03_CG02"
+        },
+        {
+          "id": "L007",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「目前的說法是艾朗索盜賊團的餘黨尋仇。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「目前的說法？」"
+        },
+        {
+          "id": "L009",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯。還沒查清楚。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣啊……」"
+        },
+        {
+          "id": "L011",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達望向桌角的文件，沒有繼續談下去。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_STAR_ACT01_SC04",
+      "cg": "EP11_STAR_ACT01_SC03_CG01",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_STAR_ACT01_SC04",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "暫時道別",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "entryTarot": "STAR",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "第一幕完 · About Time",
+        "nextChapterId": "EP11",
+        "policy": "NO_SCORING",
+        "scope": "ACT",
+        "pendingLabel": "續篇 · 聖安奴的鐘聲 · 敬請期待"
+      },
+      "source": "sources/ep11/act01/star/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "未確認的責任與後續結局。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「啊，對了，妳的登基大典……我可能沒辦法親自過去了。」",
+          "cg": "EP11_STAR_ACT01_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「王冠都還沒戴上，就不給我面子了？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不是啦！妳也看到了，那三邊的人我都還沒擺平。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這個時候離開卡巴剛得，我不太放心。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「呵呵，跟妳開玩笑的。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我會讓利姆斯代表我去聖安奴。她會出席的。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好，那我就不跟卡巴剛得搶人了。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "議事室外，三人停下腳步。",
+          "cg": "EP11_STAR_ACT01_SC04_CG02"
+        },
+        {
+          "id": "L009",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「等這邊忙完，我再去王都找妳。」"
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好啊，別讓我等太久就行。」"
+        },
+        {
+          "id": "L011",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，差不多該走了。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，走吧。」"
+        },
+        {
+          "id": "L013",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達目送兩人離開。"
+        },
+        {
+          "id": "L014",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她轉身回了議事室。"
+        },
+        {
+          "id": "L015",
+          "kind": "caption",
+          "visual": "BLACK",
+          "text": " "
+        }
+      ],
+      "choices": [],
+      "cg": "EP11_STAR_ACT01_SC04_CG01",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_A_ACT01_SC01",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "異國的落腳處",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALYSSIA",
+        "FINLEY",
+        "ELLA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "OTTERDAM"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "緊急傳送的光已經散了，奧莉薇雅的手仍緊握著芬利的袖口。窗外是奧特丹的屋頂，聽不到王都的鐘聲。",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          },
+          "cg": "EP11_TOWER_A_ACT01_SC01_CG01_SACRED"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先坐一下。茶還熱，門也鎖好了。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「艾莉西亞，王都那邊有消息嗎？其他領主呢？」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L004",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我收到的都是半截話。住處已經安排好，我讓這裡可信的聯絡人先去問。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾莉西亞把鑰匙放到奧莉薇雅面前。鑰匙碰到木桌，發出一聲很輕的響。",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          },
+          "cg": "EP11_TOWER_A_ACT01_SC01_CG02_SACRED"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們得先知道今晚在哪裡睡，才有辦法安排明天要找誰。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我知道。只是這一次，連要等哪座鐘報時都得重新學。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "折返的念頭還沒來得及說出口，傳送的光就熄了。奧莉薇雅扶著桌沿，聽見窗外有人在討論下一班渡船。",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          "cg": "EP11_TOWER_A_ACT01_SC01_CG01_WORLD"
+        },
+        {
+          "id": "L009",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「到了。外頭的人只知道這間屋子暫時有人借住。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L010",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳打聽到王都的消息了嗎？其他領主還聯絡得到嗎？」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L011",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「碼頭上人人都有消息，麻煩的是他們說的都不一樣。我會讓商行去對船期和來信。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L012",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾拉推來一杯水，又把窗簾拉上半幅。",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          "cg": "EP11_TOWER_A_ACT01_SC01_CG02_WORLD"
+        },
+        {
+          "id": "L013",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，今晚先休息。確定住處安全，明天才有力氣逐一核對。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L014",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「在王都，這個時候總有人來催我簽東西。這裡倒是安靜得很。」",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L015",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅伸手將溫熱的杯子攏在掌心。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_A_ACT01_SC02",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_A_ACT01_SC02",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "沒有公文的日子",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "OTTERDAM"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "第一天，早餐送上來以前，奧莉薇雅已經把桌子清出能放三疊公文的位置。等到茶涼，仍沒有人敲門。",
+          "cg": "EP11_TOWER_A_ACT01_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "隔日她到窗邊站了一會兒，看見同一輛送麵包的車，又從同一個轉角經過。"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「商人說西門還開著。搭船來的旅人說，他離開時那道門已經封了。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有寫他們各自是哪一天經過的嗎？」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利把能核實日期的口信折在一起，剩下的另放一旁。用魔法通訊送出的詢問也還在等回覆。",
+          "cg": "EP11_TOWER_A_ACT01_SC02_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「日期對不上。光憑這些話，沒辦法斷定王都的全貌，也找不出領主們在哪裡。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅把空信封疊齊，留下一角給本該附來的回函。"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就再等一天。要是有回音，我想第一個知道。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_A_ACT01_SC03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_A_ACT01_SC03",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "意外的訪客",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "OTTERDAM"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "到了幾天後的午後，客廳忽然亮了一瞬。光裡的人站穩腳步，把披風從肩上拉回原位。",
+          "cg": "EP11_TOWER_A_ACT01_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「艾琳達？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下。總算跟您聯絡上了。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳從卡巴剛得來？王都現在是什麼情況？」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達把近期能核對的回報攤在桌上，指尖停在幾處還能互通消息的地方。",
+          "cg": "EP11_TOWER_A_ACT01_SC03_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「中央已經發不出各地都能收到的命令。卡巴剛得還在運作，其他領地也有人試著接上聯絡。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「至少比碼頭上那些沒有日期的消息好多了。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下親自出面，還有人會願意來。人來齊以後肯答應什麼，要坐下來才知道。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就先把能來的人請來。我們有地方可以談。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_A_ACT01_SC04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_A_ACT01_SC04",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "領主們的到來",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "KARA",
+        "FINLEY",
+        "EP11_TOWER_LORD"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP11_TOWER_OTTERDAM_COUNCIL_GATHERING_READY": true
+      },
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "OTTERDAM"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "第一幕完 · The Great Escape",
+        "nextChapterId": "EP11",
+        "policy": "NO_SCORING",
+        "scope": "ACT",
+        "pendingLabel": "第二幕 · 敬請期待"
+      },
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "先到的是卡拉。之後幾位仍能離開領地的領主也陸續到了，隨行的人帶來包裹、抄本，還有路上沒能寄出的回報。",
+          "cg": "EP11_TOWER_A_ACT01_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我可以留下來談到明天。再晚些，我得回去看南邊的情況。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「把各地現況先交給我。能核實的我會列在前面。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅望著越坐越滿的長桌，第一次覺得那些擱在窗邊的空信封或許用得上了。"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "蕭瑟的街聲隔著窗傳進來。剛落座的人已壓低聲音，互問過冬物資和接收難民的人手。",
+          "cg": "EP11_TOWER_A_ACT01_SC04_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "EP11_TOWER_LORD",
+          "speakerLabel": "一位領主",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「能不能先談各自的地方怎麼守？我帶來的人得趕在下一班船前回去。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「可以。各位帶來哪些事，就從那些事談起。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利把墨水放在她手邊。這一次，桌上終於有了等她拆閱的公文。"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_B_ACT01_SC01",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "第六騎士團的迎接",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KABAGANGDE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "飛船下方的雲散開，先露出卡巴剛得的城牆。牆上的巡兵正換崗，牆內的補給車在兩條街口分流。",
+          "cg": "EP11_TOWER_B_ACT01_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳看，那裡還掛著旗。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看得見。地面的人已經在引導我們落下，傷員先走靠醫療車的那一側。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "沿街有幾處屋頂還沒修好，運糧的車隊仍按原來的次序駛向倉庫。"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艙門一開，第六騎士團便接過擔架。艾琳達等到傷員下完才往前一步。",
+          "cg": "EP11_TOWER_B_ACT01_SC01_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「殿下，醫療與住宿都留了位置。人下船以後，會有專人帶路。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我把撤離名冊和船上餘下的物資一併移交。找不到人的欄位先留著，等查到再補。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「連接手的人都已經寫好了。」"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅沿著下船的人望過去。他們問的第一句是要去哪裡登記，地面的人已能答上來。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_B_ACT01_SC02",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_B_ACT01_SC02",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "沒有陷落的土地",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "EP11_TOWER_RESIDENT"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KABAGANGDE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "市集開了半條街，另一半留給補給和巡邏。剛運到的糧食過秤後分送，能走動的人自己去領，傷患的份額由醫療所代取。",
+          "cg": "EP11_TOWER_B_ACT01_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「原先那條修過的路還能通。各地的藥品和糧食就靠它送進來。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當時還有人嫌那條路繞得遠。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這幾天有兩處便道不能走，它還在。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "安置處外，一名居民認出奧莉薇雅，走近行了禮。",
+          "cg": "EP11_TOWER_B_ACT01_SC02_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "EP11_TOWER_RESIDENT",
+          "speakerLabel": "居民",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「去年從那條路送進來的藥，我母親用過。今天她也還在醫療所幫忙。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「代我向她問好。她要是忙不過來，請務必告訴這裡的承辦人。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達的目光越過她，落在擠滿行李的門廊。"
+        },
+        {
+          "id": "L009",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有三條街的人搬進了臨時住處。卡巴剛得傷得不輕，我們只是把這些事一件件接了下來。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_B_ACT01_SC03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_B_ACT01_SC03",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "王都之外的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY",
+        "TAMARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KABAGANGDE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "指揮室桌上，幾份各地的回報分開擺放。艾琳達把尚未核實的紙移到一旁，給剛送到的名冊留出位置。",
+          "cg": "EP11_TOWER_B_ACT01_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這些地方還有回音。失去聯絡的是另外幾處，現在誰在主持，仍得再查。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「進過某地和能長期管住那裡，是兩回事。王都的消息再壞，也不能替所有地方下結論。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「撤離途中有幾支隊伍留下了聯絡人。地方的名冊、巡守和糧倉，也還有人照管。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅原本順著指尖去找王宮，手停下來時，已移到幾個記著補給和安置的地名旁。",
+          "cg": "EP11_TOWER_B_ACT01_SC03_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這些人連我在哪裡都不知道，還是把能做的事做完了。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「現在把您的消息送出去，至少能先恢復往來。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我想知道哪些地方願意一起談，還有他們眼下最缺什麼。回信把兩件事都問清楚。」"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達點頭，抽出一張紙，寫下第一批能確認收件的地方。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_B_ACT01_SC04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_B_ACT01_SC04",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "重新升起的王旗",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA",
+        "FINLEY",
+        "ALINDA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP11_TOWER_ROYAL_CONTACT_RESTORED": true
+      },
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KABAGANGDE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "第一幕完 · The Great Escape",
+        "nextChapterId": "EP11",
+        "policy": "NO_SCORING",
+        "scope": "ACT",
+        "pendingLabel": "第二幕 · 敬請期待"
+      },
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達空出一間辦公室，讓芬利把當日的回報搬了進去。塔瑪拉在隔壁核對撤離人員能接回哪些職務。",
+          "cg": "EP11_TOWER_B_ACT01_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「傷勢穩定的人先休養。其餘輪值由我安排，別讓誰一到就頂上兩份差。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「已有幾位領主收到殿下生還的消息。有兩份回信確認願意來談，其餘的還在等。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「回覆的先記下來。沒收到消息的也別勉強算進去。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "安度因的旗在午後風裡舒展。城門開合，運糧的人照舊趕在日落前交貨。",
+          "cg": "EP11_TOWER_B_ACT01_SC04_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「會議要在這裡開。我會親自聽每個地方現在能做什麼。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我會讓議事室騰出來。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅從窗邊回到桌前，拿起了第一份回信。"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_C_ACT01_SC01",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "南方的避難所",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "TAMARA",
+        "KARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KALADIN_DROG"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "飛船越過裂谷時，奧莉薇雅從窗邊望見南側的城與道路。一隊車正排著進城，另一條路留給輪值的守軍。",
+          "cg": "EP11_TOWER_C_ACT01_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「卡拉的人在下面。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我去盯最後一批人下船。拿到接收單，我們才算真的把人送到了。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "船身慢慢降低，地面沒有慶祝的人群，只有等著接手行李與傷員的騎士。"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "卡拉在第九騎士團的隊列前等候。她向奧莉薇雅致意，回頭便吩咐接待的人替帶孩子的家庭安排座位。",
+          "cg": "EP11_TOWER_C_ACT01_SC01_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「您留在這裡，住所和通訊都可以安排。南下的人還在路上，我得先確保他們有地方去。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「要是北邊有新的回報，也請送給我。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「會的。如果戰火往這裡來，我得先照看好南方。這件事我想當面讓您知道。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯，我明白妳為什麼這樣安排。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_C_ACT01_SC02",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_C_ACT01_SC02",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "裂谷的另一側",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "KARA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KALADIN_DROG"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "沿裂谷走了一段，城裡的車聲和人聲都遠了。對岸偶爾能看見煙，再遠就分不清是炊煙還是別的。",
+          "cg": "EP11_TOWER_C_ACT01_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「要大隊越過裂谷並不容易。這也是為什麼各地的人一知道南邊還能通，就往這裡來。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那些剛進城的車裡，已經有不少是昨天還在北岸的人。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以我不能只看敵軍會不會過來。先過來的是需要吃飯、有屋可住的人。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利在路旁停下，蹲下來看了看岩石間的微光。她沒有伸手去碰，只在隨身筆記記下一行。",
+          "cg": "EP11_TOWER_C_ACT01_SC02_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這一帶的地脈還有反應。我得多看幾處，才能知道它和裂谷有沒有關係。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先記著吧。我今天總算明白妳為什麼要守這一側。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「守住一條路，南方就還有時間把人安頓下來。其他的事可以等下一份消息。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_C_ACT01_SC03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_C_ACT01_SC03",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "意外的故人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SOPHIE",
+        "FINLEY",
+        "KARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KALADIN_DROG"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "卡拉安排的會面在一間能看見南門的屋裡。奧莉薇雅進門時，蘇菲正把窗旁的一張椅子讓給侍從搬走。",
+          "cg": "EP11_TOWER_C_ACT01_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "SOPHIE",
+          "speakerLabel": "蘇菲",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「見到妳平安，真好。這幾天我收過好幾種說法。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看來大家替我安排了不少行程。謝謝妳還肯等我親自跟妳說。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "蘇菲笑了一下，把來自路恩的近期回報推到桌面中間。"
+        },
+        {
+          "id": "L005",
+          "speaker": "SOPHIE",
+          "speakerLabel": "蘇菲",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「路恩邊境收到的求助多了。那裡的人想知道往後過境要找誰，糧食又該送到哪裡。」",
+          "cg": "EP11_TOWER_C_ACT01_SC03_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「能否把求助的來處和實際到達的人數分開記？不少回報還在途中。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「地方暫時能接手安置，但鄰國要和誰商議，總得有個能確定的聯絡人。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "SOPHIE",
+          "speakerLabel": "蘇菲",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「承認的事比派一個聯絡人難得多。我可以先讓路恩把已掌握的消息和各位核對。」"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅把椅子往桌邊拉近，翻回最早從邊境寄出的那一封信。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_C_ACT01_SC04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_C_ACT01_SC04",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "正在分裂的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "KARA",
+        "SOPHIE",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP11_TOWER_KALADIN_RUMOR_OF_FRAGMENTATION": true
+      },
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "KALADIN_DROG"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "第一幕完 · The Great Escape",
+        "nextChapterId": "EP11",
+        "policy": "NO_SCORING",
+        "scope": "ACT",
+        "pendingLabel": "第二幕 · 敬請期待"
+      },
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "散會前，幾份新回報一起送進來。北方有領主開始自己安排軍務，也有人已向鄰近領地送出正式文書。",
+          "cg": "EP11_TOWER_C_ACT01_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「從王都等答覆的路幾乎走不通了。地方先替自己作決定，這幾份都有原件可查。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "SOPHIE",
+          "speakerLabel": "蘇菲",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「還有一個消息傳到路恩。有人說幾個大領地準備宣布獨立，連卡巴剛得也在裡頭。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「卡巴剛得？艾琳達會同意嗎？」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她伸手去拿那封回報，才發現紙上沒有落款。芬利把同一條消息的另一份抄本放在旁邊，兩封信連日期也不一樣。",
+          "cg": "EP11_TOWER_C_ACT01_SC04_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這件事得向艾琳達本人確認。現在能確定的，只有這個消息已經傳了很遠。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯。我得去卡巴剛得，親自聽她怎麼說。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "卡拉沒有催她收起那些紙。過了一會兒，奧莉薇雅才把兩份抄本一起折好。"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_D_ACT01_SC01",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "兩位，該起床了",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "FEIERSTONE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「兩位，該起床了。」",
+          "cg": "EP11_TOWER_D_ACT01_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅睜開眼。光從陌生的窗簾底下透進來，有人站在床邊，銀髮上沾著晨光。"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……艾莉？」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利猛地坐起來，手摸到的只有疊在椅背上的外衣。",
+          "cg": "EP11_TOWER_D_ACT01_SC01_CG02"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「等一下。我們怎麼會在這裡？」"
+        },
+        {
+          "id": "L006",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「等兩位穿好鞋，到樓下再問。早餐快涼了。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅看了看門，門半開著。她聽見樓下傳來杯碟相碰的聲音。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_D_ACT01_SC02",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_D_ACT01_SC02",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "久違的早餐",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "FEIERSTONE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "桌上有熱麵包、湯和三雙餐具。艾莉把其中一碗往奧莉薇雅面前挪了挪。",
+          "cg": "EP11_TOWER_D_ACT01_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「妳把我們帶走的？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「嗯。用了緊急傳送。我就趕得上做這一件事。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那妳之前去了哪裡？」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾莉掰開一塊麵包。她沒有立刻回答，只把籃子放到芬利伸手就拿得到的地方。",
+          "cg": "EP11_TOWER_D_ACT01_SC02_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這一題留到以後。先喝湯。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「從前您叫我們交作業，倒沒有讓人先喝湯。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「從前妳也沒有一早要問我這麼多事呀。」"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利低頭笑了一聲。奧莉薇雅跟著喝了一口湯，這才發現自己的手已經沒有在抖。"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_D_ACT01_SC03",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_D_ACT01_SC03",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "這裡是啡爾斯敦",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "FEIERSTONE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "街上灑著日光。艾莉沿路指給她們看麵包店、雜貨鋪，還有能買到厚襪子的地方。",
+          "cg": "EP11_TOWER_D_ACT01_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這裡是啡爾斯敦。妳們缺什麼就先買，我帶了袋子。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們要自己提回去？」"
+        },
+        {
+          "id": "L004",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「離家不遠。要是買多了，芬利可以分我一半。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利在攤前挑了兩隻不同顏色的杯子。隔壁的店家正在抱怨下午可能下雨，說晾好的布還得搬回屋裡。",
+          "cg": "EP11_TOWER_D_ACT01_SC03_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這樣明早就知道哪隻是誰的了。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅接過杯子。店家沒有問她從哪裡來，只提醒她走到石階時把袋口提緊一些。"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我之前還以為，再也聽不到有人只為了下雨而發愁了。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP11_TOWER_D_ACT01_SC04",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    },
+    {
+      "id": "EP11_TOWER_D_ACT01_SC04",
+      "chapter": "EP11",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "今天沒有公文",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "completionFlags": {
+        "EP11_TOWER_ELIA_SAFEHOUSE_ESTABLISHED": true
+      },
+      "availableWhen": {
+        "path": "flags.TOWER_SUBROUTE",
+        "op": "eq",
+        "value": "FEIERSTONE"
+      },
+      "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
+      "directoryVisibleWhenLocked": true,
+      "completion": {
+        "title": "第一幕完 · The Great Escape",
+        "nextChapterId": "EP11",
+        "policy": "NO_SCORING",
+        "scope": "ACT",
+        "pendingLabel": "第二幕 · 敬請期待"
+      },
+      "source": "sources/ep11/act01/tower/reader-script.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT01",
+      "knowledge": {
+        "knows": [
+          "本場已知的前情與當下事件。"
+        ],
+        "withheld": [
+          "尚未核實的戰況及未發生的續篇。"
+        ]
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾莉把新買的東西一件件放進櫃子，又拿出兩床乾淨的被子，告訴她們想先住多久都行。",
+          "cg": "EP11_TOWER_D_ACT01_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那我們今晚先處理什麼？」"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利下意識摸向桌角，桌上只有一盞點著的燈。"
+        },
+        {
+          "id": "L004",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「今天沒有公文。真想做點什麼，就把那兩個杯子洗了。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "杯子洗好了。奧莉薇雅坐在椅子上，仍像是在等下一件事。芬利站在她身旁，想了一會兒，也拉了張椅子坐下。",
+          "cg": "EP11_TOWER_D_ACT01_SC04_CG02"
+        },
+        {
+          "id": "L006",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「現在可以休息了。妳們要是不知道怎麼開始，就先坐著吧。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "屋外的腳步聲一陣陣遠去。燈還亮著，三個人都沒有急著起身。"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      }
+    }
+  ]
+}

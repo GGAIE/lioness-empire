@@ -1,3 +1,4 @@
+import { capPoliticalPoints } from './resource-limits';
 import { CampaignStateSchema, type CampaignPlan, type CampaignState } from './campaign-schema';
 
 export type CampaignResult = {
@@ -212,15 +213,15 @@ export function payDecision(
     return result('BLOCKED', state, '取得政治資源須記錄其動盪代價。');
   if (state.politicalPoints < decision.cost)
     return result('UNRESOLVED', state, '點數不足規則未定；不借用本選項事後資源支付前置成本。');
-  if (decision.resourceGain > 0 && plan.rules.resource.maximum === null)
-    return result('UNRESOLVED', state, '資源上限與取得方式尚未核定，不能新增正式資源。');
   const unrest = state.unrest + decision.unrestDelta;
   if (unrest < 0 || unrest > 100)
     return result('UNRESOLVED', state, '動盪越界的截斷方式尚未核定，不默默截斷。');
   return changed(
     {
       ...state,
-      politicalPoints: state.politicalPoints - decision.cost + decision.resourceGain,
+      politicalPoints: capPoliticalPoints(
+        state.politicalPoints - decision.cost + decision.resourceGain
+      ),
       unrest,
       decisions: [...state.decisions, key],
     },

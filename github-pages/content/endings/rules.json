@@ -6,13 +6,13 @@
     "grade": "BAD",
     "status": "APPROVED",
     "priority": -1000,
+    "reason": "正式政治點數結算後耗盡，優先進入VI；不以舊政治評分或Tarot路線作門檻。",
+    "source": "sources/endings/Lioness_Empire_Bad_End_VI_Written_Back_Into_the_Treaty_v1.0.md",
     "when": {
       "path": "flags.POLITICAL_POINTS_EXHAUSTED",
       "op": "eq",
       "value": true
-    },
-    "reason": "正式政治點數結算後耗盡，優先進入VI；不以舊政治評分或Tarot路線作門檻。",
-    "source": "sources/endings/Lioness_Empire_Bad_End_VI_Written_Back_Into_the_Treaty_v1.0.md"
+    }
   },
   {
     "id": "ARCANA_13",
@@ -26,7 +26,7 @@
       "op": "eq",
       "value": true
     },
-    "reason": "高塔線第二幕無攔截者，奧莉薇雅被俘；門關上切黑後直接結算。T=0 不再觸發 XIII。",
+    "reason": "啡爾斯敦分支接續第十一章。第十二章的死神結局依第十一章終局快照結算。",
     "source": "sources/ep10/act02/tower/05_CANON_PATCH.md"
   },
   {

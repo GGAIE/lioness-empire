@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.40.0-ending-framework-v4.6.reader-v1",
+  "version": "0.42.1-ep12-death-xiii.reader-v1",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -327,8 +327,90 @@
     },
     {
       "id": "EP11",
-      "title": "母獅加冕",
-      "status": "NOT_YET_AVAILABLE"
+      "title": "The Show Must Go On",
+      "subtitle": "母獅加冕",
+      "entryAfter": "EP10",
+      "entryWhen": {
+        "any": [
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "CHARIOT"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "STAR"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "path": "tarotRoute",
+                "op": "eq",
+                "value": "TOWER"
+              },
+              {
+                "any": [
+                  {
+                    "path": "politicalRoute",
+                    "op": "eq",
+                    "value": "SACRED"
+                  },
+                  {
+                    "path": "politicalRoute",
+                    "op": "eq",
+                    "value": "WORLD"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "readingEntryWhen": {
+        "all": [
+          {
+            "path": "tarotRoute",
+            "op": "eq",
+            "value": "NONE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "DRAFT_AVAILABLE",
+      "file": "episodes/ep11/chapter.json",
+      "entry": "EP11_CHARIOT_ACT01_SC01"
     },
     {
       "id": "EP12",
@@ -2125,7 +2207,7 @@
     },
     "EP10_TOWER_ACT02_XIII_COMMITTED": {
       "initial": false,
-      "description": "門關上後正式結算 XIII"
+      "description": "舊版關門死神結局已結算的相容紀錄。"
     },
     "EP_INTERLUDE_EAST_ALARM_TOWER_AUTONOMOUS_INTERCEPT": {
       "initial": false,
@@ -2358,6 +2440,26 @@
     "EP10_STAR_ACT05_RES_SNAPSHOT": {
       "initial": "UNSET",
       "description": "入幕核對前幕協調、印章與成功紀錄的只讀演出快照。"
+    },
+    "TOWER_SUBROUTE": {
+      "initial": "UNSET",
+      "description": "高塔線十章最終撤離結果，決定十一章接續地點。"
+    },
+    "EP11_TOWER_OTTERDAM_COUNCIL_GATHERING_READY": {
+      "initial": false,
+      "description": "第十一章高塔線第一幕已演出的情勢。"
+    },
+    "EP11_TOWER_ROYAL_CONTACT_RESTORED": {
+      "initial": false,
+      "description": "第十一章高塔線第一幕已演出的情勢。"
+    },
+    "EP11_TOWER_KALADIN_RUMOR_OF_FRAGMENTATION": {
+      "initial": false,
+      "description": "第十一章高塔線第一幕已演出的情勢。"
+    },
+    "EP11_TOWER_ELIA_SAFEHOUSE_ESTABLISHED": {
+      "initial": false,
+      "description": "第十一章高塔線第一幕已演出的情勢。"
     }
   },
   "migrations": {

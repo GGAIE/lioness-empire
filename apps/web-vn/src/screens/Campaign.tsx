@@ -1,3 +1,4 @@
+import { POLITICAL_POINTS_MAX } from '../../../../packages/narrative-core/resource-limits';
 import { useEffect, useRef, useState } from 'react';
 import type {
   CampaignPlan,
@@ -306,11 +307,12 @@ function ResourceCalculator({ plan }: { plan: CampaignPlan }) {
   const balance = points.trim() === '' ? null : Number(points),
     level = unrest.trim() === '' ? null : Number(unrest);
   const valid =
-    (balance === null || (Number.isInteger(balance) && balance >= 0)) &&
+    (balance === null ||
+      (Number.isInteger(balance) && balance >= 0 && balance <= POLITICAL_POINTS_MAX)) &&
     (level === null || (Number.isInteger(level) && level >= 0 && level <= 100));
   const cost = valid ? openingCost(plan, chapter, level) : null;
   const message = !valid
-    ? '請輸入有效整數；動盪範圍為 0–100。'
+    ? '請輸入有效整數；政治點數範圍為 0–1000，動盪為 0–100。'
     : chapter === 'PROLOGUE'
       ? '序幕不啟動計分。'
       : chapter === 'EP12'
@@ -449,6 +451,7 @@ function CampaignWalkthrough({
           <input
             type="number"
             min="0"
+            max={POLITICAL_POINTS_MAX}
             value={points}
             onChange={(e) => setPoints(e.target.value)}
             placeholder="自行指定測試值"

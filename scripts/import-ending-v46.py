@@ -9,7 +9,7 @@ def write(path,data): (ROOT/path).write_text(json.dumps(data,ensure_ascii=False,
 def main():
     m=load('content/manifests/story.json')
     if m['version'].startswith('0.39.0-ep10-act05'):
-        m['version']='0.40.0-ending-framework-v4.6'
+        m['version']='0.40.2-character-event-progress'
     m['resourceExhaustionEnding'].update(scene='GAME_OVER_RESOURCE_EXHAUSTED',ending='GAME_OVER')
     push='content/episodes/endings/chapter.json'
     pack=load(push)

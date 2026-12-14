@@ -1,3 +1,4 @@
+import { capPoliticalPoints } from './resource-limits';
 import {
   StateSchema,
   type Condition,
@@ -8,7 +9,12 @@ import {
   type Scene,
 } from './schema';
 import { createCampaign, enterChapter } from './campaign';
-import { captureEp11EndingSnapshot, interludeRoute, isResourceGameOver } from './ending-v46';
+import {
+  captureEp11EndingSnapshot,
+  deathXiiiPerformance,
+  interludeRoute,
+  isResourceGameOver,
+} from './ending-v46';
 import { offerRandomAtTransition, settleRandomAct, expireRandomInvitations } from './random-acts';
 export const clone = <T>(value: T): T => structuredClone(value);
 export function valueAt(state: GameState, path: string): unknown {
@@ -119,7 +125,7 @@ export function applyEffects(state: GameState, effects: Effect[]): GameState {
         throw Error('目前無法確認政治點數，請載入有效的玩家進度。');
       if (n.campaign.politicalPoints + e.delta < 0)
         throw Error(`政治點數不足，需要 ${-e.delta} 點。`);
-      n.campaign.politicalPoints += e.delta;
+      n.campaign.politicalPoints = capPoliticalPoints(n.campaign.politicalPoints + e.delta);
     }
     if (e.type === 'unrest') {
       if (!n.campaign || n.campaign.unrest === null) throw Error('目前無法確認動盪值');
@@ -150,7 +156,7 @@ export function choiceUnavailableReason(
   for (const effect of choice.effects) {
     if (effect.type !== 'points') continue;
     if (points === undefined || points === null) return '目前無法確認政治點數';
-    points += effect.delta;
+    points = capPoliticalPoints(points + effect.delta);
     if (points < 0 && choice.pointCostPolicy !== 'ALLOW_EXHAUSTION')
       return `政治點數不足，需要 ${-effect.delta} 點`;
   }
@@ -224,15 +230,16 @@ function applySettlement(story: Story, state: GameState, effects: Effect[]): Gam
   const other = effects.filter((e) => e.type !== 'points');
   const n = applyEffects(state, other);
   if (!n.campaign || n.campaign.politicalPoints === null) throw Error('目前無法確認政治點數');
-  n.campaign.politicalPoints = Math.max(0, n.campaign.politicalPoints + delta);
+  n.campaign.politicalPoints = capPoliticalPoints(Math.max(0, n.campaign.politicalPoints + delta));
   return n;
 }
 export function markRead(story: Story, state: GameState): GameState {
-  if (isResourceGameOver(story, state) || state.endingSnapshotV46) return state;
+  const performance =
+    state.campaign?.chapter === 'EP12' && deathXiiiPerformance(story, state)?.id === state.currentSceneId;
+  if (isResourceGameOver(story, state) || (state.endingSnapshotV46 && !performance)) return state;
   let n = clone(state);
   if (
     story.scenes[n.currentSceneId].requirePositivePoliticalPoints ||
-    story.scenes[n.currentSceneId].specialEnding === 'ARCANA_13' ||
     story.scenes[n.currentSceneId].chapter === 'EP11'
   ) {
     n = finalizePointSettlement(story, n, true);
@@ -253,7 +260,12 @@ export function markRead(story: Story, state: GameState): GameState {
       speakerLabel: segment.speakerLabel,
       text: segment.text,
     });
-  if (n.currentSegmentIndex === visibleSegments(story, n).length - 1) {
+  const last = n.currentSegmentIndex === visibleSegments(story, n).length - 1;
+  if (performance) {
+    if (last && !n.readChapters.includes('EP12')) n.readChapters.push('EP12');
+    return n;
+  }
+  if (last) {
     let pointsSettled = false;
     let deferredPoints = 0;
     let deferredUnrest = 0;
@@ -312,12 +324,6 @@ export function markRead(story: Story, state: GameState): GameState {
     n = finalizePointSettlement(story, n, pointsSettled);
     if (n.currentSceneId !== state.currentSceneId) return n;
     if (scene.randomActEnd) n = settleRandomAct(story, n);
-    if (
-      scene.specialEnding === 'ARCANA_13' &&
-      n.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true &&
-      n.campaign
-    )
-      n.campaign.sealed = true;
     const ch = story.scenes[n.currentSceneId].chapter;
     if (
       !n.readChapters.includes(ch) &&
@@ -338,7 +344,11 @@ export function markRead(story: Story, state: GameState): GameState {
   return n;
 }
 export function advance(story: Story, state: GameState, offerRandom = false): GameState {
-  if (state.randomActs?.offered || isResourceGameOver(story, state) || state.endingSnapshotV46)
+  if (
+    state.randomActs?.offered ||
+    isResourceGameOver(story, state) ||
+    (state.endingSnapshotV46 && deathXiiiPerformance(story, state)?.id !== state.currentSceneId)
+  )
     return state;
   const scene = story.scenes[state.currentSceneId];
   let n = markRead(story, state);
@@ -401,6 +411,17 @@ export function chapterEntryAllowed(
 }
 export function completionTarget(story: Story, state: GameState) {
   const completion = story.scenes[state.currentSceneId].completion;
+  if (completion?.nextChapterId === 'EP12') {
+    const performance = deathXiiiPerformance(story, state);
+    if (
+      performance &&
+      state.currentSceneId === state.endingSnapshotV46?.sourceSceneId &&
+      chapterEntryAllowed(story, state, 'EP12') &&
+      (!performance.availableWhen || evaluate(state, performance.availableWhen))
+    )
+      return performance.id;
+    return undefined;
+  }
   if (
     state.campaign?.sealed ||
     !completion?.nextSceneId ||
@@ -417,6 +438,7 @@ export function completionTarget(story: Story, state: GameState) {
   const target = story.scenes[id];
   if (
     !target ||
+    (target.entryTarot && state.tarotRoute !== 'NONE' && target.entryTarot !== state.tarotRoute) ||
     (chapter?.entryWhen && target.availableWhen && !evaluate(state, target.availableWhen))
   )
     return undefined;
@@ -497,7 +519,15 @@ export function continueChapter(
     (story.scenes[target].status === 'DEMO_ONLY') !== (scene.status === 'DEMO_ONLY')
   )
     throw Error('尚未到達可銜接的章節結尾');
-  if (!unlocked) n = enterPlayerChapter(story, n, story.scenes[target].chapter);
+  const destination = story.scenes[target];
+  if (destination.chapter === 'EP12') {
+    const ending = clone(n);
+    ending.currentSceneId = target;
+    ending.currentSegmentIndex = 0;
+    Object.assign(ending.campaign!, campaignPositionForScene(story, destination));
+    return StateSchema.parse(ending);
+  }
+  if (!unlocked) n = enterPlayerChapter(story, n, destination.chapter);
   if (
     story.manifest.resourceExhaustionEnding &&
     n.currentSceneId === story.manifest.resourceExhaustionEnding.scene

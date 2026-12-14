@@ -48,7 +48,9 @@ describe('data contract and story graph', () => {
     expect(story.endings.filter((r) => r.orientation === 'REVERSED')).toHaveLength(8);
   });
   it('does not compile unavailable Canon chapters', () => {
-    expect(story.manifest.chapters.filter((c) => c.status === 'NOT_YET_AVAILABLE')).toHaveLength(2);
+    expect(
+      story.manifest.chapters.filter((c) => c.status === 'NOT_YET_AVAILABLE').map((c) => c.id)
+    ).toEqual(['EP12']);
     expect(
       Object.values(story.scenes).every(
         (s) =>
@@ -67,6 +69,7 @@ describe('data contract and story graph', () => {
               'EP09',
               'EP_INTERLUDE_EAST_ALARM',
               'EP10',
+              'EP11',
               'ENDINGS',
               'RANDOM_ACTS',
             ].includes(s.chapter))

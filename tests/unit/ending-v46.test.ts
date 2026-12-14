@@ -6,6 +6,8 @@ import {
   initialState,
   markRead,
   enterPlayerChapter,
+  continueChapter,
+  completionTarget,
   positionAtScene,
 } from '../../packages/narrative-core/engine';
 import {
@@ -29,18 +31,20 @@ import {
   type Scene,
   type Story,
 } from '../../packages/narrative-core/schema';
+import { navigableScenes } from '../../packages/narrative-core/directory';
 import vectors from '../../content/sources/endings/v4.6/resolver_test_vectors.json';
 let story: Awaited<ReturnType<typeof loadReaderContent>>;
 beforeAll(async () => {
   story = await loadReaderContent();
 });
-it('matches all 65 source specification vectors, including provisional outcomes without awarding them', () => {
+it('matches the source vectors with the latest T01 timing', () => {
   expect(vectors.cases).toHaveLength(65);
   for (const x of vectors.cases) {
     const result = previewEndingV46(x.stage as EndingPreviewStage, x.input as EndingPreviewInput);
-    expect(result, x.id).toBe(x.expected);
+    const deferred = x.id === 'TOWER_DOUBLE_ZERO';
+    expect(result, x.id).toBe(deferred ? 'CONTINUE' : x.expected);
     expect(isEndingIdV46(result) ? endingCard(result).arcana.number : null, x.id).toBe(
-      x.expected_arcana_number
+      deferred ? null : x.expected_arcana_number
     );
   }
 });
@@ -82,7 +86,7 @@ function seed(route: 'STAR' | 'CHARIOT' | 'TOWER', origin: 'SACRED' | 'WORLD' = 
   s.campaign!.politicalPoints = 100;
   return s;
 }
-it('collects only real completed T01, retains its authored scene, and does not repeat awards', () => {
+it('continues the former T01 scene into the rescue and retains old collection receipts', () => {
   const s = seed('TOWER');
   s.currentSceneId = 'EP10_TOWER_ACT02_C_SC03';
   s.clear.shalia = s.clear.finley = 0;
@@ -98,14 +102,27 @@ it('collects only real completed T01, retains its authored scene, and does not r
   expect(failed.flags.EP10_TOWER_ACT02_XIII_COMMITTED).toBe(false);
   expect(completedEndingV46(story,failed)).toBeUndefined();
   const done = markRead(story, last);
-  expect(done.campaign!.sealed).toBe(true);
-  expect(completedEndingV46(story, done)).toBe('T01');
-  const restored = restoreSave(done, story).state;
-  expect(completedEndingV46(story, restored)).toBe('T01');
-  const meta = mergeMeta(emptyMeta, done, undefined, completedEndingV46(story, done));
-  expect(mergeMeta(meta, restored, undefined, completedEndingV46(story, restored)).endings).toEqual(
-    ['T01']
-  );
+  expect(done.campaign!.sealed).toBe(false);
+  expect(completedEndingV46(story, done)).toBeUndefined();
+  expect(continueChapter(story, done).currentSceneId).toBe('EP11_TOWER_D_ACT01_SC01');
+  const legacy = structuredClone(last);
+  legacy.contentVersion = '0.41.0-ep11-act01.reader-v1';
+  legacy.campaign!.sealed = true;
+  legacy.flags.EP10_TOWER_ACT02_XIII_COMMITTED = true;
+  legacy.flags.DEATH_END_REASON = 'NO_INTERCEPTOR';
+  legacy.flags.OLIVIA_CAPTURED = true;
+  const { state: restored, notices } = restoreSave(legacy, story);
+  expect(notices.join()).toContain('已新增艾莉救援');
+  expect(restored.currentSceneId).toBe(last.currentSceneId);
+  expect(restored.currentSegmentIndex).toBe(last.currentSegmentIndex);
+  expect(restored.campaign!.sealed).toBe(false);
+  expect(legacy.campaign!.sealed).toBe(true);
+  const rescued = continueChapter(story, restored);
+  expect(rescued.currentSceneId).toBe('EP11_TOWER_D_ACT01_SC01');
+  expect(rescued.flags.OLIVIA_CAPTURED).toBe(false);
+  expect(rescued.flags.DEATH_END_REASON).toBe('UNSET');
+  const meta = { ...emptyMeta, endings: ['ARCANA_13'] };
+  expect(collectedEndingIdsV46(mergeMeta(meta, rescued).endings)).toEqual(['T01']);
 });
 it('old VI saves are migrated by exact scene ID, original archive is kept and no gameover trophy is granted', () => {
   const old = seed('STAR');
@@ -242,4 +259,83 @@ it('keeps ambiguous priority and canon gates explicitly pending; confirms Tower 
   expect(
     assessFinalEndingV46({ ...v, route: 'STAR', A: 7, T: 6, F: 10, PS: 300, UNREST: 90 }).pending
   ).toContain('CANON_REQUIREMENTS_AND_PRIORITY');
+});
+
+
+it('settles T01 only at the authored EP12 final line and keeps the EP11 snapshot fixed across saves', () => {
+  const { content, state, scene } = finalFixture('TOWER');
+  state.flags.TOWER_SUBROUTE = 'FEIERSTONE';
+  state.flags.EP10_TOWER_ACT02_BRANCH = 'C';
+  state.flags.EP11_TOWER_ELIA_SAFEHOUSE_ESTABLISHED = true;
+  state.flags.EP10_TOWER_ACT02_S = state.flags.EP10_TOWER_ACT02_F = 0;
+  state.clear.shalia = 2; // Later progress does not replace the original branch receipts.
+  scene.endingV46TowerOutcome = 'DEATH_XIII';
+  const last = { ...state, currentSegmentIndex: 1 };
+  expect(markRead(content, state).endingSnapshotV46).toBeUndefined();
+  expect(
+    markRead(content, { ...last, flags: { ...last.flags, TOWER_SUBROUTE: 'KABAGANGDE' } })
+      .endingSnapshotV46
+  ).toBeUndefined();
+  expect(previewEndingV46('EP12', { route: 'TOWER', branch: 'DEATH_XIII' })).toBe('BLOCK_EP12');
+
+  const pending = markRead(content, last);
+  expect(pending.endingSnapshotV46).toMatchObject({ towerOutcome: 'DEATH_XIII', PS: 110 });
+  expect(assessFinalEndingV46(pending.endingSnapshotV46)).toMatchObject({
+    candidate: 'T01',
+    ready: false,
+  });
+  expect(endingCard('T01').stage).toBe('EP12');
+  expect(restoreSave(pending, content).state).toEqual(pending);
+  expect(completedEndingV46(content, pending)).toBeUndefined();
+  expect(completionTarget(content, pending)).toBeUndefined();
+
+  const performance = SceneSchema.parse({
+    ...scene,
+    id: 'EP12_TOWER_T01_TEST',
+    chapter: 'EP12',
+    act: 'ACT01',
+    endingV46TowerOutcome: undefined,
+    completion: undefined,
+    completionEffects: undefined,
+    requirePositivePoliticalPoints: undefined,
+    specialEnding: 'ARCANA_13',
+    segments: [
+      { id: 'L1', text: 'First line.' },
+      { id: 'L2', text: 'Last line.' },
+    ],
+  });
+  content.scenes[performance.id] = performance;
+  scene.completion!.nextSceneId = performance.id;
+  expect(completionTarget(content, pending)).toBeUndefined();
+  content.manifest = {
+    ...content.manifest,
+    chapters: content.manifest.chapters.map((chapter) =>
+      chapter.id === 'EP12' ? { ...chapter, status: 'DRAFT_AVAILABLE' } : chapter
+    ),
+  };
+  expect(navigableScenes(content, pending, true)).not.toContain(performance.id);
+  expect(() => positionAtScene(content, last, performance.id)).toThrow();
+  expect(() =>
+    restoreSave({ ...last, currentSceneId: performance.id }, content)
+  ).toThrow('終局快照');
+
+  const first = continueChapter(content, pending);
+  expect(first.currentSceneId).toBe(performance.id);
+  expect(first.campaign).toEqual({ ...pending.campaign, chapter: 'EP12', act: 1 });
+  expect(first.endingSnapshotV46).toEqual(pending.endingSnapshotV46);
+  expect(restoreSave(first, content).state).toEqual(first);
+  expect(completedEndingV46(content, first)).toBeUndefined();
+  const final = advance(content, first);
+  expect(completedEndingV46(content, final)).toBeUndefined();
+  const done = markRead(content, final);
+  expect(done.readChapters).toContain('EP12');
+  expect(done.flags).toEqual(pending.flags);
+  expect(done.clear).toEqual(pending.clear);
+  expect(done.campaign).toEqual(first.campaign);
+  expect(done.endingSnapshotV46).toEqual(pending.endingSnapshotV46);
+  expect(restoreSave(done, content).state).toEqual(done);
+  expect(completedEndingV46(content, done)).toBe('T01');
+  expect(markRead(content, done)).toEqual(done);
+  const collected = mergeMeta(emptyMeta, done, undefined, completedEndingV46(content, done));
+  expect(mergeMeta(collected, done, undefined, completedEndingV46(content, done)).endings).toEqual(['T01']);
 });

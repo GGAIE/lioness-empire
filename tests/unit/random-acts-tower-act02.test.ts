@@ -9,7 +9,6 @@ import {
   visibleSegments,
   completionTarget,
   continueChapter,
-  resolveEnding,
   applyEffects,
 } from '../../packages/narrative-core/engine';
 import {
@@ -160,7 +159,7 @@ it('selects the correct exclusive Tower branch at every S/F total and locks its 
         expect(restoreSave(n, story).state).toEqual(n);
       }
 });
-it('plays all 13/11/6 shots, two flavor questions in A/B, canonical sacrifice/capture, and direct XIII only after black', () => {
+it('plays all 13/11/6 shots, two flavor questions in A/B, Shalia’s sacrifice, and the new rescue after the closed door', () => {
   for (const [S, F, branch, expected] of [
     [5, 0, 'A', 13],
     [0, 5, 'B', 11],
@@ -189,18 +188,18 @@ it('plays all 13/11/6 shots, two flavor questions in A/B, canonical sacrifice/ca
           s = markRead(story, s);
           expect(s.flags.SHALIA_SACRIFICE).toBe(branch === 'A');
           expect(s.flags.TOWER_DELAY_SECURED).toBe(branch !== 'C');
-          expect(s.flags.OLIVIA_CAPTURED).toBe(branch === 'C');
-          expect(completionTarget(story, s)).toBe(branch === 'C' ? undefined : 'EP10_TOWER_ACT03_SC01');
+          expect(s.flags.OLIVIA_CAPTURED).toBe(false);
+          expect(completionTarget(story, s)).toBe(
+            branch === 'C' ? 'EP11_TOWER_D_ACT01_SC01' : 'EP10_TOWER_ACT03_SC01'
+          );
           if (branch === 'C') {
             expect(before.flags.EP10_TOWER_ACT02_XIII_COMMITTED).toBe(false);
             expect(segments.at(-1)).toMatchObject({ visual: 'BLACK', text: ' ' });
             expect(segments.at(-2)?.sfx).toBe('SFX_TOWER_DOOR_CLOSE');
             expect(currentCg(story, s)).toBeUndefined();
-            expect(s.campaign!.sealed).toBe(true);
-            expect(resolveEnding(s, story.endings)).toMatchObject({
-              status: 'RESOLVED',
-              candidate: { id: 'ARCANA_13' },
-            });
+            expect(before.flags.OLIVIA_CAPTURED).toBe(true);
+            expect(s.campaign!.sealed).toBe(false);
+            expect(s.flags.EP10_TOWER_ACT02_XIII_COMMITTED).toBe(false);
           } else expect(s.flags.EP10_TOWER_ACT02_XIII_COMMITTED).toBe(false);
           expect(markRead(story, s)).toEqual(s);
           expect(restoreSave(s, story).state).toEqual(s);

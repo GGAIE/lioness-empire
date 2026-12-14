@@ -1,0 +1,104 @@
+{
+  "schema": "EP11_CHARIOT_ACT01_draft_contract_v1",
+  "status": "production_draft_not_runtime_verified",
+  "entry_from": "EP10_CHARIOT_ACT05_SC07",
+  "entry": "EP11_CHARIOT_ACT01_SC01",
+  "exit": "EP11_CHARIOT_ACT02_SC01",
+  "route": "CHARIOT",
+  "route06": "WORLD",
+  "choices": [
+    {
+      "id": "F01",
+      "scene_id": "EP11_CHARIOT_ACT01_SC02",
+      "cg_id": "EP11_CHARIOT_ACT01_SC02_CG05",
+      "owner": "Olivia",
+      "type": "flavor",
+      "options": [
+        {
+          "id": "A",
+          "text": "要是妳需要幫忙，就跟我說喔。",
+          "response": "艾琳達：「嗯，謝謝您。」"
+        },
+        {
+          "id": "B",
+          "text": "不過，妳也得記得休息啊。",
+          "response": "艾琳達：「是，我會注意的。」"
+        },
+        {
+          "id": "C",
+          "text": "嗯……不用急著把所有事情都弄好啦。",
+          "response": "艾琳達：「我明白您的意思。謝謝。」"
+        }
+      ],
+      "effects": {},
+      "merge": "next_beat"
+    },
+    {
+      "id": "F02",
+      "scene_id": "EP11_CHARIOT_ACT01_SC08",
+      "cg_id": "EP11_CHARIOT_ACT01_SC08_CG22",
+      "owner": "Olivia",
+      "type": "flavor",
+      "options": [
+        {
+          "id": "A",
+          "text": "那就慢慢來吧，急也沒有用嘛。",
+          "response": "艾琳達：「嗯，也是。」"
+        },
+        {
+          "id": "B",
+          "text": "至少今天先好好吃頓飯吧。",
+          "response": "艾琳達：「呵呵，我會的。」"
+        },
+        {
+          "id": "C",
+          "text": "有空的時候，再一起喝杯茶吧。",
+          "response": "艾琳達：「好啊。」"
+        }
+      ],
+      "effects": {},
+      "merge": "next_beat"
+    }
+  ],
+  "story_facts_local_only": [
+    {
+      "id": "BANDIT_HYPOTHESIS_REPORTED",
+      "at": "EP11_CHARIOT_ACT01_SC03_CG07",
+      "value": "PRELIMINARY_REPRISAL_HYPOTHESIS"
+    },
+    {
+      "id": "STRATEGIC_MAGIC_REJECTED",
+      "at": "EP11_CHARIOT_ACT01_SC04_CG11",
+      "value": true
+    },
+    {
+      "id": "FINLEY_GUARDIAN_SUPPRESSION_COMPLETE",
+      "at": "EP11_CHARIOT_ACT01_SC05_CG15",
+      "value": true
+    },
+    {
+      "id": "NILS_DEATH_AND_INELIGIBILITY_CONFIRMED",
+      "at": "EP11_CHARIOT_ACT01_SC06_CG17",
+      "value": true
+    },
+    {
+      "id": "ALAKA_POTENTIAL_COLLATERAL_DISCLOSED",
+      "at": "EP11_CHARIOT_ACT01_SC07_CG19",
+      "value": true
+    }
+  ],
+  "gameplay_writes": [],
+  "ps_delta": 0,
+  "clear_delta": {
+    "A": 0,
+    "F": 0,
+    "T": 0,
+    "S": 0
+  },
+  "unrest_delta": 0,
+  "strategic_magic_used": false,
+  "ending_resolver_called": false,
+  "chapter_entry_settlement": "Existing engine once only; no duplicated settlement; PS zero follows existing return-to-menu flow",
+  "migration": "Bind exact existing IDs in repository; no automatic alias or global flag creation; legacy ACT06 target redirects only on Chariot after ACT05; preserve completed rewards and save state.",
+  "conditional_knowledge": "Use neutral retrospective acknowledgement; no first-notification or relationship assumptions."
+}

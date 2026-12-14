@@ -424,7 +424,7 @@
                 {
                   "type": "integer",
                   "minimum": 0,
-                  "maximum": 9007199254740991
+                  "maximum": 1000
                 },
                 {
                   "type": "null"
@@ -432,7 +432,8 @@
               ]
             },
             "maximum": {
-              "type": "null"
+              "type": "number",
+              "const": 1000
             },
             "insufficient": {
               "type": "string",

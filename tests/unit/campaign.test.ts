@@ -135,6 +135,7 @@ describe('source-backed chapter architecture', () => {
               'EP09',
               'EP_INTERLUDE_EAST_ALARM',
               'EP10',
+              'EP11',
               'ENDINGS',
               'RANDOM_ACTS',
             ].includes(s.chapter))
@@ -198,7 +199,7 @@ describe('political resources and carried unrest', () => {
     expect(openingCost(plan, 'PROLOGUE', null)).toBe(0);
     expect(openingCost(plan, 'EP12', 100)).toBe(0);
     expect(plan.rules.resource.initial).toBe(50);
-    expect(plan.rules.resource.maximum).toBeNull();
+    expect(plan.rules.resource.maximum).toBe(1000);
   });
   it('starts EP01 at 50 points and unrest 30 with zero chapter-opening cost', () => {
     let s = createCampaign(plan);
@@ -253,7 +254,7 @@ describe('political resources and carried unrest', () => {
     expect(payDecision(s, plan, { ...decision, resourceGain: 20, unrestDelta: 0 }).status).toBe(
       'BLOCKED'
     );
-    expect(payDecision(s, plan, { ...decision, resourceGain: 20 }).status).toBe('UNRESOLVED');
+    expect(payDecision(s, plan, { ...decision, resourceGain: 20 }).state.politicalPoints).toBe(110);
     expect(payDecision(s, plan, { ...decision, unrestDelta: 101 }).status).toBe('UNRESOLVED');
     const first = payDecision(s, plan, decision);
     expect(first.state.politicalPoints).toBe(90);
@@ -301,7 +302,7 @@ describe('historical routes, events and ending seals', () => {
       ...s,
       chapter: 'EP10',
       clear: { alinda: 7, finley: 10, tamara: 6, shalia: 6 },
-      politicalPoints: 99999,
+      politicalPoints: 1000,
       tarotRoute: 'STAR',
       politicalRoute: 'SACRED',
     };

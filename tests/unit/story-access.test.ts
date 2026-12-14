@@ -102,6 +102,7 @@ it('keeps isolated worldline entries and their prerequisites separate from norma
       'EP09',
       'EP_INTERLUDE_EAST_ALARM',
       'EP10',
+      'EP11',
     ]);
     const act = chapters[2].acts[1];
     expect(act.sections).toHaveLength(route === 'SACRED' ? 6 : 5);

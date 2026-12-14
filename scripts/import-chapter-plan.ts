@@ -1,3 +1,4 @@
+import { POLITICAL_POINTS_MAX } from '../packages/narrative-core/resource-limits';
 import { readFile, writeFile, mkdir, copyFile, access } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -153,7 +154,7 @@ const plan = CampaignPlanSchema.parse({
     resource: {
       definition: '執行選項付出的政治資源；與舊版政治存續 PS 分開。',
       initial: overrides?.initialPoliticalPoints ?? null,
-      maximum: null,
+      maximum: POLITICAL_POINTS_MAX,
       insufficient: 'UNRESOLVED',
       zeroOutcome: 'UNRESOLVED',
       bands: [
@@ -194,7 +195,7 @@ const plan = CampaignPlanSchema.parse({
     item.id === 'QUESTION_04' && overrides
       ? {
           ...item,
-          summary: `初始值已確認：政治點數 ${overrides.initialPoliticalPoints}、動盪 ${overrides.initialUnrest}。仍待確認政治點數上限、消耗不足與歸零規則，以及舊 PS45 門檻是否廢除或重訂。`,
+          summary: `初始值已確認：政治點數 ${overrides.initialPoliticalPoints}、動盪 ${overrides.initialUnrest}。政治點數上限已核定為 1000；其他結算與結局條件以現行版本為準。`,
         }
       : item
   ),

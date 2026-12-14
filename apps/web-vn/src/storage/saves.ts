@@ -1,3 +1,4 @@
+import { POLITICAL_POINTS_MAX } from '../../../../packages/narrative-core/resource-limits';
 import { openDB } from 'idb';
 import { z } from 'zod';
 import {
@@ -19,7 +20,9 @@ import { sceneInCampaignEdition } from '../../../../packages/narrative-core/dire
 import { reviewedHistoryText } from '../../../../packages/narrative-core/reader-text';
 import { CoverIdSchema, CoverRouteSchema } from '../engine/covers';
 import {
+  deathXiiiPerformance,
   GAME_OVER_SCENE,
+  hasDeathXiiiHistory,
   RETIRED_RESOURCE_SCENE,
 } from '../../../../packages/narrative-core/ending-v46';
 export const SettingsSchema = z
@@ -154,6 +157,30 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
     };
     notices.push('存檔格式已由 v1 遷移至 v2。');
   }
+  // Older releases had no maximum. Migrate only a valid over-limit integer,
+  // without mutating the supplied save or silently repairing invalid data.
+  const candidate = raw as Record<string, unknown>;
+  const campaign = candidate.campaign as Record<string, unknown> | undefined;
+  const balance = campaign?.politicalPoints;
+  if (
+    campaign &&
+    typeof balance === 'number' &&
+    Number.isInteger(balance) &&
+    balance > POLITICAL_POINTS_MAX
+  ) {
+    const snapshot = candidate.endingSnapshotV46 as Record<string, unknown> | undefined;
+    raw = {
+      ...candidate,
+      campaign: { ...campaign, politicalPoints: POLITICAL_POINTS_MAX },
+      // If a matching historical snapshot exists, keep both views of the same balance consistent.
+      ...(snapshot && snapshot.PS === balance
+        ? { endingSnapshotV46: { ...snapshot, PS: POLITICAL_POINTS_MAX } }
+        : {}),
+    };
+    notices.push(
+      `舊存檔政治點數 ${balance} 超過新版上限，已調整為 ${POLITICAL_POINTS_MAX}；原存檔不變。`
+    );
+  }
   let state = StateSchema.parse(raw);
   if (state.contentVersion !== story.manifest.version)
     notices.push(
@@ -239,15 +266,16 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   if (state.endingSnapshotV46) {
     const v = state.endingSnapshotV46,
       source = story.scenes[v.sourceSceneId];
+    const atPerformance = deathXiiiPerformance(story, state)?.id === state.currentSceneId;
     if (
       !source ||
       source.chapter !== 'EP11' ||
       source.kind !== 'end' ||
       source.completion?.nextChapterId !== 'EP12' ||
       !state.campaign?.sealed ||
-      state.campaign.chapter !== 'EP11' ||
+      state.campaign.chapter !== (atPerformance ? 'EP12' : 'EP11') ||
       !state.readChapters.includes('EP11') ||
-      state.currentSceneId !== v.sourceSceneId ||
+      (!atPerformance && state.currentSceneId !== v.sourceSceneId) ||
       state.tarotRoute !== v.route ||
       state.politicalRoute !== v.origin ||
       state.campaign.politicalPoints !== v.PS ||
@@ -256,11 +284,30 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
       state.clear.shalia !== v.S ||
       state.clear.tamara !== v.T ||
       state.clear.finley !== v.F ||
-      (v.route === 'TOWER' && source.endingV46TowerOutcome !== v.towerOutcome)
+      (v.route === 'TOWER' && source.endingV46TowerOutcome !== v.towerOutcome) ||
+      (v.towerOutcome === 'DEATH_XIII' && !hasDeathXiiiHistory(state))
     )
       throw Error('終局快照與已完成的 EP11 劇情不符；原存檔仍可匯出。');
   }
   const restoredScene = story.scenes[state.currentSceneId];
+  if (restoredScene.chapter === 'EP12' && deathXiiiPerformance(story, state)?.id !== restoredScene.id)
+    throw Error('缺少相符的第十一章終局快照，請使用原路線存檔。');
+  // Only the old, completed closed-door ending has been replaced by the rescue.
+  // Collection metadata is independent of this migrated playthrough.
+  if (
+    state.contentVersion !== story.manifest.version &&
+    restoredScene.id === 'EP10_TOWER_ACT02_C_SC03' &&
+    restoredScene.completion?.nextSceneId === 'EP11_TOWER_D_ACT01_SC01' &&
+    state.tarotRoute === 'TOWER' &&
+    state.flags.EP10_TOWER_ACT02_BRANCH === 'C' &&
+    state.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true &&
+    state.campaign?.sealed
+  ) {
+    state.campaign.sealed = false;
+    state.flags.EP10_TOWER_ACT02_XIII_COMMITTED = false;
+    state.flags.DEATH_END_REASON = 'UNSET';
+    notices.push('關門後已新增艾莉救援，此存檔可從黑畫面繼續第十一章。');
+  }
   validateRandomSave(story, state);
   if (
     restoredScene.towerAct02Branch &&
@@ -286,7 +333,7 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   )
     throw Error('存檔世界線與劇情不一致，請載入對應路線的進度。');
   if (restoredScene.availableWhen && !evaluate(state, restoredScene.availableWhen)) {
-    if (/^EP10_(STAR|CHARIOT|TOWER)_ACT0[345]_/.test(restoredScene.id))
+    if (/^EP10_(STAR|CHARIOT|TOWER)_ACT0[345]_|^EP11_TOWER_/.test(restoredScene.id))
       throw Error('存檔缺少本幕所需的歷史前情，請返回先前存檔。');
     if (!restoredScene.next || !story.scenes[restoredScene.next])
       throw Error('找不到可閱讀的接續位置。');

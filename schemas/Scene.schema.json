@@ -244,7 +244,8 @@
       "type": "string",
       "enum": [
         "RESTORATION",
-        "SOUTHERN_REGIME"
+        "SOUTHERN_REGIME",
+        "DEATH_XIII"
       ]
     },
     "completionEffects": {

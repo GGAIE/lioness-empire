@@ -1,4 +1,4 @@
-import { EndingSnapshotV46Schema } from './ending-schema-v46';
+import { EndingSnapshotV46Schema, TowerEndingOutcomeV46 } from './ending-schema-v46';
 import { z } from 'zod';
 import { CampaignStateSchema, type CampaignPlan } from './campaign-schema';
 export const Scalar = z.union([z.boolean(), z.number().finite(), z.string()]);
@@ -156,7 +156,7 @@ export const SceneSchema = z
     transient: z.boolean().optional(),
     specialEnding: z.enum(['RETURN_TO_TITLE', 'ARCANA_06', 'ARCANA_13', 'GAME_OVER']).optional(),
     // Future authored EP11 finale only; not a generic eligibility flag.
-    endingV46TowerOutcome: z.enum(['RESTORATION', 'SOUTHERN_REGIME']).optional(),
+    endingV46TowerOutcome: TowerEndingOutcomeV46.optional(),
     completionEffects: z
       .object({ when: ConditionSchema, effects: z.array(EffectSchema).min(1) })
       .strict()
@@ -262,6 +262,12 @@ export const SceneSchema = z
         s.requirePositivePoliticalPoints)
     )
       c.addIssue({ code: 'custom', message: 'EP12 is performance only; no effects or choices' });
+    if (
+      s.chapter === 'EP12' &&
+      s.specialEnding === 'ARCANA_13' &&
+      (s.kind !== 'end' || s.next || s.completion || s.segments.at(-1)?.when)
+    )
+      c.addIssue({ code: 'custom', message: 'T01 requires a terminal performance with an unconditional final segment' });
     if (s.completion && s.kind !== 'end')
       c.addIssue({ code: 'custom', message: 'Chapter completion requires end scene' });
     if (s.completionFlags && s.kind === 'choice')

@@ -17,6 +17,8 @@ import {
 import { loadStory, assetUrl } from './engine/load';
 import {
   completedEndingV46,
+  deathXiiiPerformance,
+  endingCard,
   isResourceGameOver,
 } from '../../../packages/narrative-core/ending-v46';
 import {
@@ -78,6 +80,9 @@ import {
 } from '../../../packages/narrative-core/directory';
 import { SaveSlots } from './screens/SaveSlots';
 import { ResourceHud } from './components/ResourceHud';
+import { CharacterEvents } from './screens/CharacterEvents';
+import { characterEventProgress } from '../../../packages/narrative-core/character-event-progress';
+import { showsCharacterEventCue } from '../../../packages/narrative-core/character-event-cue';
 import { TarotRouteBadge } from './components/TarotRouteBadge';
 import { Music } from './screens/Music';
 import { releaseLog, releaseVersion } from './release-log';
@@ -89,6 +94,7 @@ import {
 type Panel =
   | 'saves'
   | 'history'
+  | 'events'
   | 'gallery'
   | 'endings'
   | 'chapters'
@@ -283,7 +289,8 @@ function Game({
     : scene.interlude
       ? '幕間'
       : actName(Number(scene.act.replace('ACT', '')));
-  const terminalXiii = scene.specialEnding === 'ARCANA_13' && last && segment.visual === 'BLACK';
+  const characterEvent = showsCharacterEventCue(scene, segment);
+  const terminalXiii = last && deathXiiiPerformance(story, state)?.id === scene.id;
   const randomEnd = scene.randomActEnd === true && last;
   const invitation = started && !readingSession ? state.randomActs?.offered : undefined;
   const actScenes = Object.values(story.scenes).filter(
@@ -422,6 +429,7 @@ function Game({
     state.campaign,
     settings.storyUnlocked,
   ]);
+  const eventProgress = characterEventProgress(story, state);
   const hud = (
     <ResourceHud
       plan={story.plan}
@@ -1015,6 +1023,7 @@ function Game({
   const labels: Record<Exclude<Panel, null>, string> = {
     saves: '存讀進度',
     history: '對話回顧',
+    events: '重要角色事件',
     gallery: 'CG 鑑賞室',
     endings: '命運圖鑑',
     chapters: '章節目錄',
@@ -1078,7 +1087,17 @@ function Game({
           {audio.enabled ? '關閉聲音' : '開啟聲音'}
         </button>
       </header>
-      {hud}
+      {started ? (
+        <ResourceHud
+          plan={story.plan}
+          unlocked={settings.storyUnlocked}
+          state={state.campaign ?? null}
+          eventTotal={eventProgress.total}
+          onViewEvents={() => open('events')}
+        />
+      ) : (
+        hud
+      )}
       <div className="workspace">
         <aside className="side-label">
           <span>THE CHRONICLES OF A CROWN</span>
@@ -1190,7 +1209,7 @@ function Game({
               {terminalXiii && writer.complete && (
                 <section className="chapter-complete" aria-label="結局">
                   <span>XIII · 死神</span>
-                  <h3>女王沒有明天</h3>
+                  <h3>{endingCard('T01').title_zh}</h3>
                 </section>
               )}
               {randomEnd && writer.complete && state.randomActs?.records[scene.randomActId!] && (
@@ -1266,11 +1285,12 @@ function Game({
                 <button
                   className="dialogue"
                   aria-label="推進對話"
+                  aria-describedby={characterEvent ? 'dialogue-character-event' : undefined}
                   onClick={move}
                   style={{ fontSize: settings.fontSize + (segment.kind === 'caption' ? 6 : 0) }}
                 >
                   <span data-testid="dialogue-text">{writer.text}</span>
-                  {!storyContinue && (
+                  {!storyContinue && !characterEvent && (
                     <span className="continue-mark">
                       {writer.complete
                         ? scene.kind === 'end' && last
@@ -1282,6 +1302,12 @@ function Game({
                     </span>
                   )}
                 </button>
+                {characterEvent && (
+                  <div className="dialogue-character-event" id="dialogue-character-event">
+                    <span aria-hidden="true">✦</span>
+                    <span>角色事件</span>
+                  </div>
+                )}
                 <div className={`dialogue-bottom${storyContinue ? ' has-story-continue' : ''}`}>
                   {storyContinue ? (
                     <button ref={continueRef} className="primary story-continue" onClick={move}>
@@ -1484,6 +1510,9 @@ function Game({
               onImport={(file) => void importFile(file)}
             />
           )}
+          {panel === 'events' && (
+            <CharacterEvents progress={eventProgress} freeReading={!!readingSession} />
+          )}
           {panel === 'history' && (
             <div className="history">
               {state.history.length ? (
@@ -1666,6 +1695,26 @@ function Game({
                 }
                 choiceCheckpoints.current[route] = [];
                 applyLoaded(openDirectorySection(story, seed, id, true, route), route);
+                setPanel(null);
+              }}
+              onEp11TowerPreview={(branch, origin) => {
+                if (!settings.storyUnlocked) return;
+                const seed = initialReadingState(story, 'TOWER');
+                seed.tarotRoute = seed.campaign!.tarotRoute = 'TOWER';
+                seed.politicalRoute = seed.campaign!.politicalRoute = origin;
+                seed.flags.TOWER_SUBROUTE = {
+                  A: 'OTTERDAM',
+                  B: 'KABAGANGDE',
+                  C: 'KALADIN_DROG',
+                  D: 'FEIERSTONE',
+                }[branch];
+                if (branch === 'D') {
+                  seed.flags.EP10_TOWER_ACT02_BRANCH = 'C';
+                  seed.clear.shalia = seed.clear.finley = 0;
+                }
+                const id = 'EP11_TOWER_' + branch + '_ACT01_SC01';
+                choiceCheckpoints.current.TOWER = [];
+                applyLoaded(openDirectorySection(story, seed, id, true, 'TOWER'), 'TOWER');
                 setPanel(null);
               }}
               onRandomPreview={(id) => {

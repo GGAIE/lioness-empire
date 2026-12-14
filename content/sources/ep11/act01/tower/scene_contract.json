@@ -1,0 +1,242 @@
+{
+  "package": "Lioness_Empire_EP11_Tower_ACT01_Full_Startup_v1.0",
+  "episode": "EP11",
+  "route": "TOWER",
+  "act": "ACT01",
+  "notes": {
+    "choices": "none_effective",
+    "subroutes": [
+      "A_OTTERDAM",
+      "B_KABAGANGDE",
+      "C_KALADIN_DROG",
+      "D_FEIERSTONE"
+    ],
+    "elia_age_note": "appears around 29, actual age unknown"
+  },
+  "scenes": [
+    {
+      "scene_id": "EP11_TOWER_A_ACT01_SC01",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "Otterdam arrival and reception",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT01_SC01_CG01",
+        "EP11_TOWER_A_ACT01_SC01_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT01_SC02",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "days of waiting in exile",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT01_SC02_CG01",
+        "EP11_TOWER_A_ACT01_SC02_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT01_SC03",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "Alinda arrives with reliable news",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT01_SC03_CG01",
+        "EP11_TOWER_A_ACT01_SC03_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT01_SC04",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "lords arrive and temporary council forms",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT01_SC04_CG01",
+        "EP11_TOWER_A_ACT01_SC04_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT01_SC01",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "arrival at Kabagangde and Sixth Order welcome",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT01_SC01_CG01",
+        "EP11_TOWER_B_ACT01_SC01_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT01_SC02",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "city still functioning and refugee support",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT01_SC02_CG01",
+        "EP11_TOWER_B_ACT01_SC02_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT01_SC03",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "war map briefing and surviving kingdom",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT01_SC03_CG01",
+        "EP11_TOWER_B_ACT01_SC03_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT01_SC04",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "royal command restored under Anduin banner",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT01_SC04_CG01",
+        "EP11_TOWER_B_ACT01_SC04_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT01_SC01",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "arrival at Kaladin Drog and Ninth Order reception",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT01_SC01_CG01",
+        "EP11_TOWER_C_ACT01_SC01_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT01_SC02",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "rift defensive line and latent leyline signs",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT01_SC02_CG01",
+        "EP11_TOWER_C_ACT01_SC02_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT01_SC03",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "meeting Sophie with regional diplomacy tension",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT01_SC03_CG01",
+        "EP11_TOWER_C_ACT01_SC03_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT01_SC04",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "news of fragmentation and fear of independence",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT01_SC04_CG01",
+        "EP11_TOWER_C_ACT01_SC04_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT01_SC01",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "wake-up call from Elia in a calm room",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT01_SC01_CG01",
+        "EP11_TOWER_D_ACT01_SC01_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT01_SC02",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "warm breakfast reunion with Elia",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT01_SC02_CG01",
+        "EP11_TOWER_D_ACT01_SC02_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT01_SC03",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "walking through Feierstone town",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT01_SC03_CG01",
+        "EP11_TOWER_D_ACT01_SC03_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT01_SC04",
+      "episode": "EP11",
+      "act": "ACT01",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "summary": "no paperwork tonight, quiet room ending",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT01_SC04_CG01",
+        "EP11_TOWER_D_ACT01_SC04_CG02"
+      ]
+    }
+  ]
+}

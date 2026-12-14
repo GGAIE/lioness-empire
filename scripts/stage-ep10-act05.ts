@@ -4,13 +4,20 @@ import { loadContent, root, readJson } from './load-content';
 import { prepareReaderStory } from '../packages/narrative-core/reader-text';
 import { validateStory } from '../packages/narrative-core/validate';
 import { auditSpeakers } from './speaker-annotations';
+const cgRoots = process.argv.length > 2 ? process.argv.slice(2) : ['ep10/act05'];
 const story = await loadContent(),
   report = validateStory(story),
   audit = auditSpeakers(story),
   reader = prepareReaderStory(story);
 if (report.errors.length || audit.errors.length)
   throw Error(JSON.stringify([report.errors, audit.errors]));
-const files = ['manifests/story.json', 'manifests/assets.json', 'characters/index.json'];
+const files = [
+  'manifests/story.json',
+  'manifests/assets.json',
+  'characters/index.json',
+  'endings/rules.json',
+  ...(story.manifest.planningFile ? [story.manifest.planningFile] : []),
+];
 for (const dir of ['apps/web-vn/public', 'dist']) {
   for (const path of files) {
     const target = resolve(root, dir, 'content', path);
@@ -20,17 +27,19 @@ for (const dir of ['apps/web-vn/public', 'dist']) {
   for (const chapter of reader.manifest.chapters.filter((c) => c.file)) {
     const pack = (await readJson(chapter.file!)) as { scenes: unknown[] };
     pack.scenes = Object.values(reader.scenes).filter((s) => s.chapter === chapter.id);
+    await mkdir(resolve(root, dir, 'content', chapter.file!, '..'), { recursive: true });
     await writeFile(
       resolve(root, dir, 'content', chapter.file!),
       JSON.stringify(pack, null, 2) + '\n'
     );
   }
-  await cp(resolve(root, 'assets/cg/ep10/act05'), resolve(root, dir, 'assets/cg/ep10/act05'), {
-    recursive: true,
-  });
+  for (const path of cgRoots) {
+    const asset = 'assets/cg/' + path;
+    await cp(resolve(root, asset), resolve(root, dir, asset), { recursive: true });
+  }
 }
 await writeFile(
   resolve(root, 'docs/speaker-audit-report.json'),
   JSON.stringify(audit, null, 2) + '\n'
 );
-console.log('Published new reader content and 75 original CGs to local preview.');
+console.log('Staged reader content and original CGs for ' + cgRoots.join(', ') + '.');

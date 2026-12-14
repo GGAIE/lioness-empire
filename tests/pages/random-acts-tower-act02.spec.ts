@@ -22,6 +22,8 @@ test('offers a side act only at a real contextual transition, settles it, and re
   s.campaign!.unrest = 30;
   s.currentSegmentIndex = visibleSegments(story, s).length - 1;
   await importPlayerState(page, s);
+  const cue = page.locator('#dialogue-character-event');
+  await expect(cue).toHaveCount(0);
   await page.getByRole('button', { name: '繼續 →', exact: true }).click();
   const dialog = page.getByRole('dialog', { name: '角色邀請' });
   await expect(dialog).toBeVisible();
@@ -32,6 +34,7 @@ test('offers a side act only at a real contextual transition, settles it, and re
   await dialog.getByRole('button', { name: '接受邀請', exact: true }).click();
   const frame = page.locator('.game-frame');
   await expect(frame).toHaveAttribute('data-scene-id', event.entry);
+  await expect(cue).toHaveText('✦角色事件');
   await expect(page.getByTestId('scene-cg')).toHaveAttribute('src', /random-acts\/a-r0[12]\//);
   const points = page.locator('.shell > .resource-hud').getByTestId('political-points');
   const resume = page.getByRole('button', { name: '返回主線 →', exact: true });
@@ -53,15 +56,17 @@ test('offers a side act only at a real contextual transition, settles it, and re
     await page.getByRole('button', { name: '推進對話', exact: true }).click();
   }
   expect(choices).toBe(2);
+  await expect(cue).toBeVisible();
   await expect(page.getByRole('region', { name: '角色事件結算' })).toContainText('委託完成');
   await expect(page.getByRole('region', { name: '角色事件結算' })).toContainText('CLEAR +1');
   await expect(points).toHaveText('65');
   await resume.click();
   await expect(frame).toHaveAttribute('data-scene-id', story.scenes[anchor].next!);
+  await expect(cue).toHaveCount(0);
   await expect(points).toHaveText('65');
 });
 
-test('opens Tower C from the existing act boundary, plays the closed door, then awards XIII and returns to title', async ({
+test('opens Tower C from the existing act boundary, plays the closed door, then continues into Elia’s rescue', async ({
   page,
 }) => {
   test.setTimeout(90000);
@@ -100,14 +105,18 @@ test('opens Tower C from the existing act boundary, plays the closed door, then 
   await expect(cg).toHaveAttribute('src', /C_SC03_IMG02_v1\.0\.webp$/);
   await page.getByRole('button', { name: '推進對話', exact: true }).click();
   await expect(cg).toHaveCount(0);
-  await expect(page.getByRole('region', { name: '結局' })).toContainText('女王沒有明天');
   await expect(page.getByTestId('dialogue-text')).toHaveText('');
-  await page.getByRole('button', { name: '返回主畫面 →', exact: true }).click();
-  await expect(page.getByRole('navigation', { name: '主選單' })).toBeVisible();
-  await page.getByRole('button', { name: '結局', exact: true }).click();
-  await expect(
-    page.getByRole('dialog').locator('.ending').filter({ hasText: '王國的最後一天' })
-  ).toHaveAttribute('data-unlocked','true');
+  const last = page.getByRole('alertdialog', { name: '章末結算提醒' });
+  await last.getByRole('button', { name: '確認結算資訊' }).click();
+  await page.getByRole('button', { name: '進入第十一章 →', exact: true }).click();
+  const start = page.getByRole('alertdialog', { name: '章初結算通知' });
+  await expect(start).toContainText('65 − 10 = 55');
+  await start.getByRole('button', { name: '確認結算資訊' }).click();
+  await expect(frame).toHaveAttribute('data-scene-id', 'EP11_TOWER_D_ACT01_SC01');
+  await expect(frame.locator('.speaker-line > span')).toHaveText('艾莉');
+  await expect(page.getByTestId('dialogue-text')).toHaveText('「兩位，該起床了。」');
+  await expect(page.getByRole('region', { name: '結局' })).toHaveCount(0);
+  await expect(cg).toHaveAttribute('src', /EP11_TOWER_D_ACT01_SC01_CG01.webp$/);
 });
 
 test('free mode lists the twelve optional stories and explicit three Tower previews without modifying a campaign', async ({

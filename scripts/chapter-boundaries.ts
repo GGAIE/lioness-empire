@@ -17,6 +17,7 @@ type FlagValue = GameState['flags'][string];
 const externalFlagInputs: Readonly<Record<string, Readonly<Record<string, readonly FlagValue[]>>>> =
   {
     EP09: { FINLEY_SECRETARY_SEAL: [false, true] },
+    EP11: { TOWER_SUBROUTE: ['OTTERDAM', 'KABAGANGDE', 'KALADIN_DROG', 'FEIERSTONE'] },
     EP10: {
       FINLEY_SECRETARY_SEAL: [false, true],
       EP_INTERLUDE_EAST_ALARM_EAST_RESCUE: ['UNSET', 'DISPATCHED', 'HELD', 'NO_OFFER'],
@@ -170,6 +171,12 @@ export function independentChapters(story: Story): Set<string> {
             ).includes(condition.value)
           );
       }
+      if (
+        chapter.id === 'EP11' &&
+        'path' in condition &&
+        condition.path === 'flags.TOWER_SUBROUTE'
+      )
+        return condition.op === 'eq' && externalFlagInputs.EP11.TOWER_SUBROUTE.includes(condition.value!);
       return (
         'path' in condition &&
         condition.path === 'politicalRoute' &&
@@ -239,6 +246,7 @@ export function independentChapters(story: Story): Set<string> {
           [
             'TOWER_DELAY_SOURCE',
             'TOWER_DELAY_SECURED',
+            'TOWER_SUBROUTE',
             'SHALIA_SACRIFICE',
             'OLIVIA_CAPTURED',
             'DEATH_END_REASON',
@@ -363,7 +371,16 @@ export function independentChapters(story: Story): Set<string> {
                 (s.id.startsWith('EP10_CHARIOT_ACT03_') && s.entryTarot === 'CHARIOT') ||
                 (s.id.startsWith('EP10_TOWER_ACT03_') && s.entryTarot === 'TOWER') ||
                 s.id.startsWith('EP10_' + s.entryTarot + '_ACT04_') ||
-                s.id.startsWith('EP10_' + s.entryTarot + '_ACT05_')))) &&
+                s.id.startsWith('EP10_' + s.entryTarot + '_ACT05_'))) ||
+            (chapter.id === 'EP11' &&
+              s.id.startsWith('EP11_' + s.entryTarot + '_') &&
+              s.availableWhen &&
+              'path' in s.availableWhen &&
+              permittedEntry(s.availableWhen) &&
+              (s.entryTarot === 'TOWER'
+                ? s.availableWhen.path === 'flags.TOWER_SUBROUTE'
+                : s.availableWhen.path === 'politicalRoute' &&
+                  s.availableWhen.value === (s.entryTarot === 'STAR' ? 'SACRED' : 'WORLD')))) &&
           (!s.entryClearSnapshot ||
             (chapter.id === 'EP10' &&
               ((s.id.startsWith('EP10_STAR_ACT03_') &&
@@ -573,6 +590,8 @@ export function independentEntryStates(story: Story, chapter: string) {
                     });
                     state.politicalRoute = entryRoute;
                     state.campaign!.politicalRoute = entryRoute;
+                    if (chapter === 'EP11' && scene.entryTarot)
+                      state.tarotRoute = state.campaign!.tarotRoute = scene.entryTarot;
                     state.campaign!.politicalPoints = points;
                     state.campaign!.unrest = unrest;
                     Object.assign(state.flags, flags);
@@ -616,15 +635,32 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
       continue;
     const target = story.scenes[end.nextSceneId];
     const condition = target.availableWhen;
-    const route = ['EP10', 'EP_INTERLUDE_EAST_ALARM'].includes(end.nextChapterId)
-      ? /_W(?:_|$)/.test(from.id)
-        ? 'WORLD'
-        : 'SACRED'
-      : condition && 'value' in condition
-        ? condition.value
-        : 'NONE';
+    const towerEntry = target.chapter === 'EP11' && target.entryTarot === 'TOWER';
+    const route = towerEntry
+      ? 'NONE'
+      : ['EP10', 'EP_INTERLUDE_EAST_ALARM'].includes(end.nextChapterId)
+        ? /_W(?:_|$)/.test(from.id)
+          ? 'WORLD'
+          : 'SACRED'
+        : condition && 'value' in condition
+          ? condition.value
+          : 'NONE';
     if (!['SACRED', 'WORLD', 'NONE'].includes(String(route)))
       throw Error('Unsupported independent entry');
+    // Use both known arrival records for the airship, which offers two destinations.
+    const towerFlags: GameState['flags'][] = end.nextVariants?.length && towerEntry
+      ? ['KABAGANDE', 'KALADIN_DROG'].map((value) => ({
+          EP10_TOWER_ACT04_ESCAPE_DEST: value,
+        }))
+      : [{}];
+    const entryCases = towerEntry
+      ? (['SACRED', 'WORLD'] as const).flatMap((origin) =>
+          towerFlags.map((flags) => ({ origin, flags }))
+        )
+      : (target.chapter === 'EP11' ? [{}] : flagInputStates(end.nextChapterId)).map((flags) => ({
+          origin: route as GameState['politicalRoute'],
+          flags,
+        }));
     const entry = story.manifest.chapters.find((c) => c.id === end.nextChapterId);
     const interlude = entry?.interludeAfter;
     for (let unrest = 0; unrest <= 100; unrest++) {
@@ -633,7 +669,7 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
         errors.push(`Unresolved independent entry fee: ${from.id}`);
         continue;
       }
-      for (const entryFlags of flagInputStates(end.nextChapterId))
+      for (const { origin, flags: entryFlags } of entryCases)
         for (const shalia of ['EP10', 'EP_INTERLUDE_EAST_ALARM'].includes(end.nextChapterId)
           ? [0, 1]
           : [undefined])
@@ -642,7 +678,7 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
               ...story,
               manifest: { ...story.manifest, start: from.id },
             });
-            state.politicalRoute = route as 'SACRED' | 'WORLD' | 'NONE';
+            state.politicalRoute = origin;
             Object.assign(state.flags, entryFlags);
             if (shalia !== undefined) state.clear.shalia = shalia;
             if (
@@ -652,6 +688,8 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
             )
               continue;
             state.campaign!.politicalRoute = state.politicalRoute;
+            if (end.nextChapterId === 'EP11' && from.entryTarot)
+              state.tarotRoute = state.campaign!.tarotRoute = from.entryTarot;
             state.campaign!.politicalPoints = points;
             state.campaign!.unrest = unrest;
             state.currentSegmentIndex = visibleSegments(story, state).length - 1;

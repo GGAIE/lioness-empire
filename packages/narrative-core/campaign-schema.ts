@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { POLITICAL_POINTS_MAX } from './resource-limits';
 
 const ChapterId = z.string().regex(/^(PROLOGUE|EP(0[1-9]|1[0-2]))$/);
 const SourceFile = z.string().regex(/^planning\/[A-Za-z0-9_.-]+\.md$/);
@@ -102,8 +103,8 @@ export const CampaignPlanSchema = z
         resource: z
           .object({
             definition: z.string(),
-            initial: z.number().int().min(0).nullable(),
-            maximum: z.null(),
+            initial: z.number().int().min(0).max(POLITICAL_POINTS_MAX).nullable(),
+            maximum: z.literal(POLITICAL_POINTS_MAX),
             insufficient: z.literal('UNRESOLVED'),
             zeroOutcome: z.literal('UNRESOLVED'),
             bands: z.array(
@@ -183,7 +184,7 @@ export const CampaignStateSchema = z
     chapter: ChapterId.nullable(),
     act: z.number().int().min(1).max(5),
     completedChapters: z.array(ChapterId),
-    politicalPoints: z.number().int().min(0).nullable(),
+    politicalPoints: z.number().int().min(0).max(POLITICAL_POINTS_MAX).nullable(),
     unrest: z.number().int().min(0).max(100).nullable(),
     politicalRoute: z.enum(['NONE', 'SACRED', 'WORLD']),
     tarotRoute: z.enum(['NONE', 'STAR', 'CHARIOT', 'TOWER']),

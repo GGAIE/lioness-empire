@@ -1,3 +1,4 @@
+import { POLITICAL_POINTS_MAX } from '../../../../packages/narrative-core/resource-limits';
 import type {
   CampaignPlan,
   CampaignState,
@@ -7,10 +8,14 @@ export function ResourceHud({
   state,
   plan,
   unlocked = false,
+  eventTotal,
+  onViewEvents,
 }: {
   state: CampaignState | null;
   plan?: CampaignPlan;
   unlocked?: boolean;
+  eventTotal?: number;
+  onViewEvents?: () => void;
 }) {
   const points = state?.politicalPoints ?? null,
     unrest = state?.unrest ?? null;
@@ -41,7 +46,10 @@ export function ResourceHud({
       </div>
       <div className="resource-hud-stat">
         <span>政治點數</span>
-        <strong data-testid="political-points">{points ?? '待設定'}</strong>
+        <strong>
+          <span data-testid="political-points">{points ?? '待設定'}</span>
+          {points !== null && <small className="resource-limit"> / {POLITICAL_POINTS_MAX}</small>}
+        </strong>
       </div>
       <div className="resource-hud-stat">
         <span>動盪值</span>
@@ -55,6 +63,17 @@ export function ResourceHud({
             : next === 'EP12'
               ? 'EP12 結算規則待確認'
               : '依固定劇情選項更新'}
+        {onViewEvents && eventTotal !== undefined && (
+          <button
+            className="event-progress-trigger"
+            type="button"
+            onClick={onViewEvents}
+            aria-label="查看重要角色事件"
+          >
+            角色事件 <b data-testid="event-summary-count">{eventTotal}</b> 件{' '}
+            <span aria-hidden="true">↗</span>
+          </button>
+        )}
       </div>
     </section>
   );

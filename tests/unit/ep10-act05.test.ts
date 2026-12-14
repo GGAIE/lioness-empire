@@ -64,7 +64,7 @@ function play(start: GameState, pick = 'A') {
   }
   throw Error('loop');
 }
-it('Chariot fifth act keeps earlier receipts, pays fixed reward once, leaves act six pending', () => {
+it('Chariot fifth act keeps earlier receipts, pays the fixed reward once and leads into EP11', () => {
   for (const pick of ['A', 'B', 'C']) {
     const old = base('WORLD');
     old.tarotRoute = old.campaign!.tarotRoute = 'CHARIOT';
@@ -86,7 +86,8 @@ it('Chariot fifth act keeps earlier receipts, pays fixed reward once, leaves act
     expect(r.s.campaign!.unrest).toBe(35);
     expect(r.s.flags.CHURCH_PUBLIC_SUPPORT_OLIVIA).toBe(true);
     expect(r.s.flags.CHARIOT_EP10_REWARD_PAID).toBe(true);
-    expect(story.scenes[r.s.currentSceneId].completion!.scope).toBe('ACT');
+    expect(story.scenes[r.s.currentSceneId].completion!.scope).toBe('CHAPTER');
+    expect(completionTarget(story, r.s)).toBe('EP11_CHARIOT_ACT01_SC01');
     const replay = play(positionAtScene(story, r.s, start.currentSceneId), pick);
     expect(replay.s.campaign!.politicalPoints).toBe(260);
     expect(replay.s.flags).toEqual(r.s.flags);
@@ -185,7 +186,13 @@ it('Tower follows historical A/B receipts, including distinct B worldlines and a
         const r = play(start, high ? 'A' : 'B');
         r.art.forEach((x) => art.add(x));
         expect(r.art.size).toBe(branch === 'A' ? 6 : origin === 'SACRED' ? 7 : 8);
-        expect(r.s.flags).toEqual(start.flags);
+        const subroute = branch === 'B' ? 'OTTERDAM' : high ? 'KABAGANGDE' : 'KALADIN_DROG';
+        expect(r.s.flags).toEqual({ ...start.flags, TOWER_SUBROUTE: subroute });
+        expect(completionTarget(story, r.s)).toBe(
+          branch === 'B'
+            ? 'EP11_TOWER_A_ACT01_SC01'
+            : high ? 'EP11_TOWER_B_ACT01_SC01' : 'EP11_TOWER_C_ACT01_SC01'
+        );
         expect(r.s.clear).toEqual(start.clear);
         expect(r.s.campaign!.politicalPoints).toBe(100);
         expect(story.scenes[r.s.currentSceneId].completion!.scope).toBe('CHAPTER');

@@ -79,6 +79,11 @@ export function sceneActTitle(scene: Scene, politicalRoute: string) {
   return actTitle(scene.chapter, scene.act, tarot ? readingRouteForTarot(tarot) : politicalRoute);
 }
 export function sceneInCampaignEdition(story: Story, state: GameState, scene: Scene): boolean {
+  if (scene.chapter === 'EP11') {
+    const authored = sceneTarotRoute(scene);
+    if (state.tarotRoute !== 'NONE') return !authored || authored === state.tarotRoute;
+    return !authored || state.politicalRoute === readingRouteForTarot(authored);
+  }
   if (scene.chapter !== 'EP10') return true;
   const tower = story.scenes.EP10_TOWER_ACT01_COMMON_SC01;
   const isTower = !!tower?.availableWhen && evaluate(state, tower.availableWhen);
@@ -260,6 +265,7 @@ export function navigableScenes(
           a.sections
             .filter(
               (s) =>
+                c.id !== 'EP12' &&
                 chapterEntryAllowed(story, state, c.id, true) &&
                 (!story.scenes[s.id].availableWhen ||
                   evaluate(state, story.scenes[s.id].availableWhen!))
@@ -274,6 +280,7 @@ export function navigableScenes(
     if (
       !scene ||
       scene.status === 'DEMO_ONLY' ||
+      scene.chapter === 'EP12' ||
       reached.has(id) ||
       !sceneInCampaignEdition(story, state, scene) ||
       (scene.availableWhen && !evaluate(state, scene.availableWhen))

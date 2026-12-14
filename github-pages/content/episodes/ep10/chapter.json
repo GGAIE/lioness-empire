@@ -31615,9 +31615,8 @@
         "TOWER_DELAY_SOURCE": "NONE",
         "TOWER_DELAY_SECURED": false,
         "SHALIA_SACRIFICE": false,
-        "DEATH_END_REASON": "NO_INTERCEPTOR",
-        "OLIVIA_CAPTURED": true,
-        "EP10_TOWER_ACT02_XIII_COMMITTED": true
+        "OLIVIA_CAPTURED": false,
+        "TOWER_SUBROUTE": "FEIERSTONE"
       },
       "availableWhen": {
         "all": [
@@ -31704,9 +31703,18 @@
         ]
       },
       "entryTarot": "TOWER",
+      "requirePositivePoliticalPoints": true,
       "towerAct02Branch": "C",
       "directoryVisibleWhenLocked": true,
-      "specialEnding": "ARCANA_13",
+      "completion": {
+        "title": "第十章完 · The Last Stand",
+        "nextChapterId": "EP11",
+        "policy": "NO_SCORING",
+        "scope": "CHAPTER",
+        "nextSceneId": "EP11_TOWER_D_ACT01_SC01",
+        "nextLabel": "第十一章 · 第一幕〈The Great Escape〉",
+        "continueLabel": "進入第十一章"
+      },
       "source": "sources/ep10/act02/tower/01_FULL_SCRIPT_ZH.md",
       "version": "1.0.0",
       "planNodeId": "EP10_ACT02",
@@ -76200,11 +76208,13 @@
       "requirePositivePoliticalPoints": true,
       "directoryVisibleWhenLocked": true,
       "completion": {
-        "title": "第五幕完 · The Descendants",
-        "nextChapterId": "EP10",
+        "title": "第十章完 · The Descendants",
+        "nextChapterId": "EP11",
         "policy": "NO_SCORING",
-        "scope": "ACT",
-        "pendingLabel": "第六幕 · 瓦肯家族的黃昏 · 敬請期待"
+        "scope": "CHAPTER",
+        "nextSceneId": "EP11_CHARIOT_ACT01_SC01",
+        "nextLabel": "第十一章 · 第一幕〈A Few Good Men〉",
+        "continueLabel": "進入第十一章"
       },
       "source": "sources/ep10/act05/chariot/01_FULL_SCRIPT.md",
       "version": "1.0.0",
@@ -89974,7 +89984,9 @@
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
         "scope": "CHAPTER",
-        "pendingLabel": "第十一章 · 敬請期待"
+        "nextSceneId": "EP11_STAR_ACT01_SC01",
+        "nextLabel": "第十一章 · 第一幕〈About Time〉",
+        "continueLabel": "進入第十一章"
       },
       "source": "sources/ep10/act05/star/01_FULL_SCRIPT.md",
       "version": "1.0.0",
@@ -91088,12 +91100,54 @@
       "entryTarot": "TOWER",
       "requirePositivePoliticalPoints": true,
       "directoryVisibleWhenLocked": true,
+      "settlements": [
+        {
+          "when": {
+            "path": "flags.EP10_TOWER_ACT04_ESCAPE_DEST",
+            "op": "eq",
+            "value": "KABAGANDE"
+          },
+          "effects": [
+            {
+              "type": "flag",
+              "key": "TOWER_SUBROUTE",
+              "value": "KABAGANGDE"
+            }
+          ]
+        },
+        {
+          "when": {
+            "path": "flags.EP10_TOWER_ACT04_ESCAPE_DEST",
+            "op": "eq",
+            "value": "KALADIN_DROG"
+          },
+          "effects": [
+            {
+              "type": "flag",
+              "key": "TOWER_SUBROUTE",
+              "value": "KALADIN_DROG"
+            }
+          ]
+        }
+      ],
       "completion": {
         "title": "第十章完 · The Road",
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
         "scope": "CHAPTER",
-        "pendingLabel": "第十一章 · 敬請期待"
+        "nextSceneId": "EP11_TOWER_B_ACT01_SC01",
+        "nextVariants": [
+          {
+            "when": {
+              "path": "flags.TOWER_SUBROUTE",
+              "op": "eq",
+              "value": "KALADIN_DROG"
+            },
+            "next": "EP11_TOWER_C_ACT01_SC01"
+          }
+        ],
+        "nextLabel": "第十一章 · 第一幕〈The Great Escape〉",
+        "continueLabel": "進入第十一章"
       },
       "source": "sources/ep10/act05/tower/01_FULL_SCRIPT_ZH.md",
       "version": "1.0.0",
@@ -92421,6 +92475,9 @@
       "status": "DRAFT",
       "playback": "READER",
       "scoring": "NONE",
+      "completionFlags": {
+        "TOWER_SUBROUTE": "OTTERDAM"
+      },
       "availableWhen": {
         "all": [
           {
@@ -92503,7 +92560,9 @@
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
         "scope": "CHAPTER",
-        "pendingLabel": "第十一章 · 敬請期待"
+        "nextSceneId": "EP11_TOWER_A_ACT01_SC01",
+        "nextLabel": "第十一章 · 第一幕〈The Great Escape〉",
+        "continueLabel": "進入第十一章"
       },
       "source": "sources/ep10/act05/tower/01_FULL_SCRIPT_ZH.md",
       "version": "1.0.0",

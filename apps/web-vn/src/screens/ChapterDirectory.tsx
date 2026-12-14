@@ -29,6 +29,7 @@ export function ChapterDirectory({
   onAct03Preview,
   onAct04Preview,
   onAct05Preview,
+  onEp11TowerPreview,
 }: {
   story: Story;
   meta: Meta;
@@ -41,6 +42,7 @@ export function ChapterDirectory({
   onExitReading: () => void;
   onRead: (id: string, current: boolean, route?: ReadingRoute) => void;
   onRandomPreview?: (id: string) => void;
+  onEp11TowerPreview?: (branch: 'A' | 'B' | 'C' | 'D', origin: 'SACRED' | 'WORLD') => void;
   onTowerPreview?: (branch: 'A' | 'B' | 'C') => void;
   onAct03Preview?: (branch: 'STAR_SEAL' | 'STAR_NO_SEAL' | 'TOWER_A' | 'TOWER_B') => void;
   onAct04Preview?: (
@@ -209,6 +211,16 @@ export function ChapterDirectory({
             高塔線 · 藏身處／艾莉西亞
           </button>
           <button onClick={() => onAct05Preview?.('TOWER_B_WORLD')}>高塔線 · 藏身處／艾拉</button>
+        </details>
+      )}
+      {unlocked && story.scenes.EP11_TOWER_A_ACT01_SC01 && (
+        <details className="directory-chapter">
+          <summary>第十一章第一幕 · 高塔線試閱</summary>
+          <button onClick={() => onEp11TowerPreview?.('A', 'SACRED')}>奧特丹／艾莉西亞</button>
+          <button onClick={() => onEp11TowerPreview?.('A', 'WORLD')}>奧特丹／艾拉</button>
+          <button onClick={() => onEp11TowerPreview?.('B', 'SACRED')}>卡巴剛得</button>
+          <button onClick={() => onEp11TowerPreview?.('C', 'SACRED')}>卡拉丁・德羅格</button>
+          <button onClick={() => onEp11TowerPreview?.('D', 'SACRED')}>啡爾斯敦</button>
         </details>
       )}
       {unlocked && story.manifest.randomActs?.length ? (
