@@ -83,8 +83,8 @@ test('ACT II reads all twenty CGs, pauses at the real choice, restores both side
   expect(images).toBe(20);
   expect(paragraphs).toBe(161);
   const finish = page.getByRole('region', { name: '章節完成' });
-  await expect(finish).toContainText('第二幕完 · The Farewell');
-  await expect(finish).toContainText('ACT III〈The Fog of War〉');
+  await expect(finish).toContainText('第二幕完 · 未說完的告別');
+  await expect(finish).toContainText('ACT III〈戰報裡的霧〉');
   await expect(finish).toContainText('整章尚未結算');
   await expect(page.locator('.shell>.resource-hud').getByTestId('political-points')).toHaveText(
     '50'

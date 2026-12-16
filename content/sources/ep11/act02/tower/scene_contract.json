@@ -1,0 +1,452 @@
+{
+  "package": "Lioness_Empire_EP11_Tower_ACT02_Full_Startup_v1.0",
+  "episode": "EP11",
+  "route": "TOWER",
+  "act": "ACT02",
+  "entry": {
+    "reuse_ACT01_resolved_subroute": true,
+    "subroutes": {
+      "A": "OTTERDAM",
+      "B": "KABAGANGDE",
+      "C": "KALADIN_DROG",
+      "D": "FEIERSTONE"
+    },
+    "no_recompute": true
+  },
+  "scenes": [
+    {
+      "scene_id": "EP11_TOWER_A_ACT02_SC01",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "久違的議事桌",
+      "location_zh": "奧特丹臨時議事室，上午",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT02_SC01_CG01",
+        "EP11_TOWER_A_ACT02_SC01_CG02"
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT02_SC02",
+      "handoff_target": null,
+      "result_zh": "各方開始正式交換戰報，尚未承諾復國。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT02_SC02",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "令人絕望的戰報",
+      "location_zh": "奧特丹議事室，稍後",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT02_SC02_CG01",
+        "EP11_TOWER_A_ACT02_SC02_CG02"
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT02_SC03",
+      "handoff_target": null,
+      "result_zh": "確認中央體系已崩潰，王都不可循正常政治手段挽救；不確認全體王室生死。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT02_SC03",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "已經不需要蓋章了",
+      "location_zh": "會議休息時間，走廊與側桌",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT02_SC03_CG01",
+        "EP11_TOWER_A_ACT02_SC03_CG02"
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT02_SC04",
+      "handoff_target": null,
+      "result_zh": "跨領地協議已在地方自行運作；無額外政治點數或選項。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT02_SC04",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "領主們的真正目的",
+      "location_zh": "議事室，午後",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT02_SC04_CG01",
+        "EP11_TOWER_A_ACT02_SC04_CG02"
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT02_SC05",
+      "handoff_target": null,
+      "result_zh": "領主會議的真正目標為共同危機處理；不成立復國政府。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT02_SC05",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "無法挽救的王都",
+      "location_zh": "議事室，傍晚",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT02_SC05_CG01",
+        "EP11_TOWER_A_ACT02_SC05_CG02"
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_A_ACT03 (future binding required)",
+      "result_zh": "戰略魔法僅提案，未表決、未授權、未施放；接 ACT03。",
+      "effects": [],
+      "local_handoff_marker_proposal": "TOWER_A_ACT02_STRATEGIC_MAGIC_DISCUSSION"
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT02_SC01",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "來自各地的旗幟",
+      "location_zh": "卡巴剛德第六團駐地，上午",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT02_SC01_CG01",
+        "EP11_TOWER_B_ACT02_SC01_CG02"
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT02_SC02",
+      "handoff_target": null,
+      "result_zh": "與會者到齊；其他領主由已登場且存活名單綁定。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT02_SC02",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "缺席的第三騎士團",
+      "location_zh": "第六團議事廳，上午",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT02_SC02_CG01",
+        "EP11_TOWER_B_ACT02_SC02_CG02"
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT02_SC03",
+      "handoff_target": null,
+      "result_zh": "B 線固定確認莎莉亞死亡；不重演 EP10 攔截死亡，不套用至 A/C/D。",
+      "effects": [],
+      "local_handoff_marker_proposal": null,
+      "conditional_text": {
+        "source": "existing EP10 Shalia interception history; bind actual engine flag, do not infer from CLEAR",
+        "cases": [
+          "SHALIA_INTERCEPT_ALREADY_DEPICTED",
+          "SHALIA_NO_INTERCEPT"
+        ],
+        "unknown": "SOURCE_REQUIRED: stop branch binding until verified",
+        "common_result": "Shalia confirmed dead only in B; do not replay death"
+      }
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT02_SC03",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "第三騎士團最後的旗幟",
+      "location_zh": "第六團駐地醫療區，短暫休會",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT02_SC03_CG01",
+        "EP11_TOWER_B_ACT02_SC03_CG02"
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT02_SC04",
+      "handoff_target": null,
+      "result_zh": "倖存者安置治療，旗幟保留；不授予新編制、數值或具名角色。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT02_SC04",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "我們還剩下多少力量？",
+      "location_zh": "議事廳，午後",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT02_SC04_CG01",
+        "EP11_TOWER_B_ACT02_SC04_CG02"
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT02_SC05",
+      "handoff_target": null,
+      "result_zh": "確認地方軍力尚存；詳細四面合擊方案留 ACT03。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT02_SC05",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "再次成為共主",
+      "location_zh": "議事廳，傍晚",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT02_SC05_CG01",
+        "EP11_TOWER_B_ACT02_SC05_CG02"
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_B_ACT03 (future binding required)",
+      "result_zh": "共主與共同指揮基礎成立；未反攻、未加冕，接 ACT03。",
+      "effects": [],
+      "local_handoff_marker_proposal": "TOWER_B_ACT02_COMMON_COMMAND"
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT02_SC01",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "前往卡巴剛德",
+      "location_zh": "卡拉丁・德羅格至卡巴剛德，翌日",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT02_SC01_CG01",
+        "EP11_TOWER_C_ACT02_SC01_CG02"
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT02_SC02",
+      "handoff_target": null,
+      "result_zh": "抵達卡巴剛德，交通方式未鎖定；仍未證實艾琳達正式立場。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT02_SC02",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "妳聽誰說的？",
+      "location_zh": "卡巴剛德第六團辦公室",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT02_SC02_CG01",
+        "EP11_TOWER_C_ACT02_SC02_CG02"
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT02_SC03",
+      "handoff_target": null,
+      "result_zh": "確認卡巴剛德未獨立；不推斷其他領地皆未獨立。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT02_SC03",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "我們現在是哪裡人？",
+      "location_zh": "卡巴剛德難民登記處",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT02_SC03_CG01",
+        "EP11_TOWER_C_ACT02_SC03_CG02"
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT02_SC04",
+      "handoff_target": null,
+      "result_zh": "先行安置並保留身分紀錄，未創設新國籍制度或確定國界。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT02_SC04",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "領主必須承擔的責任",
+      "location_zh": "第六團指揮室，午後",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT02_SC04_CG01",
+        "EP11_TOWER_C_ACT02_SC04_CG02"
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT02_SC05",
+      "handoff_target": null,
+      "result_zh": "防禦優先；艾琳達仍承認安度因，不等同背叛或承諾全面反攻。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT02_SC05",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "至少守住南方",
+      "location_zh": "第六團指揮室，傍晚",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT02_SC05_CG01",
+        "EP11_TOWER_C_ACT02_SC05_CG02"
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_C_ACT03 (future binding required)",
+      "result_zh": "地脈封鎖僅研究方向，未施術、未確認安全或正式偏安政權；接 ACT03。",
+      "effects": [],
+      "local_handoff_marker_proposal": "TOWER_C_ACT02_RIFT_RESEARCH"
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT02_SC01",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "前往火風議會",
+      "location_zh": "啡爾斯敦街道與火風議會入口",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT02_SC01_CG01",
+        "EP11_TOWER_D_ACT02_SC01_CG02"
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT02_SC02",
+      "handoff_target": null,
+      "result_zh": "火風議會首次正式入場；獨立機構，不確立組織沿革或公權力。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT02_SC02",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "你們平常都這樣嗎？",
+      "location_zh": "火風議會研究區，會議前",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT02_SC02_CG01",
+        "EP11_TOWER_D_ACT02_SC02_CG02"
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT02_SC03",
+      "handoff_target": null,
+      "result_zh": "短暫研究插曲後進正式會議；不表示已放棄復國，實驗無長期世界觀效果。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT02_SC03",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "三位大魔法師",
+      "location_zh": "火風議會議事廳",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT02_SC03_CG01",
+        "EP11_TOWER_D_ACT02_SC03_CG02"
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT02_SC04",
+      "handoff_target": null,
+      "result_zh": "確認存在理論介入可能性；不等於火風議會正式承諾或具備已驗證施術能力。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT02_SC04",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "兩百年前的慘勝",
+      "location_zh": "艾莉口述歷史／約兩百年前",
+      "pov": "OLIVIA_FRAME_HISTORICAL_INSERT",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT02_SC04_CG01",
+        "EP11_TOWER_D_ACT02_SC04_CG02",
+        "EP11_TOWER_D_ACT02_SC04_CG03"
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT02_SC05",
+      "handoff_target": null,
+      "result_zh": "歷史敘事完成；路那外觀、魔法名、與艾莉關係及精確史年皆未定。",
+      "effects": [],
+      "local_handoff_marker_proposal": null
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT02_SC05",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "三位大魔法師的建議",
+      "location_zh": "火風議會議事廳，接續會議",
+      "pov": "OLIVIA",
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT02_SC05_CG01",
+        "EP11_TOWER_D_ACT02_SC05_CG02",
+        "EP11_TOWER_D_ACT02_SC05_CG03"
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_D_ACT03 (future binding required)",
+      "result_zh": "保留三種建議與奧莉維亞未決狀態；不回歸日常、不寫結局、不揭露 ACT05 真相，接 ACT03。",
+      "effects": [],
+      "local_handoff_marker_proposal": "TOWER_D_ACT02_COUNCIL_ADVICE_PENDING"
+    }
+  ],
+  "numeric_changes": null,
+  "ending_resolution": false,
+  "status": "DRAFT_FOR_IMPLEMENTATION"
+}

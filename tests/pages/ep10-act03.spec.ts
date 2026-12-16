@@ -40,7 +40,7 @@ test('ACT03 three-way packaged edition: approved points, CGs and persistent thre
   await importPlayerState(page, s);
   await page.getByRole('button', { name: '進入第三幕 →', exact: true }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP10_CHARIOT_ACT03_SC01');
-  await expect(frame.locator('.scene-act-title')).toContainText('The Godfather');
+  await expect(frame.locator('.scene-act-title')).toContainText('無法拒絕的價碼');
   await expect(frame.locator('.scene-heading [data-tarot-route=CHARIOT]')).toHaveText('戰車線');
   await page.getByRole('button', { name: '章節', exact: true }).click();
   const normalEP10 = page.locator('[data-chapter-id=EP10]');
@@ -65,7 +65,7 @@ test('ACT03 three-way packaged edition: approved points, CGs and persistent thre
   s = positionAtScene(story, s, 'EP10_STAR_ACT03_SC03B');
   s.currentSegmentIndex = visibleSegments(story, s).length - 1;
   await importPlayerState(page, s);
-  await expect(frame.locator('.scene-act-title')).toContainText('The Negotiator');
+  await expect(frame.locator('.scene-act-title')).toContainText('主談者手中的名單');
   await expect(frame.locator('.scene-heading [data-tarot-route=STAR]')).toHaveText('星星線');
   await page.getByRole('button', { name: story.scenes[s.currentSceneId].choices[0].text }).click();
   await expect(points).toHaveText('50');
@@ -88,7 +88,7 @@ test('ACT03 three-way packaged edition: approved points, CGs and persistent thre
     await importPlayerState(page, s);
     await page.getByRole('button', { name: '繼續 →', exact: true }).click();
     await expect(frame).toHaveAttribute('data-scene-id', 'EP10_TOWER_ACT03_' + branch + '_SC04');
-    await expect(frame.locator('.scene-act-title')).toContainText('Downfall');
+    await expect(frame.locator('.scene-act-title')).toContainText('王都沉落前夕');
     await expect(frame.locator('.scene-heading [data-tarot-route=TOWER]')).toHaveText('高塔線');
     await expect(cg).toHaveAttribute(
       'src',
@@ -140,9 +140,9 @@ test('third-act historical previews appear only in free reading and route sessio
   const ep10 = page.locator('[data-chapter-id=EP10]');
   await expect(ep10.locator('.directory-tarot-routes')).toHaveText(/高塔線.*戰車線.*星星線/);
   await page.getByRole('button', { name: '展開全部', exact: true }).click();
-  await expect(ep10.getByRole('heading', { name: /星星線 · The Negotiator/ })).toBeVisible();
-  await expect(ep10.getByRole('heading', { name: /戰車線 · The Godfather/ })).toBeVisible();
-  await expect(ep10.getByRole('heading', { name: /高塔線 · Downfall/ })).toBeVisible();
+  await expect(ep10.getByRole('heading', { name: /星星線 · 主談者手中的名單/ })).toBeVisible();
+  await expect(ep10.getByRole('heading', { name: /戰車線 · 無法拒絕的價碼/ })).toBeVisible();
+  await expect(ep10.getByRole('heading', { name: /高塔線 · 王都沉落前夕/ })).toBeVisible();
   await page.getByText('第十章第三幕 · 分歧試閱', { exact: true }).click();
   await page.getByRole('button', { name: '高塔線 · 艾琳達 CLEAR 5', exact: true }).click();
   await expect(page.locator('.game-frame')).toHaveAttribute(

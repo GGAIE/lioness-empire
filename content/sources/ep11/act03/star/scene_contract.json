@@ -1,0 +1,571 @@
+{
+  "schema": "draft_handoff_v1",
+  "episode": "EP11",
+  "route": "STAR",
+  "act": "ACT03",
+  "status": "DRAFT_REVIEW",
+  "choice_owner": null,
+  "choices": [],
+  "effects": [],
+  "next_act": "EP11_STAR_ACT04",
+  "branch_contract": "dialogue_blocks are ordered AFTER text; never alter segment/CG order; selectors are semantic, not production keys; mapping required before integration",
+  "scenes": [
+    {
+      "scene_id": "EP11_STAR_ACT03_SC01",
+      "title": "陛下的婚事",
+      "pov": "OLIVIA",
+      "choices": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT03_SC01_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC01_CG01.png",
+          "title": "回到王城",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Wide establishing shot of the familiar royal administrative study in morning light; Olivia just returned to her desk, Finley near a modest stack of official papers; calm everyday atmosphere, no crown.",
+          "text": [
+            "回到王城後，奧莉維亞很快就發現，聖安奴的那幾天大概是她近期最後一次休假了。",
+            "奧莉維亞：「我才回來耶，這些不能晚一點再送嗎？」",
+            "芬利：「這已經是比較不急的那一批了。」",
+            "奧莉維亞：「……那我不問其他的了。」",
+            "走廊上又傳來一陣交談聲。"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC01_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC01_CG02.png",
+          "title": "不知情的當事人",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium two-shot across the same desk, Olivia glancing toward the corridor and then toward Finley, Finley sorting correspondence with composed neutral expression, subtle everyday comedy.",
+          "text": [
+            "奧莉維亞：「欸，芬利，我剛才在走廊上聽到有人在談我的婚事。」",
+            "芬利：「嗯，最近是挺熱鬧的。」",
+            "奧莉維亞：「所以真的有人要找我相親？」",
+            "芬利：「是啊。」",
+            "奧莉維亞：「那我怎麼一個都沒見到？」",
+            "芬利：「我全部回絕了。」",
+            "奧莉維亞：「……全部？」",
+            "芬利：「全部。」"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC01_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC01_CG03.png",
+          "title": "一疊回絕的信",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Over-the-shoulder view of a small stack of unopened and opened correspondence with non-readable abstract wax seals; Olivia examines the upper envelope while Finley stands beside the desk; hands anatomically correct; no legible writing.",
+          "text": [
+            "芬利從桌旁取出幾封信。",
+            "芬利：「如果您有興趣，也可以挑幾位出來。」",
+            "奧莉維亞：「不用、不用，我只是想知道……欸，這封是赫碧那邊的人？」",
+            "芬利：「算是她家族那邊的。」",
+            "奧莉維亞：「連她那邊都來湊熱鬧啊。」",
+            "芬利：「要我再回一封嗎？」",
+            "奧莉維亞：「不用，等她來的時候我自己跟她說。」"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC01_CG04",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC01_CG04.png",
+          "title": "公事歸公事",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium shot of Olivia placing personal correspondence beside but separate from official folders; Finley has the academy meeting documents ready; relaxed posture, no overt emotion.",
+          "text": [
+            "奧莉維亞：「等一下，赫碧今天是不是還要來？」",
+            "芬利：「對，學院那邊有些事要跟您談。」",
+            "奧莉維亞：「好。先把公事的資料拿給我吧。」",
+            "她將那幾封相親信放到一旁。"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT03_SC02"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT03_SC02",
+      "title": "婚事與公事",
+      "pov": "OLIVIA",
+      "choices": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT03_SC02_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC02_CG01.png",
+          "title": "學院代表來訪",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "赫碧"
+          ],
+          "shot": "Medium-wide three-person reception in the familiar palace meeting room; Hebe in her approved green-ivory botanical academy outfit, Olivia in ordinary royal civil attire, Finley beside documents; unobtrusive daylight.",
+          "text": [
+            "赫碧：「陛下，回到王城還習慣嗎？」",
+            "奧莉維亞：「還行，就是事情比我想像的多。」",
+            "赫碧：「呵呵，那我就盡量不耽誤您太久。」",
+            "奧莉維亞：「啊，妳先坐。有件事我想先跟妳說一下。」"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC02_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC02_CG02.png",
+          "title": "直接回絕",
+          "cast": [
+            "奧莉維亞",
+            "赫碧",
+            "芬利"
+          ],
+          "shot": "Conversational medium shot of Olivia and Hebe seated opposite each other with Finley subtly in frame, one sealed personal letter resting on table, polite familiar expressions, not a confrontation.",
+          "text": [
+            "奧莉維亞：「妳家族那邊，好像有人想安排我相親。」",
+            "赫碧：「啊……他們還真的把信送過來了啊。」",
+            "奧莉維亞：「我目前沒有相親的打算，妳那邊就幫我說一聲吧。」",
+            "赫碧：「好，我會轉告他們。」",
+            "奧莉維亞：「謝啦。芬利已經回絕過一次了，省得他們又寄來。」",
+            "赫碧：「呵呵，我明白了。」",
+            "奧莉維亞：「好，那我們談正事吧。」"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC02_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC02_CG03.png",
+          "title": "推薦名單",
+          "cast": [
+            "奧莉維亞",
+            "赫碧",
+            "芬利"
+          ],
+          "shot": "High three-quarter view of the same meeting table, separate academy recommendation folder and personal letter, the three adults discussing the official folder, all expressions composed.",
+          "text": [
+            "赫碧：「這是學院這次帶來的建議。幾個需要王室回覆的職務，資料也都在裡面。」",
+            "奧莉維亞：「嗯，這份跟剛才那件事是分開的吧？」",
+            "赫碧：「當然。家裡那些事，跟我今天的工作是兩回事。」",
+            "奧莉維亞：「那就好。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "block_id": "EP11_STAR_ACT03_SC02_CG03_POL",
+              "selector_scope": "academy_cooperation_and_actual_information_access",
+              "cases": {
+                "coordinated": [
+                  "赫碧：「先前談過的部分，我們依原來的安排辦。這幾個人選也附了各方的意見。」",
+                  "奧莉維亞：「嗯，我先看看。有需要的話再找妳談。」"
+                ],
+                "limited": [
+                  "赫碧：「有幾份資料還得等其他學派回覆。我先把目前能確認的部分送過來。」",
+                  "奧莉維亞：「好，沒談妥的就先別當成定案。」"
+                ],
+                "unresolved": [
+                  "赫碧：「有些人選還不能代表學院的共同意見。」",
+                  "奧莉維亞：「那就把不同意見一起送來，別急著定案。」"
+                ],
+                "restricted_bad": []
+              },
+              "unresolved_behavior": "use verified neutral fallback in review only; release mapping required",
+              "fallback": [
+                "赫碧：「這是目前可以送交王室的資料。」",
+                "奧莉維亞：「好，我收到了。」"
+              ]
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC02_CG04",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC02_CG04.png",
+          "title": "文件分開處理",
+          "cast": [
+            "奧莉維亞",
+            "赫碧",
+            "芬利"
+          ],
+          "shot": "Medium-wide shot in the same room, Hebe closing her academy folder as Olivia and Finley remain attentive, documents stay separated, neutral transition suitable for all dialogue paths.",
+          "text": [
+            "奧莉維亞：「剩下的事情就照原來的方式聯絡吧。」",
+            "赫碧：「好，那我先回去了。」",
+            "芬利：「學院的文書我會另外登記。」",
+            "奧莉維亞：「嗯，別把它們跟相親信混在一起就好。」"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT03_SC03"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT03_SC03",
+      "title": "王城裡的傳聞",
+      "pov": "OLIVIA",
+      "choices": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT03_SC03_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC03_CG01.png",
+          "title": "兩位熟人來訪",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "莎莉亞",
+            "塔馬拉"
+          ],
+          "shot": "Wide four-person shot of the royal study reception area later in the day, Shalia and Tamara visiting Olivia, Finley near table, all in approved day-duty outfits, casual but professional.",
+          "text": [
+            "午後，莎莉亞與塔馬拉來到王室的接待室。",
+            "莎莉亞：「欸，妳這幾天挺出名的耶。」",
+            "奧莉維亞：「妳最好是在說登基大典。」",
+            "塔馬拉：「不然還能是什麼？」",
+            "芬利：「恐怕不只一件事。」",
+            "奧莉維亞：「好啦，我知道了。妳們今天來是有什麼事？」"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC03_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC03_CG02.png",
+          "title": "莎莉亞的消息",
+          "cast": [
+            "奧莉維亞",
+            "莎莉亞"
+          ],
+          "shot": "Medium two-shot of Shalia and Olivia at the reception table, ordinary official papers, lightly conversational expressions suitable for public or private remarks; no exaggerated laughter.",
+          "text": [
+            "莎莉亞：「地方那邊有幾份文書，我順便帶過來了。」",
+            "奧莉維亞：「嗯，謝謝。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "block_id": "EP11_STAR_ACT03_SC03_CG02_POL",
+              "selector_scope": "shalia_information_access",
+              "cases": {
+                "full": [
+                  "莎莉亞：「幾家領主的回覆都附在後面，有意見的我也註記了。」",
+                  "奧莉維亞：「好，這樣我比較知道要先找誰談。」"
+                ],
+                "limited": [
+                  "莎莉亞：「還有幾家的回覆沒到，等齊了再補給妳。」",
+                  "奧莉維亞：「好。」"
+                ],
+                "restricted_bad": []
+              },
+              "unresolved_behavior": "use verified neutral fallback in review only; release mapping required",
+              "fallback": [
+                "莎莉亞：「這是目前收到的回覆。」"
+              ]
+            },
+            {
+              "type": "optional",
+              "block_id": "EP11_STAR_ACT03_SC03_CG02_SHALIA",
+              "condition": {
+                "progress_role": "shalia",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "莎莉亞：「話說回來，有幾家最近還跑去問其他領主，能不能幫忙牽線。」",
+                "奧莉維亞：「……我現在是在被拍賣嗎？」",
+                "莎莉亞：「妳現在可是王國裡最搶手的未婚女性耶。」",
+                "奧莉維亞：「妳還真的講得像在拍賣我。」",
+                "莎莉亞：「好啦，我也順便打聽了一下。他們除了婚事，還很關心新政府的任命。」",
+                "奧莉維亞：「嗯……這件事我會留意。」"
+              ],
+              "otherwise": []
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC03_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC03_CG03.png",
+          "title": "塔馬拉的提醒",
+          "cast": [
+            "奧莉維亞",
+            "塔馬拉"
+          ],
+          "shot": "Medium two-shot of Tamara and Olivia in the same reception area, duty papers on table, Tamara matter-of-fact and Olivia attentive; expressions fit optional jokes and official exchange.",
+          "text": [
+            "塔馬拉：「王城這邊的事情也整理在這裡了。」",
+            "奧莉維亞：「好，辛苦妳了。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "block_id": "EP11_STAR_ACT03_SC03_CG03_POL",
+              "selector_scope": "tamara_information_access",
+              "cases": {
+                "full": [
+                  "塔馬拉：「需要妳處理的我放前面，其他的還是照原本的安排。」",
+                  "奧莉維亞：「嗯，這樣就清楚多了。」"
+                ],
+                "limited": [
+                  "塔馬拉：「有幾件事情還需要確認，現在先送這些。」",
+                  "奧莉維亞：「好，剩下的等妳消息。」"
+                ],
+                "restricted_bad": []
+              },
+              "unresolved_behavior": "use verified neutral fallback in review only; release mapping required",
+              "fallback": [
+                "塔馬拉：「這些先交給妳。」"
+              ]
+            },
+            {
+              "type": "optional",
+              "block_id": "EP11_STAR_ACT03_SC03_CG03_TAMARA",
+              "condition": {
+                "progress_role": "tamara",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "塔馬拉：「另外，最近還有人想藉著遞請願書進來找妳。我那邊也擋了幾個。」",
+                "奧莉維亞：「芬利都擋成那樣了，還有人？」",
+                "塔馬拉：「妳要不要乾脆在門口貼張告示？」",
+                "奧莉維亞：「不要啦！那也太丟臉了吧。」",
+                "塔馬拉：「放心，正常的請願還是照常收。我們只是把那些想繞過程序的人請回去。」",
+                "奧莉維亞：「那就好，別為了這件事耽誤正事。」"
+              ],
+              "otherwise": []
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC03_CG04",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC03_CG04.png",
+          "title": "送走訪客",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "莎莉亞",
+            "塔馬拉"
+          ],
+          "shot": "Medium-wide farewell at the reception room doorway, Shalia and Tamara about to depart, Olivia and Finley beside the table, unforced warm professional mood.",
+          "text": [
+            "莎莉亞：「好啦，那我們先走了。」",
+            "塔馬拉：「有事再找我們。」",
+            "奧莉維亞：「好，改天再一起吃飯。」",
+            "芬利把桌上的文件收攏。"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT03_SC04"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT03_SC04",
+      "title": "遠方的來信",
+      "pov": "OLIVIA",
+      "choices": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT03_SC04_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC04_CG01.png",
+          "title": "卡巴剛得的文書",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium shot in the afternoon royal study, Finley delivers a sealed dispatch from the established northern command, Olivia at desk, no invented crest or legible text, grounded visual continuity.",
+          "text": [
+            "芬利：「卡巴剛得的文書也到了。」",
+            "奧莉維亞：「艾琳達那邊還好嗎？」",
+            "芬利：「這是今天送到的報告。」",
+            "奧莉維亞接過文書。"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "block_id": "EP11_STAR_ACT03_SC04_CG01_POL",
+              "selector_scope": "alinda_information_access",
+              "cases": {
+                "full": [
+                  "芬利：「幾項任命的進度也有附在裡面，後面的事還得由她自己處理。」",
+                  "奧莉維亞：「嗯，不急著催她。」"
+                ],
+                "limited": [
+                  "芬利：「目前能確認的就這幾項，其他還沒定。」",
+                  "奧莉維亞：「好，有消息再說。」"
+                ],
+                "restricted_bad": []
+              },
+              "unresolved_behavior": "use verified neutral fallback in review only; release mapping required",
+              "fallback": [
+                "芬利：「先收到這一份。」"
+              ]
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC04_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC04_CG02.png",
+          "title": "讀信",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Intimate but non-romantic over-the-shoulder view of Olivia reading a folded sheet, Finley in soft background, neutral slight warmth, only indistinct marks; same shot whether official dispatch or private note is read; no second letter visibly required.",
+          "text": [
+            "奧莉維亞翻過下一頁。"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "optional",
+              "block_id": "EP11_STAR_ACT03_SC04_CG02_ALINDA",
+              "condition": {
+                "progress_role": "alinda",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "艾琳達的私人附信：「王城最近的傳聞，利姆斯也跟我說過了。」",
+                "艾琳達的私人附信：「我這邊也有些人開始操心我的婚事。看來他們的事情還不夠多。」",
+                "艾琳達的私人附信：「如果有空的話，改天再聊吧。也請妳多保重。」",
+                "奧莉維亞：「呵呵，原來她那邊也一樣啊。」",
+                "芬利：「您似乎很高興有人跟您一樣倒楣。」",
+                "奧莉維亞：「這叫同病相憐。」"
+              ],
+              "otherwise": []
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC04_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC04_CG03.png",
+          "title": "回覆遠方",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Close medium desk shot of Olivia and Finley, folded dispatch on table beside an official reply folder; soft afternoon lighting, no identifiable handwriting; no visual implication of private letter or a specific inheritance outcome.",
+          "text": [
+            "奧莉維亞：「好，那這份回覆就照原本的方式送過去吧。」",
+            "芬利：「知道了。」",
+            "奧莉維亞：「她那邊的事情還很多，先讓她忙吧。」"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT03_SC05"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT03_SC05",
+      "title": "全部回絕",
+      "pov": "OLIVIA",
+      "choices": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT03_SC05_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC05_CG01.png",
+          "title": "最後一批公文",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium two-shot across Olivia’s desk at dusk, a modest pile of documents and an inkstand, neutral relaxed faces; no crown, no obvious triumph or despair, same frame for each government outcome.",
+          "text": [
+            "天色漸暗，桌上只剩最後幾份公文。 ",
+            "奧莉維亞：「今天還剩哪些？」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "block_id": "EP11_STAR_ACT03_SC05_CG01_POL",
+              "selector_scope": "ending_tone_preview",
+              "cases": {
+                "true": [
+                  "芬利：「今天要確認的都在這裡了。各方的回覆也附在後面。」",
+                  "奧莉維亞：「好，我再看一遍。沒問題就送出去。」"
+                ],
+                "good": [
+                  "芬利：「還有幾份需要您看過，其他的已經有人接手了。」",
+                  "奧莉維亞：「嗯，總算可以少忙一點了。」"
+                ],
+                "normal": [
+                  "芬利：「這幾份還得等其他人的回覆。」",
+                  "奧莉維亞：「那明天再繼續吧。」"
+                ],
+                "bad": [
+                  "芬利：「這幾份只差您的簽名。」",
+                  "奧莉維亞：「好，放這裡吧。」"
+                ]
+              },
+              "unresolved_behavior": "use verified neutral fallback in review only; release mapping required",
+              "fallback": [
+                "芬利：「剩下的是這幾份。」",
+                "奧莉維亞：「好。」"
+              ]
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC05_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC05_CG02.png",
+          "title": "婚事又被提起",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium conversational shot of Olivia and Finley beside the desk, both at ease but neither blushing nor making romantic gestures, hands occupied with ordinary office papers, suitable for both short common dialogue and extended humorous exchange.",
+          "text": [
+            "奧莉維亞：「唉，相親的事情應該不會再來了吧？」",
+            "芬利：「目前能回絕的都已經回絕了。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "optional",
+              "block_id": "EP11_STAR_ACT03_SC05_CG02_FINLEY",
+              "condition": {
+                "progress_role": "finley",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "奧莉維亞：「總不能每隔幾天就回絕一批人吧？」",
+                "芬利：「那也簡單啊，您乾脆對外宣稱要跟我結婚好了。」",
+                "奧莉維亞：「……蛤？」",
+                "芬利：「別忘了，我可是雙生龍喔。要跟您結婚也是可以的。」",
+                "奧莉維亞：「呵呵，好啊，那婚禮的事情就全部交給你安排囉？」",
+                "芬利：「……您還是繼續單身好了。」",
+                "奧莉維亞：「哈哈哈，你自己提的耶！」",
+                "芬利：「光是登基大典就已經夠麻煩了，我可不想再來一次。」"
+              ],
+              "otherwise": []
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT03_SC05_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT03_SC05_CG03.png",
+          "title": "結束一天",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Wide closing shot of the familiar royal study at evening, Olivia and Finley finishing routine paperwork, warm lamplight, quiet dignified atmosphere; no romantic pose, no crown, no indication of a specific ending.",
+          "text": [
+            "奧莉維亞：「好啦，以後這種相親的事情還是全部回絕吧。」",
+            "芬利：「遵命，陛下。」",
+            "奧莉維亞：「那今天可以下班了嗎？」",
+            "芬利：「可以了。」",
+            "奧莉維亞：「太好了。」",
+            "【FADE OUT】",
+            "【ACT03 END】"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": null
+    }
+  ]
+}

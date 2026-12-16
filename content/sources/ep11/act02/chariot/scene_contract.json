@@ -1,0 +1,124 @@
+{
+  "schema": "EP11_CHARIOT_ACT02_draft_contract_v1",
+  "status": "production_draft_not_runtime_verified",
+  "entry_from": "EP11_CHARIOT_ACT01_SC08",
+  "entry_from_cg": "EP11_CHARIOT_ACT01_SC08_CG24",
+  "entry": "EP11_CHARIOT_ACT02_SC01",
+  "exit": "EP11_CHARIOT_ACT03_SC01",
+  "route": "CHARIOT",
+  "route06": "WORLD",
+  "choices": [
+    {
+      "id": "F01",
+      "scene_id": "EP11_CHARIOT_ACT02_SC01",
+      "cg_id": "EP11_CHARIOT_ACT02_SC01_CG02",
+      "owner": "Olivia",
+      "type": "flavor",
+      "options": [
+        {
+          "id": "A",
+          "text": "早知道就先跟您請教一下了。",
+          "response": "艾爾維爾：「呵呵，現在也不算太晚。」"
+        },
+        {
+          "id": "B",
+          "text": "父王以前也會想偷懶嗎？",
+          "response": "艾爾維爾：「當然會啊，誰不會呢？」"
+        },
+        {
+          "id": "C",
+          "text": "您以前可沒告訴我事情有這麼多耶。",
+          "response": "艾爾維爾：「說了妳就不肯回來了吧？」"
+        }
+      ],
+      "effects": {},
+      "merge": "next_beat"
+    },
+    {
+      "id": "F02",
+      "scene_id": "EP11_CHARIOT_ACT02_SC04",
+      "cg_id": "EP11_CHARIOT_ACT02_SC04_CG11",
+      "owner": "Olivia",
+      "type": "flavor",
+      "options": [
+        {
+          "id": "A",
+          "text": "至少讓我先喝杯茶嘛。",
+          "response": "芬利：「當然，茶已經準備好了。」"
+        },
+        {
+          "id": "B",
+          "text": "父王現在一定很開心吧。",
+          "response": "芬利：「我想陛下的猜測很合理。」"
+        },
+        {
+          "id": "C",
+          "text": "妳今天是不是特別高興啊？",
+          "response": "芬利：「呵呵，怎麼會呢？」"
+        }
+      ],
+      "effects": {},
+      "merge": "next_beat"
+    }
+  ],
+  "story_facts_local_only": [
+    {
+      "id": "ELVIR_VOLUNTARY_TRANSFER_DECIDED",
+      "at": "EP11_CHARIOT_ACT02_SC02_CG06",
+      "value": true
+    },
+    {
+      "id": "ROYAL_TRANSFER_EFFECTIVE",
+      "at": "EP11_CHARIOT_ACT02_SC03_CG08",
+      "value": true
+    },
+    {
+      "id": "CORONATION_ORIGINAL_SCHEDULED",
+      "at": "EP11_CHARIOT_ACT02_SC04_CG12",
+      "value": true
+    },
+    {
+      "id": "HEBI_FAMILY_EXPANSION_SPONSORSHIP",
+      "at": "EP11_CHARIOT_ACT02_SC05_CG13",
+      "value": true
+    },
+    {
+      "id": "CORONATION_POSTPONED_DAYS",
+      "at": "EP11_CHARIOT_ACT02_SC05_CG14",
+      "value": 7
+    },
+    {
+      "id": "FLOATING_HALL_EXPANSION_COMPLETE",
+      "at": "EP11_CHARIOT_ACT02_SC06_CG17",
+      "value": true
+    },
+    {
+      "id": "SARAPHINIA_ARRIVED_CAPITAL",
+      "at": "EP11_CHARIOT_ACT02_SC06_CG17",
+      "value": true
+    }
+  ],
+  "gameplay_writes": [],
+  "ps_delta": 0,
+  "clear_delta": {
+    "A": 0,
+    "F": 0,
+    "T": 0,
+    "S": 0
+  },
+  "unrest_delta": 0,
+  "ending_resolver_called": false,
+  "coronation_performed": false,
+  "handoff_state": {
+    "royal_power_transferred": true,
+    "olivia_title": "queen_not_yet_crowned",
+    "original_ceremony_date": "unspecified",
+    "revised_ceremony_offset_days": 7,
+    "hall_expansion_complete": true,
+    "coronation_pending": true,
+    "coronation_location": "王都浮空議事廳",
+    "officiant": "撒拉菲尼亞"
+  },
+  "chapter_entry_settlement": "No EP11 entry settlement here; ACT01 already entered chapter; existing PS zero returns to menu. No +160 replay.",
+  "migration": "Use existing project state mapping for title and transfer if present; local story facts are not global flags. Do not invent resolver inputs or modify the succession rights of Aivis. Verify existing IDs, pending ACT03 if not implemented."
+}

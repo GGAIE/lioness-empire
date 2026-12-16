@@ -37,7 +37,7 @@ test('continues Star ACT01 into the feast, shows 29 gallery CGs and settles appr
     points = hud.getByTestId('political-points'),
     unrest = hud.getByTestId('unrest-value');
   await expect(frame).toHaveAttribute('data-scene-id', prefix + 'SC01');
-  await expect(frame.locator('.scene-act-title')).toContainText('The Great Gatsby');
+  await expect(frame.locator('.scene-act-title')).toContainText('散席之後才算帳');
   await expect(frame.getByRole('heading', { name: '群臣按時吃喝', exact: true })).toBeVisible();
   await expect(cg).toHaveAttribute('src', /act02\/star\/sc01-cg01\.webp$/);
   await expect.poll(() => cg.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBe(1920);
@@ -95,7 +95,7 @@ test('free reading can directly select Star ACT02 and reset a paid choice in its
   await page.getByRole('button', { name: '展開全部' }).click();
   const act = page
     .locator('.directory-act')
-    .filter({ has: page.getByRole('heading', { name: '第二幕 · The Great Gatsby', exact: true }) });
+    .filter({ has: page.getByRole('heading', { name: '第二幕 · 散席之後才算帳', exact: true }) });
   await expect(act).toHaveCount(1);
   await act.getByRole('button', { name: /^02 你們各人的重擔要互相擔當 / }).click();
   const frame = page.locator('.game-frame');

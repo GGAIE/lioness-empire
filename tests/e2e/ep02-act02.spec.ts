@@ -120,7 +120,7 @@ for (const answer of ['A', 'B', 'C'])
       expect(unique.size).toBe(20);
       expect(choices).toBe(5);
       await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-        '第二幕完 · The Report'
+        '第二幕完 · 閱覽印下的報告'
       );
       await expect(page.getByRole('region', { name: '章節完成' })).toContainText('ACT III');
       await expect(page.locator('.stage-blackout')).toHaveCSS('opacity', '1');

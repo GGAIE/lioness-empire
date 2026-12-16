@@ -1,9 +1,9 @@
 {
   "errors": [],
   "counts": {
-    "dialogue": 14513,
+    "dialogue": 15342,
     "thoughts": 84,
-    "narration": 5114,
+    "narration": 5258,
     "fixed": 137
   },
   "retainedQuotes": [
@@ -335,6 +335,12 @@
       "sceneId": "EP10_TOWER_ACT04_B_SC03",
       "segmentId": "L001",
       "text": "談判開始。龍女帝要求王都停止無謂抵抗，交出統治正當性的承認。貴族們則附和「保存王國」與「減少傷亡」的說詞。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT02_SC05",
+      "segmentId": "L009",
+      "text": "她站在桌前，等著有人像以前一樣回覆「遵命」。這次沒有。",
       "reason": "NARRATIVE_REFERENCE"
     }
   ]

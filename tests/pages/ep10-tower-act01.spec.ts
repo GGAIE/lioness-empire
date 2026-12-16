@@ -31,7 +31,7 @@ test('sacred non-dispatch proceeds to Tower, then its own gallery and four-secti
   await notice.getByRole('button', { name: '確認結算資訊' }).click();
   const frame = page.locator('.game-frame');
   await expect(frame).toHaveAttribute('data-scene-id', entry);
-  await expect(frame.locator('.scene-act-title')).toContainText('Children of Men');
+  await expect(frame.locator('.scene-act-title')).toContainText('城門外的無家之人');
   await expect(page.locator('.shell > .resource-hud').getByTestId('political-points')).toHaveText(
     '70'
   );
@@ -48,7 +48,7 @@ test('sacred non-dispatch proceeds to Tower, then its own gallery and four-secti
   await gallery.getByLabel('路線', { exact: true }).selectOption('TOWER');
   await expect(
     gallery.getByLabel('幕', { exact: true }).locator('option[value=ACT01]')
-  ).toContainText('Children of Men');
+  ).toContainText('城門外的無家之人');
   await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
   await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toContainText('共 9 張');
   await gallery.getByRole('button', { name: '關閉視窗', exact: true }).click();
@@ -74,7 +74,7 @@ test('Tower free reading opens directly without touching a campaign', async ({ p
   await page.getByRole('combobox', { name: '自由閱讀路線' }).selectOption('TOWER');
   await page.getByRole('button', { name: '展開全部' }).click();
   await expect(
-    page.getByRole('heading', { name: '第一幕 · Children of Men', exact: true })
+    page.getByRole('heading', { name: '第一幕 · 城門外的無家之人', exact: true })
   ).toBeVisible();
   await page.getByRole('button', { name: /^01 那地上的窮人永不斷絕 / }).click();
   await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', entry);

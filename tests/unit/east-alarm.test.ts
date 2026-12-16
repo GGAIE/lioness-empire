@@ -171,7 +171,7 @@ it('keeps all three Sacred outcomes local to the interlude and reaches all 28 il
   expect(allImages.size).toBe(28);
 });
 
-it('offers route-specific directory and film titles, with a 56-CG gallery', () => {
+it('offers route-specific directory and act titles, with a 56-CG gallery', () => {
   const newGame = initialState(story);
   for (const route of ['SACRED', 'WORLD'] as const) {
     const read = initialReadingState(story, route);
@@ -182,7 +182,7 @@ it('offers route-specific directory and film titles, with a 56-CG gallery', () =
     expect(navigableScenes(story, newGame).has(id)).toBe(false);
     expect(openDirectorySection(story, read, id, true, route).currentSceneId).toBe(id);
     expect(actTitle(chapter, 'ACT01', route)).toBe(
-      route === 'SACRED' ? 'The Post' : 'The Gathering Storm'
+      route === 'SACRED' ? '拆開東線封緘' : '風暴前的急報'
     );
     const gallery = galleryEntries(story).filter((entry) =>
       entry.locations.some((location) => location.chapter === chapter && location.route === route)

@@ -177,7 +177,7 @@ test('keeps the notice image through flavor replies and leaves only act four pen
     await importPlayerState(page, state);
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText('第三幕完');
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-      route === 'SACRED' ? '第四幕〈Frozen〉' : '第四幕〈The Thing〉'
+      route === 'SACRED' ? '第四幕〈冰封中的慈悲〉' : '第四幕〈寒地的未竟召喚〉'
     );
     await expect(page.getByRole('alertdialog')).toHaveCount(0);
   }

@@ -5,7 +5,7 @@ export async function openActFromDirectory(page: Page, act: 1 | 2) {
     .locator('.directory-chapter')
     .filter({ has: page.getByRole('heading', { name: 'The Call', exact: true }) });
   await chapter.locator(':scope > details > summary').click();
-  const label = act === 1 ? '第一幕 · The Princess Diaries' : '第二幕 · The Farewell';
+  const label = act === 1 ? '第一幕 · 王女的返都手記' : '第二幕 · 未說完的告別';
   const section = chapter
     .locator('.directory-act')
     .filter({ has: page.getByRole('heading', { name: label, exact: true }) });

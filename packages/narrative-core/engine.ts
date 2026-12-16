@@ -629,5 +629,8 @@ export function currentCg(story: Story, state: GameState) {
   );
   return visibleSegments(story, state)
     .slice(0, state.currentSegmentIndex + 1)
-    .reduce((cg, s) => s.cg ?? (s.visual === 'BLACK' && !s.text.trim() ? undefined : cg), base);
+    .reduce((cg, segment) => {
+      if (segment.visual === 'BLANK') return undefined;
+      return segment.cg ?? (segment.visual === 'BLACK' && !segment.text.trim() ? undefined : cg);
+    }, base);
 }

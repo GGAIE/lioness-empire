@@ -56,7 +56,7 @@ function start(route: 'SACRED' | 'WORLD', points = 100, unrest = 30) {
   expect(next.campaign!.politicalPoints).toBe(points);
   expect(next.campaign!.upkeep).toEqual(state.campaign!.upkeep);
   expect(chapterDirectory(story, [], next).find((c) => c.id === 'EP08')!.acts[3].title).toBe(
-    route === 'SACRED' ? 'Frozen' : 'The Thing'
+    route === 'SACRED' ? '冰封中的慈悲' : '寒地的未竟召喚'
   );
   return next;
 }
@@ -69,7 +69,10 @@ function play(route: 'SACRED' | 'WORLD', picks: string, flavor = 'A', points = 1
     text: string[] = [];
   for (let turn = 0; turn < 200; turn++) {
     const scene = story.scenes[state.currentSceneId];
-    if (scene.specialEnding === 'GAME_OVER') { ended = true; break; }
+    if (scene.specialEnding === 'GAME_OVER') {
+      ended = true;
+      break;
+    }
     expect(evaluate(state, scene.availableWhen!)).toBe(true);
     const segments = visibleSegments(story, state);
     for (let i = 0; i < segments.length; i++) {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.42.1-ep12-death-xiii",
+  "version": "0.44.0-ep11-act03",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -2460,6 +2460,18 @@
     "EP11_TOWER_ELIA_SAFEHOUSE_ESTABLISHED": {
       "initial": false,
       "description": "第十一章高塔線第一幕已演出的情勢。"
+    },
+    "EP11_TOWER_B_SHALIA_DEATH_CONFIRMED": {
+      "initial": false,
+      "description": "第十一章高塔卡巴剛得分支已在會議確認莎莉雅死訊。"
+    },
+    "EP11_TOWER_A_PLAN": {
+      "initial": "UNSET",
+      "description": "第十一章高塔奧特丹分支的方案選擇。"
+    },
+    "EP11_CHARIOT_ACT03_PREVIEW_TONE": {
+      "initial": "UNSET",
+      "description": "自由閱讀專用的戰車加冕演出試閱類型。"
     }
   },
   "migrations": {

@@ -30,8 +30,8 @@ test('continues both existing worldlines into the interlude, with gallery and ch
   const completion = page.getByRole('region', { name: '章節完成' });
 
   for (const [route, movie, verse, reference, count] of [
-    ['SACRED', 'The Verdict', '都要按公義判斷', '申命記 1:16', 24],
-    ['WORLD', 'Lincoln', '他們所種的是風，所收的是暴風', '何西阿書 8:7', 30],
+    ['SACRED', '裁決後的空席', '都要按公義判斷', '申命記 1:16', 24],
+    ['WORLD', '領地換來的票', '他們所種的是風，所收的是暴風', '何西阿書 8:7', 30],
   ] as const) {
     const target = 'EP09_ACT05_SC01_' + route[0];
     const previous = Object.values(story.scenes).find((s) => s.completion?.nextSceneId === target)!;
@@ -108,7 +108,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
       'EP_INTERLUDE_EAST_ALARM_ACT01_SC01_' + route[0]
     );
     await expect(frame.locator('.scene-act-title')).toContainText(
-      route === 'SACRED' ? 'The Post' : 'The Gathering Storm'
+      route === 'SACRED' ? '拆開東線封緘' : '風暴前的急報'
     );
     await expect(cg).toHaveAttribute(
       'src',
@@ -146,7 +146,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
       await expect(notice).toContainText('章初結算通知');
       await notice.getByRole('button', { name: '確認結算資訊' }).click();
       await expect(frame).toHaveAttribute('data-scene-id', 'EP10_CHARIOT_ACT01_SC01');
-      await expect(frame.locator('.scene-act-title')).toContainText('The Leopard');
+      await expect(frame.locator('.scene-act-title')).toContainText('旗換了，王都還在');
       await expect(
         frame.getByRole('heading', { name: '要發起大聲，歡呼歌頌', exact: true })
       ).toBeVisible();
@@ -156,7 +156,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
       await gallery.getByLabel('章節', { exact: true }).selectOption('EP10');
       await expect(
         gallery.getByLabel('幕', { exact: true }).locator('option[value=ACT01]')
-      ).toContainText('The Leopard');
+      ).toContainText('旗換了，王都還在');
       await gallery.getByLabel('路線', { exact: true }).selectOption('WORLD');
       await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
       await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toContainText(
@@ -172,13 +172,13 @@ test('continues both existing worldlines into the interlude, with gallery and ch
       await expect(notice).toContainText('章初結算通知');
       await notice.getByRole('button', { name: '確認結算資訊' }).click();
       await expect(frame).toHaveAttribute('data-scene-id', 'EP10_TOWER_ACT01_COMMON_SC01');
-      await expect(frame.locator('.scene-act-title')).toContainText('Children of Men');
+      await expect(frame.locator('.scene-act-title')).toContainText('城門外的無家之人');
     } else {
       await page.getByRole('button', { name: '進入第十章 →', exact: true }).click();
       await expect(notice).toContainText('章初結算通知');
       await notice.getByRole('button', { name: '確認結算資訊' }).click();
       await expect(frame).toHaveAttribute('data-scene-id', 'EP10_STAR_ACT01_SC01');
-      await expect(frame.locator('.scene-act-title')).toContainText('A Royal Night Out');
+      await expect(frame.locator('.scene-act-title')).toContainText('王室的一夜休戰');
       await expect(
         frame.getByRole('heading', { name: '普天下當向耶和華歡呼', exact: true })
       ).toBeVisible();
@@ -189,7 +189,7 @@ test('continues both existing worldlines into the interlude, with gallery and ch
       await gallery.getByLabel('路線', { exact: true }).selectOption('SACRED');
       await expect(
         gallery.getByLabel('幕', { exact: true }).locator('option[value=ACT01]')
-      ).toContainText('A Royal Night Out');
+      ).toContainText('王室的一夜休戰');
       await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
       await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toContainText(
         '共 25 張'

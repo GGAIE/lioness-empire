@@ -803,7 +803,8 @@
             "type": "string",
             "enum": [
               "SCENE",
-              "BLACK"
+              "BLACK",
+              "BLANK"
             ]
           },
           "text": {

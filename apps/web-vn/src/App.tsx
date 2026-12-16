@@ -301,7 +301,7 @@ function Game({
         ? sceneOnReadingRoute(s, readingRoute)
         : sceneInCampaignEdition(story, state, s))
   );
-  const movieTitle = sceneActTitle(scene, state.politicalRoute);
+  const currentActTitle = sceneActTitle(scene, state.politicalRoute);
   const currentTarotRoute = sceneTarotRoute(scene, state.tarotRoute);
   const scripture = sceneScripture(scene);
   const sceneNumber = scene.sceneNumber ?? actScenes.findIndex((s) => s.id === scene.id) + 1;
@@ -339,7 +339,7 @@ function Game({
       ? chapter?.interludeAfter
         ? undefined
         : chapter?.title
-      : movieTitle;
+      : currentActTitle;
   const completionSubtitle = completion?.scope === 'CHAPTER' ? chapter?.subtitle : undefined;
   const completionTitle =
     completion && title && !scene.specialEnding && scene.chapter !== 'PROLOGUE'
@@ -1160,7 +1160,7 @@ function Game({
                       : `${sceneNumber} / ${sceneCount}`}
                   </span>
                   {currentTarotRoute && <TarotRouteBadge route={currentTarotRoute} />}
-                  {movieTitle && <span className="scene-act-title"> · {movieTitle}</span>}
+                  {currentActTitle && <span className="scene-act-title"> · {currentActTitle}</span>}
                   <h2>{scripture?.text ?? scene.title}</h2>
                   {scripture && (
                     <span className="scene-scripture-reference">{scripture.reference}</span>
@@ -1697,7 +1697,19 @@ function Game({
                 applyLoaded(openDirectorySection(story, seed, id, true, route), route);
                 setPanel(null);
               }}
-              onEp11TowerPreview={(branch, origin) => {
+              onEp11ChariotPreview={(tone) => {
+                if (!settings.storyUnlocked) return;
+                const seed = initialReadingState(story, 'WORLD');
+                seed.tarotRoute = seed.campaign!.tarotRoute = 'CHARIOT';
+                seed.flags.EP11_CHARIOT_ACT03_PREVIEW_TONE = tone;
+                choiceCheckpoints.current.WORLD = [];
+                applyLoaded(
+                  openDirectorySection(story, seed, 'EP11_CHARIOT_ACT03_SC01', true, 'WORLD'),
+                  'WORLD'
+                );
+                setPanel(null);
+              }}
+              onEp11TowerPreview={(branch, origin, shaliaIntercepted = true) => {
                 if (!settings.storyUnlocked) return;
                 const seed = initialReadingState(story, 'TOWER');
                 seed.tarotRoute = seed.campaign!.tarotRoute = 'TOWER';
@@ -1708,7 +1720,11 @@ function Game({
                   C: 'KALADIN_DROG',
                   D: 'FEIERSTONE',
                 }[branch];
-                if (branch === 'D') {
+                if (branch === 'B') {
+                  seed.flags.EP10_TOWER_ACT02_BRANCH = shaliaIntercepted ? 'A' : 'B';
+                  seed.flags.TOWER_DELAY_SOURCE = shaliaIntercepted ? 'SHALIA' : 'FINLEY';
+                  seed.flags.SHALIA_SACRIFICE = shaliaIntercepted;
+                } else if (branch === 'D') {
                   seed.flags.EP10_TOWER_ACT02_BRANCH = 'C';
                   seed.clear.shalia = seed.clear.finley = 0;
                 }

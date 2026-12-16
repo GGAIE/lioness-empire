@@ -16,8 +16,8 @@ test('opens EP09 ACT04 from older saves and displays both CG collections', async
   const frame = page.locator('.game-frame');
   const cg = page.getByTestId('scene-cg');
   for (const [route, movie, reference, verse, firstCG] of [
-    ['SACRED', 'Secrets & Lies', '箴言 15:22', '不先商議，所謀無效', '01'],
-    ['WORLD', 'The Third Man', '箴言 19:2', '腳步急快的，難免犯罪', '01'],
+    ['SACRED', '誰能說出真相', '箴言 15:22', '不先商議，所謀無效', '01'],
+    ['WORLD', '匿名信背後的第三人', '箴言 19:2', '腳步急快的，難免犯罪', '01'],
   ] as const) {
     const target = 'EP09_ACT04_SC01_' + route[0];
     const prior = Object.values(story.scenes).find((s) => s.completion?.nextSceneId === target)!;

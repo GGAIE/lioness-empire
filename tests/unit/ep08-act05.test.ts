@@ -63,7 +63,7 @@ function start(route: 'SACRED' | 'WORLD', points = 100, unrest = 30) {
   expect(next.campaign!.politicalPoints).toBe(points);
   expect(next.campaign!.upkeep).toEqual(state.campaign!.upkeep);
   expect(chapterDirectory(story, [], next).find((c) => c.id === 'EP08')!.acts[4].title).toBe(
-    route === 'SACRED' ? 'A Man for All Seasons' : 'Good Will Hunting'
+    route === 'SACRED' ? '盟約以外的信念' : '芬利的新考題'
   );
   return next;
 }

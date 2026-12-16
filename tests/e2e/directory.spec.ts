@@ -19,7 +19,7 @@ test('chapter and act summaries collapse, pending acts are readable as placehold
   await expect(chapter).toContainText('已提供 5 / 5 幕');
   const act = chapter
     .locator('.directory-act')
-    .filter({ has: page.getByRole('heading', { name: '第二幕 · The Farewell', exact: true }) });
+    .filter({ has: page.getByRole('heading', { name: '第二幕 · 未說完的告別', exact: true }) });
   await expect(act.getByRole('button')).toHaveCount(5);
   await expect(act.getByRole('button', { name: /豈不先坐下酌量/ })).toBeDisabled();
   await expect(act.getByRole('button', { name: /兩個人總比一個人好/ })).toBeDisabled();

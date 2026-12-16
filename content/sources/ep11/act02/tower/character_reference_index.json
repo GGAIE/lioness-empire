@@ -1,0 +1,78 @@
+{
+  "Elia": {
+    "path": "art/references/LE_REF_ELIA_TURNAROUND_v0.1.png",
+    "status": "included",
+    "visual_lock": "visual accepted for this branch; embedded age/name text superseded; appears 29, actual age unknown. Silver ash-blonde hair in loose ribboned bun, glasses, purple eyes, purple-and-gold academic cloak; use image for visuals only.",
+    "sha256": "28ec97707bf2b9bfe4a742375c3912bcecc9c4c9eb4eb632bdb20aa7afdb0703"
+  },
+  "Alicia": {
+    "path": "art/references/LE_REF_ALICIA_USER_REFERENCE.jpeg",
+    "status": "included",
+    "visual_lock": "user supplied; brown low ponytail with olive ribbon, ivory high-collar long coat and short cape with olive edging, green sash, dark trousers, brown boots, no glasses.",
+    "sha256": "d6a5e40e1952268aff449d5bcfc4aa753ea024471f27fc4f9bc1b77dbb341b02"
+  },
+  "Kalis": {
+    "path": "art/references/LE_REF_KALIS_USER_REFERENCE.jpeg",
+    "status": "included",
+    "visual_lock": "user supplied; red tousled hair, red and black long mage coat with gold embroidery, dark trousers, boots and gloves. No constant active flame unless scripted.",
+    "sha256": "104db7f2de12cbb014d07dc141bbaad0dab37401ae86bdfa1c48b9c6e762b48b"
+  },
+  "Kara": {
+    "path": "art/references/LE_REF_KARA_USER_REFERENCE.jpeg",
+    "status": "included",
+    "visual_lock": "user supplied; long dark high ponytail with red cords, amber-brown eyes, dark navy and gold eastern armor, red accents and floral motif, sheathed sword. Image overrides obsolete visual design; embedded age range not a new canon decision.",
+    "sha256": "b87af78c5fe8150d76b4ee2772e07325dd37a11c1acb2a5863cc386e41553d7a"
+  },
+  "Olivia": {
+    "status": "external_required",
+    "expected_reference_names": [
+      "LE_REF_OLIVIA_TURNAROUND_v0.1.png",
+      "LE_REF_OLIVIA_FACE_WARDROBE_v0.1.png"
+    ],
+    "visual_lock": "Long straight blue-black hair, amber-gold eyes, navy/antique gold/ivory regent clothing, no crown; match approved preceding ACT01 state."
+  },
+  "Finley": {
+    "status": "external_required",
+    "expected_reference_names": [
+      "LE_REF_FINLEY_TURNAROUND_v0.1.png",
+      "LE_REF_FINLEY_FACE_WARDROBE_v0.1.png"
+    ],
+    "visual_lock": "Petite androgynous adult, short slightly wavy dark brown hair, no glasses, navy administrative robe; fully human appearance, no dragon traits."
+  },
+  "Alinda": {
+    "status": "external_required",
+    "expected_reference_names": [
+      "LE_REF_ALINDA_TURNAROUND_v0.1.png",
+      "LE_REF_ALINDA_FACE_WARDROBE_v0.1.png"
+    ],
+    "visual_lock": "Pale gray-blond low ponytail, steel blue eyes, Sixth Order navy light armor; use approved existing visuals."
+  },
+  "Tamara": {
+    "status": "external_required",
+    "expected_reference_names": [
+      "LE_REF_TAMARA_TURNAROUND_v0.1.png",
+      "LE_REF_TAMARA_FACE_WARDROBE_v0.1.png"
+    ],
+    "visual_lock": "Indigo and silver Second Order guard clothing; use approved existing visual references."
+  },
+  "ThirdOrderSurvivors": {
+    "status": "anonymous_or_obscured",
+    "visual_lock": "Anonymous adult survivors only; use existing Third Order forest green costume and heraldry, no new named characters."
+  },
+  "RefugeeFamily": {
+    "status": "anonymous_or_obscured",
+    "visual_lock": "Anonymous adult refugee family, modest travel clothing, no new named character."
+  },
+  "Clerk": {
+    "status": "anonymous_or_obscured",
+    "visual_lock": "Anonymous local registration clerk."
+  },
+  "HistoricalMage": {
+    "status": "anonymous_or_obscured",
+    "visual_lock": "Luna visual identity not established; distant backlit silhouette only, never copy Elia."
+  },
+  "HistoricalTroops": {
+    "status": "anonymous_or_obscured",
+    "visual_lock": "Anonymous distant historical soldiers; no new coat of arms, no graphic injury."
+  }
+}

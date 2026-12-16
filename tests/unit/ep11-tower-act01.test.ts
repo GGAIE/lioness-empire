@@ -97,7 +97,7 @@ it('uses existing arrival records to play all four Tower openings and 34 illustr
       expect(current.clear).toEqual(state.clear);
       expect(current.endingSnapshotV46).toBeUndefined();
       expect(current.readChapters).not.toContain('EP11');
-      expect(completionTarget(story, current)).toBeUndefined();
+      expect(completionTarget(story, current)).toBe('EP11_TOWER_' + branch + '_ACT02_SC01');
     }
   expect(art.size).toBe(34);
 });

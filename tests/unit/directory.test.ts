@@ -17,11 +17,11 @@ let story: Story;
 beforeAll(async () => {
   story = await loadContent();
 });
-it('groups 14 chapters and 67 acts with 324 authored sections, hiding engine demos and branch internals', () => {
+it('groups 14 chapters and 67 acts with 336 authored sections, hiding engine demos and branch internals', () => {
   const index = chapterDirectory(story);
   expect(index).toHaveLength(14);
   expect(index.flatMap((c) => c.acts)).toHaveLength(67);
-  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(324);
+  expect(index.flatMap((c) => c.acts.flatMap((a) => a.sections))).toHaveLength(336);
   expect(index.slice(1, 10).map((chapter) => chapter.title)).toEqual([
     'The Call',
     'The Weight',
@@ -33,20 +33,22 @@ it('groups 14 chapters and 67 acts with 324 authored sections, hiding engine dem
     'People Have the Power',
     'Waiting for the End',
   ]);
-  expect(index[1].acts[4].title).toBe('The Lion in Winter');
-  expect(index[2].acts[4].title).toBe('A Separation');
+  expect(index[1].acts[4].title).toBe('獅王未卸冠');
+  expect(index[2].acts[4].title).toBe('城門外的別離');
   expect(index[1].acts.map((a) => a.sections.length)).toEqual([5, 5, 5, 5, 5]);
   expect(index[1].acts[1].sections[2].sceneIds).toHaveLength(5);
   expect(
     index.flatMap((c) => c.acts.flatMap((a) => a.sections)).some((s) => s.title.includes('分支'))
   ).toBe(false);
   expect(index.some((c) => c.id === 'DEMO')).toBe(false);
-  expect(index.flatMap((c) => c.acts).every((a) => !/規劃|未命名|劇本待續/.test(a.title))).toBe(
-    true
-  );
-  expect(index.find((c) => c.id === 'EP08')!.acts[1].title).toBe('Mr. Smith Goes to Washington');
-  expect(index.find((c) => c.id === 'EP12')!.acts[4].title).toBe('The Tree of Life');
-  expect(index[0].acts[0].title).toBe('The Queen');
+  expect(
+    index
+      .flatMap((c) => c.acts)
+      .every((a) => /\p{Script=Han}/u.test(a.title) && !/規劃|未命名|劇本待續/.test(a.title))
+  ).toBe(true);
+  expect(index.find((c) => c.id === 'EP08')!.acts[1].title).toBe('一席走進大議堂');
+  expect(index.find((c) => c.id === 'EP12')!.acts[4].title).toBe('一棵樹的後來');
+  expect(index[0].acts[0].title).toBe('母獅戴冠之時');
   const publishedScenes = Object.values(story.scenes).filter(
     (scene) => scene.status !== 'DEMO_ONLY' && scene.chapter !== 'ENDINGS'
   );
@@ -121,9 +123,9 @@ it('labels tarot routes from EP10 onward without renaming earlier political orig
   expect(readingRouteLabel('TOWER', 'EP10')).toBe('高塔線');
   expect(sceneTarotRoute(story.scenes['EP01_ACT01_SC01'], 'STAR')).toBeUndefined();
   for (const [route, id, title] of [
-    ['TOWER', 'EP10_TOWER_ACT03_SC01', 'Downfall'],
-    ['CHARIOT', 'EP10_CHARIOT_ACT03_SC01', 'The Godfather'],
-    ['STAR', 'EP10_STAR_ACT03_SC01', 'The Negotiator'],
+    ['TOWER', 'EP10_TOWER_ACT03_SC01', '王都沉落前夕'],
+    ['CHARIOT', 'EP10_CHARIOT_ACT03_SC01', '無法拒絕的價碼'],
+    ['STAR', 'EP10_STAR_ACT03_SC01', '主談者手中的名單'],
   ] as const) {
     const scene = story.scenes[id];
     expect(sceneTarotRoute(scene, 'NONE')).toBe(route);

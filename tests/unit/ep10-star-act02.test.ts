@@ -311,7 +311,7 @@ it('opens six Sacred sections from independent free reading and adds all 29 CGs 
   const act = chapterDirectory(story, [], free, 'SACRED')
     .find((c) => c.id === 'EP10')!
     .acts.find((a) => a.id === 'ACT02')!;
-  expect(act.title).toBe('The Great Gatsby');
+  expect(act.title).toBe('散席之後才算帳');
   expect(act.sections).toHaveLength(6);
   expect(
     act.sections.every((section) => navigableScenes(story, free, true, 'SACRED').has(section.id))

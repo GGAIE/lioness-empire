@@ -16,7 +16,7 @@ test('categorizes CGs without revealing locked images and preserves earned colle
   await expect(heading.locator('xpath=following-sibling::*[1]')).toHaveText('王都的召回令');
   await chapter.locator('summary').first().click();
   const firstAct = chapter.locator('.directory-act').filter({
-    has: page.getByRole('heading', { name: /The Princess Diaries/ }),
+    has: page.getByRole('heading', { name: /王女的返都手記/ }),
   });
   await expect(firstAct.locator('summary .scripture-reference')).toHaveCount(0);
   await firstAct.locator('summary').click();
@@ -40,11 +40,11 @@ test('categorizes CGs without revealing locked images and preserves earned colle
   await expect(dialog.locator('.gallery-grid a')).toHaveCount(0);
   await expect(dialog.locator('.locked-image')).toHaveCount(24);
   await expect(dialog.getByLabel('幕', { exact: true }).locator('option:checked')).toContainText(
-    '第三幕 · Princess Mononoke'
+    '第三幕 · 火山下的少女與獸'
   );
   await dialog.getByLabel('路線', { exact: true }).selectOption('WORLD');
   await expect(dialog.getByLabel('幕', { exact: true }).locator('option:checked')).toHaveText(
-    '第三幕 · Only the Brave'
+    '第三幕 · 敢在火後留下的人'
   );
   await expect(dialog.getByRole('status').filter({ hasText: /^共/ })).toHaveText(
     '共 28 張 · 已解鎖 0 張'
@@ -83,7 +83,7 @@ test('categorizes CGs without revealing locked images and preserves earned colle
   await dialog.getByLabel('幕', { exact: true }).selectOption('ACT03');
   await dialog.getByLabel('路線', { exact: true }).selectOption('WORLD');
   await expect(dialog.getByLabel('幕', { exact: true }).locator('option:checked')).toHaveText(
-    '第三幕 · Only the Brave'
+    '第三幕 · 敢在火後留下的人'
   );
   await dialog.getByLabel('收藏狀態', { exact: true }).selectOption('UNLOCKED');
   await expect(dialog.getByRole('status').filter({ hasText: /^共/ })).toHaveText(

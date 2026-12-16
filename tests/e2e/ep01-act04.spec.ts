@@ -132,11 +132,9 @@ test('ACT IV starts black, reveals twenty corrected CGs, reads five choices and 
   if (await page.getByRole('button', { name: '關閉通知', exact: true }).isVisible())
     await page.getByRole('button', { name: '關閉通知', exact: true }).click();
   await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-    '第四幕完 · The Intern'
+    '第四幕完 · 王室見習生'
   );
-  await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-    'ACT V〈The Lion in Winter〉'
-  );
+  await expect(page.getByRole('region', { name: '章節完成' })).toContainText('ACT V〈獅王未卸冠〉');
   await expect
     .poll(async () => {
       const card = await page.getByRole('region', { name: '章節完成' }).boundingBox(),

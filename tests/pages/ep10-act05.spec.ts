@@ -70,7 +70,7 @@ test('EP10 ACT05 opens from actual fourth-act histories, renders route-specific 
   await page.getByRole('button', { name: '進入第五幕 →', exact: true }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP10_CHARIOT_ACT05_SC01');
   await expect(frame.locator('.scene-heading .tarot-route-badge')).toHaveText('戰車線');
-  await expect(frame.locator('.scene-act-title')).toContainText('The Descendants');
+  await expect(frame.locator('.scene-act-title')).toContainText('家名與莊園的代價');
   await expect(cg).toHaveAttribute('src', /act05\/chariot\/.*SC01_CG01\.webp$/);
   await expect(points).toHaveText('100');
   s.flags.CHURCH_PUBLIC_SUPPORT_OLIVIA = true;
@@ -87,7 +87,7 @@ test('EP10 ACT05 opens from actual fourth-act histories, renders route-specific 
   await page.getByRole('button', { name: '進入第五幕 →', exact: true }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP10_STAR_ACT05_SC01');
   await expect(frame.locator('.scene-heading .tarot-route-badge')).toHaveText('星星線');
-  await expect(frame.locator('.scene-act-title')).toContainText('The Last Emperor');
+  await expect(frame.locator('.scene-act-title')).toContainText('舊朝最後的託付');
   await expect(cg).toHaveAttribute('src', /act05\/star\/.*SC01_CG01\.webp$/);
   for (const origin of ['WORLD', 'SACRED'] as const) {
     const old = seed('TOWER', 'EP10_TOWER_ACT04_B_SC04', origin);
@@ -143,4 +143,3 @@ test('separate ACT05 preview is hidden in normal mode and works for all three ro
     await expect(frame).toHaveAttribute('data-scene-id', id);
   }
 });
-

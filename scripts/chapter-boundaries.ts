@@ -17,7 +17,12 @@ type FlagValue = GameState['flags'][string];
 const externalFlagInputs: Readonly<Record<string, Readonly<Record<string, readonly FlagValue[]>>>> =
   {
     EP09: { FINLEY_SECRETARY_SEAL: [false, true] },
-    EP11: { TOWER_SUBROUTE: ['OTTERDAM', 'KABAGANGDE', 'KALADIN_DROG', 'FEIERSTONE'] },
+    EP11: {
+      TOWER_SUBROUTE: ['OTTERDAM', 'KABAGANGDE', 'KALADIN_DROG', 'FEIERSTONE'],
+      EP10_TOWER_ACT02_BRANCH: ['A', 'B'],
+      TOWER_DELAY_SOURCE: ['SHALIA', 'FINLEY'],
+      SHALIA_SACRIFICE: [true, false],
+    },
     EP10: {
       FINLEY_SECRETARY_SEAL: [false, true],
       EP_INTERLUDE_EAST_ALARM_EAST_RESCUE: ['UNSET', 'DISPATCHED', 'HELD', 'NO_OFFER'],
@@ -58,6 +63,19 @@ function isStarAct03TextCondition(c: Condition): boolean {
   return (
     (c.path === 'clear.finley' && ['eq', 'gte', 'lte'].includes(c.op)) ||
     (c.path === 'historicalFlags.FINLEY_SECRETARY_SEAL' && c.op === 'eq')
+  );
+}
+
+// These EP11 conditions alter the words on shared shots only. The
+// later acts and the chapter checker use the same entry and exit either way.
+function isEp11StarAct03TextCondition(c: Condition): boolean {
+  if ('all' in c) return c.all.every(isEp11StarAct03TextCondition);
+  if ('any' in c) return c.any.every(isEp11StarAct03TextCondition);
+  if ('not' in c) return isEp11StarAct03TextCondition(c.not);
+  return (
+    (c.op === 'gte' && /^clear\.(alinda|finley|shalia|tamara)$/.test(c.path)) ||
+    (c.op === 'eq' &&
+      /^historicalFlags\.(STAR_MAGIC_SEATS_RESOLVED|STAR_EP10_FINLEY_RESOLUTION)$/.test(c.path))
   );
 }
 
@@ -242,6 +260,7 @@ export function independentChapters(story: Story): Set<string> {
       continue;
     const ownFlag = (key: string) =>
       (key.startsWith(chapter.id + '_') ||
+        (chapter.id === 'EP11' && key === 'CORONATION') ||
         (chapter.id === 'EP10' &&
           [
             'TOWER_DELAY_SOURCE',
@@ -375,12 +394,15 @@ export function independentChapters(story: Story): Set<string> {
             (chapter.id === 'EP11' &&
               s.id.startsWith('EP11_' + s.entryTarot + '_') &&
               s.availableWhen &&
-              'path' in s.availableWhen &&
-              permittedEntry(s.availableWhen) &&
-              (s.entryTarot === 'TOWER'
-                ? s.availableWhen.path === 'flags.TOWER_SUBROUTE'
-                : s.availableWhen.path === 'politicalRoute' &&
-                  s.availableWhen.value === (s.entryTarot === 'STAR' ? 'SACRED' : 'WORLD')))) &&
+              ('all' in s.availableWhen ? s.availableWhen.all : [s.availableWhen]).some(
+                (condition) =>
+                  'path' in condition &&
+                  permittedEntry(condition) &&
+                  (s.entryTarot === 'TOWER'
+                    ? condition.path === 'flags.TOWER_SUBROUTE'
+                    : condition.path === 'politicalRoute' &&
+                      condition.value === (s.entryTarot === 'STAR' ? 'SACRED' : 'WORLD'))
+              ))) &&
           (!s.entryClearSnapshot ||
             (chapter.id === 'EP10' &&
               ((s.id.startsWith('EP10_STAR_ACT03_') &&
@@ -447,7 +469,11 @@ export function independentChapters(story: Story): Set<string> {
               (chapter.id === 'EP10' &&
                 s.id.startsWith('EP10_STAR_ACT03_') &&
                 !!p.when &&
-                isStarAct03TextCondition(p.when))
+                isStarAct03TextCondition(p.when)) ||
+              (chapter.id === 'EP11' &&
+                s.id.startsWith('EP11_STAR_ACT03_') &&
+                !!p.when &&
+                isEp11StarAct03TextCondition(p.when))
           ) &&
           local(s.next) &&
           (local(s.completion?.nextSceneId) ||

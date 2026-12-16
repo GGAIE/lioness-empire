@@ -1,10 +1,7 @@
 import { beforeAll, expect, it } from 'vitest';
 import { loadReaderContent } from '../../scripts/load-content';
 import { restoreSave } from '../../apps/web-vn/src/storage/saves';
-import {
-  chapterDirectory,
-  sceneScripture,
-} from '../../packages/narrative-core/directory';
+import { chapterDirectory, sceneScripture } from '../../packages/narrative-core/directory';
 import {
   advance,
   choose,
@@ -95,7 +92,7 @@ for (const route of ['SACRED', 'WORLD'] as const) {
       const directoryAct = chapterDirectory(story, [], state).find(
         (chapter) => chapter.id === 'EP09'
       )!.acts[1];
-      expect(directoryAct.title).toBe(route === 'SACRED' ? 'Saving Private Ryan' : 'The Thin Red Line');
+      expect(directoryAct.title).toBe(route === 'SACRED' ? '為一封求救信出兵' : '白旗後的細線');
     }
   });
 }

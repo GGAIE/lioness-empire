@@ -167,7 +167,7 @@ it('plays all 168 combinations: eight reply combinations × seven T CLEAR values
 it('exposes four Tower sections and nine illustrations only in its own free-reading/gallery category', () => {
   const tower = initialReadingState(story, 'TOWER');
   const chapter = chapterDirectory(story, [], tower, 'TOWER').find((c) => c.id === 'EP10')!;
-  expect(chapter.acts[0].title).toBe('Children of Men');
+  expect(chapter.acts[0].title).toBe('城門外的無家之人');
   expect(chapter.acts[0].sections).toHaveLength(4);
   const keys = navigableScenes(story, tower, true, 'TOWER');
   for (const section of chapter.acts[0].sections) expect(keys.has(section.id)).toBe(true);

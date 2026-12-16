@@ -15,8 +15,8 @@ test('continues both worldlines from the old second act and shows only earned in
   const frame = page.locator('.game-frame');
   const cg = page.getByTestId('scene-cg');
   for (const [route, title, shot] of [
-    ['SACRED', 'The Name of the Rose', '23'],
-    ['WORLD', 'Knives Out', '01'],
+    ['SACRED', '封蠟裡的名字', '23'],
+    ['WORLD', '刀鋒下的繼承權', '01'],
   ] as const) {
     const target = `EP09_ACT03_SC01_${route[0]}`;
     const end = Object.values(story.scenes).find(

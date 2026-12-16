@@ -200,7 +200,7 @@ it('opens the new act for both free-reading routes with a fresh route state', ()
     const act = chapterDirectory(story, [], state, route)
       .find((ch) => ch.id === 'EP09')!
       .acts.find((a) => a.id === 'ACT04')!;
-    expect(act.title).toBe(route === 'SACRED' ? 'Secrets & Lies' : 'The Third Man');
+    expect(act.title).toBe(route === 'SACRED' ? '誰能說出真相' : '匿名信背後的第三人');
     expect(act.sections).toHaveLength(route === 'SACRED' ? 16 : 6);
   }
 });

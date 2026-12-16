@@ -77,6 +77,8 @@ const eventSceneRoots = [
   // Elia's rescue and the explanation over breakfast.
   'EP11_TOWER_D_ACT01_SC01',
   'EP11_TOWER_D_ACT01_SC02',
+  'EP11_TOWER_B_ACT02_SC02',
+  'EP11_TOWER_B_ACT02_SC03',
 ];
 
 const eventLineRanges: Partial<Record<string, readonly [string, string]>> = {
@@ -94,6 +96,10 @@ const nilsCase = /^EP09_ACT(?:03|04)_SC\d{2}_[SW](?:_|$)/;
 
 export function showsCharacterEventCue(scene: Scene, segment: Scene['segments'][number]): boolean {
   if (scene.randomActId) return true;
+
+  if (/^EP11_STAR_ACT03_SC0[345]$/.test(scene.id) && segment.when && 'path' in segment.when) {
+    return segment.when.path.startsWith('clear.');
+  }
 
   const range = eventLineRanges[scene.id];
   if (range) return segment.id >= range[0] && segment.id <= range[1];

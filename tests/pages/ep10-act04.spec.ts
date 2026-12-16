@@ -59,7 +59,7 @@ test('opens EP10 ACT04 from all three ACT03 saves, shows correct resource and co
   await page.getByRole('button', { name: '進入第四幕 →', exact: true }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP10_CHARIOT_ACT04_SC01');
   await expect(frame.locator('.scene-heading [data-tarot-route=CHARIOT]')).toHaveText('戰車線');
-  await expect(frame.locator('.scene-act-title')).toContainText('The Two Popes');
+  await expect(frame.locator('.scene-act-title')).toContainText('聖安奴的兩種權威');
   await expect(cg).toHaveAttribute('src', /act04\/chariot\/EP10_CHARIOT_ACT04_SC01_CG01.webp$/);
   await expect.poll(() => cg.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBe(1920);
   s = positionAtScene(story, s, 'EP10_CHARIOT_ACT04_SC07');
@@ -71,7 +71,7 @@ test('opens EP10 ACT04 from all three ACT03 saves, shows correct resource and co
   await importPlayerState(page, star);
   await page.getByRole('button', { name: '進入第四幕 →', exact: true }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP10_STAR_ACT04_SC01');
-  await expect(frame.locator('.scene-act-title')).toContainText("The King's Choice");
+  await expect(frame.locator('.scene-act-title')).toContainText('父王能給的選擇');
   await expect(cg).toHaveAttribute('src', /act04\/star\/EP10_STAR_ACT04_SC01_CG01.webp$/);
   await expect(points).toHaveText('110');
   for (const [T, origin, branch] of [
@@ -86,7 +86,7 @@ test('opens EP10 ACT04 from all three ACT03 saves, shows correct resource and co
     await page.getByRole('button', { name: '進入第四幕 →', exact: true }).click();
     await expect(frame).toHaveAttribute('data-scene-id', 'EP10_TOWER_ACT04_' + branch + '_SC01');
     await expect(frame.locator('.scene-heading [data-tarot-route=TOWER]')).toHaveText('高塔線');
-    await expect(frame.locator('.scene-act-title')).toContainText('Dunkirk');
+    await expect(frame.locator('.scene-act-title')).toContainText('撤離王都的最後一程');
     await expect(cg).toHaveAttribute(
       'src',
       new RegExp('act04/tower/LE_CG_EP10_TOWER_ACT04_' + branch + '_SC01_IMG01_v1.0.webp$')

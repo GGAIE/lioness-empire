@@ -133,10 +133,10 @@ test('EP02 reads 270 paragraphs, all twenty original CGs and five choices with c
   expect(images).toBe(20);
   expect(choices).toBe(5);
   await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-    '第一幕完 · The King\'s Speech'
+    "第一幕完 · The King's Speech"
   );
   await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-    'ACT II〈The Report〉'
+    'ACT II〈閱覽印下的報告〉'
   );
   await expect(page.locator('.stage-blackout')).toHaveCSS('opacity', '1');
   await expect(page.getByRole('alertdialog')).toHaveCount(0);

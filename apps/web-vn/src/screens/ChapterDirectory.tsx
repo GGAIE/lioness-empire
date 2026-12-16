@@ -13,6 +13,13 @@ import {
 import type { Meta } from '../storage/saves';
 import { TarotRouteBadge } from '../components/TarotRouteBadge';
 
+const ep11ChariotTones = {
+  GOOD: '好方向',
+  NORMAL: '普通方向',
+  BAD: '壞方向',
+  UNREST: '動亂方向',
+} as const;
+
 export function ChapterDirectory({
   story,
   meta,
@@ -30,6 +37,7 @@ export function ChapterDirectory({
   onAct04Preview,
   onAct05Preview,
   onEp11TowerPreview,
+  onEp11ChariotPreview,
 }: {
   story: Story;
   meta: Meta;
@@ -42,7 +50,12 @@ export function ChapterDirectory({
   onExitReading: () => void;
   onRead: (id: string, current: boolean, route?: ReadingRoute) => void;
   onRandomPreview?: (id: string) => void;
-  onEp11TowerPreview?: (branch: 'A' | 'B' | 'C' | 'D', origin: 'SACRED' | 'WORLD') => void;
+  onEp11TowerPreview?: (
+    branch: 'A' | 'B' | 'C' | 'D',
+    origin: 'SACRED' | 'WORLD',
+    shaliaIntercepted?: boolean
+  ) => void;
+  onEp11ChariotPreview?: (tone: keyof typeof ep11ChariotTones) => void;
   onTowerPreview?: (branch: 'A' | 'B' | 'C') => void;
   onAct03Preview?: (branch: 'STAR_SEAL' | 'STAR_NO_SEAL' | 'TOWER_A' | 'TOWER_B') => void;
   onAct04Preview?: (
@@ -213,12 +226,27 @@ export function ChapterDirectory({
           <button onClick={() => onAct05Preview?.('TOWER_B_WORLD')}>高塔線 · 藏身處／艾拉</button>
         </details>
       )}
+      {unlocked && story.scenes.EP11_CHARIOT_ACT03_SC01 && (
+        <details className="directory-chapter">
+          <summary>第十一章第三幕 · 戰車線加冕試閱</summary>
+          {Object.entries(ep11ChariotTones).map(([tone, label]) => (
+            <button key={tone} onClick={() => onEp11ChariotPreview?.(tone as keyof typeof ep11ChariotTones)}>
+              {label}
+            </button>
+          ))}
+        </details>
+      )}
       {unlocked && story.scenes.EP11_TOWER_A_ACT01_SC01 && (
         <details className="directory-chapter">
           <summary>第十一章第一幕 · 高塔線試閱</summary>
           <button onClick={() => onEp11TowerPreview?.('A', 'SACRED')}>奧特丹／艾莉西亞</button>
           <button onClick={() => onEp11TowerPreview?.('A', 'WORLD')}>奧特丹／艾拉</button>
           <button onClick={() => onEp11TowerPreview?.('B', 'SACRED')}>卡巴剛得</button>
+          {story.scenes.EP11_TOWER_B_ACT02_SC01 && (
+            <button onClick={() => onEp11TowerPreview?.('B', 'SACRED', false)}>
+              卡巴剛得／莎莉雅未攔截
+            </button>
+          )}
           <button onClick={() => onEp11TowerPreview?.('C', 'SACRED')}>卡拉丁・德羅格</button>
           <button onClick={() => onEp11TowerPreview?.('D', 'SACRED')}>啡爾斯敦</button>
         </details>

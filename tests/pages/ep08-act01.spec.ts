@@ -109,9 +109,7 @@ test('renders both flavor choices with correct speakers and offers the next auth
     await importPlayerState(page, final);
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText('第一幕完');
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-      route === 'SACRED'
-        ? '第二幕〈Mr. Smith Goes to Washington〉'
-        : '第二幕〈The Contender〉'
+      route === 'SACRED' ? '第二幕〈一席走進大議堂〉' : '第二幕〈爭一席的人〉'
     );
     await expect(page.getByRole('button', { name: '進入第二幕 →', exact: true })).toBeVisible();
     await expect(page.getByRole('alertdialog')).toHaveCount(0);

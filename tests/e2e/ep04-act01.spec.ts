@@ -121,10 +121,10 @@ for (const answer of ['A', 'B', 'C'])
       expect([count, choices, cues]).toEqual([118, 5, 25]);
       await expect(page.getByRole('alertdialog')).toHaveCount(0);
       await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-        '第一幕完 · The Favourite'
+        '第一幕完 · 王座最偏愛誰'
       );
       await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-        '第二幕〈The Fall of the Roman Empire〉'
+        '第二幕〈帝國末路，始於例外〉'
       );
       await expect(page.getByRole('button', { name: '查看章末結算提醒', exact: true })).toHaveCount(
         0
@@ -137,7 +137,9 @@ for (const answer of ['A', 'B', 'C'])
       const gallery = page.getByRole('dialog');
       await gallery.getByLabel('章節', { exact: true }).selectOption('EP04');
       await gallery.getByLabel('幕', { exact: true }).selectOption('ACT01');
-      await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toHaveText('共 25 張 · 已解鎖 25 張');
+      await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toHaveText(
+        '共 25 張 · 已解鎖 25 張'
+      );
       await expect(gallery.locator('.gallery-grid img')).toHaveCount(24);
       await gallery.getByRole('button', { name: '下一頁', exact: true }).click();
       await expect(gallery.locator('.gallery-grid img')).toHaveCount(1);

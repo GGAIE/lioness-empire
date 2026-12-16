@@ -209,7 +209,7 @@ it('gates subsequent sections on survived picks, preserves an older family inter
   const free = initialReadingState(story, 'WORLD');
   const chapter = chapterDirectory(story, [], free, 'WORLD').find((ch) => ch.id === 'EP10')!;
   const act = chapter.acts.find((a) => a.id === 'ACT02')!;
-  expect(act.title).toBe('Elizabeth');
+  expect(act.title).toBe('王冠落在誰手上');
   expect(act.sections).toHaveLength(7);
   const available = navigableScenes(story, free, true, 'WORLD');
   expect(act.sections.slice(0, 5).every((s) => available.has(s.id))).toBe(true);

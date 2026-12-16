@@ -225,6 +225,8 @@ def main():
         sections.setdefault(f'EP11_ACT01_SC{n:02}', {})[scene['title']] = verses[VERSES[branch][n-1]]
     write(path, scriptures)
     print(f'EP11 Tower ACT01: {len(scenes)} scenes and {len(assets)} verified CGs.')
+    if (CONTENT / 'sources/ep11/act02/tower/scene_contract.json').is_file():
+        runpy.run_path(str(ROOT / 'scripts/import-ep11-act02.py'), run_name='__main__')
 
 
 if __name__ == '__main__':

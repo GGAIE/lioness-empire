@@ -1,5 +1,6 @@
 import type { Condition, GameState, Scene, Story } from './schema';
-import actTitles from './act-titles.json';
+import actTitleAllusions from './act-title-allusions.json';
+import importedActTitles from './act-titles.json';
 import sceneScriptures from './scene-scriptures.json';
 import {
   chapterEntryAllowed,
@@ -17,14 +18,19 @@ import {
 type ScriptureTitle = { text: string; reference: string };
 type ScriptureTitles = Readonly<Record<string, ScriptureTitle | undefined>>;
 
-const movieTitles: Readonly<Partial<Record<string, string>>> = actTitles;
+type ActTitles = Readonly<Partial<Record<string, string>>>;
+
+const actTitles: ActTitles = actTitleAllusions;
+const characterEventTitles: ActTitles = importedActTitles;
 const sceneVerses: Readonly<Record<string, ScriptureTitles | undefined>> = sceneScriptures.sections;
 
 export const actName = (number: number) =>
   ['第一幕', '第二幕', '第三幕', '第四幕', '第五幕'][number - 1] ?? `第${number}幕`;
 export function actTitle(chapter: string, act: string, route?: string) {
   const key = `${chapter}_${act}`;
-  return movieTitles[`${key}_${route}`] ?? movieTitles[key];
+  // Story imports still record film references; the player-facing titles are curated separately.
+  const titles = chapter === 'RANDOM_ACTS' ? characterEventTitles : actTitles;
+  return (route ? titles[`${key}_${route}`] : undefined) ?? titles[key];
 }
 
 export function sceneScripture(scene: Scene) {

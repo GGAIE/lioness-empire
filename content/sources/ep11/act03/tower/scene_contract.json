@@ -1,0 +1,787 @@
+{
+  "package": "Lioness_Empire_EP11_Tower_ACT03_Full_Startup_v1.0",
+  "episode": "EP11",
+  "route": "TOWER",
+  "act": "ACT03",
+  "entry": {
+    "reuse_ACT02_resolved_subroute": true,
+    "subroutes": {
+      "A": "OTTERDAM",
+      "B": "KABAGANGDE",
+      "C": "KALADIN_DROG",
+      "D": "FEIERSTONE"
+    },
+    "prior_scene_pattern": "EP11_TOWER_{route}_ACT02_SC05",
+    "no_recompute": true
+  },
+  "conditions": {
+    "origin": "Map to persisted pre-Tower Sacred/World; unknown SOURCE_REQUIRED, do not guess.",
+    "plan": "A_PLAN local persistent enum proposal, map to actual repo before use; required after A SC02.",
+    "always": "unconditional"
+  },
+  "scenes": [
+    {
+      "scene_id": "EP11_TOWER_A_ACT03_SC01",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "兩種方案",
+      "location_zh": "奧特丹臨時議事室，上午",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT03_SC01_CG01",
+        "EP11_TOWER_A_ACT03_SC01_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC01_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC01_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT03_SC02",
+      "handoff_target": null,
+      "result_zh": "兩方案均進入討論，未施法或成立聯軍。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT03_SC02",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "最後一次選擇",
+      "location_zh": "奧特丹議事室，稍後",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": true,
+      "choices": [
+        {
+          "label_zh": "同意戰略魔法方案",
+          "value": "STRATEGIC_MAGIC"
+        },
+        {
+          "label_zh": "嘗試組織復國聯軍",
+          "value": "RESTORATION_COALITION"
+        }
+      ],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT03_SC02_CG01",
+        "EP11_TOWER_A_ACT03_SC02_CG02",
+        "EP11_TOWER_A_ACT03_SC02_CG03"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC02_CG01",
+          "condition": "origin=Sacred",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC02_CG02",
+          "condition": "origin=World",
+          "order": 2,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC02_CG03",
+          "condition": "always",
+          "order": 3,
+          "contains_choice": true
+        }
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT03_SC03",
+      "handoff_target": null,
+      "result_zh": "奧莉維亞選定本線方案；不改政治點數。",
+      "effects": [
+        {
+          "type": "persist_local_choice",
+          "key_proposal": "A_PLAN",
+          "value_from_choice": true
+        }
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT03_SC03",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "如果還能回去",
+      "location_zh": "奧特丹住處，傍晚",
+      "pov": "OLIVIA",
+      "interlude": true,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT03_SC03_CG01",
+        "EP11_TOWER_A_ACT03_SC03_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC03_CG01",
+          "condition": "plan=STRATEGIC_MAGIC",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC03_CG02",
+          "condition": "plan=RESTORATION_COALITION",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT03_SC04",
+      "handoff_target": null,
+      "result_zh": "依方案展現私下情緒差分。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT03_SC04",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "各自開始準備",
+      "location_zh": "奧特丹臨時辦公區，翌日",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT03_SC04_CG01",
+        "EP11_TOWER_A_ACT03_SC04_CG02",
+        "EP11_TOWER_A_ACT03_SC04_CG03"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC04_CG01",
+          "condition": "plan=STRATEGIC_MAGIC",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC04_CG02",
+          "condition": "plan=RESTORATION_COALITION",
+          "order": 2,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC04_CG03",
+          "condition": "always",
+          "order": 3,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_A_ACT03_SC05",
+      "handoff_target": null,
+      "result_zh": "各方案進入籌備，不預告失敗原因。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT03_SC05",
+      "route": "TOWER_A",
+      "subroute": "OTTERDAM",
+      "title_zh": "等待回音",
+      "location_zh": "奧特丹會館門口與住處，黃昏",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_A_ACT03_SC05_CG01",
+        "EP11_TOWER_A_ACT03_SC05_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC05_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_A_ACT03_SC05_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/A_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_A_ACT04_SC01",
+      "result_zh": "同線進入ACT04，保留方案狀態。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT03_SC01",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "芬利的地圖",
+      "location_zh": "卡巴剛德議事廳，上午",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT03_SC01_CG01",
+        "EP11_TOWER_B_ACT03_SC01_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC01_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC01_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT03_SC02",
+      "handoff_target": null,
+      "result_zh": "確認四面合擊的戰略構想。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT03_SC02",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "裂光之盾的承諾",
+      "location_zh": "卡巴剛德議事廳",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT03_SC02_CG01",
+        "EP11_TOWER_B_ACT03_SC02_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC02_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC02_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT03_SC03",
+      "handoff_target": null,
+      "result_zh": "艾琳達代表第六團支持奧莉維亞。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT03_SC03",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "第三騎士團的遺志",
+      "location_zh": "卡巴剛德會館側廳",
+      "pov": "OLIVIA",
+      "interlude": true,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT03_SC03_CG01",
+        "EP11_TOWER_B_ACT03_SC03_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC03_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC03_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT03_SC04",
+      "handoff_target": null,
+      "result_zh": "第三團殘存代表支持，莎莉亞死亡不變。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT03_SC04",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "諸領主的響應",
+      "location_zh": "卡巴剛德議事廳與辦公區",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT03_SC04_CG01",
+        "EP11_TOWER_B_ACT03_SC04_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC04_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC04_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_B_ACT03_SC05",
+      "handoff_target": null,
+      "result_zh": "各地陸續響應，開始協調。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT03_SC05",
+      "route": "TOWER_B",
+      "subroute": "KABAGANGDE",
+      "title_zh": "登高一呼",
+      "location_zh": "卡巴剛德集會廳與軍營外",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_B_ACT03_SC05_CG01",
+        "EP11_TOWER_B_ACT03_SC05_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC05_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_B_ACT03_SC05_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/B_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_B_ACT04_SC01",
+      "result_zh": "聯軍成立，尚未反攻。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT03_SC01",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "殘餘的地脈",
+      "location_zh": "裂谷南側安全觀測區，上午",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT03_SC01_CG01",
+        "EP11_TOWER_C_ACT03_SC01_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC01_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC01_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT03_SC02",
+      "handoff_target": null,
+      "result_zh": "確認殘餘地脈仍能重新啟動。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT03_SC02",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "戰術可行",
+      "location_zh": "裂谷外圍臨時觀測站",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT03_SC02_CG01",
+        "EP11_TOWER_C_ACT03_SC02_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC02_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC02_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT03_SC03",
+      "handoff_target": null,
+      "result_zh": "確認封鎖可行，所有裂谷道路均將切斷。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT03_SC03",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "最後一條商路",
+      "location_zh": "裂谷南緣安全轉運地",
+      "pov": "OLIVIA",
+      "interlude": true,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT03_SC03_CG01",
+        "EP11_TOWER_C_ACT03_SC03_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC03_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC03_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT03_SC04",
+      "handoff_target": null,
+      "result_zh": "以商人的處境呈現交通切斷的代價。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT03_SC04",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "壯士斷腕",
+      "location_zh": "卡拉丁・德羅格議事室",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT03_SC04_CG01",
+        "EP11_TOWER_C_ACT03_SC04_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC04_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC04_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_C_ACT03_SC05",
+      "handoff_target": null,
+      "result_zh": "奧莉維亞接受地脈封鎖的代價。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT03_SC05",
+      "route": "TOWER_C",
+      "subroute": "KALADIN_DROG",
+      "title_zh": "最後的撤離",
+      "location_zh": "裂谷南側，封鎖準備區",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_C_ACT03_SC05_CG01",
+        "EP11_TOWER_C_ACT03_SC05_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC05_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_C_ACT03_SC05_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/C_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_C_ACT04_SC01",
+      "result_zh": "完成執行前準備；ACT04才啟動。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT03_SC01",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "奇怪的進軍路線",
+      "location_zh": "啡爾斯敦火風議會議事廳，上午",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT03_SC01_CG01",
+        "EP11_TOWER_D_ACT03_SC01_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC01_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC01_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT03_SC02",
+      "handoff_target": null,
+      "result_zh": "政治分析開始；盟友不足為人物推斷。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT03_SC02",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "妳的朋友呢？",
+      "location_zh": "火風議會議事廳，接續",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT03_SC02_CG01",
+        "EP11_TOWER_D_ACT03_SC02_CG02",
+        "EP11_TOWER_D_ACT03_SC02_CG03"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC02_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC02_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC02_CG03",
+          "condition": "always",
+          "order": 3,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT03_SC03",
+      "handoff_target": null,
+      "result_zh": "三句核心台詞中的D線兩句出現；無實際出征。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT03_SC03",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "重新清點人脈",
+      "location_zh": "火風議會議事桌，稍後",
+      "pov": "OLIVIA",
+      "interlude": true,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT03_SC03_CG01",
+        "EP11_TOWER_D_ACT03_SC03_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC03_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC03_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT03_SC04",
+      "handoff_target": null,
+      "result_zh": "名單縮短，不擅自確定其他人物生死或效忠。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT03_SC04",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "打贏了又如何？",
+      "location_zh": "火風議會議事廳，午後",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT03_SC04_CG01",
+        "EP11_TOWER_D_ACT03_SC04_CG02",
+        "EP11_TOWER_D_ACT03_SC04_CG03"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC04_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC04_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC04_CG03",
+          "condition": "always",
+          "order": 3,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": "EP11_TOWER_D_ACT03_SC05",
+      "handoff_target": null,
+      "result_zh": "區分軍事反擊、復仇與政治復國。",
+      "effects": []
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT03_SC05",
+      "route": "TOWER_D",
+      "subroute": "FEIERSTONE",
+      "title_zh": "還要救嗎？",
+      "location_zh": "啡爾斯敦住處，傍晚",
+      "pov": "OLIVIA",
+      "interlude": false,
+      "choice_owner": "NONE",
+      "has_effective_choice": false,
+      "choices": [],
+      "cg_ids": [
+        "EP11_TOWER_D_ACT03_SC05_CG01",
+        "EP11_TOWER_D_ACT03_SC05_CG02"
+      ],
+      "segments": [
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC05_CG01",
+          "condition": "always",
+          "order": 1,
+          "contains_choice": false
+        },
+        {
+          "cg_id": "EP11_TOWER_D_ACT03_SC05_CG02",
+          "condition": "always",
+          "order": 2,
+          "contains_choice": false
+        }
+      ],
+      "script_file": "routes/D_SCRIPT_ZH.md",
+      "next_scene_id": null,
+      "handoff_target": "EP11_TOWER_D_ACT04_SC01",
+      "result_zh": "暫緩魔法介入，不正式放棄復國，不提前揭露ACT05消息。",
+      "effects": []
+    }
+  ],
+  "choice_contract": {
+    "key_proposal": "A_PLAN",
+    "owner": "OLIVIA",
+    "write_once_on_choice": true,
+    "save_reload_required": true,
+    "allowed_values": [
+      "STRATEGIC_MAGIC",
+      "RESTORATION_COALITION"
+    ],
+    "political_points_delta": 0,
+    "no_ending_resolution": true,
+    "no_subroute_change": true
+  },
+  "handoff": {
+    "A": "retain choice; both eventually cannot return, exact later mechanism undecided",
+    "B": "coalition established; no battle yet",
+    "C": "evacuation/activation preparation; no activation yet",
+    "D": "intervention postponed; no definitive abandonment or ACT05 revelation"
+  },
+  "implementation_status": "contract_only_not_repo_verified"
+}

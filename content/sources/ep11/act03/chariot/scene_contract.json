@@ -1,0 +1,205 @@
+{
+  "schema": "EP11_CHARIOT_ACT03_draft_contract_v1",
+  "status": "production_draft_not_runtime_verified",
+  "entry_from": "EP11_CHARIOT_ACT02_SC06",
+  "entry_from_cg": "EP11_CHARIOT_ACT02_SC06_CG18",
+  "entry": "EP11_CHARIOT_ACT03_SC01",
+  "exit": "EP11_CHARIOT_ACT04_SC01",
+  "route": "CHARIOT",
+  "route06": "WORLD",
+  "choices": [
+    {
+      "id": "F01",
+      "scene_id": "EP11_CHARIOT_ACT03_SC01",
+      "cg_id": "EP11_CHARIOT_ACT03_SC01_CG02",
+      "owner": "Olivia",
+      "type": "flavor",
+      "options": [
+        {
+          "id": "A",
+          "text": "今天先讓我順利加冕嘛。",
+          "response": "赫碧：「好啦，今天不提工程。」"
+        },
+        {
+          "id": "B",
+          "text": "妳們家族的帳房還好嗎？",
+          "response": "赫碧：「呵呵，這點就請您放心吧。」"
+        },
+        {
+          "id": "C",
+          "text": "芬利，先把工程申請收起來。",
+          "response": "芬利：「早就收起來了，陛下。」"
+        }
+      ],
+      "effects": {},
+      "merge": "next_beat"
+    },
+    {
+      "id": "F02",
+      "scene_id": "EP11_CHARIOT_ACT03_SC03",
+      "cg_id": "EP11_CHARIOT_ACT03_SC03_CG07",
+      "owner": "Olivia",
+      "type": "flavor",
+      "options": [
+        {
+          "id": "A",
+          "text": "議事廳至少變大了不少。",
+          "response": "撒拉菲尼亞：「呵呵，這一點我已經親眼見識到了。」"
+        },
+        {
+          "id": "B",
+          "text": "希望您下次不用等這麼久。",
+          "response": "撒拉菲尼亞：「那就得請工程那邊多配合了。」"
+        },
+        {
+          "id": "C",
+          "text": "下次我請您喝茶吧。",
+          "response": "撒拉菲尼亞：「那我就先記著了。」"
+        }
+      ],
+      "effects": {},
+      "merge": "next_beat"
+    },
+    {
+      "id": "F03",
+      "scene_id": "EP11_CHARIOT_ACT03_SC06",
+      "cg_id": "EP11_CHARIOT_ACT03_SC06_CG18",
+      "owner": "Olivia",
+      "type": "flavor",
+      "options": [
+        {
+          "id": "A",
+          "text": "先幫我拿點吃的吧。",
+          "response": "芬利：「好，您先坐著。」"
+        },
+        {
+          "id": "B",
+          "text": "今天的公文先不要拿出來。",
+          "response": "芬利：「放心，都還在東北塔。」"
+        },
+        {
+          "id": "C",
+          "text": "妳也坐下來吃一點嘛。",
+          "response": "芬利：「呵呵，那就恭敬不如從命了。」"
+        }
+      ],
+      "effects": {},
+      "merge": "next_beat"
+    }
+  ],
+  "presentation_selector": {
+    "local_interface": "chariot_presentation_tier",
+    "allowed": [
+      "GOOD",
+      "NORMAL",
+      "BAD",
+      "UNREST"
+    ],
+    "source": "existing verified branch mapping or explicit QA fixture only",
+    "policy": "read-only, same value across five slots and handoff; if missing/unmapped/conflict, report SOURCE_REQUIRED; do not silently choose NORMAL or write production thresholds",
+    "provisional_reference_only": {
+      "GOOD": "PS >= 101",
+      "NORMAL": "45 <= PS <= 100",
+      "BAD": "1 <= PS <= 44",
+      "UNREST": "unrest > 90",
+      "priority": "not verified; overlapping thresholds require current resolver/source verification",
+      "PS_zero": "existing return to menu, never play ACT03 if already terminated"
+    },
+    "special_ending_hooks": [
+      "諸侯之王",
+      "地脈之恩"
+    ],
+    "special_mapping": "SOURCE_REQUIRED; preserve existing conditions, no overwrite or automatic fallback"
+  },
+  "optional_cameos": [
+    {
+      "character": "艾琳達",
+      "at": "EP11_CHARIOT_ACT03_SC02_CG05",
+      "predicate": "existing_confirmed_attendance_and_alive_and_available",
+      "lines": [
+        "艾琳達：「恭喜您，陛下。」",
+        "奧莉維亞：「謝謝妳，艾琳達。今天就先別忙公事了吧。」"
+      ]
+    },
+    {
+      "character": "莎莉亞",
+      "at": "EP11_CHARIOT_ACT03_SC06_CG17",
+      "predicate": "existing_confirmed_attendance_and_alive_and_available",
+      "lines": [
+        "莎莉亞：「所以呢，現在得叫妳陛下了？」",
+        "奧莉維亞：「嗯哼，妳終於發現啦？」",
+        "莎莉亞：「好啦，恭喜妳啦，陛下。」"
+      ]
+    },
+    {
+      "character": "塔馬拉",
+      "at": "EP11_CHARIOT_ACT03_SC06_CG17",
+      "predicate": "existing_confirmed_attendance_and_alive_and_available",
+      "lines": [
+        "塔馬拉：「今天就好好吃頓飯吧，別又忙到忘記吃東西。」",
+        "奧莉維亞：「呵呵，知道啦。」"
+      ]
+    },
+    {
+      "character": "卡拉",
+      "at": "EP11_CHARIOT_ACT03_SC02_CG05",
+      "predicate": "existing_confirmed_attendance_and_alive_and_available",
+      "lines": [
+        "卡拉：「恭喜您，陛下。」",
+        "奧莉維亞：「謝謝妳特地趕來。」"
+      ]
+    },
+    {
+      "character": "米椰爾",
+      "at": "EP11_CHARIOT_ACT03_SC02_CG05",
+      "predicate": "existing_confirmed_attendance_and_alive_and_available",
+      "lines": [
+        "米椰爾：「謹代表聖光會，向您致賀。」",
+        "奧莉維亞：「謝謝。」"
+      ]
+    },
+    {
+      "character": "艾拉",
+      "at": "EP11_CHARIOT_ACT03_SC06_CG17",
+      "predicate": "existing_confirmed_attendance_and_alive_and_available",
+      "lines": [
+        "艾拉：「陛下，恭喜啊。這地方蓋得可真氣派。」",
+        "奧莉維亞：「妳今天不會又有什麼生意要談吧？」",
+        "艾拉：「哎呀，今天先喝一杯嘛。」"
+      ]
+    }
+  ],
+  "optional_cameo_policy": "Text-only; insert after referenced beat only if verified existing attendance + alive + availability permit. No new flags; if unverified omit. Keep anonymous art; optional visual cameo requires separate approved CG, outside count. Do not infer personal endorsement from ceremony attendance.",
+  "story_facts_local_only": [
+    {
+      "id": "CORONATION_PERFORMED",
+      "at": "EP11_CHARIOT_ACT03_SC04_CG12",
+      "value": true
+    }
+  ],
+  "gameplay_writes": [],
+  "ps_delta": 0,
+  "clear_delta": {
+    "A": 0,
+    "F": 0,
+    "T": 0,
+    "S": 0
+  },
+  "unrest_delta": 0,
+  "ending_resolver_called": false,
+  "handoff_state": {
+    "royal_power_transferred": true,
+    "coronation_performed": true,
+    "coronation_location": "王都浮空議事廳",
+    "officiant": "撒拉菲尼亞",
+    "chariot_presentation_tier": "carry selected presentation tier as local story handoff, not final ending ID"
+  },
+  "cg_counts": {
+    "shared": 15,
+    "variants_per_tier": 5,
+    "unique": 35,
+    "per_playthrough": 20
+  },
+  "chapter_entry_settlement": "none; no PS or unrest changes, no +160 replay; preserve existing PS-zero behavior",
+  "future": "ACT04/05 consequences, EP12 ending cards; no direct ending unlock, no new resolver."
+}

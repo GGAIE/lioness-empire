@@ -65,8 +65,8 @@ test('EP01 ACT I reads every paragraph, loads all eleven CGs, saves mid-scene an
   }
   expect(imageCount).toBe(11);
   const finish = page.getByRole('region', { name: '章節完成' });
-  await expect(finish).toContainText('第一幕完 · The Princess Diaries');
-  await expect(finish).toContainText('ACT II〈The Farewell〉');
+  await expect(finish).toContainText('第一幕完 · 王女的返都手記');
+  await expect(finish).toContainText('ACT II〈未說完的告別〉');
   await expect(finish).toContainText('整章尚未結算');
   await expect(page.getByRole('alertdialog')).toHaveCount(0);
   await expect(page.locator('.shell>.resource-hud').getByTestId('political-points')).toHaveText(

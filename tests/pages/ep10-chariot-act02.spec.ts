@@ -30,7 +30,7 @@ test('ACT01 saves continue to ACT02, twenty-one web CGs and immediate political 
   const frame = page.locator('.game-frame');
   const points = page.locator('.shell > .resource-hud').getByTestId('political-points');
   await expect(frame).toHaveAttribute('data-scene-id', prefix + 'SC01');
-  await expect(frame.locator('.scene-act-title')).toContainText('Elizabeth');
+  await expect(frame.locator('.scene-act-title')).toContainText('王冠落在誰手上');
   await expect(frame.getByRole('heading', { name: '赴我所預備的筵席', exact: true })).toBeVisible();
   await expect(points).toHaveText('60');
   const cg = page.getByTestId('scene-cg');
@@ -84,7 +84,7 @@ test('free reading opens the new World act directly and preserves the separate n
   await page.getByRole('button', { name: '展開全部' }).click();
   const act = page
     .locator('.directory-act')
-    .filter({ has: page.getByRole('heading', { name: '第二幕 · Elizabeth', exact: true }) });
+    .filter({ has: page.getByRole('heading', { name: '第二幕 · 王冠落在誰手上', exact: true }) });
   await expect(act).toHaveCount(1);
   await expect(act.getByRole('button', { name: /^01 赴我所預備的筵席 / })).toBeEnabled();
   await act.getByRole('button', { name: /^01 赴我所預備的筵席 / }).click();

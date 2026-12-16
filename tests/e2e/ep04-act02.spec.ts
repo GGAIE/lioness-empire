@@ -130,7 +130,7 @@ for (const [answer, f1] of [
     expect(paragraphs).toBeGreaterThan(150);
     expect([choices, cues]).toEqual([6, 25]);
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-      '第三幕〈Everything Everywhere All at Once〉'
+      '第三幕〈萬事同日來敲門〉'
     );
     await expect(page.getByRole('alertdialog')).toHaveCount(0);
     await expect(page.getByRole('button', { name: '查看章末結算提醒', exact: true })).toHaveCount(
@@ -141,7 +141,9 @@ for (const [answer, f1] of [
     const gallery = page.getByRole('dialog');
     await gallery.getByLabel('章節', { exact: true }).selectOption('EP04');
     await gallery.getByLabel('幕', { exact: true }).selectOption('ACT02');
-    await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toHaveText('共 25 張 · 已解鎖 25 張');
+    await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toHaveText(
+      '共 25 張 · 已解鎖 25 張'
+    );
     await expect(gallery.locator('.gallery-grid img')).toHaveCount(24);
     await gallery.getByRole('button', { name: '下一頁', exact: true }).click();
     await expect(gallery.locator('.gallery-grid img')).toHaveCount(1);

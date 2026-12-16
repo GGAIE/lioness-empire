@@ -149,7 +149,7 @@ test('displays Hebe with a speaker label, blocks unaffordable Sacred choices and
     await importPlayerState(page, final);
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText('第二幕完');
     await expect(page.getByRole('region', { name: '章節完成' })).toContainText(
-      route === 'SACRED' ? '第三幕〈Princess Mononoke〉' : '第三幕〈Only the Brave〉'
+      route === 'SACRED' ? '第三幕〈火山下的少女與獸〉' : '第三幕〈敢在火後留下的人〉'
     );
     await expect(page.getByRole('alertdialog')).toHaveCount(0);
   }

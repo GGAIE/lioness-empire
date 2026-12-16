@@ -239,7 +239,9 @@ it('offers fifth-act free reading and does not invent a missing Sacred intermedi
     const id = 'EP09_ACT05_SC01_' + route[0];
     const entry = openDirectorySection(story, state, id, true, route);
     expect(entry.currentSceneId).toBe(id);
-    expect(actTitle('EP09', 'ACT05', route)).toBe(route === 'SACRED' ? 'The Verdict' : 'Lincoln');
+    expect(actTitle('EP09', 'ACT05', route)).toBe(
+      route === 'SACRED' ? '裁決後的空席' : '領地換來的票'
+    );
     if (route === 'SACRED') {
       const after = play(entry, 'BBBB');
       expect(after.state.flags.EP09_S4_NILS_INTERMEDIARY).toBe('UNSET');

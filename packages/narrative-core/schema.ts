@@ -81,7 +81,7 @@ export const SegmentSchema = z
     speaker: z.string().optional(),
     speakerLabel: z.string().optional(),
     kind: z.enum(['narration', 'dialogue', 'thought', 'caption']).optional(),
-    visual: z.enum(['SCENE', 'BLACK']).optional(),
+    visual: z.enum(['SCENE', 'BLACK', 'BLANK']).optional(),
     text: z.string().min(1),
     when: ConditionSchema.optional(),
     cg: z.string().optional(),

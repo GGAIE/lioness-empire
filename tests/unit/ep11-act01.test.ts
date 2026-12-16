@@ -64,7 +64,7 @@ function savedExit(route: keyof typeof exits) {
 }
 
 it.each(['STAR', 'CHARIOT'] as const)(
-  '%s resumes EP10 saves, charges opening upkeep once, and pauses before ACT02',
+  '%s resumes EP10 saves, charges opening upkeep once, and hands off to ACT02',
   (route) => {
     const old = savedExit(route);
     const saved = restoreSave(old, story).state;
@@ -107,7 +107,7 @@ it.each(['STAR', 'CHARIOT'] as const)(
           if (scene.kind === 'end') {
             expect(visibleSegments(story, s).at(-1)?.visual).toBe('BLACK');
             expect(scene.completion).toMatchObject({ scope: 'ACT', nextChapterId: 'EP11' });
-            expect(completionTarget(story, s)).toBeUndefined();
+            expect(completionTarget(story, s)).toBe('EP11_' + route + '_ACT02_SC01');
             s = markRead(story, s);
             ended = true;
             break;

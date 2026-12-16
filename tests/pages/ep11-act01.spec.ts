@@ -14,9 +14,9 @@ test('EP11 resumes both routes, shows an opening receipt and publishes the match
   await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
   const cg = page.getByTestId('scene-cg');
   const frame = page.locator('.game-frame');
-  for (const [tarot, worldline, scene, badge, film] of [
-    ['CHARIOT', 'WORLD', 'SC07', '戰車線', 'A Few Good Men'],
-    ['STAR', 'SACRED', 'SC09', '星星線', 'About Time'],
+  for (const [tarot, worldline, scene, badge, title] of [
+    ['CHARIOT', 'WORLD', 'SC07', '戰車線', '還有幾個人肯作證'],
+    ['STAR', 'SACRED', 'SC09', '星星線', '時間留不住的人'],
   ] as const) {
     const s = initialState(story);
     s.tarotRoute = s.campaign!.tarotRoute = tarot;
@@ -55,7 +55,7 @@ test('EP11 resumes both routes, shows an opening receipt and publishes the match
     await receipt.getByRole('button', { name: '確認結算資訊' }).click();
     await expect(frame).toHaveAttribute('data-scene-id', 'EP11_' + tarot + '_ACT01_SC01');
     await expect(frame.locator('.scene-heading .tarot-route-badge')).toHaveText(badge);
-    await expect(frame.locator('.scene-act-title')).toContainText(film);
+    await expect(frame.locator('.scene-act-title')).toContainText(title);
     await expect(cg).toHaveAttribute('src', new RegExp('EP11_' + tarot + '_ACT01_SC01_CG01.webp$'));
     await expect.poll(() => cg.evaluate((x: HTMLImageElement) => x.naturalWidth)).toBe(1920);
   }
@@ -102,5 +102,60 @@ test('free reading opens each Tower branch and both Otterdam visits without char
     await expect(frame.locator('.scene-heading .tarot-route-badge')).toHaveText('高塔線');
     await expect(cg).toHaveAttribute('src', new RegExp(id + '_CG01' + variant + '\\.webp$'));
     await expect(page.getByRole('alertdialog', { name: '章初結算通知' })).toHaveCount(0);
+  }
+});
+
+test('ACT02 continues the saved branch, shows the new CG and keeps the chapter opening receipt', async ({ page }) => {
+  test.setTimeout(90000);
+  const story = await loadReaderContent();
+  await page.goto('/');
+  await page.getByRole('button', { name: '設定', exact: true }).click();
+  await page.getByRole('slider', { name: '逐字間隔（0 為立即顯示）' }).fill('0');
+  await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
+
+  for (const [route, exit, tarot, origin, dest] of [
+    ['STAR', 'EP11_STAR_ACT01_SC04', 'STAR', 'SACRED', 'UNSET'],
+    ['CHARIOT', 'EP11_CHARIOT_ACT01_SC08_F02_COMMON', 'CHARIOT', 'WORLD', 'UNSET'],
+    ['TOWER_B', 'EP11_TOWER_B_ACT01_SC04', 'TOWER', 'SACRED', 'KABAGANGDE'],
+    ['TOWER_D', 'EP11_TOWER_D_ACT01_SC04', 'TOWER', 'WORLD', 'FEIERSTONE'],
+  ] as const) {
+    const s = initialState(story);
+    s.currentSceneId = exit;
+    s.tarotRoute = s.campaign!.tarotRoute = tarot;
+    s.politicalRoute = s.campaign!.politicalRoute = origin;
+    Object.assign(s.campaign!, { chapter: 'EP11', act: 1, unrest: 65, politicalPoints: 140 });
+    s.campaign!.upkeep.push({ chapter: 'EP11', cost: 10, unrest: 65 });
+    s.flags.TOWER_SUBROUTE = dest;
+    if (route === 'TOWER_B') {
+      s.flags.EP10_TOWER_ACT02_BRANCH = 'B';
+      s.flags.TOWER_DELAY_SOURCE = 'FINLEY';
+      s.flags.SHALIA_SACRIFICE = false;
+    }
+    s.currentSegmentIndex = visibleSegments(story, s).length - 1;
+    await importPlayerState(page, s);
+    await page.getByRole('button', { name: '進入第二幕 →', exact: true }).click();
+    const id = 'EP11_' + route + '_ACT02_SC01';
+    const cg = page.getByTestId('scene-cg');
+    await expect(page.locator('.game-frame')).toHaveAttribute('data-scene-id', id);
+    await expect(cg).toHaveAttribute('src', new RegExp(id + '_CG01\\.webp$'));
+    await expect.poll(() => cg.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(1920);
+    await expect(page.getByRole('alertdialog', { name: '章初結算通知' })).toHaveCount(0);
+    await expect(page.locator('.shell > .resource-hud').getByTestId('political-points')).toHaveText('140');
+  }
+
+  await page.getByRole('button', { name: '鑑賞', exact: true }).click();
+  const gallery = page.getByRole('dialog');
+  await gallery.getByLabel('章節', { exact: true }).selectOption('EP11');
+  await gallery.getByLabel('幕', { exact: true }).selectOption('ACT02');
+  for (const [route, count, title] of [
+    ['SACRED', 27, '聖安奴的金色鐘聲'],
+    ['WORLD', 18, '國王把印交給女兒'],
+    ['TOWER', 42, '最漫長的一場議事'],
+  ] as const) {
+    await gallery.getByLabel('路線', { exact: true }).selectOption(route);
+    await expect(gallery.getByLabel('幕', { exact: true }).locator('option:checked')).toHaveText(
+      `第二幕 · ${title}`
+    );
+    await expect(gallery.getByRole('status').filter({ hasText: /^共/ })).toContainText('共 ' + count + ' 張');
   }
 });

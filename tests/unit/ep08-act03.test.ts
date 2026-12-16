@@ -65,7 +65,7 @@ function start(route: 'SACRED' | 'WORLD', points = 100, unrest = 30, alinda = 3)
   const next = continueChapter(story, restoreSave(state, story).state);
   expect(next.currentSceneId).toBe(`EP08_ACT03_SC01_${route[0]}`);
   expect(chapterDirectory(story, [], next).find((c) => c.id === 'EP08')!.acts[2].title).toBe(
-    route === 'SACRED' ? 'Princess Mononoke' : 'Only the Brave'
+    route === 'SACRED' ? '火山下的少女與獸' : '敢在火後留下的人'
   );
   expect(next.campaign!.politicalPoints).toBe(points);
   expect(next.campaign!.upkeep).toEqual(state.campaign!.upkeep);
@@ -89,7 +89,10 @@ function play(
     ended = false;
   for (let turn = 0; turn < 160; turn++) {
     const scene = story.scenes[state.currentSceneId];
-    if (scene.specialEnding === 'GAME_OVER') { ended = true; break; }
+    if (scene.specialEnding === 'GAME_OVER') {
+      ended = true;
+      break;
+    }
     expect(evaluate(state, scene.availableWhen!)).toBe(true);
     const segments = visibleSegments(story, state);
     segments.forEach((p, i) => {

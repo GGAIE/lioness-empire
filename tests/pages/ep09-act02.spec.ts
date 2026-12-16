@@ -14,8 +14,8 @@ test('continues both routes into the new Scripture headings and opens the World 
   await page.getByRole('button', { name: '關閉視窗', exact: true }).click();
 
   for (const [route, act, scene, reference] of [
-    ['SACRED', 'Saving Private Ryan', '凡事都有定期', '傳道書 3:1'],
-    ['WORLD', 'The Thin Red Line', '其實沒有平安', '耶利米書 6:14'],
+    ['SACRED', '為一封求救信出兵', '凡事都有定期', '傳道書 3:1'],
+    ['WORLD', '白旗後的細線', '其實沒有平安', '耶利米書 6:14'],
   ] as const) {
     const entry = `EP09_ACT02_SC01_${route[0]}`;
     const end = Object.values(story.scenes).find(

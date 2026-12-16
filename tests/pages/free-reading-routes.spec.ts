@@ -39,8 +39,8 @@ test('opens either worldline directly and restores the untouched normal save', a
 
   await openDirectory(page);
   await expect(route).toHaveValue('');
-  await expect(page.getByRole('heading', { name: /神聖線 · Saving Private Ryan/ })).toBeVisible();
-  await expect(page.getByRole('heading', { name: /世界線 · The Thin Red Line/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /神聖線 · 為一封求救信出兵/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /世界線 · 白旗後的細線/ })).toBeVisible();
   await expect(page.getByRole('button', { name: /將飄流的窮人接到你家中/ })).toBeEnabled();
   await page.getByRole('button', { name: /^01 其實沒有平安 / }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP09_ACT02_SC01_W');
@@ -60,7 +60,7 @@ test('opens either worldline directly and restores the untouched normal save', a
   await route.selectOption('WORLD');
   await expect(page.getByRole('button', { name: /將飄流的窮人接到你家中/ })).toHaveCount(0);
   await route.selectOption('');
-  await expect(page.getByRole('heading', { name: /神聖線 · Saving Private Ryan/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /神聖線 · 為一封求救信出兵/ })).toBeVisible();
   await page.getByRole('button', { name: /將飄流的窮人接到你家中/ }).click();
   await expect(frame).toHaveAttribute('data-scene-id', 'EP09_ACT02_SC06_S');
   await openDirectory(page);

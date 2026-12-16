@@ -50,8 +50,9 @@ export function Stage({
   }, [scene.id, state.currentSegmentIndex, story]);
   const p = scene.presentation;
   const segment = visibleSegments(story, state)[state.currentSegmentIndex];
-  const black = segment?.visual === 'BLACK';
-  const cut = black && !segment.text.trim() && !segment.cg;
+  const blank = segment?.visual === 'BLANK';
+  const black = blank || segment?.visual === 'BLACK';
+  const cut = segment?.visual === 'BLACK' && !segment.text.trim() && !segment.cg;
   useEffect(() => {
     if (black && !id) {
       loaded.current = null;
@@ -66,7 +67,7 @@ export function Stage({
   }, [active, black, id, onLoaded]);
   return (
     <div
-      className={`stage${black || holdCut ? ' stage-black' : ''}${cut || holdCut ? ' stage-cut' : ''}`}
+      className={`stage${black || holdCut ? ' stage-black' : ''}${blank || cut || holdCut ? ' stage-cut' : ''}`}
       aria-label="場景 CG"
       style={
         {
