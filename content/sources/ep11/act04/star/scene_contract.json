@@ -1,0 +1,591 @@
+{
+  "schema": "draft_handoff_v1",
+  "episode": "EP11",
+  "route": "STAR",
+  "act": "ACT04",
+  "status": "DRAFT_REVIEW",
+  "choice_owner": null,
+  "choices": [],
+  "effects": [],
+  "next_act": "EP11_STAR_ACT05",
+  "next_act_status": "REFERENCE_ONLY_NOT_IMPLEMENTED",
+  "branch_contract": "Render one CG per segment. Common text then dialogue_blocks in order; exclusive_variant selects exactly one case; optional independent. Empty case is deliberate omission. Semantic selectors are not added save-state keys. No ending resolve or card.",
+  "scenes": [
+    {
+      "scene_id": "EP11_STAR_ACT04_SC01",
+      "title": "這封不一樣",
+      "pov": "OLIVIA",
+      "location": "王城・王室辦公室／接待室",
+      "choices": [],
+      "effects": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT04_SC01_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC01_CG01.png",
+          "title": "今日的文書",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Morning wide shot in the familiar ACT03 royal civil study, Olivia seated at desk, Finley beside a modest stack of documents, a plain folded petition set apart.",
+          "text": [
+            "幾天後，芬利把今日收到的文書送到桌上。",
+            "奧莉維亞：「這次沒有相親信了吧？」",
+            "芬利：「沒有。倒是有一封請願書。」",
+            "奧莉維亞：「喔，那就拿來吧。」",
+            "芬利：「舊橋市集那邊送來的。聖阿維爾救護所也附了文書。」",
+            "奧莉維亞翻開了那份請願。"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC01_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC01_CG02.png",
+          "title": "從市集來的人",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "匿名請願人"
+          ],
+          "shot": "Eye-level medium-wide audience room shot, ordinary adult female market worker in modest olive-brown clothes holding a folded petition, Olivia listening respectfully, Finley at side; no kneeling.",
+          "text": [
+            "請願人：「陛下，舊橋最近不能讓貨車通行。我們改走其他地方，貨倒是能送，只是救護所那批東西還在等。」",
+            "奧莉維亞：「還缺什麼？」",
+            "請願人：「藥材和換藥用的布。這幾天只好先拿附近店家的存貨湊。」",
+            "奧莉維亞：「嗯……橋的事情我會問清楚。救護所那邊不能一直這樣等。」",
+            "請願人：「多謝陛下。」"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC01_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC01_CG03.png",
+          "title": "分開處理",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium over-the-shoulder shot on Olivia and Finley in the study, ordinary petition and attachments on the desk, neutral attentive expressions, no visible stamp or readable text.",
+          "text": [
+            "奧莉維亞：「先處理送貨，修橋另外問。別把兩件事綁在一起。」",
+            "芬利：「好，我把這案子送給相關的人。」",
+            "奧莉維亞：「看看能不能讓他們今天先收到一批。」",
+            "芬利：「我會確認那邊現有的安排。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "ending_tone_preview",
+              "cases": {
+                "true": [
+                  "奧莉維亞：「回覆和原來的請願都收在一起，我想等這批送到了再看。」"
+                ],
+                "good": [
+                  "奧莉維亞：「你們先把可以做的部分辦妥，確認收到了再來跟我說。」"
+                ],
+                "normal": [
+                  "奧莉維亞：「先看看能辦到哪裡吧，別答應得太快。」"
+                ],
+                "bad": []
+              },
+              "fallback": [],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC01_CG03_B01"
+            }
+          ]
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT04_SC02"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT04_SC02",
+      "title": "文件該往哪裡送",
+      "pov": "OLIVIA",
+      "location": "王城・王室辦公室／會議室",
+      "choices": [],
+      "effects": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT04_SC02_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC02_CG01.png",
+          "title": "文書的去處",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium two-shot, Finley indexing a closed folder while Olivia reviews a petition; neither a stamp nor an identifiable signature should be visible, neutral hands and posture.",
+          "text": [
+            "芬利：「送貨的事需要王城那邊確認，至於橋，還要等管修繕的人回覆。」",
+            "奧莉維亞：「好。先把文書送過去吧。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "finley_secretary_seal_access",
+              "cases": {
+                "held": [
+                  "芬利：「常規登記和轉交我用原來的秘書印辦。需要您核准的部分，仍然會送回來。」",
+                  "奧莉維亞：「照老規矩吧。」"
+                ],
+                "not_held": [
+                  "芬利：「我把要送件的資料整理好，再按現有程序逐案辦理。」",
+                  "奧莉維亞：「好，需要我親自確認的拿過來。」"
+                ]
+              },
+              "fallback": [],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC02_CG01_B01"
+            },
+            {
+              "type": "optional",
+              "condition": {
+                "progress_role": "finley",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "奧莉維亞：「我還以為當了女王，至少可以少在公文上寫幾次名字。」",
+                "芬利：「您可以練一個比較短的簽名。」",
+                "奧莉維亞：「……真是謝謝你的建議。」"
+              ],
+              "otherwise": [],
+              "block_id": "EP11_STAR_ACT04_SC02_CG01_B02"
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC02_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC02_CG02.png",
+          "title": "赫碧帶來回覆",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "赫碧"
+          ],
+          "shot": "Medium-wide three-person meeting in familiar palace reception room, Hebe in exact green ivory botanical academy outfit, one closed technical folder, calm professional discussion.",
+          "text": [
+            "赫碧：「陛下，那座橋的事情，我收到文書了。」",
+            "奧莉維亞：「先說好，我沒有要妳們現在就把橋弄好。我只想知道什麼時候可以重新通車。」",
+            "赫碧：「目前還不能承諾日期。」",
+            "奧莉維亞：「那就先維持原來的封閉安排吧。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "academy_cooperation_and_actual_information_access",
+              "cases": {
+                "coordinated": [
+                  "赫碧：「涉及舊術式的部分，相關人已經接下檢查。檢查完會把報告送過來。」",
+                  "奧莉維亞：「修繕的人也要看得懂那份報告，麻煩妳了。」"
+                ],
+                "limited": [
+                  "赫碧：「先能做的檢查會照現有合作安排進行；其他部分還要等回覆。」",
+                  "奧莉維亞：「好，不急著定日期。」"
+                ],
+                "unresolved": [
+                  "赫碧：「有些學派還沒同意接手。我只能先轉達這個請求。」",
+                  "奧莉維亞：「那就先不要把學院列成已答應協助。」"
+                ],
+                "restricted_bad": []
+              },
+              "fallback": [],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC02_CG02_B01"
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC02_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC02_CG03.png",
+          "title": "先送貨",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "赫碧"
+          ],
+          "shot": "Medium conversational shot as Hebe prepares to leave, Finley keeps a separate closed logistics folder on the desk; neutral body language.",
+          "text": [
+            "奧莉維亞：「巡查和修繕的事先照你們回報的情況辦。眼下我還得讓救護所收到東西。」",
+            "赫碧：「這個可以先處理，並不需要等我們。」",
+            "芬利：「王城那邊會另外送回覆。」",
+            "奧莉維亞：「那就先辦能辦的。」"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT04_SC03"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT04_SC03",
+      "title": "讓路的人",
+      "pov": "OLIVIA",
+      "location": "王城・日常政務議事室",
+      "choices": [],
+      "effects": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT04_SC03_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC03_CG01.png",
+          "title": "地方回話",
+          "cast": [
+            "奧莉維亞",
+            "莎莉亞",
+            "芬利"
+          ],
+          "shot": "Medium three-shot Shalia visiting royal meeting room, latest approved forest-green duty clothing, Olivia and Finley facing her across table with abstract papers.",
+          "text": [
+            "莎莉亞：「舊橋市集那份，我也看到了。」",
+            "奧莉維亞：「附近的人都知道橋還不能通車吧？」",
+            "莎莉亞：「嗯。現在主要就是貨運的安排。」",
+            "奧莉維亞：「那就別為了這件事，讓其他人的貨全部塞在路上。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "shalia_information_access",
+              "cases": {
+                "full": [
+                  "莎莉亞：「附近幾家供貨商願意按現有順序配合。救護所列的那批貨也找到了。」",
+                  "奧莉維亞：「好，先確定是他們請願中缺的那一批。」"
+                ],
+                "limited": [
+                  "莎莉亞：「有些回話還沒到。我能確認的是救護所那批，其他安排得再談。」",
+                  "奧莉維亞：「那先不要答應其他貨主。」"
+                ],
+                "restricted_bad": []
+              },
+              "fallback": [],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC03_CG01_B01"
+            },
+            {
+              "type": "optional",
+              "condition": {
+                "progress_role": "shalia",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "莎莉亞：「說起來，妳最近的訪客總算有個不是來談婚事的。」",
+                "奧莉維亞：「這才是我希望收到的請願嘛。」",
+                "莎莉亞：「妳可真容易滿足。」"
+              ],
+              "otherwise": [],
+              "block_id": "EP11_STAR_ACT04_SC03_CG01_B02"
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC03_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC03_CG02.png",
+          "title": "王城的安排",
+          "cast": [
+            "奧莉維亞",
+            "塔馬拉",
+            "芬利"
+          ],
+          "shot": "Medium three-shot Tamara in approved indigo and silver ordinary duty outfit speaking across table, Olivia attentive, Finley holding neutral closed folder; no legible map.",
+          "text": [
+            "塔馬拉：「舊橋那邊不能通車，不過其他正常通行的路還能用。」",
+            "奧莉維亞：「救護所的貨能照原來的查驗程序送過去？」",
+            "塔馬拉：「可以，這一批已經有安排了。」",
+            "奧莉維亞：「好。別讓前面那些人以為有王室的名義就可以不查。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "tamara_information_access",
+              "cases": {
+                "full": [
+                  "塔馬拉：「值勤的人也知道該收哪份文書。送到了，救護所會把收貨回覆交回來。」",
+                  "奧莉維亞：「嗯，收到回覆再結這件事的第一批。」"
+                ],
+                "limited": [
+                  "塔馬拉：「目前只確認了這一批。之後怎麼排，還得看各處的回覆。」",
+                  "奧莉維亞：「那就先以這一批為準。」"
+                ],
+                "restricted_bad": []
+              },
+              "fallback": [],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC03_CG02_B01"
+            },
+            {
+              "type": "optional",
+              "condition": {
+                "progress_role": "tamara",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "塔馬拉：「至少這回是真的有貨要送，不是有人拿請願書想混進王城。」",
+                "奧莉維亞：「拜託，別又讓我想起那件事。」",
+                "塔馬拉：「好啦，妳放心，正常送件的人沒受到影響。」"
+              ],
+              "otherwise": [],
+              "block_id": "EP11_STAR_ACT04_SC03_CG02_B02"
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC03_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC03_CG03.png",
+          "title": "呈交方案",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "匿名王室文官"
+          ],
+          "shot": "Medium-wide official desk meeting, anonymous adult royal clerk in modest dark-gray administrative clothing presents a plain folder, Olivia studies it, Finley nearby; no visible signature or seal, neutral demeanor.",
+          "text": [
+            "王室文官：「陛下，救護所的第一批物資已整理妥當。這是送交王室的處置文書。」",
+            "奧莉維亞：「舊橋仍然不能讓貨車過去？」",
+            "王室文官：「是，檢查尚未結束。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "ending_tone_preview",
+              "cases": {
+                "true": [
+                  "奧莉維亞：「第一批照這份辦。後續的通行安排與修繕仍分開處理，回覆送給我看。」",
+                  "王室文官：「遵命。」"
+                ],
+                "good": [
+                  "芬利：「已按您交辦的方向整理，後續由相關人員接手；需要核准的再送回來。」",
+                  "奧莉維亞：「嗯，先照這份處置。」"
+                ],
+                "normal": [
+                  "王室文官：「目前能確定的只有這批。其餘請等下一份回覆。」",
+                  "奧莉維亞：「那就先處理這批，剩下別算進去。」"
+                ],
+                "bad": [
+                  "王室文官：「各方已經會過文，這份等陛下核准便可送出。」",
+                  "奧莉維亞：「嗯，拿來吧。」"
+                ]
+              },
+              "fallback": [
+                "奧莉維亞：「先照這份處理第一批。」"
+              ],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC03_CG03_B01"
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC03_CG04",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC03_CG04.png",
+          "title": "送出文書",
+          "cast": [
+            "奧莉維亞",
+            "芬利",
+            "匿名王室文官"
+          ],
+          "shot": "Close medium view of a closed folder passed from Olivia toward clerk with Finley nearby, precise hand anatomy, no readable seal, no branch-specific permanent authorization.",
+          "text": [
+            "王室文官接過經奧莉維亞確認的文書。",
+            "王室文官：「那我便送往值勤處。」",
+            "奧莉維亞：「嗯，辛苦了。」",
+            "芬利收起桌上那份原來的請願書。",
+            "【FADE OUT】"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT04_SC04"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT04_SC04",
+      "title": "收到的那一批",
+      "pov": "CIVILIAN",
+      "location": "王都・既有通行檢查口／聖阿維爾救護所",
+      "choices": [],
+      "effects": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT04_SC04_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC04_CG01.png",
+          "title": "通行的貨車",
+          "cast": [
+            "匿名守衛",
+            "匿名搬運工",
+            "匿名市民"
+          ],
+          "shot": "Street-level wide shot of a small medieval handcart with exactly two modest closed wooden crates at an established city checkpoint; one generic duty guard checks an abstract transport slip, anonymous adult male porter in muted brown coat and few residents wait calmly.",
+          "text": [
+            "翌日上午。",
+            "一輛載著木箱的貨車停在檢查口。",
+            "守衛：「送往哪裡？」",
+            "搬運工：「聖阿維爾救護所。今天這批。」",
+            "守衛看過文書，核對了車上的貨物。",
+            "守衛：「好，過去吧。」",
+            "搬運工推著車往前走。"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC04_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC04_CG02.png",
+          "title": "真正收到的東西",
+          "cast": [
+            "匿名搬運工",
+            "匿名救護所人員"
+          ],
+          "shot": "Wide side view of established Saint Avil aid station near the market and dye workshops, modest stone and timber entrance; same porter and anonymous adult aid attendant unload the same two crates; no named hero.",
+          "text": [
+            "救護所人員：「終於來了。是這兩箱？」",
+            "搬運工：「對，帳上也是兩箱。」",
+            "救護所人員打開箱子，核對了裡面的東西。",
+            "救護所人員：「藥材、乾淨的布……好，先搬進去吧。」",
+            "搬運工：「回覆的文書也麻煩你們了。」",
+            "救護所人員：「我這就去拿。」"
+          ],
+          "dialogue_blocks": []
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC04_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC04_CG03.png",
+          "title": "先用得上的東西",
+          "cast": [
+            "匿名救護所人員",
+            "匿名市民"
+          ],
+          "shot": "Intimate medium-wide interior of modest aid station, same anonymous attendant sets folded clean linen and jar of herbs on workbench, adult seated patient waits, natural humane everyday scene without graphic injuries.",
+          "text": [
+            "救護所人員把乾淨的布分到各處。",
+            "市民：「今天還要自己帶布來嗎？」",
+            "救護所人員：「今天不用了，先坐這裡。」",
+            "門外的貨車已經離開。",
+            "【FADE OUT】"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": "EP11_STAR_ACT04_SC05"
+    },
+    {
+      "scene_id": "EP11_STAR_ACT04_SC05",
+      "title": "回覆",
+      "pov": "OLIVIA",
+      "location": "王城・王室辦公室",
+      "choices": [],
+      "effects": [],
+      "segments": [
+        {
+          "cg_id": "EP11_STAR_ACT04_SC05_CG01",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC05_CG01.png",
+          "title": "結果送回王城",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Medium shot in familiar royal study the following day, Finley places small returned receipt and original folder beside Olivia, no legible wording or unique stamp, even afternoon light.",
+          "text": [
+            "芬利：「救護所的回覆送來了。第一批兩箱都已經收到了。」",
+            "奧莉維亞：「好，至少今天不用再等了。」",
+            "芬利：「橋的檢查還沒有結束。」"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "ending_tone_preview",
+              "cases": {
+                "true": [
+                  "芬利：「請願、處置文書和收貨回覆都放在一起了。」",
+                  "奧莉維亞：「好。下一批再送來的時候，我也要看得到這些。」"
+                ],
+                "good": [
+                  "芬利：「這批確認收到了，後面的事會依現有安排續辦；需要您確認的再送回來。」",
+                  "奧莉維亞：「嗯，辛苦了。」"
+                ],
+                "normal": [
+                  "芬利：「這是第一批的回覆。其他批次仍沒有確定的安排。」",
+                  "奧莉維亞：「好，等有消息再跟我說。」"
+                ],
+                "bad": [
+                  "芬利：「這是送到的結果。」",
+                  "奧莉維亞：「嗯，好。」"
+                ]
+              },
+              "fallback": [],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC05_CG01_B01"
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC05_CG02",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC05_CG02.png",
+          "title": "卡巴剛得的文書",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Over-the-shoulder view Olivia reading folded regional dispatch with Finley beside desk; single sheet suitable for ordinary official covering letter or personal postscript, no legible text, no Alinda portrait.",
+          "text": [
+            "芬利：「另外，卡巴剛得也有文書送來。」",
+            "奧莉維亞：「嗯，放這裡，我晚一點回覆。」",
+            "她翻開文件。"
+          ],
+          "dialogue_blocks": [
+            {
+              "type": "exclusive_variant",
+              "selector_scope": "alinda_information_access",
+              "cases": {
+                "full": [
+                  "芬利：「這次附了幾項目前仍在調整的事務，供您參考。」",
+                  "奧莉維亞：「好。她那邊的人事還是由她自己安排。」"
+                ],
+                "limited": [
+                  "芬利：「目前只是定期回報，未定的事還沒有下文。」"
+                ],
+                "restricted_bad": []
+              },
+              "fallback": [],
+              "unresolved_behavior": "review_only_fallback; verified_mapping_required_for_release",
+              "block_id": "EP11_STAR_ACT04_SC05_CG02_B01"
+            },
+            {
+              "type": "optional",
+              "condition": {
+                "progress_role": "alinda",
+                "operator": ">=",
+                "value": 3
+              },
+              "text": [
+                "艾琳達的附記：「利姆斯已經回來了，王城那邊如果有需要我確認的文書，請直接寫信給我。最近我這裡也有不少事情要核對。」",
+                "奧莉維亞：「她也還沒忙完啊。」",
+                "芬利：「看來是的。」",
+                "奧莉維亞：「那就先把這幾份回覆整理好吧。」"
+              ],
+              "otherwise": [],
+              "block_id": "EP11_STAR_ACT04_SC05_CG02_B02"
+            }
+          ]
+        },
+        {
+          "cg_id": "EP11_STAR_ACT04_SC05_CG03",
+          "asset_path_proposed": "cg/EP11_STAR_ACT04_SC05_CG03.png",
+          "title": "還有下一份",
+          "cast": [
+            "奧莉維亞",
+            "芬利"
+          ],
+          "shot": "Wide final evening shot of familiar civil study, Olivia at warm lamplit desk, Finley beside stack of ordinary documents; same calm neutral image for every branch, no crown or wedding imagery.",
+          "text": [
+            "奧莉維亞把那份回覆放到旁邊。",
+            "奧莉維亞：「好，下一份呢？」",
+            "芬利將另一份文件遞了過來。",
+            "芬利：「這裡。」",
+            "奧莉維亞：「呵呵，果然還沒完啊。」",
+            "她翻開了文件。",
+            "【FADE OUT】",
+            "【ACT04 END】"
+          ],
+          "dialogue_blocks": []
+        }
+      ],
+      "next_scene_id": null
+    }
+  ]
+}

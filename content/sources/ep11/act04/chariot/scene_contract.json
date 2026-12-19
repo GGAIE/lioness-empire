@@ -1,0 +1,126 @@
+{
+  "schema": "EP11_CHARIOT_ACT04_draft_contract_v1",
+  "status": "production_draft_not_runtime_verified",
+  "route": "CHARIOT",
+  "route06": "WORLD",
+  "entry_from": "EP11_CHARIOT_ACT03_SC06",
+  "entry_from_cg_by_tier": {
+    "GOOD": "EP11_CHARIOT_ACT03_SC06_CG20_GOOD",
+    "NORMAL": "EP11_CHARIOT_ACT03_SC06_CG20_NORMAL",
+    "BAD": "EP11_CHARIOT_ACT03_SC06_CG20_BAD",
+    "UNREST": "EP11_CHARIOT_ACT03_SC06_CG20_UNREST"
+  },
+  "entry": "EP11_CHARIOT_ACT04_SC01",
+  "entry_required_story_state": {
+    "royal_power_transferred": true,
+    "coronation_performed": true,
+    "coronation_location": "王都浮空議事廳",
+    "officiant": "撒拉菲尼亞",
+    "banquet_completed": true
+  },
+  "entry_state_policy": "Story constraints only, not new persistent keys or gate. ACT03 handoff and existing game entry checks apply unchanged.",
+  "exit": null,
+  "exit_policy": "ACT04_END only, fade at SC06 CG18; no ACT05 prose or ID created, no automatic EP12 jump. Use existing approved continuation only after author integration.",
+  "presentation_selector": {
+    "local_interface": "chariot_presentation_tier",
+    "allowed": [
+      "GOOD",
+      "NORMAL",
+      "BAD",
+      "UNREST"
+    ],
+    "source": "same read-only value as completed ACT03, from existing verified mapping or explicit QA fixture only",
+    "policy": "Carry exact ACT03 value through all six slots; missing/unmapped/conflicting/special condition without verified mapping => SOURCE_REQUIRED; no NORMAL default, new thresholds, priorities, or new resolver. Do not infer political outcome from sibling politics or project results. Existing terminal entry/PS zero behavior unchanged.",
+    "special_ending_hooks": [
+      "諸侯之王",
+      "地脈之恩"
+    ],
+    "special_mapping": "SOURCE_REQUIRED; preserve current mapping exactly; no automatic fallback."
+  },
+  "variant_slots": [
+    "EP11_CHARIOT_ACT04_SC01_CG02",
+    "EP11_CHARIOT_ACT04_SC02_CG06",
+    "EP11_CHARIOT_ACT04_SC03_CG09",
+    "EP11_CHARIOT_ACT04_SC04_CG11",
+    "EP11_CHARIOT_ACT04_SC05_CG15",
+    "EP11_CHARIOT_ACT04_SC06_CG17"
+  ],
+  "choices": [],
+  "optional_cameos": [],
+  "gameplay_writes": [],
+  "ps_delta": 0,
+  "clear_delta": {
+    "A": 0,
+    "F": 0,
+    "T": 0,
+    "S": 0
+  },
+  "unrest_delta": 0,
+  "ending_resolver_called": false,
+  "chapter_entry_settlement": "none; no new costs/rewards or reissue EP10 +160",
+  "story_facts_local_only": [
+    {
+      "id": "WATER_PILOT_REQUESTED",
+      "at": "EP11_CHARIOT_ACT04_SC01_CG01",
+      "scope": "dialogue only"
+    },
+    {
+      "id": "WATER_PILOT_AUTHORIZED",
+      "at_slot": "EP11_CHARIOT_ACT04_SC03_CG09",
+      "scope": "dialogue only, all variants"
+    },
+    {
+      "id": "WATER_PILOT_TESTED",
+      "at": "EP11_CHARIOT_ACT04_SC04_CG12",
+      "scope": "dialogue only"
+    },
+    {
+      "id": "WATER_PILOT_FIRST_PUBLIC_SERVICE",
+      "at": "EP11_CHARIOT_ACT04_SC05_CG14",
+      "scope": "dialogue only"
+    },
+    {
+      "id": "WATER_PILOT_REPORT",
+      "at_slot": "EP11_CHARIOT_ACT04_SC06_CG17",
+      "scope": "dialogue only, all variants"
+    }
+  ],
+  "draft_narrative_results": {
+    "GOOD": {
+      "resources": "academy loan and two shifts; local crew and ordinary stock; maintenance funds",
+      "cost": "routine study rescheduled; maintenance labor and loan term",
+      "delivery": "free morning and evening residential windows",
+      "reaction": "thanks and local reps record example; no whole-city claim"
+    },
+    "NORMAL": {
+      "resources": "merchant-provided casing and pipes; academy holds oversight; local operation funds",
+      "cost": "conditional paid commercial surplus window; separate maintenance ledger",
+      "delivery": "free morning/evening resident windows plus commercial surplus window only when available",
+      "reaction": "residents question charges; commercial requests remain unapproved"
+    },
+    "BAD": {
+      "resources": "only uncommitted spare unit and one shift; existing verified obligations not reallocated",
+      "cost": "urgent purchase from usable budget, nonurgent other maintenance deferred",
+      "delivery": "free morning window only, manual backup outside window",
+      "reaction": "some relieved, some arrive too late; no reversal of succession"
+    },
+    "UNREST": {
+      "resources": "staggered delivery, academy loan; extra onsite clerk and liaison; manual backup",
+      "cost": "additional staffing and deferred routine inspection; interruption",
+      "delivery": "free morning service where safe, pauses and restarts; no political test",
+      "reaction": "water received but complaints and closures persist; no coup"
+    }
+  },
+  "handoff_state": {
+    "royal_power_transferred": true,
+    "coronation_performed": true,
+    "chariot_presentation_tier": "carry existing local value unchanged, not ending ID",
+    "water_pilot": "narrative-only project has provided first public service; preserve variant report as text, no new game flag"
+  },
+  "cg_counts": {
+    "shared": 12,
+    "variants_per_tier": 6,
+    "unique": 36,
+    "per_playthrough": 18
+  }
+}

@@ -12,7 +12,7 @@ ACT_TITLES = {'star': '陛下的婚事', 'chariot': '母獅加冕', 'tower': '�
 ARCHIVES = {
     'star': 'Lioness_Empire_EP11_Star_ACT03_18CG_1080p_v1.0.zip',
     'chariot': 'Lioness_Empire_EP11_Chariot_ACT03_35CG_1080p_v1.0.zip',
-    'tower': 'Lioness_Empire_EP11_Tower_ACT03_36of44CG_1080p_v0.1.zip',
+    'tower': 'Lioness_Empire_EP11_Tower_ACT03_44CG_1080p_v1.0.zip',
 }
 WORLDLINES = {'star': 'SACRED', 'chariot': 'WORLD'}
 DESTINATIONS = dict(A='OTTERDAM', B='KABAGANGDE', C='KALADIN_DROG', D='FEIERSTONE')
@@ -59,16 +59,19 @@ def flag(key, value):
 
 
 class Builder(ep['Builder']):
-    def __init__(self, route):
-        self.route = route
-        self.directory = BASE / route
-        self.source = f'sources/ep11/act03/{route}/01_FULL_SCRIPT_ZH.md'
+    def __init__(self, route, *, act='ACT03', archive=None):
+        self.route, self.act = route, act
+        self.archive = archive or ARCHIVES[route]
+        self.directory = BASE.parent / act.lower() / route
+        self.source = f'sources/ep11/{act.lower()}/{route}/01_FULL_SCRIPT_ZH.md'
         self.nodes, self.shots = [], []
         self.held = self.pending = None
         self.expected = {r['cg_id']: r for r in rows(self.directory / 'cg_manifest.csv')}
         supplied = {r['cg_id']: r for r in rows(self.directory / 'art-cg_manifest.csv')}
         self.missing = set(self.expected) - set(supplied)
-        pending = {r['cg_id'] for r in rows(self.directory / 'art-pending_cg.csv')} if route == 'tower' else set()
+        pending_path = self.directory / 'art-pending_cg.csv'
+        pending = {r['cg_id'] for r in rows(pending_path)} if pending_path.exists() else set()
+        self.cg_conditions = {cg: row.get('condition', '') for cg, row in supplied.items()}
         assert self.missing == pending and set(supplied) <= self.expected.keys(), route
         self.images = {}
         hashes = manifest_hashes(self.directory / 'art-MANIFEST.sha256') if route != 'star' else {}
@@ -76,7 +79,7 @@ class Builder(ep['Builder']):
         scripts = ['scene_contract.json', '01_FULL_SCRIPT_ZH.md', 'cg_manifest.csv']
         if route == 'chariot':
             scripts.append('scenes.json')
-        if route == 'tower':
+        if route == 'tower' and act == 'ACT03':
             scripts.extend(f'routes/{branch}_SCRIPT_ZH.md' for branch in DESTINATIONS)
         for file in scripts:
             assert hashlib.sha256((self.directory / file).read_bytes()).hexdigest() == scene_hashes[file], file
@@ -85,7 +88,7 @@ class Builder(ep['Builder']):
             filename = Path(archive_path).name
             scene = row['scene_id']
             assert filename == cg + '.png' and cg.startswith(scene + '_CG') and scene == self.expected[cg]['scene_id']
-            path = f'assets/cg/ep11/act03/{route}/{filename}'
+            path = f'assets/cg/ep11/{act.lower()}/{route}/{filename}'
             data = (ROOT / path).read_bytes()
             assert hashlib.sha256(data).hexdigest() == (row.get('sha256') or hashes[archive_path]), filename
             assert data[:8] == b'\x89PNG\r\n\x1a\n' and data[16:24] == bytes.fromhex('0000078000000438'), filename
@@ -96,10 +99,10 @@ class Builder(ep['Builder']):
     def start(self, suffix='', req=None):
         number = int(self.sc.rsplit('_SC', 1)[1])
         self.node = dict(
-            id=self.sc + suffix, chapter='EP11', act='ACT03', sceneNumber=number,
+            id=self.sc + suffix, chapter='EP11', act=self.act, sceneNumber=number,
             title=self.title, pov='OLIVIA', cast=['OLIVIA'], kind='narrative',
             status='DRAFT', playback='READER', scoring='NONE', source=self.source,
-            version='1.0.0', planNodeId='EP11_ACT03',
+            version='1.0.0', planNodeId='EP11_' + self.act,
             availableWhen=every(*self.gate.get('all', [self.gate]), *(self.req if req is None else req)),
             entryTarot=self.route.upper(), directoryVisibleWhenLocked=True,
             requirePositivePoliticalPoints=True, segments=[], choices=[],
@@ -135,13 +138,17 @@ class Builder(ep['Builder']):
             self.held = artwork
         self.expected[cg]['label'] = title or self.expected[cg].get('title') or self.title
         for i, line in enumerate(lines):
-            self.line(line, when, visual, artwork if i == 0 else None)
+            cue = artwork if i == 0 else None
+            if line == ' ':
+                self.emit(line, w=when, visual=visual, kind='caption', cg=cue)
+            else:
+                self.line(line, when, visual, cue)
 
     def asset_entries(self):
         assert set(self.shots) == self.expected.keys(), (self.route, self.expected.keys() - set(self.shots))
         return [
             dict(id=cg, type='cg', src=path, label=self.expected[cg]['label'],
-                 status='APPROVED', source=ARCHIVES[self.route])
+                 status='APPROVED', source=self.archive)
             for cg, path in self.images.items()
         ]
 

@@ -3,7 +3,7 @@ import { initialState, visibleSegments } from '../../packages/narrative-core/eng
 import { loadReaderContent } from '../../scripts/load-content';
 import { importPlayerState } from '../helpers/import-player-state';
 
-test('EP11 ACT03 resumes, blanks missing art without hiding dialogue, then restores the next real CG', async ({
+test('EP11 resumes an old save at the restored CG and proceeds into Tower ACT04', async ({
   page,
 }) => {
   const story = await loadReaderContent();
@@ -29,28 +29,27 @@ test('EP11 ACT03 resumes, blanks missing art without hiding dialogue, then resto
   await expect(cg).toHaveAttribute('src', /EP11_TOWER_C_ACT03_SC01_CG01\.webp$/);
   await expect(frame.locator('.scene-act-title')).toContainText('王都之外，各有去路');
 
-  s.contentVersion = story.manifest.version;
+  s.contentVersion = '0.44.0-ep11-act03.reader-v1';
   s.currentSceneId = 'EP11_TOWER_C_ACT03_SC01';
   s.campaign!.act = 3;
-  s.currentSegmentIndex = visibleSegments(story, s).findIndex((p) => p.visual === 'BLANK') - 1;
+  const lines = visibleSegments(story, s);
+  s.currentSegmentIndex = lines.findIndex((p) => p.cg?.endsWith('_CG02')) - 1;
   await importPlayerState(page, s);
-  await expect(cg).toBeVisible();
+  await expect(cg).toHaveAttribute('src', /EP11_TOWER_C_ACT03_SC01_CG01\.webp$/);
   await page.getByRole('button', { name: '推進對話' }).click();
-  await expect(frame.locator('.stage')).toHaveClass(/stage-black/);
-  await expect(frame.locator('.stage img')).toHaveCount(0);
-  await expect(frame.locator('.missing')).toHaveCount(0);
-  await expect(page.getByTestId('dialogue-text')).toHaveText(
-    visibleSegments(story, s)[s.currentSegmentIndex + 1].text
-  );
+  await expect(cg).toHaveAttribute('src', /EP11_TOWER_C_ACT03_SC01_CG02\.webp$/);
+  await expect(page.getByTestId('dialogue-text')).toHaveText(lines[s.currentSegmentIndex + 1].text);
+  await expect.poll(() => cg.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(1920);
 
   s.flags.TOWER_SUBROUTE = 'FEIERSTONE';
-  s.currentSceneId = 'EP11_TOWER_D_ACT03_SC04';
-  s.currentSegmentIndex = visibleSegments(story, s).findIndex((p) => Boolean(p.cg)) - 1;
+  s.currentSceneId = 'EP11_TOWER_D_ACT03_SC05';
+  s.currentSegmentIndex = visibleSegments(story, s).length - 1;
   await importPlayerState(page, s);
-  await expect(cg).toHaveCount(0);
-  await page.getByRole('button', { name: '推進對話' }).click();
-  await expect(cg).toHaveAttribute('src', /EP11_TOWER_D_ACT03_SC04_CG02\.webp$/);
-  await expect.poll(() => cg.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(1920);
+  await expect(cg).toHaveAttribute('src', /EP11_TOWER_D_ACT03_SC05_CG02\.webp$/);
+  await page.getByRole('button', { name: '進入第四幕 →', exact: true }).click();
+  await expect(frame).toHaveAttribute('data-scene-id', 'EP11_TOWER_D_ACT04_SC01');
+  await expect(frame.locator('.scene-act-title')).toContainText('王國的餘燼');
+  await expect(cg).toHaveAttribute('src', /EP11_TOWER_D_ACT04_SC01_CG01\.webp$/);
 });
 
 test('Chariot presentation editions are launched through free reading', async ({ page }) => {

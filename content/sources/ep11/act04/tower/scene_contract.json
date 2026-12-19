@@ -1,0 +1,306 @@
+{
+  "package": "Lioness_Empire_EP11_Tower_ACT04_Full_Startup_v1.0",
+  "episode": "EP11",
+  "route": "TOWER",
+  "act": "ACT04",
+  "cg_total": 45,
+  "notes": {
+    "effective_choices": [
+      "A line only carries forward ACT03 choice; no new ACT04 effective choice"
+    ],
+    "subroutes": [
+      "A_OTTERDAM",
+      "B_KABAGANGDE",
+      "C_KALADIN_DROG",
+      "D_FEIERSTONE"
+    ],
+    "chariot_star_differences": true
+  },
+  "scenes": [
+    {
+      "scene_id": "EP11_TOWER_A_ACT04_SC01",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "來自各地的回信",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT04_SC01_CG01",
+        "EP11_TOWER_A_ACT04_SC01_CG02",
+        "EP11_TOWER_A_ACT04_SC01_CG03"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT04_SC02",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "附帶條件的支持",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT04_SC02_CG01",
+        "EP11_TOWER_A_ACT04_SC02_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT04_SC03",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "妳要買房子嗎？",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT04_SC03_CG01",
+        "EP11_TOWER_A_ACT04_SC03_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT04_SC04",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "最後的戰略魔法",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT04_SC04_CG01",
+        "EP11_TOWER_A_ACT04_SC04_CG02",
+        "EP11_TOWER_A_ACT04_SC04_CG03"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_A_ACT04_SC05",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_A",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "沒有地方可以回去了",
+      "cg_ids": [
+        "EP11_TOWER_A_ACT04_SC05_CG01",
+        "EP11_TOWER_A_ACT04_SC05_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT04_SC01",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "四面合擊",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT04_SC01_CG01",
+        "EP11_TOWER_B_ACT04_SC01_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT04_SC02",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "各地傳來的捷報",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT04_SC02_CG01",
+        "EP11_TOWER_B_ACT04_SC02_CG02",
+        "EP11_TOWER_B_ACT04_SC02_CG03"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT04_SC03",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "我們的殿下還在",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT04_SC03_CG01",
+        "EP11_TOWER_B_ACT04_SC03_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT04_SC04",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "王都反攻戰",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT04_SC04_CG01",
+        "EP11_TOWER_B_ACT04_SC04_CG02",
+        "EP11_TOWER_B_ACT04_SC04_CG03",
+        "EP11_TOWER_B_ACT04_SC04_CG04"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_B_ACT04_SC05",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_B",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "王國的旗幟",
+      "cg_ids": [
+        "EP11_TOWER_B_ACT04_SC05_CG01",
+        "EP11_TOWER_B_ACT04_SC05_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT04_SC01",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "最後的確認",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT04_SC01_CG01",
+        "EP11_TOWER_C_ACT04_SC01_CG02",
+        "EP11_TOWER_C_ACT04_SC01_CG03"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT04_SC02",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "重新點亮地脈",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT04_SC02_CG01",
+        "EP11_TOWER_C_ACT04_SC02_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT04_SC03",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "以後要怎麼做生意？",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT04_SC03_CG01"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT04_SC04",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "無法跨越的裂谷",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT04_SC04_CG01",
+        "EP11_TOWER_C_ACT04_SC04_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_C_ACT04_SC05",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_C",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "剩下的安度因",
+      "cg_ids": [
+        "EP11_TOWER_C_ACT04_SC05_CG01",
+        "EP11_TOWER_C_ACT04_SC05_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT04_SC01",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "今天不用工作",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT04_SC01_CG01",
+        "EP11_TOWER_D_ACT04_SC01_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT04_SC02",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "重新當個魔法師",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT04_SC02_CG01",
+        "EP11_TOWER_D_ACT04_SC02_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT04_SC03",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "大魔法師的聚餐",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT04_SC03_CG01",
+        "EP11_TOWER_D_ACT04_SC03_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT04_SC04",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "兩三個星期",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT04_SC04_CG01",
+        "EP11_TOWER_D_ACT04_SC04_CG02"
+      ]
+    },
+    {
+      "scene_id": "EP11_TOWER_D_ACT04_SC05",
+      "episode": "EP11",
+      "act": "ACT04",
+      "route": "TOWER_D",
+      "pov": "OLIVIA",
+      "choice_owner": "OLIVIA",
+      "has_effective_choice": false,
+      "title": "意外的訪客",
+      "cg_ids": [
+        "EP11_TOWER_D_ACT04_SC05_CG01",
+        "EP11_TOWER_D_ACT04_SC05_CG02"
+      ]
+    }
+  ]
+}

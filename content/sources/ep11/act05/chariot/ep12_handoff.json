@@ -1,0 +1,50 @@
+{
+  "status": "author_approved_direction_runtime_source_required",
+  "chapter_completed": "EP11",
+  "route": "CHARIOT",
+  "route06": "WORLD",
+  "final_beat": "EP11_CHARIOT_ACT05_SC06_CG12",
+  "destination": "EP12_EXISTING_APPROVED_ENTRY",
+  "destination_note": "symbolic handoff only; map to existing approved runtime ID; if unavailable report SOURCE_REQUIRED, stop at chapter end with save retained",
+  "presentation_tier": {
+    "source": "ACT04 handoff read-only, same tier from ACT03",
+    "allowed": [
+      "GOOD",
+      "NORMAL",
+      "BAD",
+      "UNREST"
+    ],
+    "semantics": "only narrative presentation, not final ending ID; no new flags, no new thresholds, no silent fallback"
+  },
+  "ending_resolver": {
+    "invoked_in_ACT05": false,
+    "policy": "Defer to existing final EP12 resolver and the latest author-approved rules. Do not invent resolver, priorities, mappings or ending ID. Preserve PS-zero terminal behavior and validated special endings. No story flags derived from sibling conflict, no rewards/collection unlocked here."
+  },
+  "author_latest_reference_only": "User has proposed GOOD common requirement PS > 45 and combined CLEAR of four major characters > 10. This package does not install or evaluate it, and does not overwrite official EP12 conditions or special hooks. Verify final authoritative resolver before connecting production. Historic provisional PS thresholds from ACT03 must not be used.",
+  "special_hooks": {
+    "names": [
+      "諸侯之王",
+      "地脈之恩"
+    ],
+    "mapping": "SOURCE_REQUIRED, preserve approved conditions and priority"
+  },
+  "narrative_endpoints": {
+    "GOOD": "decentralized cooperation can maintain projects without ruler personally chasing every task; future system not yet declared",
+    "NORMAL": "workable administration and commerce; still requires case-by-case balancing and maintenance",
+    "BAD": "earlier commitments restrict actual discretion; remains queen, not yet deposed or definitively controlled",
+    "UNREST": "public service continues intermittently, citizen distrust remains and escalates; no coup, flight, overthrow or formal ending enacted"
+  },
+  "preserve": {
+    "gameplay_writes": [],
+    "ps_delta": 0,
+    "clear_delta": {
+      "A": 0,
+      "F": 0,
+      "T": 0,
+      "S": 0
+    },
+    "unrest_delta": 0,
+    "ending_unlocks": []
+  },
+  "ep12_scope": "Not written in this package. Formal outcome, individual ending chapter, title card, final art and collection unlock are EP12 scope. If current authoritative resolver produces outcome different from earlier presentation, do not overwrite it with narrative tier; flag continuity conflict for author review."
+}

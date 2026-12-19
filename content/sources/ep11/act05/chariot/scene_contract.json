@@ -1,0 +1,80 @@
+{
+  "schema": "EP11_CHARIOT_ACT05_draft_contract_v1",
+  "status": "production_draft_not_runtime_verified",
+  "route": "CHARIOT",
+  "route06": "WORLD",
+  "entry_from": "EP11_CHARIOT_ACT04_SC06",
+  "entry_from_cg": "EP11_CHARIOT_ACT04_SC06_CG18",
+  "entry": "EP11_CHARIOT_ACT05_SC01",
+  "upstream_integration": "ACT04 exit null was an intentional placeholder. Link existing ACT04 final fade to this entry using actual runtime mapping, never replay ACT04 or alter its scores.",
+  "exit": "EP12_EXISTING_APPROVED_ENTRY",
+  "exit_is_symbolic": true,
+  "exit_policy": "Chapter end at CG12; refer ep12_handoff.json. No EP12 implementation or actual ending call here.",
+  "entry_story_constraints": {
+    "coronation_performed": true,
+    "royal_power_transferred": true,
+    "water_pilot_first_public_service": true,
+    "elapsed": "several weeks since coronation; narrative only"
+  },
+  "presentation_selector": {
+    "local_interface": "chariot_presentation_tier",
+    "allowed": [
+      "GOOD",
+      "NORMAL",
+      "BAD",
+      "UNREST"
+    ],
+    "source": "carry exact existing verified ACT04 local tier or explicit QA fixture",
+    "policy": "read-only across six text slots; if missing/unmapped/conflicting/unverified special mapping SOURCE_REQUIRED, never default or recompute; PS-zero terminal check remains existing behavior."
+  },
+  "text_variant_slots": [
+    {
+      "slot_id": "EP11_CHARIOT_ACT05_SC01_TEXT",
+      "at_cg": "EP11_CHARIOT_ACT05_SC01_CG02"
+    },
+    {
+      "slot_id": "EP11_CHARIOT_ACT05_SC02_TEXT",
+      "at_cg": "EP11_CHARIOT_ACT05_SC02_CG04"
+    },
+    {
+      "slot_id": "EP11_CHARIOT_ACT05_SC03_TEXT",
+      "at_cg": "EP11_CHARIOT_ACT05_SC03_CG06"
+    },
+    {
+      "slot_id": "EP11_CHARIOT_ACT05_SC04_TEXT",
+      "at_cg": "EP11_CHARIOT_ACT05_SC04_CG08"
+    },
+    {
+      "slot_id": "EP11_CHARIOT_ACT05_SC05_TEXT",
+      "at_cg": "EP11_CHARIOT_ACT05_SC05_CG10"
+    },
+    {
+      "slot_id": "EP11_CHARIOT_ACT05_SC06_TEXT",
+      "at_cg": "EP11_CHARIOT_ACT05_SC06_CG12"
+    }
+  ],
+  "variant_slots": [],
+  "cg_variant_count": 0,
+  "choices": [],
+  "optional_cameos": [],
+  "gameplay_writes": [],
+  "ps_delta": 0,
+  "clear_delta": {
+    "A": 0,
+    "F": 0,
+    "T": 0,
+    "S": 0
+  },
+  "unrest_delta": 0,
+  "ending_resolver_called": false,
+  "chapter_entry_settlement": "none; no rerun EP10 +160 or other costs/rewards",
+  "cg_counts": {
+    "shared": 12,
+    "variants_per_tier": 0,
+    "unique": 12,
+    "per_playthrough": 12
+  },
+  "bgm_directions_not_asset_ids": true,
+  "final_handoff": "ep12_handoff.json",
+  "special_mapping": "Preserve existing approved hooks; unverified SOURCE_REQUIRED."
+}

@@ -68,14 +68,14 @@ function isStarAct03TextCondition(c: Condition): boolean {
 
 // These EP11 conditions alter the words on shared shots only. The
 // later acts and the chapter checker use the same entry and exit either way.
-function isEp11StarAct03TextCondition(c: Condition): boolean {
-  if ('all' in c) return c.all.every(isEp11StarAct03TextCondition);
-  if ('any' in c) return c.any.every(isEp11StarAct03TextCondition);
-  if ('not' in c) return isEp11StarAct03TextCondition(c.not);
+function isEp11StarTextCondition(c: Condition): boolean {
+  if ('all' in c) return c.all.every(isEp11StarTextCondition);
+  if ('any' in c) return c.any.every(isEp11StarTextCondition);
+  if ('not' in c) return isEp11StarTextCondition(c.not);
   return (
     (c.op === 'gte' && /^clear\.(alinda|finley|shalia|tamara)$/.test(c.path)) ||
     (c.op === 'eq' &&
-      /^historicalFlags\.(STAR_MAGIC_SEATS_RESOLVED|STAR_EP10_FINLEY_RESOLUTION)$/.test(c.path))
+      /^historicalFlags\.(FINLEY_SECRETARY_SEAL|STAR_MAGIC_SEATS_RESOLVED|STAR_EP10_FINLEY_RESOLUTION)$/.test(c.path))
   );
 }
 
@@ -471,9 +471,9 @@ export function independentChapters(story: Story): Set<string> {
                 !!p.when &&
                 isStarAct03TextCondition(p.when)) ||
               (chapter.id === 'EP11' &&
-                s.id.startsWith('EP11_STAR_ACT03_') &&
+                /^EP11_STAR_ACT0[345]_/.test(s.id) &&
                 !!p.when &&
-                isEp11StarAct03TextCondition(p.when))
+                isEp11StarTextCondition(p.when))
           ) &&
           local(s.next) &&
           (local(s.completion?.nextSceneId) ||

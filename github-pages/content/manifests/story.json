@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.44.0-ep11-act03.reader-v1",
+  "version": "0.47.0-ep11-court-act05.reader-v1",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -2472,6 +2472,22 @@
     "EP11_CHARIOT_ACT03_PREVIEW_TONE": {
       "initial": "UNSET",
       "description": "自由閱讀專用的戰車加冕演出試閱類型。"
+    },
+    "EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT": {
+      "initial": false,
+      "description": "奧特丹線確認王都已毀，原中央無法恢復。"
+    },
+    "EP11_TOWER_B_RESTORATION_OFFENSIVE_SUCCESS": {
+      "initial": false,
+      "description": "卡巴剛德復國聯軍反攻取得決定性戰果。"
+    },
+    "EP11_TOWER_C_RIFT_SEAL_EXECUTED": {
+      "initial": false,
+      "description": "卡拉丁・德羅格已啟動並完成地脈封鎖。"
+    },
+    "EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED": {
+      "initial": false,
+      "description": "啡爾斯敦的日常已建立，收到訪客帶來的消息。"
     }
   },
   "migrations": {

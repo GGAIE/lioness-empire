@@ -233,9 +233,10 @@ function applySettlement(story: Story, state: GameState, effects: Effect[]): Gam
   n.campaign.politicalPoints = capPoliticalPoints(Math.max(0, n.campaign.politicalPoints + delta));
   return n;
 }
-export function markRead(story: Story, state: GameState): GameState {
+export function markRead(story: Story, state: GameState, { captureEnding = true } = {}): GameState {
   const performance =
-    state.campaign?.chapter === 'EP12' && deathXiiiPerformance(story, state)?.id === state.currentSceneId;
+    state.campaign?.chapter === 'EP12' &&
+    deathXiiiPerformance(story, state)?.id === state.currentSceneId;
   if (isResourceGameOver(story, state) || (state.endingSnapshotV46 && !performance)) return state;
   let n = clone(state);
   if (
@@ -333,7 +334,7 @@ export function markRead(story: Story, state: GameState): GameState {
     )
       n.readChapters.push(ch);
     // EP11 ends only after the final, effective settlement and last visible line.
-    const snapshot = captureEp11EndingSnapshot(story, n, segment.id);
+    const snapshot = captureEnding ? captureEp11EndingSnapshot(story, n, segment.id) : undefined;
     if (snapshot) {
       n.endingSnapshotV46 = snapshot;
       n.campaign!.sealed = true;

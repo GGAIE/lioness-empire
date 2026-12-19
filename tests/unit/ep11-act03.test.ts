@@ -1,6 +1,7 @@
 import { beforeAll, expect, it } from 'vitest';
 import { restoreSave } from '../../apps/web-vn/src/storage/saves';
 import { sceneScripture } from '../../packages/narrative-core/directory';
+import { completedEndingV46 } from '../../packages/narrative-core/ending-v46';
 import {
   advance,
   choose,
@@ -8,6 +9,8 @@ import {
   continueChapter,
   currentCg,
   initialState,
+  markRead,
+  positionAtScene,
   visibleSegments,
 } from '../../packages/narrative-core/engine';
 import type { GameState } from '../../packages/narrative-core/schema';
@@ -57,7 +60,7 @@ function enter(
   return started;
 }
 
-function walk(start: GameState, answers: string[] = []) {
+function walk(start: GameState, answers: string[] = [], next?: string) {
   let state = start;
   let picked = 0;
   const art = new Set<string>();
@@ -74,11 +77,7 @@ function walk(start: GameState, answers: string[] = []) {
     for (const [index, line] of lines.entries()) {
       const cg = currentCg(story, { ...state, currentSegmentIndex: index });
       if (cg) art.add(cg);
-      if (line.visual === 'BLANK') {
-        expect(cg).toBeUndefined();
-        expect(line.text.trim()).toBeTruthy();
-        blanks.add(scene.id);
-      }
+      if (line.visual === 'BLANK') blanks.add(scene.id);
       if (line.speaker) speakers.add(line.speaker);
       text.push(line.text);
     }
@@ -88,7 +87,7 @@ function walk(start: GameState, answers: string[] = []) {
       expect(state.campaign).toEqual(start.campaign);
       expect(state.clear).toEqual(start.clear);
       expect(state.endingSnapshotV46).toBeUndefined();
-      expect(completionTarget(story, state)).toBeUndefined();
+      expect(completionTarget(story, state)).toBe(next);
       return { state, art, sections, blanks, speakers, text: text.join('\n') };
     }
     if (scene.kind === 'choice') {
@@ -105,7 +104,7 @@ it('plays all Star scenes with four independent CLEAR thresholds and the existin
     for (const [i, role] of (['shalia', 'tamara', 'alinda', 'finley'] as const).entries())
       s.clear[role] = mask & (1 << i) ? 3 : 2;
     s.flags.STAR_MAGIC_SEATS_RESOLVED = mask % 2 === 0;
-    const result = walk(s);
+    const result = walk(s, [], 'EP11_STAR_ACT04_SC01');
     expect(result.sections.size).toBe(5);
     expect(result.art.size).toBe(18);
     expect(result.state.flags).toEqual(s.flags);
@@ -127,7 +126,7 @@ it('keeps the Chariot ceremony shared and plays mutually exclusive five-shot fre
   ] as const) {
     const s = enter('CHARIOT');
     s.flags.EP11_CHARIOT_ACT03_PREVIEW_TONE = tone;
-    const result = walk(s, [...picks]);
+    const result = walk(s, [...picks], 'EP11_CHARIOT_ACT04_SC01');
     expect(result.sections.size).toBe(6);
     expect(result.art.size).toBe(tone === 'UNSET' ? 15 : 20);
     expect(result.state.flags).toEqual({ ...s.flags, CORONATION: 'FORMAL' });
@@ -148,7 +147,7 @@ it('preserves both Otterdam contacts and the chosen plan across the two variant 
       ['B', 'RESTORATION_COALITION'],
     ] as const) {
       const s = enter('TOWER_A', origin);
-      const result = walk(s, [pick]);
+      const result = walk(s, [pick], 'EP11_TOWER_A_ACT04_SC01');
       expect(result.sections.size).toBe(5);
       expect(result.state.flags).toEqual({ ...s.flags, EP11_TOWER_A_PLAN: plan });
       expect(result.speakers.has('ALYSSIA')).toBe(origin === 'SACRED');
@@ -160,17 +159,219 @@ it('preserves both Otterdam contacts and the chosen plan across the two variant 
   expect(all.size).toBe(12);
 });
 
-it('plays the remaining Tower routes with all supplied art and no substituted image for the missing shots', () => {
-  for (const [route, shots, blanks] of [
-    ['TOWER_B', 10, []],
-    ['TOWER_C', 6, ['01', '02', '03', '05']],
-    ['TOWER_D', 8, ['03', '04', '05']],
+it('restores every pending ACT03 illustration in its original scene', () => {
+  for (const [route, shots] of [
+    ['TOWER_B', 10],
+    ['TOWER_C', 10],
+    ['TOWER_D', 12],
   ] as const) {
     const s = enter(route);
-    const result = walk(s);
+    const result = walk(s, [], 'EP11_' + route + '_ACT04_SC01');
     expect(result.sections.size).toBe(5);
     expect(result.state.flags).toEqual(s.flags);
     expect(result.art.size).toBe(shots);
-    expect([...result.blanks].map((id) => id.slice(-2))).toEqual(blanks);
+    expect(result.blanks.size).toBe(0);
   }
+});
+
+it('resumes all Tower ACT04 paths with matching art, inherited variants and a local outcome', () => {
+  const outcomes = {
+    TOWER_A: 'EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT',
+    TOWER_B: 'EP11_TOWER_B_RESTORATION_OFFENSIVE_SUCCESS',
+    TOWER_C: 'EP11_TOWER_C_RIFT_SEAL_EXECUTED',
+    TOWER_D: 'EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED',
+  } as const;
+  const all = new Set<string>();
+  for (const origin of ['SACRED', 'WORLD'] as const) {
+    for (const [route, picks] of [
+      ['TOWER_A', ['A']],
+      ['TOWER_A', ['B']],
+      ['TOWER_B', []],
+      ['TOWER_C', []],
+      ['TOWER_D', []],
+    ] as [keyof typeof outcomes, string[]][]) {
+      const id = 'EP11_' + route + '_ACT04_SC01';
+      const before = walk(enter(route, origin), picks, id).state;
+      before.contentVersion = '0.44.0-ep11-act03.reader-v1';
+      for (const key of Object.values(outcomes)) delete before.flags[key];
+      const restored = restoreSave(before, story).state;
+      const s = continueChapter(story, restored);
+      expect(s.currentSceneId).toBe(id);
+      expect(s.campaign).toEqual({ ...before.campaign, act: 4 });
+      expect(s.flags.EP11_TOWER_A_PLAN).toBe(before.flags.EP11_TOWER_A_PLAN);
+      const result = walk(s);
+      expect(result.sections.size).toBe(5);
+      expect(result.blanks.size).toBe(0);
+      expect(result.state.flags).toEqual(s.flags);
+      expect(result.state.decisionLog).toEqual(s.decisionLog);
+      const finished = markRead(story, result.state);
+      expect(finished.flags).toEqual({ ...s.flags, [outcomes[route]]: true });
+      expect(finished.readChapters).not.toContain('EP11');
+      expect(finished.endingSnapshotV46).toBeUndefined();
+      expect(finished.campaign).toEqual(s.campaign);
+      if (route === 'TOWER_A') {
+        expect(result.art.has('EP11_TOWER_A_ACT04_SC04_CG02')).toBe(picks[0] === 'B');
+        expect(result.text).toContain('暫時住在這裡耶');
+        expect(result.speakers.has('ALYSSIA')).toBe(origin === 'SACRED');
+        expect(result.speakers.has('ELLA')).toBe(origin === 'WORLD');
+      }
+      if (route === 'TOWER_B') {
+        expect(result.art.has('EP11_TOWER_B_ACT04_SC04_CG04')).toBe(origin === 'SACRED');
+        expect(result.speakers.has('HEBE')).toBe(origin === 'WORLD');
+      }
+      if (route === 'TOWER_C') {
+        expect(result.speakers.has('MIYER')).toBe(origin === 'SACRED');
+        expect(result.speakers.has('HEBE')).toBe(origin === 'WORLD');
+      }
+      if (route === 'TOWER_D') {
+        expect(result.speakers.has('MIYER')).toBe(origin === 'SACRED');
+        expect(result.speakers.has('ELLA')).toBe(origin === 'WORLD');
+      }
+      result.art.forEach((cg) => all.add(cg));
+    }
+  }
+  expect(all.size).toBe(45);
+});
+
+it('continues Star ACT03 into the same 16 ACT04 CGs with verified administrative and character text', () => {
+  const entry = 'EP11_STAR_ACT04_SC01';
+  let expectedArt: string[] | undefined;
+  for (const mode of ['HELD', 'NOT_HELD', 'UNKNOWN'] as const) {
+    const s = enter('STAR');
+    s.flags.FINLEY_SECRETARY_SEAL = mode === 'HELD';
+    s.flags.STAR_MAGIC_SEATS_RESOLVED = mode === 'HELD';
+    s.flags.STAR_EP10_FINLEY_RESOLUTION = mode === 'NOT_HELD' ? 'JOINT_FAILED' : 'UNSET';
+    if (mode === 'UNKNOWN') s.unverifiedHistoryFlags = ['FINLEY_SECRETARY_SEAL'];
+    s.clear =
+      mode === 'HELD'
+        ? { finley: 3, shalia: 3, tamara: 3, alinda: 3 }
+        : { finley: 2, shalia: 2, tamara: 2, alinda: 2 };
+    const before = walk(s, [], entry).state;
+    before.contentVersion = '0.45.0-ep11-tower-act04.reader-v1';
+    const started = continueChapter(story, restoreSave(before, story).state);
+    expect(started.currentSceneId).toBe(entry);
+    expect(started.campaign).toEqual({ ...before.campaign, act: 4 });
+    const result = walk(started, [], 'EP11_STAR_ACT05_SC01');
+    expect(result.sections.size).toBe(5);
+    expectedArt ??= [...result.art];
+    expect([...result.art]).toEqual(expectedArt);
+    expect(result.art.size).toBe(16);
+    expect(result.blanks.size).toBe(0);
+    expect(result.text).toContain('先照這份處理第一批');
+    expect(result.text.includes('用原來的秘書印辦')).toBe(mode === 'HELD');
+    expect(result.text.includes('按現有程序逐案辦理')).toBe(mode === 'NOT_HELD');
+    expect(result.text.includes('相關人已經接下檢查')).toBe(mode === 'HELD');
+    expect(result.text.includes('有些學派還沒同意接手')).toBe(mode === 'NOT_HELD');
+    for (const line of ['比較短的簽名', '總算有個不是來談婚事', '有貨要送', '利姆斯已經回來了'])
+      expect(result.text.includes(line)).toBe(mode === 'HELD');
+    const finished = markRead(story, result.state);
+    expect(finished.flags).toEqual(s.flags);
+    expect(finished.readChapters).not.toContain('EP11');
+  }
+});
+
+it('carries all Chariot ACT03 preview tones and keeps the regular ACT04 playthrough shared', () => {
+  const entry = 'EP11_CHARIOT_ACT04_SC01';
+  const all = new Set<string>();
+  for (const tone of ['UNSET', 'GOOD', 'NORMAL', 'BAD', 'UNREST']) {
+    const s = enter('CHARIOT');
+    s.flags.EP11_CHARIOT_ACT03_PREVIEW_TONE = tone;
+    const before = walk(s, ['A', 'A', 'A'], entry).state;
+    before.contentVersion = '0.45.0-ep11-tower-act04.reader-v1';
+    const started = continueChapter(story, restoreSave(before, story).state);
+    expect(started.flags.EP11_CHARIOT_ACT03_PREVIEW_TONE).toBe(tone);
+    expect(started.currentSceneId).toBe(entry);
+    expect(started.campaign).toEqual({ ...before.campaign, act: 4 });
+    const result = walk(started, [], 'EP11_CHARIOT_ACT05_SC01');
+    expect(result.sections.size).toBe(6);
+    expect(result.art.size).toBe(tone === 'UNSET' ? 12 : 18);
+    expect(result.blanks.size).toBe(0);
+    expect(result.text).toContain('第一桶水接滿了');
+    expect(result.state.decisionLog).toEqual(before.decisionLog);
+    const artVariants = [...result.art].filter((cg) => /_(GOOD|NORMAL|BAD|UNREST)$/.test(cg));
+    expect(artVariants).toHaveLength(tone === 'UNSET' ? 0 : 6);
+    expect(artVariants.every((cg) => cg.endsWith('_' + tone))).toBe(true);
+    result.art.forEach((cg) => all.add(cg));
+    const finished = markRead(story, result.state);
+    expect(finished.flags).toEqual(before.flags);
+    expect(finished.readChapters).not.toContain('EP11');
+  }
+  expect(all.size).toBe(36);
+});
+
+function resumeAct05(route: 'STAR' | 'CHARIOT', tone = 'UNSET') {
+  const saved = enter(route);
+  saved.contentVersion = '0.46.0-ep11-court-act04.reader-v1';
+  saved.currentSceneId = route === 'STAR' ? 'EP11_STAR_ACT04_SC05' : 'EP11_CHARIOT_ACT04_SC06';
+  saved.campaign!.act = 4;
+  saved.flags.EP11_CHARIOT_ACT03_PREVIEW_TONE = tone;
+  expect(completionTarget(story, atLast(saved))).toBe(`EP11_${route}_ACT05_SC01`);
+  return continueChapter(story, restoreSave(atLast(saved), story).state);
+}
+
+it('runs both ACT05 routes through the final CG and seals the formal chapter without awarding an ending', () => {
+  for (const route of ['STAR', 'CHARIOT'] as const) {
+    const start = resumeAct05(route);
+    const { state, art, text, sections, blanks } = walk(start);
+    expect(art.size).toBe(route === 'STAR' ? 17 : 12);
+    expect(sections.size).toBe(route === 'STAR' ? 5 : 6);
+    expect(blanks.size).toBe(0);
+    expect(text).not.toMatch(/FADE OUT|EP11 END|EP12_EXISTING_APPROVED_ENTRY/);
+    expect(visibleSegments(story, state).at(-1)?.visual).toBe('BLACK');
+    expect(currentCg(story, state)).toBeUndefined();
+    const beforeFade = markRead(story, {
+      ...state,
+      currentSegmentIndex: state.currentSegmentIndex - 1,
+    });
+    expect(beforeFade.endingSnapshotV46).toBeUndefined();
+    if (route === 'STAR') expect(currentCg(story, beforeFade)).toBe('EP11_STAR_ACT05_SC05_CG03');
+
+    const end = markRead(story, { ...beforeFade, currentSegmentIndex: state.currentSegmentIndex });
+    expect(end.readChapters).toContain('EP11');
+    expect(end.campaign).toEqual({ ...start.campaign, sealed: true, completedChapters: ['EP11'] });
+    expect(end.flags).toEqual(start.flags);
+    expect(end.clear).toEqual(start.clear);
+    expect(end.endingSnapshotV46?.sourceSceneId).toBe(end.currentSceneId);
+    expect(restoreSave(end, story).state.endingSnapshotV46).toEqual(end.endingSnapshotV46);
+    expect(completionTarget(story, end)).toBeUndefined();
+    expect(completedEndingV46(story, end)).toBeUndefined();
+  }
+});
+
+it('reuses all 12 Chariot images with each preview tone and leaves the reader free to revisit scenes', () => {
+  const samples = {
+    GOOD: '早晚兩班的工作大致穩定',
+    NORMAL: '居民的早晚兩段仍維持免費',
+    BAD: '晨間仍舊有水',
+    UNREST: '取水站有開放，擁擠時仍須暫停',
+  };
+  const common = walk(resumeAct05('CHARIOT'));
+  for (const [tone, sample] of Object.entries(samples)) {
+    const start = resumeAct05('CHARIOT', tone);
+    const preview = walk(start);
+    expect(preview.art).toEqual(common.art);
+    expect(common.text).not.toContain(sample);
+    for (const [compared, text] of Object.entries(samples))
+      expect(preview.text.includes(text)).toBe(tone === compared);
+    const end = markRead(story, preview.state, { captureEnding: false });
+    expect(end.endingSnapshotV46).toBeUndefined();
+    expect(positionAtScene(story, end, start.currentSceneId).currentSceneId).toBe(
+      start.currentSceneId
+    );
+  }
+});
+
+it('reads Star ACT05 receipts and independent character progress from the current history', () => {
+  const start = resumeAct05('STAR');
+  start.flags.FINLEY_SECRETARY_SEAL = true;
+  start.flags.STAR_MAGIC_SEATS_RESOLVED = true;
+  start.clear = { shalia: 3, tamara: 2, alinda: 3, finley: 2 };
+  const { text, speakers } = walk(start);
+  expect(text).toContain('原有秘書印的登記方式');
+  expect(text).toContain('已經談妥的部分可以照原先安排繼續');
+  expect(text).toContain('麻煩自己找上門了');
+  expect(text).toContain('希望能一起喝杯茶');
+  expect(text).not.toContain('那妳什麼時候放我假');
+  expect(text).not.toContain('你有沒有想過，哪天不做這份工作了');
+  expect(speakers).toContain('ELVIR');
 });

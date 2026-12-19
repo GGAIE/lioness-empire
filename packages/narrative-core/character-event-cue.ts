@@ -97,7 +97,11 @@ const nilsCase = /^EP09_ACT(?:03|04)_SC\d{2}_[SW](?:_|$)/;
 export function showsCharacterEventCue(scene: Scene, segment: Scene['segments'][number]): boolean {
   if (scene.randomActId) return true;
 
-  if (/^EP11_STAR_ACT03_SC0[345]$/.test(scene.id) && segment.when && 'path' in segment.when) {
+  if (
+    /^EP11_STAR_ACT(?:03_SC0[345]|04_SC0[235]|05_SC04)$/.test(scene.id) &&
+    segment.when &&
+    'path' in segment.when
+  ) {
     return segment.when.path.startsWith('clear.');
   }
 

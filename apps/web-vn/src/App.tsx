@@ -481,7 +481,7 @@ function Game({
   useEffect(() => {
     if (!started || !writer.complete || invitation) return;
     const current = stateRef.current,
-      marked = markRead(story, current);
+      marked = markRead(story, current, { captureEnding: !readingSession });
     if (
       !current.readSegments.includes(segmentKey(story, current)) ||
       JSON.stringify(current.flags) !== JSON.stringify(marked.flags) ||
