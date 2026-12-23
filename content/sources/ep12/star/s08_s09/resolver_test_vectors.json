@@ -1,0 +1,241 @@
+{
+  "status": "原 Star v1.0 靜態回歸樣本；保留全部，未執行。S09 優先仍為待確認提案，S08 正史門檻待核對現行核准實作；本包不更改判定。",
+  "tests": [
+    {
+      "case": "PS=0",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 0,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "MAIN_MENU"
+    },
+    {
+      "case": "PS=45 total 12",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 45,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "S06"
+    },
+    {
+      "case": "PS=46 total 10",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 1,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "S06"
+    },
+    {
+      "case": "PS=46 total 11",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 2,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "S07"
+    },
+    {
+      "case": "PS=300 total 10",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 300,
+        "A": 1,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "S06"
+    },
+    {
+      "case": "PS=44 F=7",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 44,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 7,
+        "UNREST": 0
+      },
+      "expected": "S01"
+    },
+    {
+      "case": "PS=44 F=8",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 44,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "S05"
+    },
+    {
+      "case": "PS=1 F=8",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 1,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "S05"
+    },
+    {
+      "case": "A zero despite high PS and F",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 0,
+        "S": 3,
+        "T": 3,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "S02"
+    },
+    {
+      "case": "T zero",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 3,
+        "S": 3,
+        "T": 0,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "S04"
+    },
+    {
+      "case": "F zero",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 0,
+        "UNREST": 0
+      },
+      "expected": "S03"
+    },
+    {
+      "case": "Multiple zero",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 0,
+        "S": 3,
+        "T": 0,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "BAD_UNRESOLVED"
+    },
+    {
+      "case": "UNREST=90",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 90
+      },
+      "expected": "S07"
+    },
+    {
+      "case": "UNREST=91 high PS",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 91
+      },
+      "expected": "S09",
+      "status": "PROPOSED_PRIORITY_NEEDS_APPROVAL"
+    },
+    {
+      "case": "UNREST=91 A=0",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 0,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 91
+      },
+      "expected": "S09",
+      "status": "PROPOSED_PRIORITY_NEEDS_APPROVAL"
+    },
+    {
+      "case": "Missing A",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": null,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "SOURCE_REQUIRED"
+    },
+    {
+      "case": "canon gate missing",
+      "input": {
+        "route": "STAR",
+        "ep11_complete": true,
+        "canon_requirements": null
+      },
+      "expected": "CANON_MAPPING_REQUIRED_FOR_FORMAL_RELEASE",
+      "status": "TBD"
+    }
+  ]
+}

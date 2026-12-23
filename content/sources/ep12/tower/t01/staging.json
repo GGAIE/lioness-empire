@@ -1,0 +1,122 @@
+[
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC01_B01",
+    "cg_id": "EP12_TOWER_T01_CG01",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC01",
+    "time_hint": "清晨；初春",
+    "camera_zh": "遠景慢淡入；維持靜止，留出屋簷與花園呼吸空間",
+    "audio_zh": "風聲、遠鳥；輕柔低音弦樂或既有無主題環境音",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC01_B02",
+    "cg_id": "EP12_TOWER_T01_CG02",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC01",
+    "time_hint": "同日早晨",
+    "camera_zh": "中景；兩人及桌面同框；表情可見",
+    "audio_zh": "翻頁、杯碟輕響；音樂略帶幽默但不滑稽",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC02_B03",
+    "cg_id": "EP12_TOWER_T01_CG03",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC02",
+    "time_hint": "數日後；白日",
+    "camera_zh": "室內廣角；桌、窗、入口方向固定供 CG05 延續",
+    "audio_zh": "紙張、木箱的輕聲；研究段配樂可採既有學院動機",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC02_B04",
+    "cg_id": "EP12_TOWER_T01_CG04",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC02",
+    "time_hint": "同日稍晚",
+    "camera_zh": "細節特寫；無需人物或手部，強調圖稿與材料",
+    "audio_zh": "羽筆、紙聲；音樂降低",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC02_B05",
+    "cg_id": "EP12_TOWER_T01_CG05",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC02",
+    "time_hint": "數週後；午後",
+    "camera_zh": "中廣景；一具守衛與兩人，清楚可見門口",
+    "audio_zh": "沿用魔法守衛既有啟動音；無爆炸或戰鬥音",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC03_B06",
+    "cg_id": "EP12_TOWER_T01_CG06",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC03",
+    "time_hint": "再過一段時間；清晨",
+    "camera_zh": "外景中遠景；少量守衛分散於同一既有入口",
+    "audio_zh": "風、腳步或既有守衛低聲；不使用軍樂",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC03_B07",
+    "cg_id": "EP12_TOWER_T01_CG07",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC03",
+    "time_hint": "同日午後",
+    "camera_zh": "雙人中景；自然工作姿態，避免浪漫構圖",
+    "audio_zh": "風吹樹葉、園藝工具；生活感",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC03_B08",
+    "cg_id": "EP12_TOWER_T01_CG08",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC03",
+    "time_hint": "傍晚；入室",
+    "camera_zh": "近中景；收起紀念物，情緒克制；不畫王冠",
+    "audio_zh": "環境音漸低；短暫留白，低音動機回歸",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC04_B09",
+    "cg_id": "EP12_TOWER_T01_CG09",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC04",
+    "time_hint": "同日晚間",
+    "camera_zh": "桌邊對坐；與 CG02 的帳桌形成平行",
+    "audio_zh": "餐具輕響與室外風聲；音樂回暖",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  },
+  {
+    "beat_id": "EP12_TOWER_T01_ACT01_SC04_B10",
+    "cg_id": "EP12_TOWER_T01_CG10",
+    "scene_id": "EP12_TOWER_T01_ACT01_SC04",
+    "time_hint": "同日晚間；外景",
+    "camera_zh": "遠景呼應 CG01；最後一段完整閱讀後退場",
+    "audio_zh": "風聲；既有低調尾聲配樂漸弱；結局卡使用既有音效",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "after_final_text_completed_to_existing_ending_card",
+    "notes": "音效與轉場為建議，僅用現有授權素材；缺音效可省略。"
+  }
+]

@@ -267,7 +267,10 @@ export const SceneSchema = z
       s.specialEnding === 'ARCANA_13' &&
       (s.kind !== 'end' || s.next || s.completion || s.segments.at(-1)?.when)
     )
-      c.addIssue({ code: 'custom', message: 'T01 requires a terminal performance with an unconditional final segment' });
+      c.addIssue({
+        code: 'custom',
+        message: 'T01 requires a terminal performance with an unconditional final segment',
+      });
     if (s.completion && s.kind !== 'end')
       c.addIssue({ code: 'custom', message: 'Chapter completion requires end scene' });
     if (s.completionFlags && s.kind === 'choice')
@@ -436,6 +439,7 @@ export const ChapterSchema = z
     title: z.string(),
     subtitle: z.string().min(1).optional(),
     libraryOnly: z.boolean().optional(),
+    branchOnly: z.boolean().optional(),
     interludeAfter: z.string().min(1).optional(),
     entryAfter: z.string().min(1).optional(),
     entryWhen: ConditionSchema.optional(),

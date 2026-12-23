@@ -1,0 +1,247 @@
+{
+  "source_page": "https://chatgpt.com/space/page_8ffad2c4158c81919a9cd6e7a19f4977",
+  "revision": "EP12 STAR S03/S04 detailed draft v1.0; verify original mappings before import",
+  "common_prompt_en": "Original Lioness Empire visual novel, 1920x1080 independent horizontal 16:9 PNG, cinematic full-CG, refined anime-inspired painterly fantasy art consistent with the latest approved official style, exact latest approved character faces, hair, clothing and location designs. Olivia adult, waist-length straight blue-black hair and amber-gold eyes, established civilian post-abdication clothing with no crown or royal insignia. Kara (卡拉・卡茲米爾) and Eli (艾利・沙特・伊曼紐) use their exact most recent official references; do not infer appearance from name; Eli is not the returned academy character 艾莉. Respectful platonic everyday conversation, realistic anatomy, correct hands and limbs, no duplicate people, no readable text, UI, watermark, collage or border, no flashback, no depiction of political confrontation or threats. Use rendered location references for 卡拉丁・德羅格 and 啡爾斯敦; no invented map, heraldry or new architectural canon.",
+  "endings": [
+    {
+      "ending_id": "S03",
+      "route": "STAR",
+      "title_zh": "最後的聖母",
+      "quality": "BAD",
+      "arcana_roman": "II",
+      "arcana_name_zh": "女祭司",
+      "condition_summary": "F=0; A,T>0",
+      "location": "卡拉丁・德羅格",
+      "companion": "卡拉・卡茲米爾",
+      "acts": 1,
+      "scenes": 4,
+      "cg_uses": 10
+    },
+    {
+      "ending_id": "S04",
+      "route": "STAR",
+      "title_zh": "遺落的王冠",
+      "quality": "BAD",
+      "arcana_roman": "XVI",
+      "arcana_name_zh": "高塔",
+      "condition_summary": "T=0; A,F>0",
+      "location": "啡爾斯敦",
+      "companion": "艾利・沙特・伊曼紐",
+      "acts": 1,
+      "scenes": 4,
+      "cg_uses": 10
+    }
+  ],
+  "rows": [
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC01",
+      "beat_id": "EP12_STAR_S03_ACT01_SC01_B01",
+      "cg_id": "EP12_STAR_S03_CG01",
+      "title_zh": "卡拉丁・德羅格的早晨",
+      "shot_zh": "卡拉丁・德羅格，卡茲米爾家接待處附近的清晨，奧莉維亞著平民日常服準備出門。卡拉等在門邊。",
+      "subject_prompt_en": "Establishing wide shot in the previously established Kaladin Drog settlement, morning at the Kazimir household guest entrance, Olivia in approved modest practical civilian clothing and Kara Kazimir in the latest official outfit waiting by the doorway, relaxed quiet daily life, consistent existing architecture, no royal insignia or invented geography.",
+      "script_zh": "住進卡茲米爾家一段時間之後，奧莉維亞慢慢習慣了在卡拉丁・德羅格的生活。\n\n她今天起得不算早。吃完早餐，把還沒讀完的書放回房裡，便聽見有人來找她。\n\n卡拉：「今天想出去走走嗎？」\n\n奧莉維亞：「好啊。要去哪裡？」\n\n卡拉：「昨天妳不是問我，那家賣紙和墨水的店在哪裡？」\n\n奧莉維亞：「喔，對！我還想買幾本空白的筆記本。」\n\n卡拉：「又要開始做研究了？」\n\n奧莉維亞：「還沒想好。反正有了筆記本，總比想到什麼都寫在舊信的背面好。」\n\n卡拉：「那妳上次寫在餐桌上的紙又是什麼？」\n\n奧莉維亞：「……晚餐想吃什麼。」\n\n兩人出門。奧莉維亞沒有帶著王室儀仗，也沒有需要先安排的接見。今天只是去一趟商店。"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC01",
+      "beat_id": "EP12_STAR_S03_ACT01_SC01_B02",
+      "cg_id": "EP12_STAR_S03_CG02",
+      "title_zh": "筆記本",
+      "shot_zh": "街道上一間賣文具的小商鋪，奧莉維亞挑選筆記本，卡拉在一旁。",
+      "subject_prompt_en": "Eye-level medium-wide shop interior in the established settlement, Olivia examining plain bound notebooks and writing supplies on a wooden counter while Kara stands beside her with a natural conversational expression, warm morning light, ordinary shopkeeper, no legible letters or royal garments.",
+      "script_zh": "奧莉維亞在架子前選了半天，最後拿起兩本厚薄不同的筆記本。\n\n奧莉維亞：「這個便宜一點，拿來亂寫倒是不錯。這本紙比較好，應該可以留給研究用。」\n\n卡拉：「妳要兩本？」\n\n奧莉維亞：「不然呢？研究筆記跟買東西的清單混在一起，找起來很麻煩。」\n\n卡拉：「妳有打算做什麼研究？」\n\n奧莉維亞：「沒有。只是我以前看到這種紙，就會忍不住買下來。」\n\n卡拉：「那妳買得還真有原則。」\n\n奧莉維亞笑著付錢。她捧著兩本筆記本走出店門，說起自己在王都買東西時，很少有機會這麼挑選。\n\n以前她需要什麼，只要告訴身邊的人，往往隔天便有人替她準備好。現在她反而得自己記得商店什麼時候開門。\n\n奧莉維亞：「不過挺好的，至少我終於知道這些東西原來要花多少錢了。」\n\n卡拉：「妳最好別一次買太多。」\n\n奧莉維亞：「我還沒買墨水呢。」"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC02",
+      "beat_id": "EP12_STAR_S03_ACT01_SC02_B03",
+      "cg_id": "EP12_STAR_S03_CG03",
+      "title_zh": "茶桌上的往事",
+      "shot_zh": "兩人帶著購物物品回到卡茲米爾家日常休息室，端茶聊天。",
+      "subject_prompt_en": "Medium-wide two-shot in a familiar Kaladin Drog household sitting room, two newly purchased notebooks and ordinary tea cups on the table, Olivia and Kara relaxed after a short walk, no royal office, no servants presenting official records, consistent approved clothing and faces.",
+      "script_zh": "回到住處後，卡拉讓人準備了一壺茶。奧莉維亞把新買的筆記本放在桌上，翻了幾頁空白的紙。\n\n卡拉：「妳最近好像比較有精神了。」\n\n奧莉維亞：「這邊沒有人每天早上跑來問我，今天要支持哪一邊嘛。」\n\n卡拉：「王都那時候真的吵得有那麼厲害？」\n\n奧莉維亞：「妳要是問我什麼時候開始的，我大概會說，一開始還只是為了學院的課程吵架。」\n\n卡拉：「課程？」\n\n奧莉維亞：「聖光會希望有權參與魔法教育的審查，說有些危險的研究內容，不應該只由學院自己決定。」\n\n卡拉：「學院肯定不願意吧。」\n\n奧莉維亞：「何止不願意。光是聽到『審查』這兩個字，就有好幾個學派跳出來質問，到底誰有資格判斷他們能教什麼。」\n\n她把筆記本闔上，苦笑了一下。\n\n奧莉維亞：「如果只談哪些魔法可以教，本來還有得商量。可是後來，他們爭的早就不是課程了。」"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC02",
+      "beat_id": "EP12_STAR_S03_ACT01_SC02_B04",
+      "cg_id": "EP12_STAR_S03_CG04",
+      "title_zh": "到底由誰決定",
+      "shot_zh": "茶桌同場近景，奧莉維亞拿空白筆記本比喻原本課程爭議，卡拉仔細聆聽。",
+      "subject_prompt_en": "Conversational close two-shot across the same tea table, Olivia gestures toward an open blank notebook as a simple illustration while Kara listens thoughtfully, subdued natural expressions; no flashback, no depiction of clergy, academy conflict or political document, the present remains peaceful.",
+      "script_zh": "卡拉：「那最後是在爭什麼？」\n\n奧莉維亞：「誰有權決定學院的事。」\n\n她用手指在筆記本兩側劃了一下。\n\n奧莉維亞：「學派要求我公開保證，所有的課程還是由學院審定。聖光會那邊則希望我確定他們有參與審查的權利。兩邊都要我的名字。」\n\n卡拉：「妳不是魔法研究員嗎？他們難道沒想過妳的意見？」\n\n奧莉維亞：「有啊。他們都覺得我一定會同意自己。」\n\n卡拉：「……這還真方便。」\n\n奧莉維亞：「學院覺得我是研究員，理應站在學院這邊。聖光會覺得，他們一路支持我登基，我怎麼能在這種事情上拒絕他們？」\n\n卡拉：「所以妳想折衷？」\n\n奧莉維亞：「我當時還提過，讓他們先討論真正有爭議的課程，不要一下子把整個學院都扯進去。結果兩邊各自認為我是在替另一邊爭取時間。」\n\n兩人面前的杯子仍然冒著熱氣。\n\n奧莉維亞：「我想解決問題，人家卻只想確認我是哪邊的人。」"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC02",
+      "beat_id": "EP12_STAR_S03_ACT01_SC02_B05",
+      "cg_id": "EP12_STAR_S03_CG05",
+      "title_zh": "兩邊都要她的名字",
+      "shot_zh": "奧莉維亞靠坐椅背，從輕鬆轉為無奈，卡拉端著杯子聽她把事情講完。",
+      "subject_prompt_en": "Side angle medium shot of both friends in the same household sitting room, Olivia leans back with a weary self-aware smile, Kara sets down the tea cup in attentive silence. Soft window light, blank notebooks remain there. No imaginary images of past conflict, no confrontation and no crowns.",
+      "script_zh": "卡拉：「後來呢？」\n\n奧莉維亞：「後來就全面開戰了。不管原本討論什麼，最後都能扯回學院到底應不應該聽聖光會的話，還有聖光會到底能不能要求學派讓步。」\n\n原先還能坐在同一張桌旁的人，開始拒絕接受對方提出的安排。連本來與課程無關的研究合作，也被拿來當作雙方交涉的條件。\n\n奧莉維亞：「有一次，學派要我公開否定聖光會的要求；過不久，聖光會的人又要我表態，說我不能容許學派拒絕合作。」\n\n卡拉：「妳如果簽了其中一份，另一邊就會覺得妳已經選邊了。」\n\n奧莉維亞：「對。如果都不簽，他們又會覺得我在包庇對方。」\n\n卡拉：「那妳的王位還有什麼用？」\n\n奧莉維亞：「挺有用的。他們需要蓋章的時候，都想得到我。」\n\n她說完這句話，自己也笑了，笑容很快又淡了下去。\n\n奧莉維亞：「那時候我才發現，我根本就是砧板上的魚肉。」"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC03",
+      "beat_id": "EP12_STAR_S03_ACT01_SC03_B06",
+      "cg_id": "EP12_STAR_S03_CG06",
+      "title_zh": "她自己選擇退位",
+      "shot_zh": "卡拉丁・德羅格的庭院或外廊，兩人走至戶外，奧莉維亞談起自己當時的選擇。",
+      "subject_prompt_en": "Wide present-day household courtyard or covered garden walkway in the established Kaladin Drog design, Olivia and Kara walking at an easy pace; Olivia speaks while looking ahead, Kara keeps pace. Afternoon daylight, modest clothing, no flashback or depiction of an abdication ceremony.",
+      "script_zh": "兩人走到外廊。午前的陽光照在石地上，奧莉維亞停了一會兒，整理思緒。\n\n卡拉：「那妳為什麼不乾脆選一邊？」\n\n奧莉維亞：「因為不管我選誰，另一邊都不會就此罷休。而且選完之後，我也得按照我支持的那一邊的意思做事。」\n\n卡拉：「至少還能保住王位吧？」\n\n奧莉維亞：「誰知道？說不定我才剛替他們把對面的人得罪光，他們就發現根本不需要我了。」\n\n她沉默了片刻。\n\n奧莉維亞：「我想來想去，最後就宣布退位了。」\n\n卡拉：「妳居然真的肯放下？」\n\n奧莉維亞：「我那時候連自己接下來會被要求做什麼都不知道。繼續待著，又能替誰做多少事？」\n\n她沒有說自己完全不後悔。\n\n奧莉維亞：「我只是覺得，再這樣下去，早晚會輪到別人替我決定什麼時候該走。與其等到那天，不如我自己先開口。」"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC03",
+      "beat_id": "EP12_STAR_S03_ACT01_SC03_B07",
+      "cg_id": "EP12_STAR_S03_CG07",
+      "title_zh": "我選了你這邊",
+      "shot_zh": "庭院石椅附近，兩人停步，奧莉維亞以自嘲化解剛才的沉重，卡拉略微愣住。",
+      "subject_prompt_en": "Medium two-shot beside a modest stone bench in the same garden, Olivia turns toward Kara with a small playful smile, Kara reacts with a brief surprised look before amusement. Afternoon warm light, platonic safe hospitality, no romantic staging, no political flashbacks.",
+      "script_zh": "卡拉：「妳來之前，也沒說得這麼詳細。」\n\n奧莉維亞：「我那時候光想著要去哪裡，哪有心情把兩邊吵起來的事情再說一次。」\n\n卡拉：「妳最後倒是選了一邊。」\n\n奧莉維亞：「對啊。」\n\n卡拉：「哪一邊？」\n\n奧莉維亞：「卡茲米爾家這邊。」\n\n卡拉看了她一眼。\n\n卡拉：「我可沒有參加你們的政爭。」\n\n奧莉維亞：「所以我才來找你嘛！」\n\n她笑得比剛才輕鬆了一點。\n\n奧莉維亞：「要是你也開始問我，到底支持聖光會還是學派，我大概就得連這裡也不敢待了。」\n\n卡拉：「我倒是有件事情想問妳。」\n\n奧莉維亞：「什麼？」\n\n卡拉：「今天午餐妳想吃什麼？」\n\n奧莉維亞：「……這個我可以認真回答。」\n\n卡拉：「那就好。」"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC03",
+      "beat_id": "EP12_STAR_S03_ACT01_SC03_B08",
+      "cg_id": "EP12_STAR_S03_CG08",
+      "title_zh": "只為自己做的研究",
+      "shot_zh": "下午，奧莉維亞在安靜房間拿筆試寫新筆記本，卡拉靠近詢問。",
+      "subject_prompt_en": "Medium-wide quiet afternoon study in the Kazimir household guest quarters, Olivia trying out her new pen on a plain notebook, a few ordinary research tools and reading books on a wooden writing table, Kara pauses in the doorway; no branded title or readable text, no newly designed magic weapon, ordinary domestic setting.",
+      "script_zh": "午餐過後，奧莉維亞把其中一本筆記本拿到桌前。\n\n她先畫了幾筆以前研究魔法守衛時會用到的簡單結構，又停下來看著自己的手稿。\n\n卡拉：「妳還真的開始寫了？」\n\n奧莉維亞：「只是想把以前的東西記下來。不然過幾年，連我以前到底在研究什麼都快忘了。」\n\n卡拉：「那妳打算再做一個嗎？」\n\n奧莉維亞：「先不急。以前做研究的時候，總是在想需要多少資金，還要找哪些人幫忙。後來當了女王，又得考慮這東西能不能拿去解決什麼問題。」\n\n她把筆放下。\n\n奧莉維亞：「現在我想先做一點自己覺得有趣的東西。」\n\n卡拉：「聽起來還不錯。」\n\n奧莉維亞：「如果有一天做出來了，再拿給你看看吧。」\n\n卡拉：「好。不過妳別又把自己的筆記跟買菜清單混在一起。」\n\n奧莉維亞：「我不是買了兩本嗎！」"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC04",
+      "beat_id": "EP12_STAR_S03_ACT01_SC04_B09",
+      "cg_id": "EP12_STAR_S03_CG09",
+      "title_zh": "不再回去勸架",
+      "shot_zh": "傍晚外廊茶座，卡拉問王都近況，奧莉維亞望著遠處領地。",
+      "subject_prompt_en": "Late-afternoon medium-wide composition at the established Kaladin Drog household veranda, Olivia and Kara sit with two cups, Olivia looking out toward the peaceful established settlement while Kara asks a serious question. Ordinary local life, no capital skyline behind them, no political or military montage.",
+      "script_zh": "卡拉忽然問起王都。\n\n卡拉：「如果有一天他們兩邊終於談妥了，又想請妳出面呢？」\n\n奧莉維亞：「我已經不是女王了啊。」\n\n卡拉：「我是說，萬一只是想請妳回去當個中間人呢？」\n\n奧莉維亞想了想。\n\n奧莉維亞：「那我大概會請他們先把到底想談什麼寫清楚。」\n\n卡拉：「妳還不是想回去？」\n\n奧莉維亞：「不是。如果他們連這個都寫不出來，我就更沒有回去的必要了。」\n\n她看向外面的街道。這裡也有要忙的事情，人們同樣得為生計、領地與各自的責任費心。\n\n只是沒有人要求她為每件事表態，更沒有人拿她的身分去向別人施壓。\n\n奧莉維亞：「我想休息一陣子。至於他們以後要怎麼相處……就讓他們自己想想吧。」\n\n卡拉沒有追問。"
+    },
+    {
+      "ending_id": "S03",
+      "scene_id": "EP12_STAR_S03_ACT01_SC04",
+      "beat_id": "EP12_STAR_S03_ACT01_SC04_B10",
+      "cg_id": "EP12_STAR_S03_CG10",
+      "title_zh": "明天再買墨水",
+      "shot_zh": "傍晚卡拉丁・德羅格家宅窗景，兩人收起茶桌物品，奧莉維亞抱著筆記本，平靜而略有感慨。",
+      "subject_prompt_en": "Final wide intimate interior-to-window composition in the Kazimir guest residence at dusk, Olivia holds her closed notebooks, Kara stands nearby clearing ordinary tea items, soft warm lamplight and familiar neighborhood beyond the window. Calm uncertain but humane new life, no crown, no text, no return to politics.",
+      "script_zh": "天色漸暗，奧莉維亞抱起今天買的兩本筆記本，準備回房。\n\n卡拉：「妳明天還想去哪裡？」\n\n奧莉維亞：「那家店啦。我今天不是忘了買墨水？」\n\n卡拉：「妳不是說已經花了不少錢？」\n\n奧莉維亞：「墨水總還是需要的嘛。」\n\n卡拉：「那下次出門以前，記得看看妳的清單。」\n\n奧莉維亞：「好啦。」\n\n她走了幾步，又回頭。\n\n奧莉維亞：「謝謝你，卡拉。」\n\n卡拉：「謝什麼？」\n\n奧莉維亞：「至少我還有地方可以好好想想，接下來到底想做什麼。」\n\n她沒有再說起王都，也沒有替那場爭執做出結論。今天的事情不多；明天也不必在兩份互相矛盾的主張之間作出選擇。\n\n她低頭看著手中的筆記本。\n\n這一次，她可以自己決定要在上面寫些什麼。"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC01",
+      "beat_id": "EP12_STAR_S04_ACT01_SC01_B01",
+      "cg_id": "EP12_STAR_S04_CG01",
+      "title_zh": "回到啡爾斯敦",
+      "shot_zh": "啡爾斯敦既有繁榮街道與開發後地貌，退位後的奧莉維亞與艾利並肩走在街上。",
+      "subject_prompt_en": "Wide establishing street scene in the established Feierstone (啡爾斯敦) city using prior approved post-development architecture. Olivia and Eli (艾利・沙特・伊曼紐; alias for this prompt only, use existing official design) walking as private individuals, modest civilian attire, normal adult pedestrians, no invented buildings or new royal entourage.",
+      "script_zh": "啡爾斯敦的街上，人來人往。\n\n自從離開王都，奧莉維亞便在艾利・沙特・伊曼紐的照應下，在這座城市生活了一段時間。\n\n她已經開始熟悉附近的店鋪，甚至能夠分辨哪些路段到了下午會比較擁擠。\n\n今天艾利陪她出來走走。\n\n奧莉維亞：「我記得以前這一帶還有很多地方正在施工。現在都變成這樣了啊。」\n\n艾利：「妳自己不是也參與過當年的大開發嗎？」\n\n奧莉維亞：「我參與過，不代表我記得每一間店是什麼時候開的啊。」\n\n她指向前面的路口。\n\n奧莉維亞：「以前那邊好像不是這樣。」\n\n艾利：「妳要過去看看嗎？」\n\n奧莉維亞：「好啊。反正我現在有的是時間。」\n\n兩人順著街道往前。對於那些已經完成的建設，奧莉維亞有些熟悉，又有些陌生。這一次她是住在這裡的人，不必為了巡視而停下來聽取每一處的回報。"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC01",
+      "beat_id": "EP12_STAR_S04_ACT01_SC01_B02",
+      "cg_id": "EP12_STAR_S04_CG02",
+      "title_zh": "城市裡的小事",
+      "shot_zh": "啡爾斯敦商店外，奧莉維亞好奇觀看日常商品或小型機巧，艾利在旁。",
+      "subject_prompt_en": "Medium-wide street shopfront on the same approved Feierstone streetscape, Olivia pauses to look at a few ordinary household goods and an inert small craft item, Eli beside her, merchants and townspeople softly out of focus. Bright natural light, normal private visit, no royal treatment or new magical technology.",
+      "script_zh": "路口附近有一家店，擺著一些供日常使用的小器具。\n\n奧莉維亞站在門口看了好一會兒。\n\n奧莉維亞：「這個做得不錯耶。」\n\n艾利：「妳想買？」\n\n奧莉維亞：「沒有，我只是想看看裡面怎麼接合。」\n\n艾利：「妳現在連買東西都還像在檢查研究成果。」\n\n奧莉維亞：「職業習慣嘛。」\n\n她又看了幾眼，最後忍住了想把器具拆開檢查的衝動。\n\n一旁有人向店家詢問價錢，有人來取昨天訂下的貨物。店內不時傳出工匠整理工具的聲音。\n\n奧莉維亞：「這裡的人還真忙。」\n\n艾利：「忙自己的事情而已。」\n\n奧莉維亞：「嗯。」\n\n她想到王都以前也有這樣熱鬧的市集。只是後來很長一段時間，市集上的消息傳進王宮時，已經不再是誰家開了新店，而是又有哪些人要求她出面給個說法。"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC02",
+      "beat_id": "EP12_STAR_S04_ACT01_SC02_B03",
+      "cg_id": "EP12_STAR_S04_CG03",
+      "title_zh": "一件本來很小的事",
+      "shot_zh": "啡爾斯敦日常餐館室內，兩人點餐後坐於靠窗桌邊，奧莉維亞提起王都。",
+      "subject_prompt_en": "Eye-level two-shot at a modest local eatery in Feierstone, Olivia and Eli seated at the same wooden table with simple food and cups, she begins recounting an old problem, Eli listening. Ambient daylight through the window. No flashback, no demonstration, no royal desk.",
+      "script_zh": "兩人找了個地方坐下來休息。\n\n艾利：「妳剛才看起來像想到了什麼。」\n\n奧莉維亞：「喔，我想起王都最後那陣子，商人天天來找我的事。」\n\n艾利：「是妳退位之前？」\n\n奧莉維亞：「嗯。事情一開始其實沒那麼複雜。」\n\n她將杯子往旁邊推了推。\n\n奧莉維亞：「王都有一處市集，平時在那裡做生意的人得繳攤位的費用。聖光會先前為了方便救濟物資的發放，也在附近安排了一些攤位，享有減免費用的待遇。」\n\n艾利：「然後有人不服氣？」\n\n奧莉維亞：「商人開始發現，有些攤位並不是在發放救濟物資，而是跟其他人一樣在賣東西。可是兩邊繳的錢不一樣。」\n\n艾利：「那就得確認哪些攤位還符合減免的條件。」\n\n奧莉維亞：「我也是這樣想的。」\n\n她苦笑著搖頭。\n\n奧莉維亞：「後來就不是只談攤位的事了。」"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC02",
+      "beat_id": "EP12_STAR_S04_ACT01_SC02_B04",
+      "cg_id": "EP12_STAR_S04_CG04",
+      "title_zh": "從攤費到退位",
+      "shot_zh": "同一餐桌較近景，奧莉維亞用手指出兩個杯子作為比喻，艾利安靜聆聽。",
+      "subject_prompt_en": "Closer conversational composition across the same eatery table, Olivia gestures toward two simple cups to illustrate unequal treatment while Eli listens, composed attentive expressions. Same meals and props, actual present-day conversation only, no images of protests or past authorities.",
+      "script_zh": "艾利：「還有什麼？」\n\n奧莉維亞：「最初只是幾個攤商要求把減免的範圍重新確認。後來其他商會也跑來問，既然能給這些人優惠，那為什麼他們申請相同待遇的時候就不行？」\n\n艾利：「王都那邊怎麼處理？」\n\n奧莉維亞：「我原本想把救濟用途跟普通營業的攤位分開，讓大家以同樣的方式繳費。可是原本享有待遇的人不願意讓步，其他人又覺得這只是我在拖延。」\n\n她把手放回桌上。\n\n奧莉維亞：「接下來，有人開始抱怨王室之前其他的安排。有的問商人的待遇，有的問地方的要求到底有沒有被聽見，也有人乾脆說我只會聽自己支持者的話。」\n\n艾利：「所以叫妳退位的人越來越多了？」\n\n奧莉維亞：「嗯。到那個時候，即使我去把那幾個攤位的事情解決掉，也沒有人會覺得事情就此結束。」\n\n這並不是一筆費用突然推翻了整個王國。它只是讓原本就累積著的不滿，找到了一個所有人都看得見的例子。"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC02",
+      "beat_id": "EP12_STAR_S04_ACT01_SC02_B05",
+      "cg_id": "EP12_STAR_S04_CG05",
+      "title_zh": "已經管不了王都",
+      "shot_zh": "兩人用餐接近尾聲，奧莉維亞談起王都失去執行支柱，面色略沉。",
+      "subject_prompt_en": "Side-angle medium shot at the same dining table as the meal nears its end, Olivia's gaze lowers briefly while Eli listens without interruption. Quiet real environment, ordinary background, no artistic overlays, no royal militia or protest depiction.",
+      "script_zh": "奧莉維亞：「那段時間，我原本還想讓王都負責秩序的人先維持市集正常營業。至少別讓商人到最後連店都開不成。」\n\n艾利：「沒有人願意照辦？」\n\n奧莉維亞：「他們各自有自己需要顧慮的人。有人覺得不應該得罪那些正在抗議的商人，也有人不願意接下會引起聖光會不滿的工作。」\n\n艾利：「妳不是可以直接命令他們嗎？」\n\n奧莉維亞：「我可以。」\n\n她停了一下。\n\n奧莉維亞：「可是我得先找到願意照我說的做的人。」\n\n艾利沒有再問。\n\n奧莉維亞：「到後來，連我想去見一見那些商會的人，都得先確認現場到底有沒有人能維持秩序。很多人還是覺得我是女王，只是沒有幾個人願意為了我的命令，承擔接下來的麻煩。」\n\n她拿起杯子喝了一口。\n\n奧莉維亞：「這可比以前當研究員，被人拒絕借器材麻煩多了。」"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC03",
+      "beat_id": "EP12_STAR_S04_ACT01_SC03_B06",
+      "cg_id": "EP12_STAR_S04_CG06",
+      "title_zh": "給她的最後選擇",
+      "shot_zh": "啡爾斯敦街邊休息處或安靜廣場一角，兩人離開餐館後邊走邊談退位威脅。",
+      "subject_prompt_en": "Daytime walking conversation on a quieter established Feierstone side street, Olivia and Eli moving slowly after lunch, Olivia serious but controlled as she describes an ultimatum, Eli attentive. No actual threat shown, no armed men or flashback, both in current civilian attire.",
+      "script_zh": "離開餐館後，兩人往較安靜的街道走去。\n\n艾利：「那個讓妳決定退位的人，究竟跟妳說了什麼？」\n\n奧莉維亞：「不是只有一個人。來找我的那些人說，現在王國裡要求我退位的聲音已經太多了，繼續讓我留在王位上，情況只會更加嚴重。」\n\n艾利：「他們要求妳自己宣布？」\n\n奧莉維亞：「嗯。還說，如果我執意不肯，就沒有人能保證事情接下來會變成什麼樣子。包括我在王都的安全。」\n\n她說得很平靜。\n\n艾利：「那已經不是來請妳考慮了。」\n\n奧莉維亞：「對啊。如果只是想聽聽我的意見，最後一句話根本沒有必要說。」\n\n她還記得聽完那些話之後，自己坐了很久。\n\n奧莉維亞：「可笑的是，我當時還在想，假如真的要留下來，究竟能找誰幫我。」\n\n她沒有給出答案。"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC03",
+      "beat_id": "EP12_STAR_S04_ACT01_SC03_B07",
+      "cg_id": "EP12_STAR_S04_CG07",
+      "title_zh": "不想留下確認",
+      "shot_zh": "街道旁座位，兩人短暫停下，奧莉維亞以帶黑色幽默的口吻談退位選擇。",
+      "subject_prompt_en": "Medium two-shot beside a stone seat on the same established town route, Olivia makes a restrained self-deprecating expression as Eli responds, calm ordinary people nearby. No depiction of the coercive figures, no violence, no throne, strong sense of present-day safety.",
+      "script_zh": "艾利：「所以妳最後接受了？」\n\n奧莉維亞：「嗯。他們要我自己宣布，我就宣布了。」\n\n艾利：「考慮了多久？」\n\n奧莉維亞：「大概沒有他們想像中那麼久。」\n\n艾利：「妳不怕以後後悔？」\n\n奧莉維亞：「怕啊。不過我更怕的是，我留下來之後，連後悔的機會都沒有。」\n\n她說完，忍不住笑了一聲。\n\n奧莉維亞：「人家都特地來提醒我，繼續待著可能會遇到麻煩了。難道我還要留下來，看看他們究竟有多認真嗎？」\n\n艾利：「所以妳想到啡爾斯敦？」\n\n奧莉維亞：「對。我想了想，至少還有你這邊可以來。」\n\n她不願意再細數退位當時的爭論，也沒有試圖預測王都接下來會是誰掌權。\n\n奧莉維亞：「當時我最想做的事情，就是先離開那裡。」\n\n艾利：「那妳現在已經到了。」\n\n奧莉維亞：「嗯。幸好。」"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC03",
+      "beat_id": "EP12_STAR_S04_ACT01_SC03_B08",
+      "cg_id": "EP12_STAR_S04_CG08",
+      "title_zh": "不需要王冠的日子",
+      "shot_zh": "回到艾利照應的日常居所附近，兩人將購物物品放在桌上，氣氛安穩。",
+      "subject_prompt_en": "Warm afternoon interior of a modest established residence in Feierstone, Olivia and Eli set down ordinary items from their outing and talk about settling in. Approved characters, exact recurring clothing, no assertion of a preexisting manor or inherited property, no crown or emblem.",
+      "script_zh": "回到住處之後，奧莉維亞把帶回來的東西整理好。\n\n艾利：「妳在這裡有什麼不習慣的嗎？」\n\n奧莉維亞：「其實沒什麼。只是有時候早上醒過來，我還會先想今天是不是有人要來見我。」\n\n艾利：「現在沒有啊。」\n\n奧莉維亞：「我知道。可是以前的習慣還在嘛。」\n\n她把手裡的物品放回桌上。\n\n奧莉維亞：「有一陣子，我甚至覺得外面有人講話太大聲，是不是又有什麼事情發生了。」\n\n艾利：「這裡的人就算抱怨，也是先抱怨自己遇到的麻煩。沒事不會來要求妳退位第二次。」\n\n奧莉維亞：「哈哈，我已經沒有東西可以退給他們了。」\n\n她笑完，又有些認真地說：\n\n奧莉維亞：「謝謝你願意讓我過來。」\n\n艾利：「妳在這裡好好住著就行。接下來想做什麼，慢慢想。」\n\n奧莉維亞：「好。」"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC04",
+      "beat_id": "EP12_STAR_S04_ACT01_SC04_B09",
+      "cg_id": "EP12_STAR_S04_CG09",
+      "title_zh": "明天不回王都",
+      "shot_zh": "傍晚住所窗旁，艾利問起是否想再回王都，奧莉維亞望向街道而非王宮。",
+      "subject_prompt_en": "Late-afternoon medium two-shot beside a residence window facing the existing Feierstone street, Olivia gazes outside briefly while Eli sits nearby, candid serious conversation, warm city daylight. No symbolic shattered crown, no view of royal palace, no flashback.",
+      "script_zh": "傍晚，艾利問起她有沒有想過再回王都看看。\n\n奧莉維亞想了一會兒。\n\n奧莉維亞：「還沒。」\n\n艾利：「連偷偷回去看看以前認識的人，都不想？」\n\n奧莉維亞：「想是想啊。有些人我還是挺想見的。」\n\n她望向窗外。\n\n奧莉維亞：「可是如果去了，又被人認出來，開始問我對現在的事情怎麼看，然後想辦法把我扯回去……那不是又來一次？」\n\n艾利：「妳已經不是女王了。」\n\n奧莉維亞：「可是別人未必會忘記我當過。」\n\n她停了一會兒。\n\n奧莉維亞：「至少目前，我想先待在這裡。等有一天我真的不必擔心自己出門就會惹來麻煩，再考慮吧。」\n\n艾利沒有勸她回去。\n\n她已經承受過那些壓力，也沒有必要急著證明自己完全走出來了。"
+    },
+    {
+      "ending_id": "S04",
+      "scene_id": "EP12_STAR_S04_ACT01_SC04",
+      "beat_id": "EP12_STAR_S04_ACT01_SC04_B10",
+      "cg_id": "EP12_STAR_S04_CG10",
+      "title_zh": "下一次要去哪裡",
+      "shot_zh": "啡爾斯敦傍晚街景或住所外廊，兩人自然閒聊明日行程，奧莉維亞露出放鬆笑容。",
+      "subject_prompt_en": "Final wide peaceful Feierstone dusk scene from the residence veranda or doorway, Olivia and Eli discussing tomorrow's casual outing, relaxed small smile from Olivia, warm light from ordinary houses, pedestrians at a distance. Believable civilian epilogue, not a political victory, no text or ending-card graphics.",
+      "script_zh": "外面的街燈逐漸亮了起來。\n\n奧莉維亞：「欸，明天要不要再去今天那附近看看？」\n\n艾利：「妳不是已經看過了？」\n\n奧莉維亞：「還有一間店我沒進去啊。」\n\n艾利：「又想研究人家的東西？」\n\n奧莉維亞：「也不一定。我可能只是想買點東西。」\n\n艾利：「那妳今天晚上最好先想好要買什麼。」\n\n奧莉維亞：「以前怎麼沒發現，自己出門買東西居然還挺有趣的。」\n\n艾利：「因為以前妳買個東西，可能連店家都得先準備好接待妳。」\n\n奧莉維亞：「哈哈，你說得也是。」\n\n她看著街燈下仍然往來的人群。\n\n曾經參與建設的城市，如今成了她在失去王位後可以留下來生活的地方。至於王都那頂曾經戴過的王冠，她暫時不想再為它多作打算。\n\n奧莉維亞：「好啦，那明天見。」\n\n這一天終於平安地結束了。"
+    }
+  ],
+  "scene_titles": {
+    "S03:SC01": "卡茲米爾家的客人",
+    "S03:SC02": "兩邊都要她的名字",
+    "S03:SC03": "退位與重新開始",
+    "S03:SC04": "自己的人生",
+    "S04:SC01": "啡爾斯敦的新生活",
+    "S04:SC02": "從不滿到失控",
+    "S04:SC03": "退位的最後選擇",
+    "S04:SC04": "先留在這裡"
+  }
+}

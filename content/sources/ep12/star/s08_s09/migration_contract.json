@@ -1,0 +1,289 @@
+{
+  "scope": "STAR EP12 S08 S09 content only",
+  "scene_mappings": [
+    {
+      "ending_id": "S08",
+      "old_scene_id": "EP12_STAR_S08_ACT01_SC01",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC01",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S08",
+      "old_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S08",
+      "old_scene_id": "EP12_STAR_S08_ACT02_SC01",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC03",
+      "action": "move_replace_remove_obsolete_scene"
+    },
+    {
+      "ending_id": "S08",
+      "old_scene_id": "EP12_STAR_S08_ACT02_SC02",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC04",
+      "action": "move_replace_remove_obsolete_scene"
+    },
+    {
+      "ending_id": "S09",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC01",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC01",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC02",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC04",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC04",
+      "action": "replace_content"
+    }
+  ],
+  "beat_mappings": [
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG01",
+      "old_scene_id": "EP12_STAR_S08_ACT01_SC01",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC01",
+      "old_beat_id": "EP12_STAR_S08_ACT01_SC01_B01",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC01_B01",
+      "old_asset_path": "cg/EP12_STAR_S08_CG01.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG01.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG02",
+      "old_scene_id": "EP12_STAR_S08_ACT01_SC01",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC01",
+      "old_beat_id": "EP12_STAR_S08_ACT01_SC01_B02",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC01_B02",
+      "old_asset_path": "cg/EP12_STAR_S08_CG02.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG02.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG03",
+      "old_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "old_beat_id": "EP12_STAR_S08_ACT01_SC02_B03",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC02_B03",
+      "old_asset_path": "cg/EP12_STAR_S08_CG03.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG03.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG04",
+      "old_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "old_beat_id": "EP12_STAR_S08_ACT01_SC02_B04",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC02_B04",
+      "old_asset_path": "cg/EP12_STAR_S08_CG04.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG04.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG05",
+      "old_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC02",
+      "old_beat_id": "EP12_STAR_S08_ACT01_SC02_B05",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC02_B05",
+      "old_asset_path": "cg/EP12_STAR_S08_CG05.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG05.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG06",
+      "old_scene_id": "EP12_STAR_S08_ACT02_SC01",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC03",
+      "old_beat_id": "EP12_STAR_S08_ACT02_SC01_B06",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC03_B06",
+      "old_asset_path": "cg/EP12_STAR_S08_CG06.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG06.png",
+      "action": "move_replace_remove_obsolete_beat"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG07",
+      "old_scene_id": "EP12_STAR_S08_ACT02_SC01",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC03",
+      "old_beat_id": "EP12_STAR_S08_ACT02_SC01_B07",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC03_B07",
+      "old_asset_path": "cg/EP12_STAR_S08_CG07.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG07.png",
+      "action": "move_replace_remove_obsolete_beat"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG08",
+      "old_scene_id": "EP12_STAR_S08_ACT02_SC01",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC03",
+      "old_beat_id": "EP12_STAR_S08_ACT02_SC01_B08",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC03_B08",
+      "old_asset_path": "cg/EP12_STAR_S08_CG08.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG08.png",
+      "action": "move_replace_remove_obsolete_beat"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG09",
+      "old_scene_id": "EP12_STAR_S08_ACT02_SC02",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC04",
+      "old_beat_id": "EP12_STAR_S08_ACT02_SC02_B09",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC04_B09",
+      "old_asset_path": "cg/EP12_STAR_S08_CG09.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG09.png",
+      "action": "move_replace_remove_obsolete_beat"
+    },
+    {
+      "ending_id": "S08",
+      "cg_id": "EP12_STAR_S08_CG10",
+      "old_scene_id": "EP12_STAR_S08_ACT02_SC02",
+      "new_scene_id": "EP12_STAR_S08_ACT01_SC04",
+      "old_beat_id": "EP12_STAR_S08_ACT02_SC02_B10",
+      "new_beat_id": "EP12_STAR_S08_ACT01_SC04_B10",
+      "old_asset_path": "cg/EP12_STAR_S08_CG10.png",
+      "new_asset_path": "cg/EP12_STAR_S08_CG10.png",
+      "action": "move_replace_remove_obsolete_beat"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG01",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC01",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC01",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC01_B01",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC01_B01",
+      "old_asset_path": "cg/EP12_STAR_S09_CG01.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG01.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG02",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC01",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC01",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC01_B02",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC01_B02",
+      "old_asset_path": "cg/EP12_STAR_S09_CG02.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG02.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG03",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC02",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC02_B03",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC02_B03",
+      "old_asset_path": "cg/EP12_STAR_S09_CG03.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG03.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG04",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC02",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC02_B04",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC02_B04",
+      "old_asset_path": "cg/EP12_STAR_S09_CG04.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG04.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG05",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC02",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC02_B05",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC03_B05",
+      "old_asset_path": "cg/EP12_STAR_S09_CG05.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG05.png",
+      "action": "move_replace_remove_obsolete_beat"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG06",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC03_B06",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC03_B06",
+      "old_asset_path": "cg/EP12_STAR_S09_CG06.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG06.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG07",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC03_B07",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC03_B07",
+      "old_asset_path": "cg/EP12_STAR_S09_CG07.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG07.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG08",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC03",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC03_B08",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC03_B08",
+      "old_asset_path": "cg/EP12_STAR_S09_CG08.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG08.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG09",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC04",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC04",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC04_B09",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC04_B09",
+      "old_asset_path": "cg/EP12_STAR_S09_CG09.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG09.png",
+      "action": "replace_content"
+    },
+    {
+      "ending_id": "S09",
+      "cg_id": "EP12_STAR_S09_CG10",
+      "old_scene_id": "EP12_STAR_S09_ACT01_SC04",
+      "new_scene_id": "EP12_STAR_S09_ACT01_SC04",
+      "old_beat_id": "EP12_STAR_S09_ACT01_SC04_B10",
+      "new_beat_id": "EP12_STAR_S09_ACT01_SC04_B10",
+      "old_asset_path": "cg/EP12_STAR_S09_CG10.png",
+      "new_asset_path": "cg/EP12_STAR_S09_CG10.png",
+      "action": "replace_content"
+    }
+  ],
+  "old_scene_ids_to_remove_from_active_order": [
+    "EP12_STAR_S08_ACT02_SC01",
+    "EP12_STAR_S08_ACT02_SC02"
+  ],
+  "old_beat_ids_to_remove_from_active_order": [
+    "EP12_STAR_S08_ACT02_SC01_B06",
+    "EP12_STAR_S08_ACT02_SC01_B07",
+    "EP12_STAR_S08_ACT02_SC01_B08",
+    "EP12_STAR_S08_ACT02_SC02_B09",
+    "EP12_STAR_S08_ACT02_SC02_B10",
+    "EP12_STAR_S09_ACT01_SC02_B05"
+  ],
+  "preserve_resolver_and_collection_ids": true,
+  "save_compatibility": "Before deleting active legacy nodes, check real repository save/resume model. If legacy IDs are persisted, use supported migration or explicit compatibility mapping to corresponding new node; do not invent a save format or replay unlock."
+}

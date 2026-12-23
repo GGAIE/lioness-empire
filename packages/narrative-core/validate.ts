@@ -320,7 +320,9 @@ export function validateStory(story: Story) {
     chapters.add(c.id);
     if (c.status === 'NOT_YET_AVAILABLE' && (c.file || c.entry))
       errors.push(`${c.id}: unavailable chapter may not load content`);
-    if (c.file && !c.libraryOnly && !story.scenes[c.entry ?? ''])
+    if (c.branchOnly && (!c.file || c.entry))
+      errors.push(`${c.id}: branch-only chapter requires content without a universal entry`);
+    if (c.file && !c.libraryOnly && !c.branchOnly && !story.scenes[c.entry ?? ''])
       errors.push(`${c.id}: missing chapter entry`);
     if (c.entry && story.scenes[c.entry]?.chapter !== c.id)
       errors.push(`${c.id}: entry chapter mismatch`);

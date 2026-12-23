@@ -510,8 +510,13 @@
           "enum": [
             "RESTORATION",
             "SOUTHERN_REGIME",
-            "DEATH_XIII"
+            "DEATH_XIII",
+            "OTTERDAM_EXILE"
           ]
+        },
+        "legacyStarS07": {
+          "type": "boolean",
+          "const": true
         }
       },
       "required": [

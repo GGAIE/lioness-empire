@@ -1,0 +1,84 @@
+{
+  "schema_version": "EP12.1.0",
+  "scope": "OTTERDAM T02/T03 content-only patch; do not replace global resolver",
+  "status": "DRAFT_AUTHOR_REVIEW",
+  "fields_logical_not_engine_keys": true,
+  "entry": {
+    "route": "TOWER",
+    "ep11_complete": true,
+    "branch": "OTTERDAM",
+    "origin_map": {
+      "SACRED": "T02",
+      "WORLD": "T03"
+    },
+    "missing_origin": "SOURCE_REQUIRED"
+  },
+  "global_terminal": "preserve existing PS<=0; missing data not zero",
+  "endings": [
+    {
+      "ending_id": "T02",
+      "route": "TOWER",
+      "title_zh": "奧特丹的異鄉人",
+      "quality": "BAD",
+      "arcana_number": 0,
+      "arcana_roman": "0",
+      "arcana_name_zh": "愚者",
+      "arcana_name_en": "The Fool",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "completed EP11 branch OTTERDAM (A); origin SACRED",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "以舊友襄助從零開始",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_TOWER_T02_ACT01_SC01",
+      "final_scene": "EP12_TOWER_T02_ACT01_SC04",
+      "final_cg": "EP12_TOWER_OTTERDAM_SHARED_CG10"
+    },
+    {
+      "ending_id": "T03",
+      "route": "TOWER",
+      "title_zh": "政治家的第二人生",
+      "quality": "BAD",
+      "arcana_number": 6,
+      "arcana_roman": "VI",
+      "arcana_name_zh": "戀人",
+      "arcana_name_en": "The Lovers",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "completed EP11 branch OTTERDAM (A); origin WORLD",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "以過往政治關係從零開始",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_TOWER_T03_ACT01_SC01",
+      "final_scene": "EP12_TOWER_T03_ACT01_SC04",
+      "final_cg": "EP12_TOWER_OTTERDAM_SHARED_CG10"
+    }
+  ],
+  "writes": {
+    "choices": [],
+    "ps_delta": 0,
+    "clear_delta": {
+      "A": 0,
+      "S": 0,
+      "T": 0,
+      "F": 0
+    },
+    "unrest_delta": 0,
+    "unlock": "only on complete epilogue existing collection idempotently",
+    "no_new_gameplay_flags": true
+  },
+  "shared_cg_ids": [
+    "EP12_TOWER_OTTERDAM_SHARED_CG01",
+    "EP12_TOWER_OTTERDAM_SHARED_CG02",
+    "EP12_TOWER_OTTERDAM_SHARED_CG03",
+    "EP12_TOWER_OTTERDAM_SHARED_CG04",
+    "EP12_TOWER_OTTERDAM_SHARED_CG07",
+    "EP12_TOWER_OTTERDAM_SHARED_CG08",
+    "EP12_TOWER_OTTERDAM_SHARED_CG09",
+    "EP12_TOWER_OTTERDAM_SHARED_CG10"
+  ]
+}

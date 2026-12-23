@@ -10,6 +10,7 @@ import {
   type ReadingRoute,
   type ReadingSession,
 } from '../../../../packages/narrative-core/directory';
+import { epiloguePreviews } from '../../../../packages/narrative-core/ending-v46';
 import type { Meta } from '../storage/saves';
 import { TarotRouteBadge } from '../components/TarotRouteBadge';
 
@@ -38,6 +39,7 @@ export function ChapterDirectory({
   onAct05Preview,
   onEp11TowerPreview,
   onEp11ChariotPreview,
+  onEpiloguePreview,
 }: {
   story: Story;
   meta: Meta;
@@ -56,6 +58,7 @@ export function ChapterDirectory({
     shaliaIntercepted?: boolean
   ) => void;
   onEp11ChariotPreview?: (tone: keyof typeof ep11ChariotTones) => void;
+  onEpiloguePreview?: (id: string) => void;
   onTowerPreview?: (branch: 'A' | 'B' | 'C') => void;
   onAct03Preview?: (branch: 'STAR_SEAL' | 'STAR_NO_SEAL' | 'TOWER_A' | 'TOWER_B') => void;
   onAct04Preview?: (
@@ -88,6 +91,7 @@ export function ChapterDirectory({
   const view = route ? readingStates[route] : readingSession === 'SHARED' ? currentState : state;
   const chapters = chapterDirectory(story, [...meta.read, ...view.readSegments], view, route);
   const available = navigableScenes(story, view, unlocked, route);
+  const epilogues = unlocked ? epiloguePreviews(story) : [];
   const routeViews = showAllRoutes
     ? (['SACRED', 'WORLD', 'TOWER'] as const).map((worldline) => {
         const saved = readingStates[worldline];
@@ -230,7 +234,10 @@ export function ChapterDirectory({
         <details className="directory-chapter">
           <summary>第十一章第三幕 · 戰車線加冕試閱</summary>
           {Object.entries(ep11ChariotTones).map(([tone, label]) => (
-            <button key={tone} onClick={() => onEp11ChariotPreview?.(tone as keyof typeof ep11ChariotTones)}>
+            <button
+              key={tone}
+              onClick={() => onEp11ChariotPreview?.(tone as keyof typeof ep11ChariotTones)}
+            >
               {label}
             </button>
           ))}
@@ -251,6 +258,21 @@ export function ChapterDirectory({
           <button onClick={() => onEp11TowerPreview?.('D', 'SACRED')}>啡爾斯敦</button>
         </details>
       )}
+      {(['TOWER', 'STAR'] as const).map((route) => {
+        const endings = epilogues.filter((ending) => ending.route === route);
+        if (!endings.length) return null;
+        return (
+          <details className="directory-chapter" key={route}>
+            <summary>第十二章 · {route === 'TOWER' ? '高塔線' : '星星線'}尾聲試閱</summary>
+            <p className="muted">結局收藏由正式流程解鎖。</p>
+            {endings.map((ending) => (
+              <button key={ending.id} onClick={() => onEpiloguePreview?.(ending.id)}>
+                {ending.title}
+              </button>
+            ))}
+          </details>
+        );
+      })}
       {unlocked && story.manifest.randomActs?.length ? (
         <details className="directory-chapter">
           <summary>角色隨機事件 · 試閱</summary>

@@ -1,0 +1,144 @@
+{
+  "schema_version": "EP12.1.0",
+  "status": "production_draft_author_review_required",
+  "fields_logical_not_engine_keys": true,
+  "game_over": {
+    "PS_le": 0,
+    "result": "MAIN_MENU",
+    "collectible": false,
+    "preserve_existing_engine_timing": true
+  },
+  "route_lock": {
+    "interlude_force_tower": "S_at_interlude==0 OR send_shalia==false",
+    "preserve_origin": true
+  },
+  "world": {
+    "contest_result_flag": null,
+    "reference_ps_not_gate": 250,
+    "ep10_restore_existing_values": true
+  },
+  "political": {
+    "required_nonzero": [
+      "A",
+      "T",
+      "F"
+    ],
+    "combined_clear": [
+      "A",
+      "S",
+      "T",
+      "F"
+    ],
+    "low_band": "0<PS<45",
+    "finley_reverse": "F>7",
+    "good": "PS>45 AND A+S+T+F>10 AND A,T,F>0",
+    "normal": "PS>=45 AND not GOOD AND A,T,F>0",
+    "unrest": {
+      "operator": ">",
+      "threshold": 90,
+      "snapshot": "EP11_FINAL",
+      "precedence": "proposed after terminal before zeros/canon/PS; author approval required"
+    },
+    "multi_zero": {
+      "result": "BAD_UNRESOLVED",
+      "priority": null
+    },
+    "canon": {
+      "id": "S08",
+      "route": "STAR",
+      "requirements": null,
+      "priority": null,
+      "status": "TBD_DO_NOT_GUESS"
+    }
+  },
+  "tower": {
+    "resolve_only_completed_ep11_branch": true,
+    "OTTERDAM": {
+      "SACRED": "T02",
+      "WORLD": "T03"
+    },
+    "KABAGANGDE": "T05",
+    "KALADIN_DROG": "T04",
+    "FEIERSTONE": "T01",
+    "old_ep10_early_cards": "migrate actual EP11 paths; verify repository"
+  },
+  "writes": {
+    "choices": [],
+    "ps_delta": 0,
+    "clear_delta": {
+      "A": 0,
+      "S": 0,
+      "T": 0,
+      "F": 0
+    },
+    "unrest_delta": 0,
+    "unlock": "only on complete epilogue existing collection idempotently",
+    "no_new_gameplay_flags": true
+  },
+  "route_scope": "STAR",
+  "endings": [
+    {
+      "ending_id": "S05",
+      "route": "STAR",
+      "title_zh": "必要之惡",
+      "quality": "SPECIAL_NORMAL",
+      "arcana_number": 17,
+      "arcana_roman": "XVII",
+      "arcana_name_zh": "星星",
+      "arcana_name_en": "The Star",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 0<PS<45; F>7",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "政治逆轉後日談；赫碧成為引入的新決策力量，芬利的手段仍有代價",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_STAR_S05_ACT01_SC01",
+      "final_scene": "EP12_STAR_S05_ACT01_SC04",
+      "final_cg": "EP12_STAR_S05_CG10"
+    },
+    {
+      "ending_id": "S06",
+      "route": "STAR",
+      "title_zh": "安度因女王",
+      "quality": "NORMAL",
+      "arcana_number": 4,
+      "arcana_roman": "IV",
+      "arcana_name_zh": "皇帝",
+      "arcana_name_en": "The Emperor",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; PS>=45; not GOOD; not TRUE",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "小型領主扣糧挑戰王權，四方共赴平亂；同志仍須努力",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_STAR_S06_ACT01_SC01",
+      "final_scene": "EP12_STAR_S06_ACT01_SC04",
+      "final_cg": "EP12_STAR_S06_CG10"
+    },
+    {
+      "ending_id": "S07",
+      "route": "STAR",
+      "title_zh": "母獅的時代",
+      "quality": "GOOD",
+      "arcana_number": 19,
+      "arcana_roman": "XIX",
+      "arcana_name_zh": "太陽",
+      "arcana_name_en": "The Sun",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; PS>45; A+S+T+F>10; not TRUE",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "多年後海灘避暑日後談；跨領合作與國際往來讓盛世回歸人民日常",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_STAR_S07_ACT01_SC01",
+      "final_scene": "EP12_STAR_S07_ACT01_SC04",
+      "final_cg": "EP12_STAR_S07_CG10"
+    }
+  ]
+}

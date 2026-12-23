@@ -75,7 +75,9 @@ function isEp11StarTextCondition(c: Condition): boolean {
   return (
     (c.op === 'gte' && /^clear\.(alinda|finley|shalia|tamara)$/.test(c.path)) ||
     (c.op === 'eq' &&
-      /^historicalFlags\.(FINLEY_SECRETARY_SEAL|STAR_MAGIC_SEATS_RESOLVED|STAR_EP10_FINLEY_RESOLUTION)$/.test(c.path))
+      /^historicalFlags\.(FINLEY_SECRETARY_SEAL|STAR_MAGIC_SEATS_RESOLVED|STAR_EP10_FINLEY_RESOLUTION)$/.test(
+        c.path
+      ))
   );
 }
 
@@ -189,12 +191,10 @@ export function independentChapters(story: Story): Set<string> {
             ).includes(condition.value)
           );
       }
-      if (
-        chapter.id === 'EP11' &&
-        'path' in condition &&
-        condition.path === 'flags.TOWER_SUBROUTE'
-      )
-        return condition.op === 'eq' && externalFlagInputs.EP11.TOWER_SUBROUTE.includes(condition.value!);
+      if (chapter.id === 'EP11' && 'path' in condition && condition.path === 'flags.TOWER_SUBROUTE')
+        return (
+          condition.op === 'eq' && externalFlagInputs.EP11.TOWER_SUBROUTE.includes(condition.value!)
+        );
       return (
         'path' in condition &&
         condition.path === 'politicalRoute' &&
@@ -505,6 +505,28 @@ export function independentChapters(story: Story): Set<string> {
     )
       eligible.add(chapter.id);
   }
+  // The sealed EP12 performances are explored with their EP11 source. They
+  // have no independent entry, effects, choices, or edges to other chapters.
+  const epilogueChapter = story.manifest.chapters.find((c) => c.id === 'EP12');
+  const epilogueScenes = Object.values(story.scenes).filter((s) => s.chapter === 'EP12');
+  const terminalEpilogues =
+    epilogueChapter?.branchOnly &&
+    !epilogueChapter.entryEffects &&
+    epilogueScenes.length > 0 &&
+    epilogueScenes.every(
+      (s) =>
+        !s.completion &&
+        !s.completionEffects &&
+        !s.choices.length &&
+        !s.settlements?.length &&
+        !s.entryFlagSettlements?.length &&
+        !s.completionFlags &&
+        !s.entryClearSnapshot &&
+        !s.entryClearSnapshots?.length &&
+        !s.randomActId &&
+        !s.conditionalNext &&
+        (!s.next || story.scenes[s.next]?.chapter === 'EP12')
+    );
   // An outgoing chapter boundary is factored only if its destination has the
   // same certificate. Prune backwards so dependencies cannot escape verification.
   let changed = true;
@@ -516,6 +538,11 @@ export function independentChapters(story: Story): Set<string> {
           s.chapter === id &&
           s.completion?.nextSceneId &&
           s.completion.nextChapterId !== id &&
+          !(
+            terminalEpilogues &&
+            s.endingV46TowerOutcome &&
+            s.completion.nextChapterId === 'EP12'
+          ) &&
           !eligible.has(s.completion.nextChapterId)
       );
       if (unsafe) {
@@ -674,11 +701,12 @@ export function verifyChapterBoundaries(story: Story, chapters: Set<string>) {
     if (!['SACRED', 'WORLD', 'NONE'].includes(String(route)))
       throw Error('Unsupported independent entry');
     // Use both known arrival records for the airship, which offers two destinations.
-    const towerFlags: GameState['flags'][] = end.nextVariants?.length && towerEntry
-      ? ['KABAGANDE', 'KALADIN_DROG'].map((value) => ({
-          EP10_TOWER_ACT04_ESCAPE_DEST: value,
-        }))
-      : [{}];
+    const towerFlags: GameState['flags'][] =
+      end.nextVariants?.length && towerEntry
+        ? ['KABAGANDE', 'KALADIN_DROG'].map((value) => ({
+            EP10_TOWER_ACT04_ESCAPE_DEST: value,
+          }))
+        : [{}];
     const entryCases = towerEntry
       ? (['SACRED', 'WORLD'] as const).flatMap((origin) =>
           towerFlags.map((flags) => ({ origin, flags }))

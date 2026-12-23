@@ -20,9 +20,10 @@ import { sceneInCampaignEdition } from '../../../../packages/narrative-core/dire
 import { reviewedHistoryText } from '../../../../packages/narrative-core/reader-text';
 import { CoverIdSchema, CoverRouteSchema } from '../engine/covers';
 import {
-  deathXiiiPerformance,
+  endingPerformanceV46,
   GAME_OVER_SCENE,
-  hasDeathXiiiHistory,
+  hasTowerOutcomeHistory,
+  meetsStarCanonV46,
   RETIRED_RESOURCE_SCENE,
 } from '../../../../packages/narrative-core/ending-v46';
 export const SettingsSchema = z
@@ -266,7 +267,19 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
   if (state.endingSnapshotV46) {
     const v = state.endingSnapshotV46,
       source = story.scenes[v.sourceSceneId];
-    const atPerformance = deathXiiiPerformance(story, state)?.id === state.currentSceneId;
+    // Before S08 shipped, qualifying players could already start or finish S07.
+    if (
+      v.route === 'STAR' &&
+      !v.legacyStarS07 &&
+      /^(0\.50\.0-ep12-star)(?:\.reader-v1)?$/.test(state.contentVersion) &&
+      /^EP12_STAR_S07_ACT01_SC0[1-4]$/.test(state.currentSceneId) &&
+      state.campaign?.chapter === 'EP12' &&
+      meetsStarCanonV46(v)
+    ) {
+      v.legacyStarS07 = true;
+      notices.push('這份存檔已進入〈母獅的時代〉，將接續原尾聲。');
+    }
+    const atPerformance = endingPerformanceV46(story, state)?.scenes.has(state.currentSceneId);
     if (
       !source ||
       source.chapter !== 'EP11' ||
@@ -275,7 +288,7 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
       !state.campaign?.sealed ||
       state.campaign.chapter !== (atPerformance ? 'EP12' : 'EP11') ||
       !state.readChapters.includes('EP11') ||
-      (!atPerformance && state.currentSceneId !== v.sourceSceneId) ||
+      (!atPerformance && (v.legacyStarS07 || state.currentSceneId !== v.sourceSceneId)) ||
       state.tarotRoute !== v.route ||
       state.politicalRoute !== v.origin ||
       state.campaign.politicalPoints !== v.PS ||
@@ -284,13 +297,17 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
       state.clear.shalia !== v.S ||
       state.clear.tamara !== v.T ||
       state.clear.finley !== v.F ||
-      (v.route === 'TOWER' && source.endingV46TowerOutcome !== v.towerOutcome) ||
-      (v.towerOutcome === 'DEATH_XIII' && !hasDeathXiiiHistory(state))
+      (v.route === 'TOWER' &&
+        (source.endingV46TowerOutcome !== v.towerOutcome ||
+          !hasTowerOutcomeHistory(state, v.towerOutcome)))
     )
       throw Error('終局快照與已完成的 EP11 劇情不符；原存檔仍可匯出。');
   }
   const restoredScene = story.scenes[state.currentSceneId];
-  if (restoredScene.chapter === 'EP12' && deathXiiiPerformance(story, state)?.id !== restoredScene.id)
+  if (
+    restoredScene.chapter === 'EP12' &&
+    !endingPerformanceV46(story, state)?.scenes.has(restoredScene.id)
+  )
     throw Error('缺少相符的第十一章終局快照，請使用原路線存檔。');
   // Only the old, completed closed-door ending has been replaced by the rescue.
   // Collection metadata is independent of this migrated playthrough.

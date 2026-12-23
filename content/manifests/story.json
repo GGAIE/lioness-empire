@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.47.0-ep11-court-act05",
+  "version": "0.51.0-ep12-star",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -415,7 +415,9 @@
     {
       "id": "EP12",
       "title": "母獅帝國",
-      "status": "NOT_YET_AVAILABLE"
+      "status": "DRAFT_AVAILABLE",
+      "file": "episodes/ep12/chapter.json",
+      "branchOnly": true
     },
     {
       "id": "ENDINGS",

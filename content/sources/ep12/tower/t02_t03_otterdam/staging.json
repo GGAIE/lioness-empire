@@ -1,0 +1,222 @@
+[
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC01_B01",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG01",
+    "time_hint": "初到奧特丹後一段時間；清晨",
+    "camera_zh": "街道遠景，租屋與行人，避免宏大宮廷。",
+    "audio_zh": "清晨街聲、遠處商販",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC01_B02",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG02",
+    "time_hint": "同日上午",
+    "camera_zh": "桌邊雙人中景；兩本帳簿、少量紙筆；服裝沿流亡版。",
+    "audio_zh": "翻頁、羽筆輕聲",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC02_B03",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG03",
+    "time_hint": "數日後；日間",
+    "camera_zh": "單人近中景；平凡書桌、私人書信、沒有王室印璽。",
+    "audio_zh": "紙聲、遠處街響",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC02_B04",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG04",
+    "time_hint": "另一日；白日",
+    "camera_zh": "接待桌側面中景；一名匿名成年捐助者、少量錢幣、收據。",
+    "audio_zh": "錢幣輕碰、椅子移動",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC02_B05",
+    "cg_id": "EP12_TOWER_T02_CG05",
+    "time_hint": "稍後；午後",
+    "camera_zh": "雙人側景；艾莉西亞與奧莉維亞，沿原美術參考。",
+    "audio_zh": "輕微室內聲；舒緩旋律",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC03_B06",
+    "cg_id": "EP12_TOWER_T02_CG06",
+    "time_hint": "數日後；會面日",
+    "camera_zh": "中廣景；艾莉西亞在側、奧莉維亞自行陳述、匿名成年訪客。",
+    "audio_zh": "低聲交談；不誇張的室內環境音",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC03_B07",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG07",
+    "time_hint": "會面後的普通午後",
+    "camera_zh": "單人中景；同一租屋與桌面，整理回信、收據、清單。",
+    "audio_zh": "羽筆、紙頁、遠街聲",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC03_B08",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG08",
+    "time_hint": "同日晚間",
+    "camera_zh": "中景雙人；芬利放下帳單，奧莉維亞轉頭苦笑。",
+    "audio_zh": "紙張落桌；短暫幽默停頓",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC04_B09",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG09",
+    "time_hint": "入夜前；黃昏",
+    "camera_zh": "單人近景，舊地圖僅呈現核准輪廓，不畫新邊界。",
+    "audio_zh": "低音弦樂或原作低調動機；留白",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T02_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T02_ACT01_SC04_B10",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG10",
+    "time_hint": "同日深夜",
+    "camera_zh": "遠中景兩人與窗口，桌上帳簿合起；街外城市夜光。",
+    "audio_zh": "夜街聲與燈火環境；配樂漸弱",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "existing_T02_card_after_last_text"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC01_B01",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG01",
+    "time_hint": "初到奧特丹後一段時間；清晨",
+    "camera_zh": "街道遠景，租屋與行人，避免宏大宮廷。",
+    "audio_zh": "清晨街聲、遠處商販",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC01_B02",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG02",
+    "time_hint": "同日上午",
+    "camera_zh": "桌邊雙人中景；兩本帳簿、少量紙筆；服裝沿流亡版。",
+    "audio_zh": "翻頁、羽筆輕聲",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC02_B03",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG03",
+    "time_hint": "數日後；日間",
+    "camera_zh": "單人近中景；平凡書桌、私人書信、沒有王室印璽。",
+    "audio_zh": "紙聲、遠處街響",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC02_B04",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG04",
+    "time_hint": "另一日；白日",
+    "camera_zh": "接待桌側面中景；一名匿名成年捐助者、少量錢幣、收據。",
+    "audio_zh": "錢幣輕碰、椅子移動",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC02_B05",
+    "cg_id": "EP12_TOWER_T03_CG05",
+    "time_hint": "稍後；午後",
+    "camera_zh": "雙人側景；艾拉與奧莉維亞在私人接待桌商議，不畫金錢交割。",
+    "audio_zh": "平緩交談、紙聲",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC03_B06",
+    "cg_id": "EP12_TOWER_T03_CG06",
+    "time_hint": "數日後；會面日",
+    "camera_zh": "中廣景；艾拉引介、奧莉維亞自行談判、匿名成年訪客，未締結協議。",
+    "audio_zh": "低聲交談；室內環境音",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC03_B07",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG07",
+    "time_hint": "會面後的普通午後",
+    "camera_zh": "單人中景；同一租屋與桌面，整理回信、收據、清單。",
+    "audio_zh": "羽筆、紙頁、遠街聲",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC03_B08",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG08",
+    "time_hint": "同日晚間",
+    "camera_zh": "中景雙人；芬利放下帳單，奧莉維亞轉頭苦笑。",
+    "audio_zh": "紙張落桌；短暫幽默停頓",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC04_B09",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG09",
+    "time_hint": "入夜前；黃昏",
+    "camera_zh": "單人近景，舊地圖僅呈現核准輪廓，不畫新邊界。",
+    "audio_zh": "低音弦樂或原作低調動機；留白",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T03_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T03_ACT01_SC04_B10",
+    "cg_id": "EP12_TOWER_OTTERDAM_SHARED_CG10",
+    "time_hint": "同日深夜",
+    "camera_zh": "遠中景兩人與窗口，桌上帳簿合起；街外城市夜光。",
+    "audio_zh": "夜街聲與燈火環境；配樂漸弱",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "existing_T03_card_after_last_text"
+  }
+]

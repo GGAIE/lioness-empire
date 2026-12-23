@@ -1,5 +1,9 @@
 import contract from '../../content/sources/endings/v4.6/ending_contract.json' with { type: 'json' };
-import { EndingSnapshotV46Schema, type EndingSnapshotV46 } from './ending-schema-v46';
+import {
+  endingClearCapsV46,
+  EndingSnapshotV46Schema,
+  type EndingSnapshotV46,
+} from './ending-schema-v46';
 import type { GameState, Story } from './schema';
 
 export const GAME_OVER_SCENE = 'GAME_OVER_RESOURCE_EXHAUSTED';
@@ -14,13 +18,34 @@ export const endingCatalogV46 = contract.endings
           condition_summary: '高塔線啡爾斯敦分支完成第十一章，並讀完第十二章的結局演出。',
           story_summary: '關門之後由艾莉救援。死神結局於第十二章結算。',
         }
-      : ending
+      : ending.id === 'T02' || ending.id === 'T03'
+        ? {
+            ...ending,
+            quality: 'BAD',
+            stage: 'EP12',
+            condition_summary:
+              ending.id === 'T02'
+                ? '完成奧特丹分支，原世界線為神聖線。'
+                : '完成奧特丹分支，原世界線為世界線。',
+          }
+        : ending
   )
   .sort((a, b) => a.arcana.number - b.arcana.number);
 export type EndingIdV46 =
   | `S0${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9}`
   | `C0${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8}`
   | `T0${1 | 2 | 3 | 4 | 5}`;
+export function epiloguePreviews(story: Story) {
+  return endingCatalogV46
+    .map((ending) => ({
+      id: ending.id,
+      route: ending.route as LockedRoute,
+      title: ending.title_zh,
+      entry: `EP12_${ending.route}_${ending.id}_ACT01_SC01`,
+    }))
+    .filter(({ entry }) => story.scenes[entry]?.chapter === 'EP12');
+}
+
 export type PoliticalOrigin = 'SACRED' | 'WORLD';
 export type LockedRoute = 'STAR' | 'CHARIOT' | 'TOWER';
 export const isEndingIdV46 = (id: string): id is EndingIdV46 =>
@@ -112,29 +137,80 @@ export function previewEndingV46(stage: EndingPreviewStage, v: EndingPreviewInpu
   if (v.route === 'TOWER' || (!v.route && v.branch)) {
     if (v.ep11_completed !== true) return 'BLOCK_EP12';
     if (v.branch === 'DEATH_XIII') return 'T01';
+    if (v.branch === 'OTTERDAM_EXILE')
+      return v.origin === 'SACRED' ? 'T02' : v.origin === 'WORLD' ? 'T03' : 'NEEDS_HISTORY';
     return v.branch === 'RESTORATION'
       ? 'T05'
       : v.branch === 'SOUTHERN_REGIME'
         ? 'T04'
         : 'NEEDS_HISTORY';
   }
-  if (!v.route || v.PS === undefined || v.A === undefined || v.T === undefined || v.F === undefined)
-    return 'NEEDS_HISTORY';
-  const star = v.route === 'STAR';
-  // The unrest precedence is explicitly a draft, exposed ONLY in the spec evaluator.
-  if ((v.UNREST ?? 0) > 90) return star ? 'S09' : 'C08';
+  if (!v.route || v.PS == null || v.A == null || v.T == null || v.F == null) return 'NEEDS_HISTORY';
+  if (v.route === 'STAR') {
+    return starEndingV46({
+      PS: v.PS,
+      A: v.A,
+      F: v.F,
+      S: v.S,
+      T: v.T,
+      UNREST: v.UNREST,
+    });
+  }
+  // The Chariot precedence remains the original diagnostic rule.
+  if ((v.UNREST ?? 0) > 90) return 'C08';
   const missing = [v.A === 0, v.T === 0, v.F === 0].filter(Boolean).length;
   if (missing > 1) return 'BAD_UNRESOLVED';
-  if (v.A === 0) return star ? 'S02' : 'C02';
-  if (v.T === 0) return star ? 'S04' : 'C03';
-  if (v.F === 0) return star ? 'S03' : 'C04';
-  if (v.PS < 45) return v.F > 7 ? (star ? 'S05' : 'C05') : star ? 'S01' : 'C01';
-  if (star && v.request_canon_check) return 'CANON_GATE_TBD';
-  return v.PS <= 100 ? (star ? 'S06' : 'C06') : star ? 'S07' : 'C07';
+  if (v.A === 0) return 'C02';
+  if (v.T === 0) return 'C03';
+  if (v.F === 0) return 'C04';
+  if (v.PS < 45) return v.F > 7 ? 'C05' : 'C01';
+  return v.PS <= 100 ? 'C06' : 'C07';
 }
 
-/** Candidate readiness is separate from classification. All EP12 scripts are pending;
- * a plausible result is never returned as an approved playable ending. */
+function starBadEndingV46(v: { PS: number; UNREST?: number; F: number; A: number; T: number }) {
+  // Political-point exhaustion is handled by the global terminal rule before this function.
+  if ((v.UNREST ?? 0) > 90) return 'S09';
+  if (v.PS < 45) return v.F > 7 ? 'S05' : 'S01';
+  if (v.F === 0) return 'S03';
+  if (v.A === 0) return 'S02';
+  if (v.T === 0) return 'S04';
+  return undefined;
+}
+
+type StarEndingInput = Parameters<typeof starBadEndingV46>[0] & { S?: number };
+
+export function meetsStarCanonV46(v: StarEndingInput): boolean {
+  return (
+    v.PS >= 100 &&
+    v.UNREST != null &&
+    v.UNREST <= 50 &&
+    v.A === endingClearCapsV46.A &&
+    v.F === endingClearCapsV46.F &&
+    v.T >= 3 &&
+    v.S != null &&
+    v.S >= 3
+  );
+}
+
+function starEndingV46(v: StarEndingInput): PreviewResult {
+  const earlier = starBadEndingV46(v);
+  if (earlier) return earlier;
+  if (v.PS === 45) return 'S06';
+  if (v.S == null) return 'NEEDS_HISTORY';
+  if (
+    v.PS >= 100 &&
+    v.A === endingClearCapsV46.A &&
+    v.F === endingClearCapsV46.F &&
+    v.T >= 3 &&
+    v.S >= 3 &&
+    v.UNREST == null
+  )
+    return 'NEEDS_HISTORY';
+  if (meetsStarCanonV46(v)) return 'S08';
+  return v.A + v.S + v.T + v.F > 10 ? 'S07' : 'S06';
+}
+
+/** Diagnostic classification is independent of the runtime scene bindings. */
 export function assessFinalEndingV46(snapshot: EndingSnapshotV46 | undefined) {
   if (!snapshot)
     return { candidate: null, ready: false as const, pending: ['EP11_FINAL_SNAPSHOT'] };
@@ -145,15 +221,19 @@ export function assessFinalEndingV46(snapshot: EndingSnapshotV46 | undefined) {
   });
   const pending: string[] = [];
   if (
-    snapshot.route !== 'TOWER' &&
+    snapshot.route === 'CHARIOT' &&
     [snapshot.A, snapshot.T, snapshot.F].filter((v) => v === 0).length > 1
   )
     pending.push('MULTI_ZERO_PRIORITY');
   if (snapshot.route !== 'TOWER') {
-    if (snapshot.UNREST > 90) pending.push('UNREST_PRIORITY_APPROVAL');
-    if ([snapshot.A, snapshot.T, snapshot.F].every((v) => v > 0) && snapshot.PS >= 45)
+    if (snapshot.route === 'CHARIOT' && snapshot.UNREST > 90)
+      pending.push('UNREST_PRIORITY_APPROVAL');
+    if (
+      snapshot.route === 'CHARIOT' &&
+      [snapshot.A, snapshot.T, snapshot.F].every((v) => v > 0) &&
+      snapshot.PS >= 45
+    )
       pending.push('PS_BOUNDARY_CONFIRMATION');
-    if (snapshot.route === 'STAR') pending.push('CANON_REQUIREMENTS_AND_PRIORITY');
   } else if (!snapshot.towerOutcome) pending.push('TOWER_EP11_OUTCOME');
   if (isEndingIdV46(result)) pending.push('APPROVED_ENDING_SCRIPT_AND_CG');
   else if (!pending.length) pending.push('UNRESOLVED');
@@ -179,45 +259,118 @@ export function hasDeathXiiiHistory(state: GameState) {
   );
 }
 
-/** Use the authored EP11 link and sealed outcome to identify the eventual performance. */
-export function deathXiiiPerformance(story: Story, state: GameState) {
+export function hasTowerOutcomeHistory(
+  state: GameState,
+  outcome: EndingSnapshotV46['towerOutcome']
+) {
+  if (
+    !outcome ||
+    state.tarotRoute !== 'TOWER' ||
+    state.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true
+  )
+    return false;
+  if (outcome === 'DEATH_XIII') return hasDeathXiiiHistory(state);
+  if (outcome === 'OTTERDAM_EXILE')
+    return state.flags.TOWER_SUBROUTE === 'OTTERDAM' && !!towerExileHistory(state);
+  const destination = outcome === 'RESTORATION' ? 'KABAGANGDE' : 'KALADIN_DROG';
+  const flight = state.flags.EP10_TOWER_ACT04_T_SNAPSHOT;
+  return (
+    state.flags.TOWER_SUBROUTE === destination &&
+    state.flags.EP10_TOWER_ACT04_BRANCH === 'A' &&
+    typeof flight === 'number' &&
+    flight > 0
+  );
+}
+
+/** Only a completed EP11 branch with a supported, authored scene chain can enter EP12. */
+export function endingPerformanceV46(story: Story, state: GameState) {
   const snapshot = state.endingSnapshotV46;
   if (
-    snapshot?.towerOutcome !== 'DEATH_XIII' ||
-    snapshot.route !== 'TOWER' ||
+    !snapshot ||
+    snapshot.route === 'CHARIOT' ||
+    snapshot.route !== state.tarotRoute ||
+    !state.campaign?.politicalPoints ||
+    state.campaign.politicalPoints !== snapshot.PS ||
     !state.campaign?.sealed ||
     state.campaign.mode !== 'PLAYER' ||
     !state.readChapters.includes('EP11') ||
     isResourceGameOver(story, state) ||
-    !hasDeathXiiiHistory(state) ||
+    snapshot.origin !== state.politicalRoute ||
     !story.manifest.chapters.some(
-      (chapter) => chapter.id === 'EP12' &&
+      (chapter) =>
+        chapter.id === 'EP12' &&
         (chapter.status === 'AVAILABLE' || chapter.status === 'DRAFT_AVAILABLE')
     )
   )
     return;
   const source = story.scenes[snapshot.sourceSceneId];
-  const ending = story.scenes[source?.completion?.nextSceneId ?? ''];
   if (
-    source?.chapter === 'EP11' &&
-    source.endingV46TowerOutcome === 'DEATH_XIII' &&
-    source.completion?.nextChapterId === 'EP12' &&
-    ending?.chapter === 'EP12' &&
-    ending.status !== 'DEMO_ONLY' &&
-    ending.kind === 'end' &&
-    ending.specialEnding === 'ARCANA_13' &&
-    !ending.next &&
-    !ending.completion &&
-    !ending.segments.at(-1)?.when
+    source?.chapter !== 'EP11' ||
+    source.kind !== 'end' ||
+    source.completion?.nextChapterId !== 'EP12' ||
+    (snapshot.route === 'TOWER'
+      ? source.endingV46TowerOutcome !== snapshot.towerOutcome ||
+        !hasTowerOutcomeHistory(state, snapshot.towerOutcome)
+      : source.entryTarot !== 'STAR' || snapshot.origin !== 'SACRED')
   )
-    return ending;
+    return;
+
+  let id =
+    snapshot.route === 'STAR'
+      ? starEndingV46(snapshot)
+      : previewEndingV46('EP12', {
+          ...snapshot,
+          ep11_completed: true,
+          branch: snapshot.towerOutcome,
+        });
+  if (snapshot.legacyStarS07) {
+    if (id !== 'S08' || state.campaign.chapter !== 'EP12') return;
+    id = 'S07';
+  }
+  if (!id || !isEndingIdV46(id)) return;
+  const prefix = `EP12_${snapshot.route}_${id}_ACT01_SC`;
+  const target =
+    snapshot.route === 'STAR'
+      ? prefix + '01'
+      : snapshot.origin === 'WORLD' && id === 'T03'
+        ? source.completion.nextVariants?.find((variant) => variant.next === prefix + '01')?.next
+        : source.completion.nextSceneId;
+  const entry = story.scenes[target ?? ''];
+  // Older single-scene Death performances use the existing ARCANA_13 marker.
+  const legacy = id === 'T01' && entry?.specialEnding === 'ARCANA_13';
+  if (!entry || (!legacy && entry.id !== prefix + '01')) return;
+
+  const scenes = new Set<string>();
+  let current = entry;
+  while (current) {
+    if (
+      current.chapter !== 'EP12' ||
+      current.status === 'DEMO_ONLY' ||
+      (!legacy && !current.id.startsWith(prefix)) ||
+      scenes.has(current.id) ||
+      current.choices.length ||
+      current.completion ||
+      current.conditionalNext ||
+      current.nextWhen
+    )
+      return;
+    scenes.add(current.id);
+    if (current.kind === 'end') {
+      if (!current.next && current.segments.length && !current.segments.at(-1)?.when)
+        return { id, entry, finale: current, scenes };
+      return;
+    }
+    current = story.scenes[current.next ?? ''];
+  }
 }
 
 export function completedEndingV46(story: Story, state: GameState): EndingIdV46 | undefined {
-  const ending = deathXiiiPerformance(story, state);
-  if (ending?.id !== state.currentSceneId || state.campaign?.chapter !== 'EP12') return;
-  const final = ending.segments.at(-1);
-  if (final && state.readSegments.includes(ending.id + ':' + final.id)) return 'T01';
+  if (state.campaign?.chapter !== 'EP12') return;
+  const performance = endingPerformanceV46(story, state);
+  if (!performance || performance.finale.id !== state.currentSceneId) return;
+  const final = performance.finale.segments.at(-1);
+  if (final && state.readSegments.includes(performance.finale.id + ':' + final.id))
+    return performance.id;
 }
 
 /** Retain historically awarded cards already saved in collection metadata. */
@@ -230,16 +383,13 @@ export function collectedEndingIdsV46(ids: readonly string[]): EndingIdV46[] {
   return [...result].sort((a, b) => endingCard(a).arcana.number - endingCard(b).arcana.number);
 }
 
-/** Read the existing ACT04 receipt rather than reopening the branch based on current T.
- * Current B/ACT05 script does not establish the v4.6 full political aftermath,
- * so this identifies a candidate, NOT an award or a new scene. */
-export function towerExileCandidateV46(state: GameState): EndingIdV46 | undefined {
+/** Read the existing ACT04 receipts, never the current CLEAR total. */
+function towerExileHistory(state: GameState): EndingIdV46 | undefined {
   if (
     state.tarotRoute !== 'TOWER' ||
     state.flags.TOWER_DELAY_SECURED !== true ||
     state.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true ||
     state.flags.POLITICAL_POINTS_EXHAUSTED === true ||
-    state.campaign?.sealed ||
     state.flags.EP10_TOWER_ACT04_T_SNAPSHOT !== 0 ||
     state.flags.EP10_TOWER_ACT04_BRANCH !== 'B' ||
     state.flags.EP10_TOWER_ACT04_ESCAPE_METHOD !== 'TELEPORT' ||
@@ -253,6 +403,10 @@ export function towerExileCandidateV46(state: GameState): EndingIdV46 | undefine
     return 'T02';
   if (state.politicalRoute === 'WORLD' && state.flags.EP10_TOWER_ACT04_OTTEDAN_RECEIVER === 'ELLA')
     return 'T03';
+}
+
+export function towerExileCandidateV46(state: GameState): EndingIdV46 | undefined {
+  return state.campaign?.sealed ? undefined : towerExileHistory(state);
 }
 
 /** The planned character-event ledger and completed random events are distinct
@@ -273,8 +427,7 @@ export function alindaEventEvidence(story: Story, state: GameState) {
 }
 
 /** Invoked after all effective EP11 completion changes, not at a guessed chapter boundary.
- * No EP11 final scene exists in the current content. The optional tower outcome must
- * be authored on the actual completed EP11 finale (not a debug boolean). */
+ * The Tower outcome comes from the completed EP11 finale and verified historical receipts. */
 export function captureEp11EndingSnapshot(
   story: Story,
   state: GameState,
@@ -309,16 +462,8 @@ export function captureEp11EndingSnapshot(
     (state.tarotRoute === 'CHARIOT' && state.politicalRoute !== 'WORLD')
   )
     return;
-  if (state.tarotRoute === 'TOWER') {
-    const outcome = scene.endingV46TowerOutcome;
-    const flight = state.flags.EP10_TOWER_ACT04_T_SNAPSHOT;
-    if (!outcome) return;
-    if (outcome === 'DEATH_XIII') {
-      if (!hasDeathXiiiHistory(state)) return;
-    } else if (state.flags.EP10_TOWER_ACT04_BRANCH !== 'A' || typeof flight !== 'number' || flight <= 0) {
-      return;
-    }
-  }
+  if (state.tarotRoute === 'TOWER' && !hasTowerOutcomeHistory(state, scene.endingV46TowerOutcome))
+    return;
   return EndingSnapshotV46Schema.parse({
     version: '4.6',
     sourceSceneId: scene.id,

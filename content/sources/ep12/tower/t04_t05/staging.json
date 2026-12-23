@@ -1,0 +1,222 @@
+[
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC01_B01",
+    "cg_id": "EP12_TOWER_T04_CG01",
+    "time_hint": "建設初期；清晨",
+    "camera_zh": "廣角遠景；原奧金盾舊址可辨，初期民用建築與工人。",
+    "audio_zh": "風聲、木工與遠處人聲",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC01_B02",
+    "cg_id": "EP12_TOWER_T04_CG02",
+    "time_hint": "同階段；上午",
+    "camera_zh": "中遠景；推車、建材與卸貨人員，避免戰地氛圍。",
+    "audio_zh": "車輪、木料搬運、工作人員聲",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC02_B03",
+    "cg_id": "EP12_TOWER_T04_CG03",
+    "time_hint": "首期基礎工程推進；午後",
+    "camera_zh": "中廣景；奧莉維亞與卡拉視察，背景有初期民用建物。",
+    "audio_zh": "工具敲擊、工地環境音",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC02_B04",
+    "cg_id": "EP12_TOWER_T04_CG04",
+    "time_hint": "首批設施啟用後",
+    "camera_zh": "室內廣角；暫設行政廳，奧莉維亞與匿名文書。",
+    "audio_zh": "紙張、低聲辦公",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC02_B05",
+    "cg_id": "EP12_TOWER_T04_CG05",
+    "time_hint": "同階段；傍晚",
+    "camera_zh": "裂谷遠景；僅自然地貌，不標疆界，不出現軍隊。",
+    "audio_zh": "空曠風聲；短暫留白",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC03_B06",
+    "cg_id": "EP12_TOWER_T04_CG06",
+    "time_hint": "首期民居完成；一段時間後",
+    "camera_zh": "街道中遠景；入住民居、營業小店與成年居民。",
+    "audio_zh": "市集人聲、門片開合",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC03_B07",
+    "cg_id": "EP12_TOWER_T04_CG07",
+    "time_hint": "民生運作期；日間",
+    "camera_zh": "會談中景；奧莉維亞與匿名路恩代表、民用物資資料。",
+    "audio_zh": "室內交談、紙頁",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC03_B08",
+    "cg_id": "EP12_TOWER_T04_CG08",
+    "time_hint": "首期城市運作後；午後",
+    "camera_zh": "雙人中景，奧莉維亞與芬利沿市集街道散步。",
+    "audio_zh": "街市、腳步聲；輕幽默",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC04_B09",
+    "cg_id": "EP12_TOWER_T04_CG09",
+    "time_hint": "首期行政中心落成；日間",
+    "camera_zh": "新行政大廳中廣景，已完成基礎建設，奧莉維亞工作。",
+    "audio_zh": "文書與室內環境音",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T04_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T04_ACT01_SC04_B10",
+    "cg_id": "EP12_TOWER_T04_CG10",
+    "time_hint": "首期新王都落成；晨光",
+    "camera_zh": "城市全景；從原奧金盾同地貌呈現已入住首都，無恢宏新帝國。",
+    "audio_zh": "市集遠聲、溫和尾聲音樂",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "existing_T04_card_after_last_text"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC01_B01",
+    "cg_id": "EP12_TOWER_T05_CG01",
+    "time_hint": "復國戰爭結束；重建初期",
+    "camera_zh": "市鎮廣角；受損但已收復的街道與民用修繕，無戰鬥。",
+    "audio_zh": "木工、腳步與遠處工人聲",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC01",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC01_B02",
+    "cg_id": "EP12_TOWER_T05_CG02",
+    "time_hint": "同階段；上午",
+    "camera_zh": "中遠景；第三騎士團倖存騎士幫助成年平民搬運。",
+    "audio_zh": "車輪、搬運聲",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC02_B03",
+    "cg_id": "EP12_TOWER_T05_CG03",
+    "time_hint": "戰後悼念；日間",
+    "camera_zh": "安靜紀念處雙人近中景；奧莉維亞與艾琳達，無莎莉亞本人、無可讀名。",
+    "audio_zh": "克制的風聲，短暫留白",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC02_B04",
+    "cg_id": "EP12_TOWER_T05_CG04",
+    "time_hint": "戰後政務恢復；日間",
+    "camera_zh": "重建會議中廣景；奧莉維亞、艾琳達、匿名地方代表，民用修復資料。",
+    "audio_zh": "室內低語、翻頁",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC02",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC02_B05",
+    "cg_id": "EP12_TOWER_T05_CG05",
+    "time_hint": "修復持續；白日",
+    "camera_zh": "成年居民整理家用品，修復中或已可入住的民居。",
+    "audio_zh": "家務、木門、街道環境音",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC03_B06",
+    "cg_id": "EP12_TOWER_T05_CG06",
+    "time_hint": "部分民用服務修復；午後",
+    "camera_zh": "雙人中廣景；奧莉維亞、芬利檢視民用修復設施，沿已核准技術。",
+    "audio_zh": "水聲或既有設施環境音、工地遠聲",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC03_B07",
+    "cg_id": "EP12_TOWER_T05_CG07",
+    "time_hint": "同階段；辦公室日間",
+    "camera_zh": "中景；奧莉維亞接收匿名信使送來的簡報，無具體地圖。",
+    "audio_zh": "送信腳步、紙張；音樂略轉低",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC03",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC03_B08",
+    "cg_id": "EP12_TOWER_T05_CG08",
+    "time_hint": "重建推進後；日間",
+    "camera_zh": "街道遠中景；同市鎮修復後、店鋪營業與公共服務。",
+    "audio_zh": "市集、流水、普通交談",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC04_B09",
+    "cg_id": "EP12_TOWER_T05_CG09",
+    "time_hint": "重建已見成果；黃昏",
+    "camera_zh": "三人外廊遠中景；角色比例清楚，城市遠景沿原造型。",
+    "audio_zh": "微風、城市遠聲；克制尾聲音樂",
+    "transition_in": "fade",
+    "player_advance": true,
+    "transition_out": "next_beat"
+  },
+  {
+    "scene_id": "EP12_TOWER_T05_ACT01_SC04",
+    "beat_id": "EP12_TOWER_T05_ACT01_SC04_B10",
+    "cg_id": "EP12_TOWER_T05_CG10",
+    "time_hint": "重建持續；翌日晨光",
+    "camera_zh": "同復國市鎮全景，既有旗幟可辨，仍有修繕痕跡與正常生活。",
+    "audio_zh": "晨間遠聲、現有尾聲配樂漸淡",
+    "transition_in": "cut_or_short_dissolve",
+    "player_advance": true,
+    "transition_out": "existing_T05_card_after_last_text"
+  }
+]

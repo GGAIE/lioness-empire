@@ -17,7 +17,8 @@ import {
 import { loadStory, assetUrl } from './engine/load';
 import {
   completedEndingV46,
-  deathXiiiPerformance,
+  endingPerformanceV46,
+  epiloguePreviews,
   endingCard,
   isResourceGameOver,
 } from '../../../packages/narrative-core/ending-v46';
@@ -71,6 +72,7 @@ import {
   matchesStoryPassword,
   initialReadingState,
   readingRouteLabel,
+  readingRouteForTarot,
   sceneOnReadingRoute,
   sceneActTitle,
   isTowerScene,
@@ -290,7 +292,15 @@ function Game({
       ? '幕間'
       : actName(Number(scene.act.replace('ACT', '')));
   const characterEvent = showsCharacterEventCue(scene, segment);
-  const terminalXiii = last && deathXiiiPerformance(story, state)?.id === scene.id;
+  const performance =
+    scene.chapter === 'EP12' && !readingSession ? endingPerformanceV46(story, state) : undefined;
+  const terminalEnding = last && performance?.finale.id === scene.id ? performance.id : undefined;
+  const previewEpilogueEnd =
+    !!readingSession && scene.chapter === 'EP12' && last && scene.kind === 'end';
+  const epilogue =
+    scene.chapter === 'EP12'
+      ? epiloguePreviews(story).find(({ id, route }) => scene.id.startsWith(`EP12_${route}_${id}_`))
+      : undefined;
   const randomEnd = scene.randomActEnd === true && last;
   const invitation = started && !readingSession ? state.randomActs?.offered : undefined;
   const actScenes = Object.values(story.scenes).filter(
@@ -301,12 +311,14 @@ function Game({
         ? sceneOnReadingRoute(s, readingRoute)
         : sceneInCampaignEdition(story, state, s))
   );
-  const currentActTitle = sceneActTitle(scene, state.politicalRoute);
+  const currentActTitle = epilogue?.title ?? sceneActTitle(scene, state.politicalRoute);
   const currentTarotRoute = sceneTarotRoute(scene, state.tarotRoute);
   const scripture = sceneScripture(scene);
   const sceneNumber = scene.sceneNumber ?? actScenes.findIndex((s) => s.id === scene.id) + 1;
   const sceneCount = new Set(actScenes.map((s) => s.sceneNumber ?? s.id)).size;
-  const continueLabel = scene.completion?.continueLabel ?? '進入 EP01 第一幕';
+  const continueLabel =
+    scene.completion?.continueLabel ??
+    (scene.completion?.nextChapterId === 'EP12' ? '進入尾聲' : '進入 EP01 第一幕');
   const checkpoints =
     settings.storyUnlocked && readingSession ? choiceCheckpoints.current[readingSession] : [];
   const choiceToReset = checkpoints.findIndex(
@@ -378,9 +390,11 @@ function Game({
   const pendingLabel = updateTitles(completion?.pendingLabel)?.replace('劇本尚未提供', '敬請期待');
   const previewLabel = target
     ? (nextLabel ??
-      (scene.chapter === 'PROLOGUE'
-        ? `EP01〈${nextChapter?.title}〉· ACT I〈${nextActTitle}〉`
-        : nextChapter?.title))
+      (destination?.chapter === 'EP12'
+        ? '第十二章 · 尾聲'
+        : scene.chapter === 'PROLOGUE'
+          ? `EP01〈${nextChapter?.title}〉· ACT I〈${nextActTitle}〉`
+          : nextChapter?.title))
     : (pendingLabel ??
       (completion && `${nextChapter?.title ?? completion.nextChapterId} · 敬請期待`));
   const previewSubtitle =
@@ -389,7 +403,8 @@ function Game({
   const storyContinue =
     writer.complete &&
     ((scene.specialEnding === 'ARCANA_06' && last) ||
-      terminalXiii ||
+      terminalEnding ||
+      previewEpilogueEnd ||
       randomEnd ||
       chapterContinue ||
       (!(last && (scene.kind === 'end' || scene.kind === 'choice')) &&
@@ -447,7 +462,8 @@ function Game({
     settings.sfx,
     settings.musicTrack,
     notify,
-    started && (scene.transient === true || scene.specialEnding === 'ARCANA_06' || terminalXiii),
+    started &&
+      (scene.transient === true || scene.specialEnding === 'ARCANA_06' || !!terminalEnding),
     scene.specialEnding === 'ARCANA_06'
   );
   const refreshSaves = useCallback(async () => {
@@ -473,10 +489,11 @@ function Game({
   }, [meta, notify]);
   const collect = useCallback(
     (id: string) => {
+      if (readingSession && id.startsWith('EP12_')) return;
       if (story.assets.find((a) => a.id === id)?.status !== 'APPROVED') return;
       setMeta((m) => (m.cg.includes(id) ? m : { ...m, cg: [...m.cg, id] }));
     },
-    [story.assets]
+    [story.assets, readingSession]
   );
   useEffect(() => {
     if (!started || !writer.complete || invitation) return;
@@ -660,7 +677,12 @@ function Game({
       writer.reveal();
       return;
     }
-    if (terminalXiii || (scene.specialEnding === 'ARCANA_06' && last)) {
+    if (previewEpilogueEnd) {
+      endRouteReading();
+      setPanel('chapters');
+      return;
+    }
+    if (terminalEnding || (scene.specialEnding === 'ARCANA_06' && last)) {
       const settled = markRead(story, stateRef.current);
       setState(settled);
       void returnToTitle(readingSession ? undefined : settled);
@@ -722,7 +744,8 @@ function Game({
     key,
     chapterContinue,
     invitation,
-    terminalXiii,
+    terminalEnding,
+    previewEpilogueEnd,
     randomEnd,
     readingSession,
     store,
@@ -779,7 +802,7 @@ function Game({
       invitation ||
       !started ||
       scene.specialEnding === 'ARCANA_06' ||
-      terminalXiii ||
+      terminalEnding ||
       randomEnd ||
       (!auto && !skip)
     )
@@ -1206,10 +1229,13 @@ function Game({
                   )}
                 </div>
               )}
-              {terminalXiii && writer.complete && (
+              {terminalEnding && writer.complete && (
                 <section className="chapter-complete" aria-label="結局">
-                  <span>XIII · 死神</span>
-                  <h3>{endingCard('T01').title_zh}</h3>
+                  <span>
+                    {endingCard(terminalEnding).arcana.roman} ·{' '}
+                    {endingCard(terminalEnding).arcana.name_zh}
+                  </span>
+                  <h3>{endingCard(terminalEnding).title_zh}</h3>
                 </section>
               )}
               {randomEnd && writer.complete && state.randomActs?.records[scene.randomActId!] && (
@@ -1311,13 +1337,15 @@ function Game({
                 <div className={`dialogue-bottom${storyContinue ? ' has-story-continue' : ''}`}>
                   {storyContinue ? (
                     <button ref={continueRef} className="primary story-continue" onClick={move}>
-                      {terminalXiii || (scene.specialEnding === 'ARCANA_06' && last)
-                        ? '返回主畫面'
-                        : randomEnd
-                          ? '返回主線'
-                          : chapterContinue
-                            ? continueLabel
-                            : '繼續'}{' '}
+                      {previewEpilogueEnd
+                        ? '返回章節目錄'
+                        : terminalEnding || (scene.specialEnding === 'ARCANA_06' && last)
+                          ? '返回主畫面'
+                          : randomEnd
+                            ? '返回主線'
+                            : chapterContinue
+                              ? continueLabel
+                              : '繼續'}{' '}
                       →
                     </button>
                   ) : (
@@ -1542,6 +1570,21 @@ function Game({
               readingStates={readingStates}
               onExitReading={endRouteReading}
               onRead={(id, current, route) => void readSection(id, current, route)}
+              onEpiloguePreview={(id) => {
+                if (!settings.storyUnlocked) return;
+                const preview = epiloguePreviews(story).find((ending) => ending.id === id);
+                if (!preview) return;
+                const session = readingRouteForTarot(preview.route);
+                const seed = initialReadingState(story, session);
+                const origin = id === 'T03' || preview.route === 'CHARIOT' ? 'WORLD' : 'SACRED';
+                seed.currentSceneId = preview.entry;
+                seed.politicalRoute = seed.campaign!.politicalRoute = origin;
+                seed.tarotRoute = seed.campaign!.tarotRoute = preview.route;
+                Object.assign(seed.campaign!, { chapter: 'EP12', act: 1 });
+                choiceCheckpoints.current[session] = [];
+                applyLoaded(seed, session);
+                notify('');
+              }}
               onTowerPreview={(branch) => {
                 if (!settings.storyUnlocked) return;
                 const seed = initialReadingState(story, 'TOWER');

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "EP11",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "status": "DRAFT",
-  "source": "第十一章星星線、戰車線第一至第五幕，另含高塔線四個分支。",
+  "source": "第十一章三條路線第一至第五幕，含高塔線四個分支。",
   "scenes": [
     {
       "id": "EP11_CHARIOT_ACT01_SC01",
@@ -19374,7 +19374,9 @@
         "title": "第四幕完 · 王國的餘燼",
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
-        "pendingLabel": "第五幕 · 敬請期待"
+        "nextSceneId": "EP11_TOWER_A_ACT05_SC01",
+        "nextLabel": "第五幕〈王國的餘路〉",
+        "continueLabel": "進入第五幕"
       }
     },
     {
@@ -20100,7 +20102,9 @@
         "title": "第四幕完 · 王國的餘燼",
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
-        "pendingLabel": "第五幕 · 敬請期待"
+        "nextSceneId": "EP11_TOWER_B_ACT05_SC01",
+        "nextLabel": "第五幕〈王國的餘路〉",
+        "continueLabel": "進入第五幕"
       }
     },
     {
@@ -20754,7 +20758,9 @@
         "title": "第四幕完 · 王國的餘燼",
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
-        "pendingLabel": "第五幕 · 敬請期待"
+        "nextSceneId": "EP11_TOWER_C_ACT05_SC01",
+        "nextLabel": "第五幕〈王國的餘路〉",
+        "continueLabel": "進入第五幕"
       }
     },
     {
@@ -21361,7 +21367,9 @@
         "title": "第四幕完 · 王國的餘燼",
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
-        "pendingLabel": "第五幕 · 敬請期待"
+        "nextSceneId": "EP11_TOWER_D_ACT05_SC01",
+        "nextLabel": "第五幕〈王國的餘路〉",
+        "continueLabel": "進入第五幕"
       }
     },
     {
@@ -21478,7 +21486,9 @@
         "title": "第四幕完 · 王國的餘燼",
         "nextChapterId": "EP11",
         "policy": "NO_SCORING",
-        "pendingLabel": "第五幕 · 敬請期待"
+        "nextSceneId": "EP11_TOWER_D_ACT05_SC01_SACRED",
+        "nextLabel": "第五幕〈王國的餘路〉",
+        "continueLabel": "進入第五幕"
       }
     },
     {
@@ -28371,6 +28381,3101 @@
         "nextChapterId": "EP12",
         "policy": "NO_SCORING",
         "pendingLabel": "第十二章 · 敬請期待"
+      }
+    },
+    {
+      "id": "EP11_TOWER_A_ACT05_SC01",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 1,
+      "title": "新的安度因地圖",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "OTTERDAM"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "STRATEGIC_MAGIC"
+              },
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "RESTORATION_COALITION"
+              }
+            ]
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "幾封來自安度因的回信和新地圖，終於在同一天送到了。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_A_ACT05_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「各地開始用自己的印信處理政務了。至於王都，已經沒有可以接管的中央機構。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「那張地圖上，還有哪一塊地方是在等我們回去的？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「沒有回覆的那些地方，我也不能替他們回答。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「當初就知道那個魔法的代價很大。我以為至少還能留下個復國的機會。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "flags.EP11_TOWER_A_PLAN",
+            "op": "eq",
+            "value": "STRATEGIC_MAGIC"
+          },
+          "cg": "EP11_TOWER_A_ACT05_SC01_CG02"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「他們願意承擔魔法的代價，不代表他們願意交還自己的權力。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "when": {
+            "path": "flags.EP11_TOWER_A_PLAN",
+            "op": "eq",
+            "value": "STRATEGIC_MAGIC"
+          }
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「所以我們救下來的，並不是那個王國。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "flags.EP11_TOWER_A_PLAN",
+            "op": "eq",
+            "value": "STRATEGIC_MAGIC"
+          }
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「那些答應要組織聯軍的人呢？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "flags.EP11_TOWER_A_PLAN",
+            "op": "eq",
+            "value": "RESTORATION_COALITION"
+          },
+          "cg": "EP11_TOWER_A_ACT05_SC01_CG03"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「保留軍權、各自自治。那些承諾，最後只剩下他們願意履行的部分。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "when": {
+            "path": "flags.EP11_TOWER_A_PLAN",
+            "op": "eq",
+            "value": "RESTORATION_COALITION"
+          }
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「難怪看起來那麼有希望。大家說要復國，想復的卻不是同一個國家。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "flags.EP11_TOWER_A_PLAN",
+            "op": "eq",
+            "value": "RESTORATION_COALITION"
+          }
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_A_ACT05_SC02"
+    },
+    {
+      "id": "EP11_TOWER_A_ACT05_SC02",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 2,
+      "title": "從零開始的計畫",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "OTTERDAM"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "STRATEGIC_MAGIC"
+              },
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "RESTORATION_COALITION"
+              }
+            ]
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「如果真的要從頭開始，妳覺得我們需要什麼？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_A_ACT05_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「最少需要一塊土地、一群願意跟著我們的人、一筆錢。現階段我們有您、我，還有一張沒什麼用的地圖。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「那先從最容易的開始吧。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「您是指把地圖賣掉？」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「募款啦！」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「先說好，這不是稅，也不是王室公債。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "cg": "EP11_TOWER_A_ACT05_SC02_CG02"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「是自願捐助。能存多少就先存多少。至少我還能決定自己的錢要怎麼用。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「好。租金和吃飯要另外算，我不希望復國之前先餓死。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "conditionalNext": {
+        "when": {
+          "path": "politicalRoute",
+          "op": "eq",
+          "value": "SACRED"
+        },
+        "next": "EP11_TOWER_A_ACT05_SC03_SACRED"
+      },
+      "next": "EP11_TOWER_A_ACT05_SC03"
+    },
+    {
+      "id": "EP11_TOWER_A_ACT05_SC03_SACRED",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 3,
+      "title": "第一筆募款（插曲）",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALYSSIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "OTTERDAM"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "STRATEGIC_MAGIC"
+              },
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "RESTORATION_COALITION"
+              }
+            ]
+          },
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「上次問妳要不要買房子，這次妳竟然直接要買一個國家？」",
+          "visual": "SCENE",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞",
+          "cg": "EP11_TOWER_A_ACT05_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「是復國！目前還在募款。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「行，那我先捐一點。投資一個尚未成立的王國，倒也挺新鮮。」",
+          "visual": "SCENE",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「這筆會記在私人捐助，不附贈爵位。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「我連爵位都還沒有得封！」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_A_ACT05_SC04"
+    },
+    {
+      "id": "EP11_TOWER_A_ACT05_SC03",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 3,
+      "title": "第一筆募款（插曲）",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "OTTERDAM"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "STRATEGIC_MAGIC"
+              },
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "RESTORATION_COALITION"
+              }
+            ]
+          },
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「我聽說過不少生意。第一次有人找我替一個已經倒閉的王國募款。」",
+          "visual": "SCENE",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "cg": "EP11_TOWER_A_ACT05_SC03_CG02"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「別用倒閉這個詞！」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「行啊，換個好聽的名字。我幫妳把消息傳出去，願意捐的人自己來找妳。」",
+          "visual": "SCENE",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「不預售爵位，也不承諾回報。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「妳們這生意還真難做。」",
+          "visual": "SCENE",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_A_ACT05_SC04"
+    },
+    {
+      "id": "EP11_TOWER_A_ACT05_SC04",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 4,
+      "title": "安度因復國基金",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "OTTERDAM"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "STRATEGIC_MAGIC"
+              },
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "RESTORATION_COALITION"
+              }
+            ]
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「名字就叫安度因復國基金吧。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_A_ACT05_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「好。每筆錢都記清楚，先別把預期收入當作已經有的錢。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「如果有人問這是不是新政府呢？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「照實說，這只是兩個人開始做的計畫。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "text": "聽的人有些好奇，有些搖頭，也有人願意停下來聽完。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_A_ACT05_SC04_CG02"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「沒有一定會成功的保證。我只是想先做一點事情。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "沒有軍隊，也沒有領地。帳簿總算不再完全空白。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_A_ACT05_SC05"
+    },
+    {
+      "id": "EP11_TOWER_A_ACT05_SC05",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 5,
+      "title": "預計完成日期：未定",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "OTTERDAM"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_A_OTTERDAM_NO_HOMELAND_LEFT",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "any": [
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "STRATEGIC_MAGIC"
+              },
+              {
+                "path": "flags.EP11_TOWER_A_PLAN",
+                "op": "eq",
+                "value": "RESTORATION_COALITION"
+              }
+            ]
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「妳覺得要十年嗎？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_A_ACT05_SC05_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「不知道。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「二十年？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「我還是不知道。您要是寫得出來，就不用找我算了。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「那就先不填完成日期吧。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_A_ACT05_SC05_CG02"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「明智的決定。還有，這個月的租金有期限。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「……好啦。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "text": "安度因的復國計畫，從零開始。至於何時能完成，沒有人知道。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "endingV46TowerOutcome": "OTTERDAM_EXILE",
+      "completion": {
+        "scope": "CHAPTER",
+        "title": "第十一章完",
+        "nextChapterId": "EP12",
+        "nextSceneId": "EP12_TOWER_T02_ACT01_SC01",
+        "nextLabel": "第十二章 · 尾聲",
+        "continueLabel": "進入尾聲",
+        "policy": "NO_SCORING",
+        "nextVariants": [
+          {
+            "when": {
+              "path": "politicalRoute",
+              "op": "eq",
+              "value": "WORLD"
+            },
+            "next": "EP12_TOWER_T03_ACT01_SC01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "EP11_TOWER_B_ACT05_SC01",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 1,
+      "title": "龍女帝敗逃北方",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TOWER_MESSENGER",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KABAGANGDE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_B_RESTORATION_OFFENSIVE_SUCCESS",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "path": "flags.EP11_TOWER_B_SHALIA_DEATH_CONFIRMED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「殿下，龍女帝已率殘部往北方敗退。各部確認她已離開我們目前控制的區域。」",
+          "visual": "SCENE",
+          "speaker": "TOWER_MESSENGER",
+          "speakerLabel": "傳令兵",
+          "cg": "EP11_TOWER_B_ACT05_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「她確實逃了？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「是。但還有敵軍留在境內，有些仍不肯放下武器。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「戰果確定了。還有戰事沒有結束。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "cg": "EP11_TOWER_B_ACT05_SC01_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「我明白。我們不是為了把她追到世界盡頭才打這場仗。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「是。先讓留下來的人能夠安全回家。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_B_ACT05_SC02"
+    },
+    {
+      "id": "EP11_TOWER_B_ACT05_SC02",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 2,
+      "title": "剩下的敵軍",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "EP11_TOWER_ACT05_SURVIVING_KNIGHT",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KABAGANGDE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_B_RESTORATION_OFFENSIVE_SUCCESS",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "path": "flags.EP11_TOWER_B_SHALIA_DEATH_CONFIRMED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "部分敵軍開始接受受降。另一些仍與聯軍對峙。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_B_ACT05_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「願意放下武器的，先登記並妥善看管。傷員依醫療需要處理。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「第三騎士團殘部已收到命令，殿下。」",
+          "visual": "SCENE",
+          "speaker": "EP11_TOWER_ACT05_SURVIVING_KNIGHT",
+          "speakerLabel": "倖存騎士",
+          "cg": "EP11_TOWER_B_ACT05_SC02_CG02"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「辛苦你們了。不必為了證明自己的忠誠再多死一個人。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「先安排物資和收容，剩下的等前線確認。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_B_ACT05_SC03"
+    },
+    {
+      "id": "EP11_TOWER_B_ACT05_SC03",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 3,
+      "title": "打完了沒有啊？（插曲）",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "HEBE",
+        "ALYSSIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KABAGANGDE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_B_RESTORATION_OFFENSIVE_SUCCESS",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "path": "flags.EP11_TOWER_B_SHALIA_DEATH_CONFIRMED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「我已經不知道這是今天第幾餐了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_B_ACT05_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「有一餐您只喝了兩口湯。那不能算。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「我們打完了沒有啊？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「我們這邊的後援還能繼續。等殘軍處理完再休息吧。」",
+          "visual": "SCENE",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          "cg": "EP11_TOWER_B_ACT05_SC03_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「好。我終於遇到一個不是來向我討更多人的。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「您最好別先把慶功宴的預算排進去。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「妳問我打完了沒有？還沒。不過這批比之前好對付得多。」",
+          "visual": "SCENE",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          },
+          "cg": "EP11_TOWER_B_ACT05_SC03_CG03"
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「那我可以稍微期待一下慶功宴嗎？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「可以啊，等事情真的做完再開酒。」",
+          "visual": "SCENE",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「帳單先別送來。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_B_ACT05_SC04"
+    },
+    {
+      "id": "EP11_TOWER_B_ACT05_SC04",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 4,
+      "title": "最終反擊戰",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KABAGANGDE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_B_RESTORATION_OFFENSIVE_SUCCESS",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "path": "flags.EP11_TOWER_B_SHALIA_DEATH_CONFIRMED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "最後一輪反擊展開。分散在各地的聯軍繼續完成對剩餘敵軍的處置。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_B_ACT05_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "text": "第三騎士團殘部重新舉起旗幟。已無法回到從前的規模，卻依然履行了誓言。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_B_ACT05_SC04_CG02"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "text": "各地敵軍陸續停止抵抗。仍拒絕受降的部隊被聯軍擊潰，剩下的人交由各地統籌處理。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_B_ACT05_SC04_CG03"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「殿下，已確認境內剩餘敵軍不再構成有組織的抵抗。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "cg": "EP11_TOWER_B_ACT05_SC04_CG04"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「……真的結束了？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「就這一場戰爭而言，是的。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_B_ACT05_SC05"
+    },
+    {
+      "id": "EP11_TOWER_B_ACT05_SC05",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 5,
+      "title": "安度因仍然存在",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KABAGANGDE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_B_RESTORATION_OFFENSIVE_SUCCESS",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "path": "flags.EP11_TOWER_B_SHALIA_DEATH_CONFIRMED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「我們打回來了。但還有很多家，已經沒有主人了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_B_ACT05_SC05_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「我們會慢慢處理。至少，他們不用再因為敵軍而逃走。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「剩下的是重建與善後。龍女帝逃往北方，不代表她已經消失了。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "cg": "EP11_TOWER_B_ACT05_SC05_CG02"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「我知道。至少這一次，我們可以在自己的土地上處理自己的問題。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "text": "最後的討伐告一段落。安度因仍然存在。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "endingV46TowerOutcome": "RESTORATION",
+      "completion": {
+        "scope": "CHAPTER",
+        "title": "第十一章完",
+        "nextChapterId": "EP12",
+        "nextSceneId": "EP12_TOWER_T05_ACT01_SC01",
+        "nextLabel": "第十二章 · 尾聲",
+        "continueLabel": "進入尾聲",
+        "policy": "NO_SCORING"
+      }
+    },
+    {
+      "id": "EP11_TOWER_C_ACT05_SC01",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 1,
+      "title": "王國不能永遠沒有王都",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "KARA",
+        "SOPHIE"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KALADIN_DROG"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_C_RIFT_SEAL_EXECUTED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「原有的陸路已經全部中斷。龍女帝過不來，我們也不能沿原路回去了。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "cg": "EP11_TOWER_C_ACT05_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「幾處大領地已決定自行維持秩序，現在不能指望原本的中央能重新統合他們。」",
+          "visual": "SCENE",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「那我們剩下的部分呢？大家總得知道遇到事情要找誰吧。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「暫時可以在這裡處理，但這不是長久之計。」",
+          "visual": "SCENE",
+          "speaker": "SOPHIE",
+          "speakerLabel": "蘇菲",
+          "cg": "EP11_TOWER_C_ACT05_SC01_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「防務、物資、居民登記，總得有個共同的地方。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「王國不能永遠沒有王都。哪怕這個王國只剩下這麼一點。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_C_ACT05_SC02"
+    },
+    {
+      "id": "EP11_TOWER_C_ACT05_SC02",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 2,
+      "title": "奧金盾舊址",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "KARA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KALADIN_DROG"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_C_RIFT_SEAL_EXECUTED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「卡拉丁・德羅格往北不遠，有奧金盾的舊址。」",
+          "visual": "SCENE",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "cg": "EP11_TOWER_C_ACT05_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「奧金盾？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「是。至少值得派人去看看，有沒有足夠的空間容納新的城市。」",
+          "visual": "SCENE",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「先把地形、水源、與南方的通行條件查清楚。能不能建，不是地圖上圈一下就能決定。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "text": "奧金盾的舊址，成了新的候選地點。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_C_ACT05_SC02_CG02"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「我不需要它現在看起來像王都。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「那倒是好辦。現在最不缺的就是要花時間處理的事情。」",
+          "visual": "SCENE",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_C_ACT05_SC03"
+    },
+    {
+      "id": "EP11_TOWER_C_ACT05_SC03",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 3,
+      "title": "新王都的第一批居民（插曲）",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "EP11_TOWER_ACT05_RESIDENT",
+        "FINLEY",
+        "HEBE",
+        "MIYER"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KALADIN_DROG"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_C_RIFT_SEAL_EXECUTED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「殿下，如果真的要重建王都，我們以後能不能在那附近安頓下來？」",
+          "visual": "SCENE",
+          "speaker": "EP11_TOWER_ACT05_RESIDENT",
+          "speakerLabel": "居民",
+          "cg": "EP11_TOWER_C_ACT05_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「還有很多事沒決定。不過建王都不能只有官員，總要能讓人好好生活。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「先確認有沒有能住人的地方。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「我上次搭飛船過來時就想過，陸路一斷，你們得有新的地方接收物資。」",
+          "visual": "SCENE",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          },
+          "cg": "EP11_TOWER_C_ACT05_SC03_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「那妳願意幫我們一起想辦法？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「能協調的我會去問。先把需要的東西列出來吧。」",
+          "visual": "SCENE",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「我們先前搭飛船來這裡時，大家都不知道以後要去哪裡。」",
+          "visual": "SCENE",
+          "speaker": "MIYER",
+          "speakerLabel": "米椰爾",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          },
+          "cg": "EP11_TOWER_C_ACT05_SC03_CG03"
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「至少可以先在南方找個安頓的地方。新王都的事，我們已經開始討論了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「那對現在的人而言，就已經是個好消息了。」",
+          "visual": "SCENE",
+          "speaker": "MIYER",
+          "speakerLabel": "米椰爾",
+          "when": {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_C_ACT05_SC04"
+    },
+    {
+      "id": "EP11_TOWER_C_ACT05_SC04",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 4,
+      "title": "重建王都的決議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "KARA",
+        "SOPHIE",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KALADIN_DROG"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_C_RIFT_SEAL_EXECUTED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「接下來就依舊址做更詳細的勘察與規劃。不能一口氣全蓋起來。」",
+          "visual": "SCENE",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉",
+          "cg": "EP11_TOWER_C_ACT05_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「行政與居民安置優先。防務和往來的貿易也得一起考慮。」",
+          "visual": "SCENE",
+          "speaker": "SOPHIE",
+          "speakerLabel": "蘇菲"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「那就決定在奧金盾舊址重建王都。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「以現有的人力與資源，分階段進行。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「先不要急著蓋我的宮殿。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_C_ACT05_SC04_CG02"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「放心，您目前連宮殿的預算都沒有。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「那就先從大家真正需要的東西開始。」",
+          "visual": "SCENE",
+          "speaker": "SOPHIE",
+          "speakerLabel": "蘇菲"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_C_ACT05_SC05"
+    },
+    {
+      "id": "EP11_TOWER_C_ACT05_SC05",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 5,
+      "title": "未來的王都",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "KARA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "KALADIN_DROG"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_C_RIFT_SEAL_EXECUTED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "text": "新的測量工作開始了。這裡還不是一座城，甚至還沒有一條新街道。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_C_ACT05_SC05_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「站在這裡，實在很難想像以後會是什麼樣子。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「那就讓活下來的人慢慢把它建起來。」",
+          "visual": "SCENE",
+          "speaker": "KARA",
+          "speakerLabel": "卡拉"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「這次我們至少知道，要從哪一塊地開始。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "cg": "EP11_TOWER_C_ACT05_SC05_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「是啊。那就是我們未來的王都了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "text": "安度因已不再完整。在奧金盾的舊址上，剩下的人決定重新建立它的中心。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "endingV46TowerOutcome": "SOUTHERN_REGIME",
+      "completion": {
+        "scope": "CHAPTER",
+        "title": "第十一章完",
+        "nextChapterId": "EP12",
+        "nextSceneId": "EP12_TOWER_T04_ACT01_SC01",
+        "nextLabel": "第十二章 · 尾聲",
+        "continueLabel": "進入尾聲",
+        "policy": "NO_SCORING"
+      }
+    },
+    {
+      "id": "EP11_TOWER_D_ACT05_SC01",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 1,
+      "title": "昨天的客人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELLA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "FEIERSTONE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "WORLD"
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「昨天還沒聊完呢。妳這些舊識現在可難找了，商路也變得亂七八糟。」",
+          "visual": "SCENE",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉",
+          "cg": "EP11_TOWER_D_ACT05_SC01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「妳倒還有辦法來串門。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「有路我就會做生意。妳們先照顧好自己吧。」",
+          "visual": "SCENE",
+          "speaker": "ELLA",
+          "speakerLabel": "艾拉"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「這倒是我們最近最擅長的事。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_D_ACT05_SC02"
+    },
+    {
+      "id": "EP11_TOWER_D_ACT05_SC01_SACRED",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 1,
+      "title": "昨天的客人",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "MIYER",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "FEIERSTONE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED",
+            "op": "eq",
+            "value": true
+          },
+          {
+            "path": "politicalRoute",
+            "op": "eq",
+            "value": "SACRED"
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「王都已經被搗毀了。我實在不知道還有誰能幫忙。」",
+          "visual": "SCENE",
+          "speaker": "MIYER",
+          "speakerLabel": "米椰爾",
+          "cg": "EP11_TOWER_D_ACT05_SC01_CG02"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「我們先看看這裡有哪些地方能提供協助。你帶來的消息，我也會仔細聽。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「能聯絡的，我們先幫忙聯絡。不能保證的，就不先答應。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "text": "那一日的平靜，終於有了無法忽略的裂縫。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_D_ACT05_SC02"
+    },
+    {
+      "id": "EP11_TOWER_D_ACT05_SC02",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 2,
+      "title": "來自卡巴剛德的訪客",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "FEIERSTONE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「艾琳達？！妳怎麼會來這裡？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_D_ACT05_SC02_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「得知您還活著之後，我想……至少應該親自向您交代情況。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「先坐下吧。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「殿下，安度因王國已經亡了。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "cg": "EP11_TOWER_D_ACT05_SC02_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "text": "室內一時安靜得只聽見呼吸聲。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「王都陷落，王都裡的其他王室成員也沒能活下來。較小的領地被敵軍擊潰，較大的領主各自求存。已經沒有能運作的中央了。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「……原來真的已經結束了啊。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「我很抱歉。」",
+          "visual": "SCENE",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「不是妳的錯。謝謝妳，至少還有人親自告訴我。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_D_ACT05_SC03"
+    },
+    {
+      "id": "EP11_TOWER_D_ACT05_SC03",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 3,
+      "title": "當年買的那座莊園（插曲）",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELIA",
+        "FINLEY",
+        "ALYSSIA",
+        "KALLIS"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "FEIERSTONE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「對了。妳還記得當年啡爾斯敦大開發的時候，妳買了什麼嗎？」",
+          "visual": "SCENE",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "cg": "EP11_TOWER_D_ACT05_SC03_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「我買了什麼？」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「一座莊園啊。」",
+          "visual": "SCENE",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「……啊！那一座！」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「您有一座莊園？」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「因為當年賣得真的很便宜嘛！我就用皇家魔法學院研究員的私人名義買下來了。後來忙著別的事，基本上就忘了。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_D_ACT05_SC03_CG02"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「能把這麼大一筆東西忘了，也算是一種本事。」",
+          "visual": "SCENE",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞"
+        },
+        {
+          "id": "L008",
+          "kind": "dialogue",
+          "text": "「喔，那不就有地方住了？」",
+          "visual": "SCENE",
+          "speaker": "KALLIS",
+          "speakerLabel": "卡利斯"
+        },
+        {
+          "id": "L009",
+          "kind": "dialogue",
+          "text": "「那是妳的私人產業，不是安度因王室的產業。它還在。」",
+          "visual": "SCENE",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉"
+        },
+        {
+          "id": "L010",
+          "kind": "dialogue",
+          "text": "「恭喜您，殿下。您的私人投資比您治理的王國還長壽。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L011",
+          "kind": "dialogue",
+          "text": "「……妳這句真的很討厭。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_D_ACT05_SC04"
+    },
+    {
+      "id": "EP11_TOWER_D_ACT05_SC04",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 4,
+      "title": "搬去那裡吧",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ELIA",
+        "ALYSSIA",
+        "KALLIS",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "FEIERSTONE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「既然還是妳自己的地方，搬過去吧。總不能一直當客人。」",
+          "visual": "SCENE",
+          "speaker": "ELIA",
+          "speakerLabel": "艾莉",
+          "cg": "EP11_TOWER_D_ACT05_SC04_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「也好。總要去看看我到底買了什麼。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「等妳安頓好，我再找妳。」",
+          "visual": "SCENE",
+          "speaker": "ALYSSIA",
+          "speakerLabel": "艾莉西亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「需要搭把手就說。」",
+          "visual": "SCENE",
+          "speaker": "KALLIS",
+          "speakerLabel": "卡利斯"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "text": "奧莉維亞和芬利搬進了那座幾乎被遺忘的私人莊園。",
+          "visual": "SCENE",
+          "cg": "EP11_TOWER_D_ACT05_SC04_CG02"
+        },
+        {
+          "id": "L006",
+          "kind": "dialogue",
+          "text": "「我竟然真的買過這裡。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L007",
+          "kind": "dialogue",
+          "text": "「至少這次，您不需要等誰批准才能進門。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "next": "EP11_TOWER_D_ACT05_SC05"
+    },
+    {
+      "id": "EP11_TOWER_D_ACT05_SC05",
+      "chapter": "EP11",
+      "act": "ACT05",
+      "sceneNumber": 5,
+      "title": "新的家，新的守衛",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "source": "sources/ep11/act05/tower/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP11_ACT05",
+      "availableWhen": {
+        "all": [
+          {
+            "path": "flags.TOWER_SUBROUTE",
+            "op": "eq",
+            "value": "FEIERSTONE"
+          },
+          {
+            "any": [
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "SACRED"
+              },
+              {
+                "path": "politicalRoute",
+                "op": "eq",
+                "value": "WORLD"
+              }
+            ]
+          },
+          {
+            "path": "flags.EP11_TOWER_D_FEIERSTONE_CALM_ESTABLISHED",
+            "op": "eq",
+            "value": true
+          }
+        ]
+      },
+      "entryTarot": "TOWER",
+      "directoryVisibleWhenLocked": true,
+      "requirePositivePoliticalPoints": true,
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "dialogue",
+          "text": "「光是照顧這裡就有不少事要做。對了，之前東北塔的那些魔法守衛……」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞",
+          "cg": "EP11_TOWER_D_ACT05_SC05_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "dialogue",
+          "text": "「您想在這裡重新製作？」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利"
+        },
+        {
+          "id": "L003",
+          "kind": "dialogue",
+          "text": "「嗯。我們既然有了自己的地方，就做幾個守衛來看守這裡吧。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L004",
+          "kind": "dialogue",
+          "text": "「那就從重新整理東北塔的研究資料開始。沒有國庫可以讓您超支了。」",
+          "visual": "SCENE",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "cg": "EP11_TOWER_D_ACT05_SC05_CG02"
+        },
+        {
+          "id": "L005",
+          "kind": "dialogue",
+          "text": "「知道啦。這次花我自己的錢。」",
+          "visual": "SCENE",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉維亞"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "text": "這一次，預備重做的魔法守衛，不是為了守護王都，也不是為了打一場戰爭。",
+          "visual": "SCENE"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "text": "只是為了守護兩人的新家。",
+          "visual": "SCENE"
+        }
+      ],
+      "choices": [],
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 700
+      },
+      "knowledge": {
+        "knows": [
+          "本場談話與已發生的前情。"
+        ],
+        "withheld": [
+          "下一幕與正式結局。"
+        ]
+      },
+      "endingV46TowerOutcome": "DEATH_XIII",
+      "completion": {
+        "scope": "CHAPTER",
+        "title": "第十一章完",
+        "nextChapterId": "EP12",
+        "nextSceneId": "EP12_TOWER_T01_ACT01_SC01",
+        "nextLabel": "第十二章 · 尾聲",
+        "continueLabel": "進入尾聲",
+        "policy": "NO_SCORING"
       }
     }
   ]

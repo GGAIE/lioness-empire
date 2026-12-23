@@ -1,0 +1,122 @@
+{
+  "status": "static expected results; runtime not executed; noncanon samples assume no canon predicate match",
+  "tests": [
+    {
+      "case": "FEIERSTONE/SACRED",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "FEIERSTONE",
+        "origin": "SACRED",
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "T01"
+    },
+    {
+      "case": "FEIERSTONE/WORLD",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "FEIERSTONE",
+        "origin": "WORLD",
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "T01"
+    },
+    {
+      "case": "OTTERDAM/SACRED",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "OTTERDAM",
+        "origin": "SACRED",
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "T02"
+    },
+    {
+      "case": "OTTERDAM/WORLD",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "OTTERDAM",
+        "origin": "WORLD",
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "T03"
+    },
+    {
+      "case": "KALADIN_DROG/WORLD",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "KALADIN_DROG",
+        "origin": "WORLD",
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "T04"
+    },
+    {
+      "case": "KABAGANGDE/SACRED",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "KABAGANGDE",
+        "origin": "SACRED",
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "T05"
+    },
+    {
+      "case": "OTTERDAM/None",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "OTTERDAM",
+        "origin": null,
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "SOURCE_REQUIRED"
+    },
+    {
+      "case": "UNKNOWN/SACRED",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "UNKNOWN",
+        "origin": "SACRED",
+        "PS": 46,
+        "UNREST": 99
+      },
+      "expected": "SOURCE_REQUIRED"
+    },
+    {
+      "case": "old EP10 terminal not completion",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": false,
+        "branch": "FEIERSTONE",
+        "origin": "SACRED"
+      },
+      "expected": "NOT_READY_NO_CARD"
+    },
+    {
+      "case": "global terminal",
+      "input": {
+        "route": "TOWER",
+        "ep11_complete": true,
+        "branch": "FEIERSTONE",
+        "origin": "SACRED",
+        "PS": 0
+      },
+      "expected": "MAIN_MENU"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "EP12.1.0",
+  "status": "production_draft_author_review_required",
+  "fields_logical_not_engine_keys": true,
+  "game_over": {
+    "PS_le": 0,
+    "result": "MAIN_MENU",
+    "collectible": false,
+    "preserve_existing_engine_timing": true
+  },
+  "route_lock": {
+    "interlude_force_tower": "S_at_interlude==0 OR send_shalia==false",
+    "preserve_origin": true
+  },
+  "world": {
+    "contest_result_flag": null,
+    "reference_ps_not_gate": 250,
+    "ep10_restore_existing_values": true
+  },
+  "political": {
+    "required_nonzero": [
+      "A",
+      "T",
+      "F"
+    ],
+    "combined_clear": [
+      "A",
+      "S",
+      "T",
+      "F"
+    ],
+    "low_band": "0<PS<45",
+    "finley_reverse": "F>7",
+    "good": "PS>45 AND A+S+T+F>10 AND A,T,F>0",
+    "normal": "PS>=45 AND not GOOD AND A,T,F>0",
+    "unrest": {
+      "operator": ">",
+      "threshold": 90,
+      "snapshot": "EP11_FINAL",
+      "precedence": "proposed after terminal before zeros/canon/PS; author approval required"
+    },
+    "multi_zero": {
+      "result": "BAD_UNRESOLVED",
+      "priority": null
+    },
+    "canon": {
+      "id": "S08",
+      "route": "STAR",
+      "requirements": null,
+      "priority": null,
+      "status": "TBD_DO_NOT_GUESS"
+    }
+  },
+  "tower": {
+    "resolve_only_completed_ep11_branch": true,
+    "OTTERDAM": {
+      "SACRED": "T02",
+      "WORLD": "T03"
+    },
+    "KABAGANGDE": "T05",
+    "KALADIN_DROG": "T04",
+    "FEIERSTONE": "T01",
+    "old_ep10_early_cards": "migrate actual EP11 paths; verify repository"
+  },
+  "writes": {
+    "choices": [],
+    "ps_delta": 0,
+    "clear_delta": {
+      "A": 0,
+      "S": 0,
+      "T": 0,
+      "F": 0
+    },
+    "unrest_delta": 0,
+    "unlock": "only on complete epilogue existing collection idempotently",
+    "no_new_gameplay_flags": true
+  },
+  "route_scope": "STAR",
+  "endings": [
+    {
+      "ending_id": "S08",
+      "route": "STAR",
+      "title_zh": "獅王編年史",
+      "quality": "TRUE",
+      "arcana_number": 11,
+      "arcana_roman": "XI",
+      "arcana_name_zh": "正義",
+      "arcana_name_en": "Justice",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "STAR only; approved special canon predicate REQUIRED; TBD (do not guess)",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "雅桑德征服西方邦聯並向東擴張；女王號召王國共同出征，停在戰前",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "TBD_CANON",
+      "entry_scene": "EP12_STAR_S08_ACT01_SC01",
+      "final_scene": "EP12_STAR_S08_ACT01_SC04",
+      "final_cg": "EP12_STAR_S08_CG10"
+    },
+    {
+      "ending_id": "S09",
+      "route": "STAR",
+      "title_zh": "神所遺棄之人",
+      "quality": "BAD",
+      "arcana_number": 9,
+      "arcana_roman": "IX",
+      "arcana_name_zh": "隱者",
+      "arcana_name_en": "The Hermit",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "EP11 final UNREST>90; PS>0; proposed precedence",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "芬利在啡爾斯敦找到艾莉；共同尋回並救出流落妓院的奧莉維亞，途中交代流亡",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "DRAFT_PRIORITY",
+      "entry_scene": "EP12_STAR_S09_ACT01_SC01",
+      "final_scene": "EP12_STAR_S09_ACT01_SC04",
+      "final_cg": "EP12_STAR_S09_CG10"
+    }
+  ]
+}

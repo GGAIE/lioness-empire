@@ -84,7 +84,7 @@ class Builder(ep['Builder']):
         for file in scripts:
             assert hashlib.sha256((self.directory / file).read_bytes()).hexdigest() == scene_hashes[file], file
         for cg, row in supplied.items():
-            archive_path = row.get('relative_path') or row.get('proposed_relative_path') or row['output_relative_path']
+            archive_path = row.get('relative_path') or row.get('proposed_relative_path') or row.get('asset_path') or row['output_relative_path']
             filename = Path(archive_path).name
             scene = row['scene_id']
             assert filename == cg + '.png' and cg.startswith(scene + '_CG') and scene == self.expected[cg]['scene_id']

@@ -1,7 +1,7 @@
 import { beforeAll, expect, it } from 'vitest';
 import { restoreSave } from '../../apps/web-vn/src/storage/saves';
 import { sceneScripture } from '../../packages/narrative-core/directory';
-import { completedEndingV46 } from '../../packages/narrative-core/ending-v46';
+import { completedEndingV46, GAME_OVER_SCENE } from '../../packages/narrative-core/ending-v46';
 import {
   advance,
   choose,
@@ -87,7 +87,7 @@ function walk(start: GameState, answers: string[] = [], next?: string) {
       expect(state.campaign).toEqual(start.campaign);
       expect(state.clear).toEqual(start.clear);
       expect(state.endingSnapshotV46).toBeUndefined();
-      expect(completionTarget(story, state)).toBe(next);
+      expect(completionTarget(story, next ? markRead(story, state) : state)).toBe(next);
       return { state, art, sections, blanks, speakers, text: text.join('\n') };
     }
     if (scene.kind === 'choice') {
@@ -199,7 +199,10 @@ it('resumes all Tower ACT04 paths with matching art, inherited variants and a lo
       expect(s.currentSceneId).toBe(id);
       expect(s.campaign).toEqual({ ...before.campaign, act: 4 });
       expect(s.flags.EP11_TOWER_A_PLAN).toBe(before.flags.EP11_TOWER_A_PLAN);
-      const result = walk(s);
+      const next =
+        id.replace('ACT04', 'ACT05') +
+        (route === 'TOWER_D' && origin === 'SACRED' ? '_SACRED' : '');
+      const result = walk(s, [], next);
       expect(result.sections.size).toBe(5);
       expect(result.blanks.size).toBe(0);
       expect(result.state.flags).toEqual(s.flags);
@@ -333,7 +336,9 @@ it('runs both ACT05 routes through the final CG and seals the formal chapter wit
     expect(end.clear).toEqual(start.clear);
     expect(end.endingSnapshotV46?.sourceSceneId).toBe(end.currentSceneId);
     expect(restoreSave(end, story).state.endingSnapshotV46).toEqual(end.endingSnapshotV46);
-    expect(completionTarget(story, end)).toBeUndefined();
+    expect(completionTarget(story, end)).toBe(
+      route === 'STAR' ? 'EP12_STAR_S06_ACT01_SC01' : undefined
+    );
     expect(completedEndingV46(story, end)).toBeUndefined();
   }
 });
@@ -374,4 +379,104 @@ it('reads Star ACT05 receipts and independent character progress from the curren
   expect(text).not.toContain('那妳什麼時候放我假');
   expect(text).not.toContain('你有沒有想過，哪天不做這份工作了');
   expect(speakers).toContain('ELVIR');
+});
+
+it('plays every Tower fifth-act history and unlocks only its own epilogue after the final line', () => {
+  const knownArt = new Set<string>();
+  const knownEpilogueArt = new Set<string>();
+  for (const origin of ['SACRED', 'WORLD'] as const) {
+    for (const branch of ['A', 'B', 'C', 'D'] as const) {
+      for (const answers of branch === 'A' ? [['A'], ['B']] : [[]]) {
+        const route = `TOWER_${branch}` as const;
+        const s = enter(route, origin);
+        s.flags.TOWER_DELAY_SECURED = true;
+        if (branch === 'D') {
+          s.flags.EP10_TOWER_ACT02_BRANCH = 'C';
+          s.flags.EP10_TOWER_ACT02_S = s.flags.EP10_TOWER_ACT02_F = 0;
+          s.flags.EP11_TOWER_ELIA_SAFEHOUSE_ESTABLISHED = true;
+        } else if (branch === 'A') {
+          s.flags.EP10_TOWER_ACT04_T_SNAPSHOT = 0;
+          s.flags.EP10_TOWER_ACT04_BRANCH = 'B';
+          s.flags.EP10_TOWER_ACT04_ESCAPE_METHOD = 'TELEPORT';
+          s.flags.EP10_TOWER_ACT04_OTTEDAN_ARRIVED = true;
+          s.flags.EP10_TOWER_ACT04_OTTEDAN_RECEIVER = origin === 'SACRED' ? 'ALYSSIA' : 'ELLA';
+        } else {
+          s.flags.EP10_TOWER_ACT04_T_SNAPSHOT = 2;
+          s.flags.EP10_TOWER_ACT04_BRANCH = 'A';
+        }
+        const fourthId = `EP11_${route}_ACT04_SC01`;
+        const fourth = continueChapter(story, walk(s, answers, fourthId).state);
+        const fifthId =
+          `EP11_${route}_ACT05_SC01` + (branch === 'D' && origin === 'SACRED' ? '_SACRED' : '');
+        const old = walk(fourth, [], fifthId).state;
+        old.contentVersion = '0.47.0-ep11-court-act05.reader-v1';
+        const fifth = continueChapter(story, restoreSave(old, story).state);
+        const read = walk(fifth);
+        expect(read.sections.size).toBe(5);
+        expect(read.blanks.size).toBe(0);
+        expect(read.state.flags).toEqual(fifth.flags);
+        if (branch === 'A') {
+          expect(read.speakers.has('ALYSSIA')).toBe(origin === 'SACRED');
+          expect(read.speakers.has('ELLA')).toBe(origin === 'WORLD');
+          expect(read.art.has('EP11_TOWER_A_ACT05_SC01_CG02')).toBe(answers[0] === 'A');
+        }
+        read.art.forEach((id) => knownArt.add(id));
+        const pending = markRead(story, read.state);
+        const id = { A: origin === 'SACRED' ? 'T02' : 'T03', B: 'T05', C: 'T04', D: 'T01' }[branch];
+        const first = continueChapter(story, restoreSave(pending, story).state);
+        expect(first.currentSceneId).toBe(`EP12_TOWER_${id}_ACT01_SC01`);
+        expect(first.campaign).toEqual({ ...pending.campaign, chapter: 'EP12', act: 1 });
+        expect(first.endingSnapshotV46).toEqual(pending.endingSnapshotV46);
+        expect(completedEndingV46(story, first)).toBeUndefined();
+
+        const art = new Set<string>();
+        let state = first;
+        let last = false;
+        for (let i = 0; i < 180; i++) {
+          expect(state.currentSceneId).toContain(`EP12_TOWER_${id}_`);
+          const cg = currentCg(story, state);
+          if (cg) art.add(cg);
+          expect(completedEndingV46(story, state)).toBeUndefined();
+          if (
+            story.scenes[state.currentSceneId].sceneNumber === 2 &&
+            state.currentSegmentIndex === 1
+          )
+            expect(restoreSave(state, story).state).toEqual(state);
+          if (
+            story.scenes[state.currentSceneId].kind === 'end' &&
+            state.currentSegmentIndex === visibleSegments(story, state).length - 1
+          ) {
+            last = true;
+            break;
+          }
+          state = advance(story, state, true);
+        }
+        expect(last).toBe(true);
+        expect(art.size).toBe(10);
+        art.forEach((cg) => knownEpilogueArt.add(cg));
+        const end = markRead(story, state);
+        expect(completedEndingV46(story, end)).toBe(id);
+        expect(end.flags).toEqual(first.flags);
+        expect(end.campaign).toEqual(first.campaign);
+        expect(end.clear).toEqual(first.clear);
+        expect(end.randomActs?.offered).toBeUndefined();
+        expect(restoreSave(end, story).state).toEqual(end);
+        expect(markRead(story, end)).toEqual(end);
+
+        if (branch === 'A') {
+          const other = id === 'T02' ? 'T03' : 'T02';
+          expect(() =>
+            restoreSave({ ...end, currentSceneId: `EP12_TOWER_${other}_ACT01_SC04` }, story)
+          ).toThrow('終局快照');
+          expect(art.has(`EP12_TOWER_${id}_CG05`)).toBe(true);
+          expect(art.has(`EP12_TOWER_${other}_CG05`)).toBe(false);
+          const empty = structuredClone(read.state);
+          empty.campaign!.politicalPoints = 0;
+          expect(markRead(story, empty).currentSceneId).toBe(GAME_OVER_SCENE);
+        }
+      }
+    }
+  }
+  expect(knownArt.size).toBe(45);
+  expect(knownEpilogueArt.size).toBe(42);
 });

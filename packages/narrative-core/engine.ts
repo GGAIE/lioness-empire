@@ -11,7 +11,7 @@ import {
 import { createCampaign, enterChapter } from './campaign';
 import {
   captureEp11EndingSnapshot,
-  deathXiiiPerformance,
+  endingPerformanceV46,
   interludeRoute,
   isResourceGameOver,
 } from './ending-v46';
@@ -236,7 +236,7 @@ function applySettlement(story: Story, state: GameState, effects: Effect[]): Gam
 export function markRead(story: Story, state: GameState, { captureEnding = true } = {}): GameState {
   const performance =
     state.campaign?.chapter === 'EP12' &&
-    deathXiiiPerformance(story, state)?.id === state.currentSceneId;
+    endingPerformanceV46(story, state)?.scenes.has(state.currentSceneId);
   if (isResourceGameOver(story, state) || (state.endingSnapshotV46 && !performance)) return state;
   let n = clone(state);
   if (
@@ -263,7 +263,8 @@ export function markRead(story: Story, state: GameState, { captureEnding = true 
     });
   const last = n.currentSegmentIndex === visibleSegments(story, n).length - 1;
   if (performance) {
-    if (last && !n.readChapters.includes('EP12')) n.readChapters.push('EP12');
+    if (last && story.scenes[n.currentSceneId].kind === 'end' && !n.readChapters.includes('EP12'))
+      n.readChapters.push('EP12');
     return n;
   }
   if (last) {
@@ -348,7 +349,8 @@ export function advance(story: Story, state: GameState, offerRandom = false): Ga
   if (
     state.randomActs?.offered ||
     isResourceGameOver(story, state) ||
-    (state.endingSnapshotV46 && deathXiiiPerformance(story, state)?.id !== state.currentSceneId)
+    (state.endingSnapshotV46 &&
+      !endingPerformanceV46(story, state)?.scenes.has(state.currentSceneId))
   )
     return state;
   const scene = story.scenes[state.currentSceneId];
@@ -358,7 +360,7 @@ export function advance(story: Story, state: GameState, offerRandom = false): Ga
   else if (nextSceneId(story, n)) {
     n.currentSceneId = nextSceneId(story, n)!;
     n.currentSegmentIndex = 0;
-    if (offerRandom) n = offerRandomAtTransition(story, n, scene.id);
+    if (offerRandom && scene.chapter !== 'EP12') n = offerRandomAtTransition(story, n, scene.id);
   }
   return n;
 }
@@ -413,14 +415,14 @@ export function chapterEntryAllowed(
 export function completionTarget(story: Story, state: GameState) {
   const completion = story.scenes[state.currentSceneId].completion;
   if (completion?.nextChapterId === 'EP12') {
-    const performance = deathXiiiPerformance(story, state);
+    const performance = endingPerformanceV46(story, state);
     if (
       performance &&
       state.currentSceneId === state.endingSnapshotV46?.sourceSceneId &&
       chapterEntryAllowed(story, state, 'EP12') &&
-      (!performance.availableWhen || evaluate(state, performance.availableWhen))
+      (!performance.entry.availableWhen || evaluate(state, performance.entry.availableWhen))
     )
-      return performance.id;
+      return performance.entry.id;
     return undefined;
   }
   if (
@@ -448,7 +450,7 @@ export function completionTarget(story: Story, state: GameState) {
 export function positionAtScene(story: Story, state: GameState, id: string): GameState {
   if (isResourceGameOver(story, state) || state.endingSnapshotV46) return state;
   if (story.scenes[id]?.chapter === 'EP12' && story.scenes[id]?.status !== 'DEMO_ONLY')
-    throw Error('正式結局演出尚未開放。');
+    throw Error('第十二章須由對應章末接續。');
   const target = story.scenes[id];
   const entry =
     target.chapter !== story.scenes[state.currentSceneId].chapter
@@ -551,7 +553,7 @@ export function continueChapter(
 // Charge a new chapter once; return visits use its existing receipt.
 export function enterPlayerChapter(story: Story, state: GameState, chapterId: string): GameState {
   if (isResourceGameOver(story, state)) return state;
-  if (chapterId === 'EP12') throw Error('EP12 僅演出，不扣點；正式結局正文尚未開放。');
+  if (chapterId === 'EP12') throw Error('第十二章由對應章末接續，不扣點。');
   if (state.endingSnapshotV46) throw Error('EP11 終局已封存。');
   if (state.randomActs?.active || state.randomActs?.offered)
     throw Error('請先完成或延後目前的角色事件。');

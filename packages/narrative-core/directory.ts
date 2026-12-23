@@ -159,6 +159,7 @@ export function chapterDirectory(
       const plan = story.plan?.chapters.find((p) => p.id === ch.id);
       const scenes = Object.values(story.scenes).filter(
         (s) =>
+          !ch.branchOnly &&
           s.chapter === ch.id &&
           (route
             ? sceneOnReadingRoute(s, route)

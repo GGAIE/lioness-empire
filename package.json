@@ -65,7 +65,11 @@
     "content:import-ep11-act03": "python -X utf8 scripts/import-ep11-act03.py",
     "content:import-ep11-tower-act04": "python -X utf8 scripts/import-ep11-tower-act04.py",
     "content:import-ep11-court-act04": "python -X utf8 scripts/import-ep11-court-act04.py",
-    "content:import-ep11-court-act05": "python -X utf8 scripts/import-ep11-court-act05.py"
+    "content:import-ep11-court-act05": "python -X utf8 scripts/import-ep11-court-act05.py",
+    "content:import-ep12-tower": "python -X utf8 scripts/import-ep12-tower-preview.py && python -X utf8 scripts/import-ep11-tower-act05.py",
+    "content:import-ep12-star": "python -X utf8 scripts/import-ep12-star.py",
+    "content:import-ep12-star-s05-s07": "python -X utf8 scripts/import-ep12-star.py --s05-s07",
+    "content:import-ep12-star-s08-s09": "python -X utf8 scripts/import-ep12-star.py --s08-s09"
   },
   "dependencies": {
     "idb": "^8.0.0",

@@ -1,0 +1,33 @@
+{
+  "route": "STAR",
+  "chapter": "EP12",
+  "branching": "one pre-resolved ending only",
+  "scene_order_by_ending": {
+    "S05": [
+      "EP12_STAR_S05_ACT01_SC01",
+      "EP12_STAR_S05_ACT01_SC02",
+      "EP12_STAR_S05_ACT01_SC03",
+      "EP12_STAR_S05_ACT01_SC04"
+    ],
+    "S06": [
+      "EP12_STAR_S06_ACT01_SC01",
+      "EP12_STAR_S06_ACT01_SC02",
+      "EP12_STAR_S06_ACT01_SC03",
+      "EP12_STAR_S06_ACT01_SC04"
+    ],
+    "S07": [
+      "EP12_STAR_S07_ACT01_SC01",
+      "EP12_STAR_S07_ACT01_SC02",
+      "EP12_STAR_S07_ACT01_SC03",
+      "EP12_STAR_S07_ACT01_SC04"
+    ]
+  },
+  "scene_count": 12,
+  "cg_use_count": 30,
+  "unique_cg_count": 30,
+  "no_choices": true,
+  "no_score_writes": true,
+  "ending_card": "existing mapped arcana asset; not counted among CG",
+  "end_action": "existing idempotent unlock and return; only after final beat",
+  "scenes_file": "scenes.json"
+}

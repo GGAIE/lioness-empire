@@ -1,0 +1,123 @@
+{
+  "schema_version": "EP12.1.0",
+  "status": "production_draft_author_review_required",
+  "fields_logical_not_engine_keys": true,
+  "game_over": {
+    "PS_le": 0,
+    "result": "MAIN_MENU",
+    "collectible": false,
+    "preserve_existing_engine_timing": true
+  },
+  "route_lock": {
+    "interlude_force_tower": "S_at_interlude==0 OR send_shalia==false",
+    "preserve_origin": true
+  },
+  "world": {
+    "contest_result_flag": null,
+    "reference_ps_not_gate": 250,
+    "ep10_restore_existing_values": true
+  },
+  "political": {
+    "required_nonzero": [
+      "A",
+      "T",
+      "F"
+    ],
+    "combined_clear": [
+      "A",
+      "S",
+      "T",
+      "F"
+    ],
+    "low_band": "0<PS<45",
+    "finley_reverse": "F>7",
+    "good": "PS>45 AND A+S+T+F>10 AND A,T,F>0",
+    "normal": "PS>=45 AND not GOOD AND A,T,F>0",
+    "unrest": {
+      "operator": ">",
+      "threshold": 90,
+      "snapshot": "EP11_FINAL",
+      "precedence": "proposed after terminal before zeros/canon/PS; author approval required"
+    },
+    "multi_zero": {
+      "result": "BAD_UNRESOLVED",
+      "priority": null
+    },
+    "canon": {
+      "id": "S08",
+      "route": "STAR",
+      "requirements": null,
+      "priority": null,
+      "status": "TBD_DO_NOT_GUESS"
+    }
+  },
+  "tower": {
+    "resolve_only_completed_ep11_branch": true,
+    "OTTERDAM": {
+      "SACRED": "T02",
+      "WORLD": "T03"
+    },
+    "KABAGANGDE": "T05",
+    "KALADIN_DROG": "T04",
+    "FEIERSTONE": "T01",
+    "old_ep10_early_cards": "migrate actual EP11 paths; verify repository"
+  },
+  "writes": {
+    "choices": [],
+    "ps_delta": 0,
+    "clear_delta": {
+      "A": 0,
+      "S": 0,
+      "T": 0,
+      "F": 0
+    },
+    "unrest_delta": 0,
+    "unlock": "only on complete epilogue existing collection idempotently",
+    "no_new_gameplay_flags": true
+  },
+  "route_scope": "STAR",
+  "endings": [
+    {
+      "ending_id": "S01",
+      "route": "STAR",
+      "title_zh": "被供奉的人",
+      "quality": "BAD",
+      "arcana_number": 5,
+      "arcana_roman": "V",
+      "arcana_name_zh": "教皇",
+      "arcana_name_en": "The Hierophant",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 0<PS<45; F<=7",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "王位保留、決策被排除；昔日同僚日常與對廢黜的恐懼",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_STAR_S01_ACT01_SC01",
+      "final_scene": "EP12_STAR_S01_ACT01_SC04",
+      "final_cg": "EP12_STAR_S01_CG10"
+    },
+    {
+      "ending_id": "S02",
+      "route": "STAR",
+      "title_zh": "諸侯之王",
+      "quality": "BAD",
+      "arcana_number": 7,
+      "arcana_roman": "VII",
+      "arcana_name_zh": "戰車",
+      "arcana_name_en": "The Chariot",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A=0; T,F>0",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "諸侯各行其是；女王只能治理王都、放棄調停",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_STAR_S02_ACT01_SC01",
+      "final_scene": "EP12_STAR_S02_ACT01_SC04",
+      "final_cg": "EP12_STAR_S02_CG10"
+    }
+  ]
+}

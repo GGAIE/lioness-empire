@@ -35,7 +35,6 @@ export function availableCover(id: string, meta: Meta) {
 export function recordRouteCompletion(meta: Meta, state: GameState, story: Story): Meta {
   const ending = completedEndingV46(story, state);
   // Early bad endings can be collected but do not certify completing a whole route.
-  // The v4.6 EP12 playback bindings are intentionally not yet present.
   if (!ending || ending === 'T01' || ending === 'T02' || ending === 'T03') return meta;
   const route = CoverRouteSchema.safeParse(state.tarotRoute);
   if (!route.success || meta.completedRoutes?.includes(route.data)) return meta;

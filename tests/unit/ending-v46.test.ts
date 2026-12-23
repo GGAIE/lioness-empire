@@ -7,6 +7,8 @@ import {
   markRead,
   enterPlayerChapter,
   continueChapter,
+  currentCg,
+  visibleSegments,
   completionTarget,
   positionAtScene,
 } from '../../packages/narrative-core/engine';
@@ -37,14 +39,30 @@ let story: Awaited<ReturnType<typeof loadReaderContent>>;
 beforeAll(async () => {
   story = await loadReaderContent();
 });
-it('matches the source vectors with the latest T01 timing', () => {
+it('matches the source vectors with the later Star priority and Death timing', () => {
   expect(vectors.cases).toHaveLength(65);
+  // The old vectors for PS above 45 do not always supply Shalia's CLEAR.
+  // Current S06/S07 vectors below cover the full snapshots.
   for (const x of vectors.cases) {
     const result = previewEndingV46(x.stage as EndingPreviewStage, x.input as EndingPreviewInput);
-    const deferred = x.id === 'TOWER_DOUBLE_ZERO';
-    expect(result, x.id).toBe(deferred ? 'CONTINUE' : x.expected);
+    const updated = {
+      TOWER_DOUBLE_ZERO: 'CONTINUE',
+      S_normal100: 'NEEDS_HISTORY',
+      S_good101: 'NEEDS_HISTORY',
+      S_UNREST_90: 'NEEDS_HISTORY',
+      CANON_UNDEFINED: 'NEEDS_HISTORY',
+      S_missing_a_low: 'S05',
+      S_multi: 'S02',
+      S_all_zero: 'S01',
+    } as const;
+    const replacement = updated[x.id as keyof typeof updated];
+    expect(result, x.id).toBe(replacement ?? x.expected);
     expect(isEndingIdV46(result) ? endingCard(result).arcana.number : null, x.id).toBe(
-      deferred ? null : x.expected_arcana_number
+      replacement
+        ? isEndingIdV46(replacement)
+          ? endingCard(replacement).arcana.number
+          : null
+        : x.expected_arcana_number
     );
   }
 });
@@ -96,11 +114,11 @@ it('continues the former T01 scene into the rescue and retains old collection re
   const last = { ...s, currentSegmentIndex: story.scenes[s.currentSceneId].segments.length - 1 };
   expect(completedEndingV46(story, last)).toBeUndefined();
   const bankrupt = structuredClone(last);
-  bankrupt.campaign!.politicalPoints=0;
-  const failed=markRead(story,bankrupt);
+  bankrupt.campaign!.politicalPoints = 0;
+  const failed = markRead(story, bankrupt);
   expect(failed.currentSceneId).toBe(GAME_OVER_SCENE);
   expect(failed.flags.EP10_TOWER_ACT02_XIII_COMMITTED).toBe(false);
-  expect(completedEndingV46(story,failed)).toBeUndefined();
+  expect(completedEndingV46(story, failed)).toBeUndefined();
   const done = markRead(story, last);
   expect(done.campaign!.sealed).toBe(false);
   expect(completedEndingV46(story, done)).toBeUndefined();
@@ -229,7 +247,7 @@ it('freezes EP11 only after last effective transaction; pending EP12 has no entr
     ready: false,
   });
   expect(assessFinalEndingV46(final.endingSnapshotV46).pending).toContain(
-    'UNREST_PRIORITY_APPROVAL'
+    'APPROVED_ENDING_SCRIPT_AND_CG'
   );
   expect(markRead(content, final)).toEqual(final);
   expect(applyEffects(final, [{ type: 'points', delta: 160 }])).toEqual(final);
@@ -241,11 +259,12 @@ it('freezes EP11 only after last effective transaction; pending EP12 has no entr
   expect(exhausted.currentSceneId).toBe(GAME_OVER_SCENE);
   expect(exhausted.endingSnapshotV46).toBeUndefined();
 });
-it('keeps ambiguous priority and canon gates explicitly pending; confirms Tower ignores PS bands and unrest', () => {
+it('keeps Tower independent of PS bands and diagnoses the separate Star canon result', () => {
   const { content, state, scene } = finalFixture('TOWER');
   state.flags.EP10_TOWER_ACT04_BRANCH = 'A';
   state.flags.EP10_TOWER_ACT04_T_SNAPSHOT = 2;
   expect(markRead(content, { ...state, currentSegmentIndex: 1 }).endingSnapshotV46).toBeUndefined();
+  state.flags.TOWER_SUBROUTE = 'KABAGANGDE';
   scene.endingV46TowerOutcome = 'RESTORATION';
   const end = markRead(content, { ...state, currentSegmentIndex: 1 });
   expect(assessFinalEndingV46(end.endingSnapshotV46)).toMatchObject({
@@ -253,14 +272,14 @@ it('keeps ambiguous priority and canon gates explicitly pending; confirms Tower 
     ready: false,
   });
   const v = end.endingSnapshotV46!;
-  expect(assessFinalEndingV46({ ...v, route: 'STAR', A: 0, T: 0, UNREST: 90 }).pending).toContain(
-    'MULTI_ZERO_PRIORITY'
-  );
+  expect(assessFinalEndingV46({ ...v, route: 'STAR', A: 0, T: 0, UNREST: 90 })).toMatchObject({
+    candidate: 'S02',
+    ready: false,
+  });
   expect(
-    assessFinalEndingV46({ ...v, route: 'STAR', A: 7, T: 6, F: 10, PS: 300, UNREST: 90 }).pending
-  ).toContain('CANON_REQUIREMENTS_AND_PRIORITY');
+    assessFinalEndingV46({ ...v, route: 'STAR', A: 7, T: 3, F: 10, S: 3, PS: 100, UNREST: 50 })
+  ).toMatchObject({ candidate: 'S08' });
 });
-
 
 it('settles T01 only at the authored EP12 final line and keeps the EP11 snapshot fixed across saves', () => {
   const { content, state, scene } = finalFixture('TOWER');
@@ -306,18 +325,20 @@ it('settles T01 only at the authored EP12 final line and keeps the EP11 snapshot
   });
   content.scenes[performance.id] = performance;
   scene.completion!.nextSceneId = performance.id;
-  expect(completionTarget(content, pending)).toBeUndefined();
+  const published = content.manifest;
   content.manifest = {
-    ...content.manifest,
-    chapters: content.manifest.chapters.map((chapter) =>
-      chapter.id === 'EP12' ? { ...chapter, status: 'DRAFT_AVAILABLE' } : chapter
+    ...published,
+    chapters: published.chapters.map((chapter) =>
+      chapter.id === 'EP12' ? { ...chapter, status: 'NOT_YET_AVAILABLE' } : chapter
     ),
   };
+  expect(completionTarget(content, pending)).toBeUndefined();
+  content.manifest = published;
   expect(navigableScenes(content, pending, true)).not.toContain(performance.id);
   expect(() => positionAtScene(content, last, performance.id)).toThrow();
-  expect(() =>
-    restoreSave({ ...last, currentSceneId: performance.id }, content)
-  ).toThrow('終局快照');
+  expect(() => restoreSave({ ...last, currentSceneId: performance.id }, content)).toThrow(
+    '終局快照'
+  );
 
   const first = continueChapter(content, pending);
   expect(first.currentSceneId).toBe(performance.id);
@@ -337,5 +358,128 @@ it('settles T01 only at the authored EP12 final line and keeps the EP11 snapshot
   expect(completedEndingV46(content, done)).toBe('T01');
   expect(markRead(content, done)).toEqual(done);
   const collected = mergeMeta(emptyMeta, done, undefined, completedEndingV46(content, done));
-  expect(mergeMeta(collected, done, undefined, completedEndingV46(content, done)).endings).toEqual(['T01']);
+  expect(mergeMeta(collected, done, undefined, completedEndingV46(content, done)).endings).toEqual([
+    'T01',
+  ]);
+});
+
+it('routes saved Star finales by unrest, low points, F/A/T and total CLEAR, and awards only finished performances', () => {
+  const cases = [
+    { PS: 0, UNREST: 91, F: 8, A: 0, T: 0, expected: 'MAIN_MENU' },
+    { PS: 44, UNREST: 91, F: 8, A: 0, T: 0, expected: 'S09' },
+    { PS: 44, UNREST: 90, F: 8, A: 0, T: 0, expected: 'S05' },
+    { PS: 44, UNREST: 90, F: 7, A: 0, T: 0, expected: 'S01' },
+    { PS: 45, UNREST: 90, F: 0, A: 0, T: 0, expected: 'S03' },
+    { PS: 45, UNREST: 90, F: 8, A: 0, T: 0, expected: 'S02' },
+    { PS: 45, UNREST: 90, F: 8, A: 1, T: 0, expected: 'S04' },
+    { PS: 45, UNREST: 90, F: 8, A: 1, T: 1, expected: 'S06' },
+    { PS: 46, UNREST: 90, F: 3, A: 1, T: 3, expected: 'S06' },
+    { PS: 46, UNREST: 90, F: 3, A: 2, T: 3, expected: 'S07' },
+    { PS: 300, UNREST: 90, F: 3, A: 1, T: 3, expected: 'S06' },
+    { PS: 300, UNREST: 91, F: 3, A: 2, T: 3, expected: 'S09' },
+    { PS: 100, UNREST: 50, F: 10, A: 7, T: 3, expected: 'S08' },
+    { PS: 99, UNREST: 50, F: 10, A: 7, T: 3, expected: 'S07' },
+    { PS: 100, UNREST: 51, F: 10, A: 7, T: 3, expected: 'S07' },
+    { PS: 100, UNREST: 50, F: 9, A: 7, T: 3, expected: 'S07' },
+    { PS: 100, UNREST: 50, F: 10, A: 6, T: 3, expected: 'S07' },
+    { PS: 100, UNREST: 50, F: 10, A: 7, T: 2, expected: 'S07' },
+    { PS: 100, UNREST: 50, F: 10, A: 7, T: 3, S: 2, expected: 'S07' },
+    { PS: 100, UNREST: 91, F: 10, A: 7, T: 3, expected: 'S09' },
+  ];
+  for (const { expected, PS, UNREST, F, A, T, S = 3 } of cases) {
+    const start = seed('STAR');
+    start.currentSceneId = 'EP11_STAR_ACT05_SC05';
+    start.contentVersion = '0.49.0-ep12-star.reader-v1';
+    Object.assign(start.campaign!, {
+      chapter: 'EP11',
+      act: 5,
+      politicalPoints: PS,
+      unrest: UNREST,
+    });
+    Object.assign(start.clear, { finley: F, alinda: A, tamara: T, shalia: S });
+    start.currentSegmentIndex = visibleSegments(story, start).length - 1;
+    expect(previewEndingV46('EP12', { route: 'STAR', PS, UNREST, A, F, T, S })).toBe(expected);
+    const saved = restoreSave(start, story).state;
+    const final = markRead(story, saved);
+    expect(completedEndingV46(story, final)).toBeUndefined();
+    if (expected === 'MAIN_MENU') {
+      expect(final.currentSceneId).toBe(GAME_OVER_SCENE);
+      expect(final.endingSnapshotV46).toBeUndefined();
+      continue;
+    }
+    expect(final.endingSnapshotV46).toMatchObject({ PS, UNREST, A, F, T, S });
+    const previousChapterSave = restoreSave(
+      { ...final, contentVersion: start.contentVersion },
+      story
+    ).state;
+    expect(previousChapterSave.endingSnapshotV46).toEqual(final.endingSnapshotV46);
+    let state = continueChapter(story, previousChapterSave);
+    expect(state.currentSceneId).toBe(`EP12_STAR_${expected}_ACT01_SC01`);
+    expect(state.campaign).toEqual({ ...final.campaign, chapter: 'EP12', act: 1 });
+    const assets = new Set<string>();
+    for (let i = 0; i < 180; i++) {
+      const scene = story.scenes[state.currentSceneId];
+      expect(scene.id).toContain(`EP12_STAR_${expected}_`);
+      expect(completedEndingV46(story, state)).toBeUndefined();
+      const cg = currentCg(story, state);
+      if (cg) assets.add(cg);
+      if (scene.sceneNumber === 2 && state.currentSegmentIndex === 1)
+        expect(restoreSave(state, story).state).toEqual(state);
+      if (
+        scene.kind === 'end' &&
+        state.currentSegmentIndex === visibleSegments(story, state).length - 1
+      )
+        break;
+      state = advance(story, state, true);
+    }
+    expect(assets.size).toBe(10);
+    expect(visibleSegments(story, state).at(-1)?.visual).toBe('BLACK');
+    const end = markRead(story, state);
+    expect(completedEndingV46(story, end)).toBe(expected);
+    expect(end.campaign).toEqual(state.campaign);
+    expect(end.flags).toEqual(final.flags);
+    expect(end.clear).toEqual(final.clear);
+    expect(restoreSave(end, story).state).toEqual(end);
+    const collection = mergeMeta(emptyMeta, end, undefined, completedEndingV46(story, end));
+    expect(mergeMeta(collection, end, undefined, expected).endings).toEqual([expected]);
+    expect(() =>
+      restoreSave({ ...end, currentSceneId: 'EP12_TOWER_T01_ACT01_SC01' }, story)
+    ).toThrow('終局快照');
+  }
+});
+
+it('uses S08 for an unentered Star finale and preserves a legacy S07 already in progress', () => {
+  const origin = seed('STAR');
+  origin.currentSceneId = 'EP11_STAR_ACT05_SC05';
+  origin.currentSegmentIndex = visibleSegments(story, origin).length - 1;
+  origin.clear = { alinda: 7, finley: 10, shalia: 3, tamara: 3 };
+  Object.assign(origin.campaign!, { chapter: 'EP11', act: 5, politicalPoints: 100, unrest: 50 });
+  const finale = markRead(story, origin);
+  finale.contentVersion = '0.50.0-ep12-star.reader-v1';
+  const source = restoreSave(finale, story).state;
+  expect(completionTarget(story, source)).toBe('EP12_STAR_S08_ACT01_SC01');
+  expect(source.endingSnapshotV46?.legacyStarS07).toBeUndefined();
+
+  const alreadyStarted = structuredClone(finale);
+  alreadyStarted.campaign!.chapter = 'EP12';
+  alreadyStarted.campaign!.act = 1;
+  alreadyStarted.currentSceneId = 'EP12_STAR_S07_ACT01_SC02';
+  alreadyStarted.currentSegmentIndex = 1;
+  const migrated = restoreSave(alreadyStarted, story);
+  expect(migrated.state.currentSceneId).toBe(alreadyStarted.currentSceneId);
+  expect(migrated.state.currentSegmentIndex).toBe(1);
+  expect(migrated.state.endingSnapshotV46?.legacyStarS07).toBe(true);
+  expect(migrated.notices.some((n) => n.includes('母獅的時代'))).toBe(true);
+  expect(restoreSave(migrated.state, story).state).toEqual(migrated.state);
+  expect(advance(story, migrated.state).currentSegmentIndex).toBe(2);
+  expect(completedEndingV46(story, migrated.state)).toBeUndefined();
+
+  const last = { ...migrated.state, currentSceneId: 'EP12_STAR_S07_ACT01_SC04' };
+  last.currentSegmentIndex = visibleSegments(story, last).length - 1;
+  const completed = markRead(story, last);
+  expect(completedEndingV46(story, completed)).toBe('S07');
+  expect(restoreSave(completed, story).state).toEqual(completed);
+  expect(() =>
+    restoreSave({ ...migrated.state, currentSceneId: 'EP12_STAR_S08_ACT01_SC01' }, story)
+  ).toThrow('終局快照');
 });
