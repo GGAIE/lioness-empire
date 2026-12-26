@@ -337,7 +337,7 @@ it('runs both ACT05 routes through the final CG and seals the formal chapter wit
     expect(end.endingSnapshotV46?.sourceSceneId).toBe(end.currentSceneId);
     expect(restoreSave(end, story).state.endingSnapshotV46).toEqual(end.endingSnapshotV46);
     expect(completionTarget(story, end)).toBe(
-      route === 'STAR' ? 'EP12_STAR_S06_ACT01_SC01' : undefined
+      route === 'STAR' ? 'EP12_STAR_S06_ACT01_SC01' : 'EP12_CHARIOT_C06_ACT01_SC01'
     );
     expect(completedEndingV46(story, end)).toBeUndefined();
   }

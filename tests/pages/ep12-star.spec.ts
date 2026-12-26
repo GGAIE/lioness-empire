@@ -52,7 +52,10 @@ test('a prior Star save enters S03 at the F/A/T tie and awards II after the fina
   await expect(cg).toHaveCount(0);
   await expect(ending).toContainText('II · 女祭司');
   await page.getByRole('button', { name: '返回主畫面 →', exact: true }).click();
-  await page.getByRole('button', { name: '結局', exact: true }).click();
+  await page
+    .getByRole('navigation', { name: '主選單' })
+    .getByRole('button', { name: '結局', exact: true })
+    .click();
   await expect(page.locator('[data-ending-id="S03"]')).toHaveAttribute('data-unlocked', 'true');
   await expect(page.locator('[data-ending-id="S02"]')).toHaveAttribute('data-unlocked', 'false');
   await expect(page.locator('[data-ending-id="S04"]')).toHaveAttribute('data-unlocked', 'false');
@@ -172,9 +175,13 @@ test('prior Star chapter-end saves open S05 through S09 with the matching cards 
     await expect(cg).toHaveCount(0);
     await expect(ending).toContainText(entry.card);
     await page.getByRole('button', { name: '返回主畫面 →', exact: true }).click();
+    await expect(page.getByRole('navigation', { name: '主選單' })).toBeVisible();
   }
 
-  await page.getByRole('button', { name: '結局', exact: true }).click();
+  await page
+    .getByRole('navigation', { name: '主選單' })
+    .getByRole('button', { name: '結局', exact: true })
+    .click();
   for (const { id } of cases)
     await expect(page.locator('[data-ending-id="' + id + '"]')).toHaveAttribute(
       'data-unlocked',

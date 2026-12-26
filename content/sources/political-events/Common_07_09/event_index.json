@@ -1,0 +1,116 @@
+[
+  {
+    "id": "RPE07",
+    "title": "城門外的人們",
+    "route": "Common",
+    "ep_min": 7,
+    "ep_max": 9,
+    "condition": "UR >= 30",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "建立臨時安置區",
+        "ps_delta": -10,
+        "ur_delta": -5,
+        "result": "安置官調用物資及空地，安排基本照護。",
+        "result_cg": "RPE07_CG07"
+      },
+      {
+        "id": "B",
+        "label": "限制難民進城",
+        "ps_delta": 0,
+        "ur_delta": 8,
+        "result": "城門外等候者增加，救濟負擔集中。",
+        "result_cg": "RPE07_CG08"
+      },
+      {
+        "id": "C",
+        "label": "協調周邊領地共同安置",
+        "ps_delta": -5,
+        "ur_delta": -2,
+        "result": "取得各地同意後分流，安置需要較長時間。",
+        "result_cg": "RPE07_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE08",
+    "title": "商會的善意",
+    "route": "Common",
+    "ep_min": 6,
+    "ep_max": 10,
+    "condition": "PS <= 45",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "接受全部條件",
+        "ps_delta": 20,
+        "ur_delta": 15,
+        "result": "商會取得優先承包，其他商戶提出抗議。",
+        "result_cg": "RPE08_CG07"
+      },
+      {
+        "id": "B",
+        "label": "限制承包範圍並接受資助",
+        "ps_delta": 8,
+        "ur_delta": 5,
+        "result": "限期換取部分資源，留下公開審核程序。",
+        "result_cg": "RPE08_CG08"
+      },
+      {
+        "id": "C",
+        "label": "拒絕商會的提議",
+        "ps_delta": 0,
+        "ur_delta": 0,
+        "result": "王室保留採購自由，仍須尋找其他資源。",
+        "result_cg": "RPE08_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE09",
+    "title": "沒有開門的市場",
+    "route": "Common",
+    "ep_min": 7,
+    "ep_max": 11,
+    "condition": "UR >= 60",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "與商會重新協商",
+        "ps_delta": -10,
+        "ur_delta": -15,
+        "result": "王室承擔部分運輸成本，商會同意復市。",
+        "result_cg": "RPE09_CG07"
+      },
+      {
+        "id": "B",
+        "label": "強制市場恢復營業",
+        "ps_delta": -5,
+        "ur_delta": 10,
+        "result": "衛隊護持部分攤位開門，信任惡化。",
+        "result_cg": "RPE09_CG08"
+      },
+      {
+        "id": "C",
+        "label": "等待商人自行妥協",
+        "ps_delta": 0,
+        "ur_delta": 15,
+        "result": "市場繼續停業，民生供應惡化。",
+        "result_cg": "RPE09_CG09"
+      }
+    ]
+  }
+]

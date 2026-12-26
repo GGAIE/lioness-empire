@@ -1,0 +1,116 @@
+[
+  {
+    "id": "RPE04",
+    "title": "不熄的魔法燈",
+    "route": "Common",
+    "ep_min": 5,
+    "ep_max": 9,
+    "condition": "PS >= 80",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "接受獨家經營",
+        "ps_delta": 15,
+        "ur_delta": 10,
+        "result": "商人支付資源並取得特許，偏遠街區收費爭議增多。",
+        "result_cg": "RPE04_CG07"
+      },
+      {
+        "id": "B",
+        "label": "公開招標並限制收費",
+        "ps_delta": 5,
+        "ur_delta": 2,
+        "result": "多方競標、學院制定標準，收益較低。",
+        "result_cg": "RPE04_CG08"
+      },
+      {
+        "id": "C",
+        "label": "拒絕民營化",
+        "ps_delta": 0,
+        "ur_delta": 0,
+        "result": "公共試點照舊，未獲額外資源。",
+        "result_cg": "RPE04_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE05",
+    "title": "王宮外的請願者",
+    "route": "Common",
+    "ep_min": 5,
+    "ep_max": 11,
+    "condition": "UR >= 40",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "親自接見代表並承諾改善",
+        "ps_delta": -8,
+        "ur_delta": -12,
+        "result": "官署承接可執行的救濟與稅務複查，王室負擔資源。",
+        "result_cg": "RPE05_CG07"
+      },
+      {
+        "id": "B",
+        "label": "派遣官員敷衍處理",
+        "ps_delta": 0,
+        "ur_delta": 8,
+        "result": "只收表單未指定承辦者，居民繼續等待。",
+        "result_cg": "RPE05_CG08"
+      },
+      {
+        "id": "C",
+        "label": "命令衛兵驅散",
+        "ps_delta": -5,
+        "ur_delta": 15,
+        "result": "衛隊恢復通行，卻加深居民不信任。",
+        "result_cg": "RPE05_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE06",
+    "title": "來路不明的王令",
+    "route": "Common",
+    "ep_min": 6,
+    "ep_max": 9,
+    "condition": "無數值門檻",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "公開澄清並追查責任",
+        "ps_delta": -3,
+        "ur_delta": -5,
+        "result": "官署撤銷錯令，核實已收款項，另案追查。",
+        "result_cg": "RPE06_CG07"
+      },
+      {
+        "id": "B",
+        "label": "承認命令以維護威信",
+        "ps_delta": 0,
+        "ur_delta": 12,
+        "result": "不實命令取得實際效力，納稅者抗議。",
+        "result_cg": "RPE06_CG08"
+      },
+      {
+        "id": "C",
+        "label": "私下撤銷命令",
+        "ps_delta": 0,
+        "ur_delta": 4,
+        "result": "停止繼續徵收，但受害居民不清楚申訴渠道。",
+        "result_cg": "RPE06_CG09"
+      }
+    ]
+  }
+]

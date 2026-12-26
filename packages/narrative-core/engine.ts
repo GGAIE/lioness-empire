@@ -15,6 +15,7 @@ import {
   interludeRoute,
   isResourceGameOver,
 } from './ending-v46';
+import { schedulePoliticalEvent } from './political-events';
 import { offerRandomAtTransition, settleRandomAct, expireRandomInvitations } from './random-acts';
 export const clone = <T>(value: T): T => structuredClone(value);
 export function valueAt(state: GameState, path: string): unknown {
@@ -215,6 +216,7 @@ export function finalizePointSettlement(
   n.campaign!.politicalPoints = 0;
   n.campaign!.sealed = true;
   n.flags[rule.flag] = true;
+  if (n.politicalEvents?.active) delete n.politicalEvents.active;
   n.currentSceneId = rule.scene;
   n.currentSegmentIndex = 0;
   return n;
@@ -360,11 +362,14 @@ export function advance(story: Story, state: GameState, offerRandom = false): Ga
   else if (nextSceneId(story, n)) {
     n.currentSceneId = nextSceneId(story, n)!;
     n.currentSegmentIndex = 0;
-    if (offerRandom && scene.chapter !== 'EP12') n = offerRandomAtTransition(story, n, scene.id);
+    if (offerRandom && scene.chapter === story.scenes[n.currentSceneId].chapter) {
+      n = offerRandomAtTransition(story, n, scene.id);
+      n = schedulePoliticalEvent(story, n);
+    }
   }
   return n;
 }
-export function choose(story: Story, state: GameState, id: string): GameState {
+export function choose(story: Story, state: GameState, id: string, offerRandom = false): GameState {
   if (state.campaign?.sealed || isResourceGameOver(story, state) || state.endingSnapshotV46)
     throw Error('這段歷史已經結束。');
   if (state.randomActs?.offered) throw Error('請先處理角色邀請。');
@@ -397,7 +402,9 @@ export function choose(story: Story, state: GameState, id: string): GameState {
   if (c.survivalEffects) n = applyEffects(settled, c.survivalEffects);
   n.currentSceneId = c.next;
   n.currentSegmentIndex = 0;
-  return n;
+  return offerRandom && scene.chapter === story.scenes[c.next].chapter
+    ? schedulePoliticalEvent(story, n)
+    : n;
 }
 export function chapterEntryAllowed(
   story: Story,
@@ -449,6 +456,8 @@ export function completionTarget(story: Story, state: GameState) {
 }
 export function positionAtScene(story: Story, state: GameState, id: string): GameState {
   if (isResourceGameOver(story, state) || state.endingSnapshotV46) return state;
+  if (state.politicalEvents?.active || story.scenes[id]?.politicalEventId)
+    throw Error('請由章末政務插槽接續。');
   if (story.scenes[id]?.chapter === 'EP12' && story.scenes[id]?.status !== 'DEMO_ONLY')
     throw Error('第十二章須由對應章末接續。');
   const target = story.scenes[id];
@@ -546,8 +555,10 @@ export function continueChapter(
       n.campaign.completedChapters.push(finished.id);
   }
   n = positionAtScene(story, n, target);
-  if (offerRandom && scene.completion?.scope === 'ACT')
+  if (offerRandom && scene.completion?.scope === 'ACT') {
     n = offerRandomAtTransition(story, n, scene.id);
+    n = schedulePoliticalEvent(story, n);
+  }
   return StateSchema.parse(n);
 }
 // Charge a new chapter once; return visits use its existing receipt.
@@ -557,6 +568,7 @@ export function enterPlayerChapter(story: Story, state: GameState, chapterId: st
   if (state.endingSnapshotV46) throw Error('EP11 終局已封存。');
   if (state.randomActs?.active || state.randomActs?.offered)
     throw Error('請先完成或延後目前的角色事件。');
+  if (state.politicalEvents?.active) throw Error('請先完成政務事件。');
   if (!state.campaign || state.campaign.mode !== 'PLAYER') {
     if ((story.plan?.chapters.find((c) => c.id === chapterId)?.order ?? 0) >= 2)
       throw Error('缺少可結算的玩家數值，請載入具有政治點數與動盪值的存檔。');

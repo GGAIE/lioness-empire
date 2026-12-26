@@ -1,0 +1,116 @@
+[
+  {
+    "id": "RPE11",
+    "title": "阿洛尼斯事件",
+    "route": "World",
+    "ep_min": 7,
+    "ep_max": 10,
+    "condition": "PS >= 60",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "召集雙方協商",
+        "ps_delta": -5,
+        "ur_delta": -5,
+        "result": "依可核驗契約分工，家族及學院各承擔一部分責任。",
+        "result_cg": "RPE11_CG07"
+      },
+      {
+        "id": "B",
+        "label": "支持阿洛尼斯家族",
+        "ps_delta": -10,
+        "ur_delta": 5,
+        "result": "家族保留部分權限，學院質疑制度公平。",
+        "result_cg": "RPE11_CG08"
+      },
+      {
+        "id": "C",
+        "label": "無視貴族抗議",
+        "ps_delta": 0,
+        "ur_delta": 15,
+        "result": "家族拒絕協調，地方官署執行受阻。",
+        "result_cg": "RPE11_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE12",
+    "title": "薔薇十字會邪教事件",
+    "route": "World",
+    "ep_min": 7,
+    "ep_max": 10,
+    "condition": "UR >= 30",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "調查並依法取締涉案活動",
+        "ps_delta": -8,
+        "ur_delta": -5,
+        "result": "地方官保全證據並依法處理已證實的違法活動。",
+        "result_cg": "RPE12_CG07"
+      },
+      {
+        "id": "B",
+        "label": "交由魔法學派自行處理",
+        "ps_delta": 0,
+        "ur_delta": 10,
+        "result": "處理權責不明，居民認為缺乏獨立監督。",
+        "result_cg": "RPE12_CG08"
+      },
+      {
+        "id": "C",
+        "label": "暫時不予理會",
+        "ps_delta": 0,
+        "ur_delta": 15,
+        "result": "受害申訴增加，團體活動擴大。",
+        "result_cg": "RPE12_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE13",
+    "title": "死靈之歌事件",
+    "route": "World",
+    "ep_min": 8,
+    "ep_max": 10,
+    "condition": "PS >= 80",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "暫停研究並進行審查",
+        "ps_delta": -10,
+        "ur_delta": -5,
+        "result": "學院封存研究環境並接受獨立審查。",
+        "result_cg": "RPE13_CG07"
+      },
+      {
+        "id": "B",
+        "label": "允許研究但加強監管",
+        "ps_delta": -5,
+        "ur_delta": 3,
+        "result": "限域研究繼續，安排監督，部分恐慌仍在。",
+        "result_cg": "RPE13_CG08"
+      },
+      {
+        "id": "C",
+        "label": "全面支持研究自由",
+        "ps_delta": 0,
+        "ur_delta": 20,
+        "result": "研究照舊、民眾質疑安全與責任。",
+        "result_cg": "RPE13_CG09"
+      }
+    ]
+  }
+]

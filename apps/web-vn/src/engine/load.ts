@@ -8,6 +8,7 @@ import {
   type Story,
 } from '../../../../packages/narrative-core/schema';
 import { validateStory } from '../../../../packages/narrative-core/validate';
+import { applyAlphaBalance } from '../../../../packages/narrative-core/alpha-balance';
 import { prepareReaderStory } from '../../../../packages/narrative-core/reader-text';
 export const assetUrl = (path: string) => {
   const published =
@@ -36,6 +37,7 @@ export async function loadStory(): Promise<Story> {
       scenes[s.id] = s;
     }
   }
+  applyAlphaBalance(scenes);
   const story = {
     plan: manifest.planningFile
       ? CampaignPlanSchema.parse(await json(manifest.planningFile))

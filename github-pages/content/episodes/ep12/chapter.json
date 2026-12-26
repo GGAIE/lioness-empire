@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "EP12",
   "status": "DRAFT",
-  "version": "1.3.0",
-  "source": "第十二章高塔線五個尾聲及星星線九個尾聲。",
+  "version": "1.5.0",
+  "source": "第十二章高塔線五個尾聲、星星線九個尾聲及戰車線八個尾聲。",
   "scenes": [
     {
       "id": "EP12_TOWER_T01_ACT01_SC01",
@@ -12960,6 +12960,2481 @@
       ],
       "choices": [],
       "cg": "EP12_STAR_S09_CG09",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C01_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "艱難的帳目",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "登基後，改革所需的資源始終不足。各地提出的需求愈來愈多，王室能承擔的卻愈來愈少。",
+          "cg": "EP12_CHARIOT_C01_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "原本只想暫時集中資源的安排，逐漸成為維持秩序的常態。",
+          "cg": "EP12_CHARIOT_C01_CG02"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C01_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C01_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C01_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "地方負擔",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方必須服從新的安排，無法推動原先想做的事。人們的耐心逐漸耗盡。",
+          "cg": "EP12_CHARIOT_C01_CG03"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "曾經令人期待的公共工程仍在運作，但越來越多居民只能等待下一次供應。",
+          "cg": "EP12_CHARIOT_C01_CG04"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "原本希望讓治理更有效率的技術，如今也被用來應付越來越嚴格的中央要求。",
+          "cg": "EP12_CHARIOT_C01_CG05"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C01_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C01_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C01_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "堆積的陳情",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果連這些事情都做不到，我們當時到底在改什麼？」",
+          "cg": "EP12_CHARIOT_C01_CG06"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "不滿不再只是零星的陳情，街上開始出現要求改變的聲音。",
+          "cg": "EP12_CHARIOT_C01_CG07"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "王都的秩序受到威脅。官員等待女王決定下一步。",
+          "cg": "EP12_CHARIOT_C01_CG08"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C01_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C01_CG06",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C01_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "窗外",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅望著窗外。她當初想要改變的制度，竟然成為自己最後能依靠的東西。",
+          "cg": "EP12_CHARIOT_C01_CG09"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "外面的聲音越來越大。她沒有立刻簽字。歷史在此停下，留下尚未得到答案的明天。",
+          "cg": "EP12_CHARIOT_C01_CG10"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C01_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C02_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "請求變成通知",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "各地領主逐步掌握自身榮譽、財政及行政。原本需要中央協調的事情，如今多半只送來一封通知。",
+          "cg": "EP12_CHARIOT_C02_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方開始按自身條件維持公共服務。",
+          "cg": "EP12_CHARIOT_C02_CG02"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C02_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C02_CG01",
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C02_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "學派往來",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "魔法技術並沒有因此停止流通。領主開始自行向學派尋求合作。",
+          "cg": "EP12_CHARIOT_C02_CG03"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我可以替大家協調，但總得知道誰願意承擔吧。」",
+          "cg": "EP12_CHARIOT_C02_CG04"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "各方願意承認女王的名義，卻不再讓中央決定他們的權力。",
+          "cg": "EP12_CHARIOT_C02_CG05"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C02_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C02_CG03",
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C02_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "各自印信",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "領地的行政網絡逐漸分離。王室很難再建立全境一致的制度。",
+          "cg": "EP12_CHARIOT_C02_CG06"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "有些地方繁榮，有些困難。這些發展不再需要得到中央的同意。",
+          "cg": "EP12_CHARIOT_C02_CG07"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她原想讓整個王國共同進步，最後只能影響自己直接管理的部分。",
+          "cg": "EP12_CHARIOT_C02_CG08"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C02_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C02_CG06",
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C02_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "碎裂的秩序",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "安度因成為一個諸侯彼此協商的世界。",
+          "cg": "EP12_CHARIOT_C02_CG09"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她仍然坐在最高的位置。只是那些真正的決定，早在各地做完了。",
+          "cg": "EP12_CHARIOT_C02_CG10"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C02_CG09",
+      "bgm": "BGM_SIGIL",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C03_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "日程表",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "登基數月後，奧莉薇雅的行程日益繁忙。事情看似變多，真正由她決定的卻越來越少。",
+          "cg": "EP12_CHARIOT_C03_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "預算、人事及政策逐步由王都權臣控制的議會決定。",
+          "cg": "EP12_CHARIOT_C03_CG02"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C03_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C03_CG01",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C03_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "外交接見",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "EP12_CHARIOT_CLERK"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "對外，她仍是國家的代表。使節也依然以最高的禮節接待她。",
+          "cg": "EP12_CHARIOT_C03_CG03"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她沒有失去財富與聲望。相反地，王室典禮比過去更為隆重。",
+          "cg": "EP12_CHARIOT_C03_CG04"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這份文件已經決定好了？」",
+          "cg": "EP12_CHARIOT_C03_CG05"
+        },
+        {
+          "id": "L004",
+          "speaker": "EP12_CHARIOT_CLERK",
+          "speakerLabel": "文官",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「是的，陛下。只差您的簽名。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C03_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C03_CG03",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C03_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "被拒的更動",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她偶爾提出不同意見，卻被提醒議會早已完成討論。",
+          "cg": "EP12_CHARIOT_C03_CG06"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她仍擁有令人羨慕的生活，只是這並非她當初想得到的權力。",
+          "cg": "EP12_CHARIOT_C03_CG07"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "安度因在議會手中繼續運作。沒有人需要為女王的缺席停下會議。",
+          "cg": "EP12_CHARIOT_C03_CG08"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C03_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C03_CG06",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C03_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "典禮散場",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "人們喜歡這位風光的女王。至於國家的政策，他們知道應該向議會尋求答案。",
+          "cg": "EP12_CHARIOT_C03_CG09"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她的王冠從未被奪走。但她用來治理國家的權力，已不再屬於她。",
+          "cg": "EP12_CHARIOT_C03_CG10"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C03_CG09",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C04_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "學派的席位",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅已經登基。往後的日子，魔法學派卻逐步成為議會中最有力量的群體。",
+          "cg": "EP12_CHARIOT_C04_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她原本仰賴的協調機制未能建立。王室愈來愈難約束學派自身的政治利益。",
+          "cg": "EP12_CHARIOT_C04_CG02"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C04_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C04_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C04_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "治理轉移",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "學派取得技術與行政決策權，其意見逐漸成為議會的正式安排。",
+          "cg": "EP12_CHARIOT_C04_CG03"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「你們是否還記得，我們當初約定的是共同治理？」",
+          "cg": "EP12_CHARIOT_C04_CG04"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "對方不否定她過往的貢獻，卻開始質疑王室是否仍有必要參與每一項政治決策。",
+          "cg": "EP12_CHARIOT_C04_CG05"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C04_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C04_CG03",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C04_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "正式決議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "最終，由魔法學派主導的議會通過廢黜奧莉薇雅的決議。",
+          "cg": "EP12_CHARIOT_C04_CG06"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅沒有再得到一次可以辯論的機會。那份文件不是請她簽署，而是通知她結果。",
+          "cg": "EP12_CHARIOT_C04_CG07"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她帶走自己的研究資料與私人用品。公務文書被留下。",
+          "cg": "EP12_CHARIOT_C04_CG08"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C04_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C04_CG06",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C04_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "掌權之處",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "國家的運作沒有因她被廢而停止。至於王室制度此後如何變化，仍未可知。",
+          "cg": "EP12_CHARIOT_C04_CG09"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她曾以為自己能依靠知識改變國家。最後，掌握知識的人決定不再需要她當女王。",
+          "cg": "EP12_CHARIOT_C04_CG10"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C04_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C05_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "緊急通知",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "EP12_CHARIOT_CLERK",
+        "TAMARA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "登基以後，王國的改革經常卡在資源分配上。這天，奧莉薇雅收到一份急件：數個學派正準備聯合向王室施壓，要求重新分配地脈與公共工程的資源，甚至打算要求王室交出相關行政權限。",
+          "cg": "EP12_CHARIOT_C05_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "EP12_CHARIOT_CLERK",
+          "speakerLabel": "文官",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「據說他們今天就會提出共同要求。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「真好。早上才剛泡好茶，下午就要交出半個政府。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她立即請塔瑪拉與艾琳達前來商量；至於芬利，只留下一句正在核對研究資料。",
+          "cg": "EP12_CHARIOT_C05_CG02"
+        },
+        {
+          "id": "L005",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「他們要求的可不只是多拿幾枚晶體。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「倘若王室不能維持地方的基本供應，領主也會有意見。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅將茶杯放下。"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好，那我們就從最糟的情況開始談。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C05_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C05_CG01",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C05_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "準備應對",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達將幾封地方來信攤在桌上。各地的工程需要穩定的技術與資源，若再削減供應，本來尚願意合作的人也可能選擇退出。",
+          "cg": "EP12_CHARIOT_C05_CG03"
+        },
+        {
+          "id": "L002",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「讓出行政權並不能保證地方得到更多東西。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以我們得先想辦法讓他們知道，我不是那袋唯一可以分的錢。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果他們真的抱成一團，你準備答應多少？」",
+          "cg": "EP12_CHARIOT_C05_CG04"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「財政可以談，技術合作也可以談。但是把整套行政交出去，那我不如直接請他們替我安排退休生活。」"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她說得輕鬆，卻沒有立刻拿起筆。"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "正在眾人討論是否先召見學派代表時，芬利終於推門進來。",
+          "cg": "EP12_CHARIOT_C05_CG05"
+        },
+        {
+          "id": "L008",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「原來你們都在這裡。」"
+        },
+        {
+          "id": "L009",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「非常好，現在人到齊了。我們還有多久可以處理這件事？」"
+        },
+        {
+          "id": "L010",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利看了看桌上的急件。"
+        },
+        {
+          "id": "L011",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不用處理了。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C05_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C05_CG03",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C05_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "已經解決了",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY",
+        "TAMARA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「什麼叫不用處理？」",
+          "cg": "EP12_CHARIOT_C05_CG06"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我昨天就處理好了。你們收到的，是他們還沒改口之前的消息。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「昨天？」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利點頭。"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「他們已經同意撤回共同要求。」"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "議事廳安靜了好一會兒。"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……請你從頭開始說。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "原來，芬利早已完成足以改善眼前短缺的地脈供應試驗。學派之間原本為了爭奪有限資源才走到一起；當她逐一拿出試驗成果、可核實的分配方案及合作條件，幾方發現繼續施壓反而可能拖延各自的研究。於是共同要求失去了支持，原本的聯盟也自行散去。",
+          "cg": "EP12_CHARIOT_C05_CG07"
+        },
+        {
+          "id": "L009",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「地方的供應可以照新的安排開始，學派也各自確認了合作。不是所有麻煩都消失了，只是今天不會有人來逼你交出權力。」",
+          "cg": "EP12_CHARIOT_C05_CG08"
+        },
+        {
+          "id": "L010",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "艾琳達查看回函。"
+        },
+        {
+          "id": "L011",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「至少地方不需要為這件事再等一輪。」"
+        },
+        {
+          "id": "L012",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那我們為什麼還開著這個會？」"
+        },
+        {
+          "id": "L013",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅抬頭看向芬利。"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C05_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C05_CG06",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C05_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "白開的會議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「你為什麼不早一點告訴我？」",
+          "cg": "EP12_CHARIOT_C05_CG09"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我以為回函已經送到了。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我是女王，不是能看見未來的魔法裝置。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那下次我親自送。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不，下一次你最好連需要我開的會也一併處理掉。」"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅宣布散會，又端起早上那杯已經涼了的茶。王國還有許多問題，改革也不會因此一帆風順；然而那場可能斷送她統治的危機，在真正來臨以前就被化解了。",
+          "cg": "EP12_CHARIOT_C05_CG10"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「陛下，茶涼了。」"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我知道。這是今天唯一沒有被你提前處理的事情。」"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C05_CG09",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C06_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "繁榮中的王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "登基一段時間後，安度因的魔法產業逐漸發展起來。商人與研究者帶著新的商品和計畫往來王都，各地也陸續提出合作要求。仍有許多地方未能分享同樣的成果，但至少王國已經踏出了向前走的一步。",
+          "cg": "EP12_CHARIOT_C06_CG01"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看來今年的計畫還是做不完。」",
+          "cg": "EP12_CHARIOT_C06_CG02"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「你去年也是這麼說的。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「去年我可沒有這麼多需要修的設備。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她們正準備安排下一批工程，門外便傳來急促的腳步聲。"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C06_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C06_CG01",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C06_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "突如其來的集會",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "文官送來一項出乎意料的消息：另一個魔法集會正召集其支持者，準備發動名為「玫瑰與十字」的集會。對方已把安度因王國的魔法學派視作必須對抗的力量。",
+          "cg": "EP12_CHARIOT_C06_CG03"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「等等，我們不是正在談取水設備嗎？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「按照目前能確認的消息，他們打算聯合對王國學派不滿的力量。至於下一步會採取何種手段，還不能確定。」",
+          "cg": "EP12_CHARIOT_C06_CG04"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「也就是說，事情還沒開始，但他們已經決定我們是對手了。」"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「至少這封消息是這麼說的。」"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅請現有的盟友與同僚一同到議事廳。從王室、地方到學院，所有仍在為王國工作的力量，都必須知道這項消息。",
+          "cg": "EP12_CHARIOT_C06_CG05"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「各位，看來我們的待辦事項又多了一件。這次不是某座設施出了故障，而是有人準備對抗我們的魔法學派。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C06_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C06_CG03",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C06_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "再次商議",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA",
+        "SHALIA",
+        "TAMARA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「首先得確認各地的情況。學派之間的爭執不能讓居民失去已經取得的服務。」",
+          "cg": "EP12_CHARIOT_C06_CG06"
+        },
+        {
+          "id": "L002",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「也不能還沒弄清楚對方想做什麼，就讓所有人以為明天要開戰。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「同意。我們先把自己應該維持的事情安排好。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不要讓他們的一次集會，就把已經談好的合作全都打亂。」",
+          "cg": "EP12_CHARIOT_C06_CG07"
+        },
+        {
+          "id": "L005",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「學院需要繼續研究，也需要掌握對方究竟宣稱了什麼。」"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就把消息弄清楚，讓我們的人繼續工作。若他們真的要來對抗安度因，我們也不能毫無準備。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅望向眾人。",
+          "cg": "EP12_CHARIOT_C06_CG08"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們共同建立的東西，不會因為另一群人開了一場集會就交出去。這件事由我們一起面對，不把責任丟給任何一方。」"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "眾人陸續表示會承擔自己的工作。至於玫瑰與十字究竟會帶來什麼，誰也還沒有答案。"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C06_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C06_CG06",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C06_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "同志仍須努力",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "SHALIA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "議事結束，眾人走出議事廳。",
+          "cg": "EP12_CHARIOT_C06_CG09"
+        },
+        {
+          "id": "L002",
+          "speaker": "SHALIA",
+          "speakerLabel": "莎莉雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以，這下誰還有時間休息？」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們原本就有嗎？」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "塔瑪拉嘆了一口氣，艾琳達認真地看向奧莉薇雅。奧莉薇雅笑了笑。"
+        },
+        {
+          "id": "L005",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「好吧，至少這一次，我們知道該和誰一起工作。」"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "王國已有了值得守護的成果，卻遠未到可以高枕無憂的時候。新的挑戰正在遠方形成。奧莉薇雅轉身面向同行的人。",
+          "cg": "EP12_CHARIOT_C06_CG10"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「各位，事情還沒有結束。同志仍須努力。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她準備帶領眾人迎接玫瑰與十字帶來的挑戰。至於結果如何，那已是另一段尚未寫下的故事。"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C06_CG09",
+      "bgm": "BGM_DANCE",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C07_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "共享魔法的日常",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "歲月流逝，安度因成為一個愈加繁榮的王國。昔日還需要一件件向王室請願的魔法工程，逐漸成為人們生活中理所當然的一部分。居民使用設施、商人往來各地，研究成果不再只留在學院深處。",
+          "cg": "EP12_CHARIOT_C07_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "取水站的承辦人熟悉供應及維護規程，設備出了問題也有備援，不必等候女王親自批示。地方逐漸取得自己的技術能力，能在共同制度下決定合乎自身需要的工程。王都的繁榮不再只能依靠王都本身。",
+          "cg": "EP12_CHARIOT_C07_CG02"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C07_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C07_CG01",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C07_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "遠方的來意",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "EP12_CHARIOT_ENVOY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地脈與魔法技術的共享，給周邊地區帶來了更多合作機會。鄰近的小國發現，單靠自身的資源往往難以建立同樣的公共服務，而與安度因合作卻能獲得穩定的技術支援。往來愈多，一些代表也開始提出超越普通通商的構想。",
+          "cg": "EP12_CHARIOT_C07_CG03"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "某日，幾位來自周邊小國的代表抵達王都。",
+          "cg": "EP12_CHARIOT_C07_CG04"
+        },
+        {
+          "id": "L003",
+          "speaker": "EP12_CHARIOT_ENVOY",
+          "speakerLabel": "使節",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們希望不只是購買魔法設備，而是能與貴國長期分享地脈資源、技術與公共服務。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那麼各位想談的，恐怕已經不是一份普通的貿易契約了。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "代表們提出，願意以自治區等形式加入安度因，但希望保留各自的地方行政與既有生活方式。奧莉薇雅聽完，開口回答。",
+          "cg": "EP12_CHARIOT_C07_CG05"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們要的是可以共同運作的王國，不是把所有地方變成王都的複製品。自治的範圍與共享的義務，都應當事先談清楚。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C07_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C07_CG03",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C07_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "加入王國",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "接下來，各方就地方自治、共同責任、地脈與魔法資源的分配進行協商。艾琳達關心地方的實際承擔，莎莉雅提醒不能忽略居民的想法，塔瑪拉與芬利則把行政和技術安排逐一核對。彼此商定的條件，是為了讓各地能夠長久合作，而不是迫使任何一方交出全部權限。",
+          "cg": "EP12_CHARIOT_C07_CG06"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "最終，部分小國與王國達成正式協議，依各自條件成為安度因新的自治區域。它們可以分享地脈、魔法技術及既有公共服務，並履行共同商定的責任。這些土地並非經由征服而來；它們的加入，出自對共同未來的選擇。",
+          "cg": "EP12_CHARIOT_C07_CG07"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "加入之後，技師與地方承辦者開始落實共享計畫。原有的生活並未被抹去；新的資源與合作方式逐步融入各地。許多曾被距離和資源限制的計畫，如今終於得以實現。安度因的疆域與實力，也因此繼續成長。",
+          "cg": "EP12_CHARIOT_C07_CG08"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C07_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C07_CG06",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C07_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "愈加廣大的世界",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "東北塔的地圖也重新整理過了。",
+          "cg": "EP12_CHARIOT_C07_CG09"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「陛下，這次恐怕得請製圖工匠換一張更大的羊皮紙。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就換吧。至少不是因為我們又得標哪裡打起來了。」"
+        },
+        {
+          "id": "L004",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她與同僚們望著新增的區域，清楚知道每一個標記背後都代表著新的責任。"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "昔日，奧莉薇雅與芬利只是研究如何讓魔法成為更多人能使用的力量。如今，這個想法讓安度因更加強盛，甚至讓原本在王國疆界之外的人願意共同生活於新的制度之下。奧莉薇雅望著繁榮的城市。",
+          "cg": "EP12_CHARIOT_C07_CG10"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「看來我們當初談的世界，比我想像的還要大。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「那就繼續研究吧。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "世界理論，終於成為一個真實的世界。"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C07_CG09",
+      "bgm": "BGM_MOTIF",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C08_ACT01_SC01",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 1,
+      "title": "莊園的早晨",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "陽光從窗簾的縫隙照進來。奧莉薇雅睜開眼睛，望了一會兒陌生而熟悉的天花板。沒有文官站在門外等候，也沒有必須立刻批示的文件。來到赫碧家族的莊園已有一段時間，她仍偶爾忘記自己早已不是王都的女王。",
+          "cg": "EP12_CHARIOT_C08_CG01"
+        },
+        {
+          "id": "L002",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她梳洗完畢，慢慢走出房間。從前，她醒來後的第一件事是詢問今天的議程；現在，她只需要考慮早餐要吃什麼。這個變化直到今天仍然有些不真實。她循著庭園傳來的談話聲走去。",
+          "cg": "EP12_CHARIOT_C08_CG02"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C08_ACT01_SC02",
+      "cg": "EP12_CHARIOT_C08_CG01",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C08_ACT01_SC02",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 2,
+      "title": "三人茶會",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「早安。茶已經泡好了。」",
+          "cg": "EP12_CHARIOT_C08_CG03"
+        },
+        {
+          "id": "L002",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們在討論你今天還會不會下意識問行程。」"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅坐下。"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我才沒有……今天的行程是什麼？」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "兩人看著她，她自己先笑了起來。赫碧將茶杯推到她面前。"
+        },
+        {
+          "id": "L006",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「喝茶。」"
+        },
+        {
+          "id": "L007",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "茶喝了半杯，奧莉薇雅突然開口。",
+          "cg": "EP12_CHARIOT_C08_CG04"
+        },
+        {
+          "id": "L008",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有時候我還會夢見那天的議事廳。」"
+        },
+        {
+          "id": "L009",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧放下茶壺。"
+        },
+        {
+          "id": "L010",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「王都最後的那段時間？」"
+        },
+        {
+          "id": "L011",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她點點頭。"
+        },
+        {
+          "id": "L012",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「如果你願意講，我們就在這裡。反正今天沒有人催你召開會議。」"
+        },
+        {
+          "id": "L013",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "那段日子，累積的動亂終於失控。人們不再接受王室的命令，原有的政治秩序接連崩潰。當文官告訴奧莉薇雅，王室的統治已經被推翻時，她還在看一份尚未完成的公共工程計畫。",
+          "cg": "EP12_CHARIOT_C08_CG05"
+        },
+        {
+          "id": "L014",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「當時我還以為至少能把最後一件公事辦完。結果連文件都沒有地方送了。」"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C08_ACT01_SC03",
+      "cg": "EP12_CHARIOT_C08_CG03",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C08_ACT01_SC03",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 3,
+      "title": "曾經的王都",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "王位已經保不住，她最終只能離開王都。沒有王室儀仗，也沒有一支軍隊等待她指揮。她帶著少量私人用品，尋找還能容身的地方。",
+          "cg": "EP12_CHARIOT_C08_CG06"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「以前出門還要先安排一堆人。那次倒是簡單，連歡送的人也省了。」"
+        },
+        {
+          "id": "L003",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她向赫碧家族求助，原本沒有把握會得到怎樣的答覆。收到回信時，才知道自己至少有一處地方可以安頓。",
+          "cg": "EP12_CHARIOT_C08_CG07"
+        },
+        {
+          "id": "L004",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們當時想的是，先讓妳有地方住再說。至於王國那邊的事情，總不能指望一封信解決。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧在莊園迎接她，沒有召集什麼盛大的儀式，只安排了能休息的房間。",
+          "cg": "EP12_CHARIOT_C08_CG08"
+        },
+        {
+          "id": "L006",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我當時還想盡量保持一點體面。結果妳第一句話是叫我先去睡覺。」"
+        },
+        {
+          "id": "L007",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「因為妳看起來好幾天沒好好睡了。」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她如今談起這件事，已能露出一點笑容。"
+        }
+      ],
+      "choices": [],
+      "next": "EP12_CHARIOT_C08_ACT01_SC04",
+      "cg": "EP12_CHARIOT_C08_CG06",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 650
+      }
+    },
+    {
+      "id": "EP12_CHARIOT_C08_ACT01_SC04",
+      "chapter": "EP12",
+      "act": "ACT01",
+      "sceneNumber": 4,
+      "title": "還有一杯茶",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "HEBE",
+        "FINLEY"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "entryTarot": "CHARIOT",
+      "source": "sources/ep12/chariot/c05-c08/01_FULL_SCRIPT_ZH.md",
+      "version": "1.0.0",
+      "planNodeId": "EP12_ACT01",
+      "knowledge": {
+        "knows": [
+          "本尾聲的已發生前情。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L001",
+          "speaker": "HEBE",
+          "speakerLabel": "赫碧",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「所以，妳接下來有什麼打算？」",
+          "cg": "EP12_CHARIOT_C08_CG09"
+        },
+        {
+          "id": "L002",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「不知道。我以前倒是有一整套王國的發展計畫。」"
+        },
+        {
+          "id": "L003",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「現在可以先從明天的早餐計畫開始。」"
+        },
+        {
+          "id": "L004",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「非常具有遠見的建議。」"
+        },
+        {
+          "id": "L005",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "她沒有提起復國，也沒有要求任何人替她尋找重返王都的辦法。"
+        },
+        {
+          "id": "L006",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅望向陽光下的庭園。她確實失去了一個王國，也不再能決定它往後的命運。但此刻，她並不需要為明天是否有容身之處擔憂。",
+          "cg": "EP12_CHARIOT_C08_CG10"
+        },
+        {
+          "id": "L007",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「……赫碧，還有茶嗎？」"
+        },
+        {
+          "id": "L008",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "赫碧笑著拿起茶壺。"
+        },
+        {
+          "id": "L009",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這個問題就不用開會了。」"
+        },
+        {
+          "id": "L010",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "三人又聊了下去。那個早晨，她終於只是一位坐在茶桌前的客人。"
+        }
+      ],
+      "choices": [],
+      "cg": "EP12_CHARIOT_C08_CG09",
       "bgm": "BGM_UNCLAIMED",
       "presentation": {
         "fit": "contain",

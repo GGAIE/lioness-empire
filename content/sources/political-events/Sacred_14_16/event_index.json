@@ -1,0 +1,116 @@
+[
+  {
+    "id": "RPE14",
+    "title": "鳳凰事件",
+    "route": "Sacred",
+    "ep_min": 7,
+    "ep_max": 10,
+    "condition": "PS >= 60",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "組織聯合調查",
+        "ps_delta": -5,
+        "ur_delta": -5,
+        "result": "教會與學院共同勘查，公開已知事實，不先定神蹟。",
+        "result_cg": "RPE14_CG07"
+      },
+      {
+        "id": "B",
+        "label": "承認其為神蹟",
+        "ps_delta": 0,
+        "ur_delta": 8,
+        "result": "教會獲王室背書，異議者對判定程序不滿。",
+        "result_cg": "RPE14_CG08"
+      },
+      {
+        "id": "C",
+        "label": "公開否定神蹟",
+        "ps_delta": -10,
+        "ur_delta": 10,
+        "result": "地方信眾不接受武斷結論，王室耗費資源調停。",
+        "result_cg": "RPE14_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE15",
+    "title": "密爾根軍報",
+    "route": "Sacred",
+    "ep_min": 7,
+    "ep_max": 10,
+    "condition": "無數值門檻",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "批准補員與物資申請",
+        "ps_delta": -10,
+        "ur_delta": -5,
+        "result": "軍務官依核准清單補足資源，維持訓練及照護。",
+        "result_cg": "RPE15_CG07"
+      },
+      {
+        "id": "B",
+        "label": "要求地方自行籌措",
+        "ps_delta": 0,
+        "ur_delta": 10,
+        "result": "地方承擔額外負擔，補員延宕。",
+        "result_cg": "RPE15_CG08"
+      },
+      {
+        "id": "C",
+        "label": "暫緩處理軍報",
+        "ps_delta": 0,
+        "ur_delta": 15,
+        "result": "軍務請求積壓，訓練及補給缺口持續。",
+        "result_cg": "RPE15_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE16",
+    "title": "教會反叛者事件",
+    "route": "Sacred",
+    "ep_min": 8,
+    "ep_max": 10,
+    "condition": "UR >= 45",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "由王室主持調解",
+        "ps_delta": -10,
+        "ur_delta": -8,
+        "result": "雙方協議地方救濟權責及申訴渠道，王室負擔協調成本。",
+        "result_cg": "RPE16_CG07"
+      },
+      {
+        "id": "B",
+        "label": "支持聖光會取締反叛者",
+        "ps_delta": 0,
+        "ur_delta": 15,
+        "result": "高層取得支持，但未解決爭議，地方信眾不滿。",
+        "result_cg": "RPE16_CG08"
+      },
+      {
+        "id": "C",
+        "label": "支持反叛神職人員",
+        "ps_delta": -15,
+        "ur_delta": 5,
+        "result": "地方派取得王室支持，與高層關係緊張。",
+        "result_cg": "RPE16_CG09"
+      }
+    ]
+  }
+]

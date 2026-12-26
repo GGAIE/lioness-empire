@@ -166,7 +166,7 @@ export function Library({
             <option value="ALL">全部章節</option>
             {chapters.map((ch) => (
               <option key={ch.id} value={ch.id}>
-                {ch.interludeAfter || ch.id === 'PROLOGUE'
+                {ch.interludeAfter || ch.id === 'PROLOGUE' || ch.id === 'POLITICAL_EVENTS'
                   ? ch.title
                   : `${ch.id} · ${ch.title}${ch.subtitle ? ` · ${ch.subtitle}` : ''}`}
               </option>
@@ -187,14 +187,16 @@ export function Library({
             <option value="ALL">全部幕</option>
             {acts.map((id) => (
               <option key={id} value={id}>
-                {galleryActTitle(
-                  chapter,
-                  id,
-                  route,
-                  Object.values(story.scenes).some(
-                    (s) => s.chapter === chapter && s.act === id && s.interlude
-                  )
-                )}
+                {chapter === 'POLITICAL_EVENTS'
+                  ? (story.manifest.politicalEvents?.find((event) => event.id === id)?.title ?? id)
+                  : galleryActTitle(
+                      chapter,
+                      id,
+                      route,
+                      Object.values(story.scenes).some(
+                        (s) => s.chapter === chapter && s.act === id && s.interlude
+                      )
+                    )}
               </option>
             ))}
           </select>

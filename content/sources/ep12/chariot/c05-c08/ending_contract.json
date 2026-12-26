@@ -1,0 +1,176 @@
+{
+  "schema_version": "EP12.1.0",
+  "status": "narrative_revision_only_draft_author_review_required",
+  "fields_logical_not_engine_keys": true,
+  "game_over": {
+    "PS_le": 0,
+    "result": "MAIN_MENU",
+    "collectible": false,
+    "preserve_existing_engine_timing": true
+  },
+  "route_lock": {
+    "interlude_force_tower": "S_at_interlude==0 OR send_shalia==false",
+    "preserve_origin": true
+  },
+  "world": {
+    "contest_result_flag": null,
+    "reference_ps_not_gate": 250,
+    "ep10_restore_existing_values": true
+  },
+  "political": {
+    "required_nonzero": [
+      "A",
+      "T",
+      "F"
+    ],
+    "combined_clear": [
+      "A",
+      "S",
+      "T",
+      "F"
+    ],
+    "low_band": "0<PS<45",
+    "finley_reverse": "F>7",
+    "good": "PS>45 AND A+S+T+F>10 AND A,T,F>0",
+    "normal": "PS>=45 AND not GOOD AND A,T,F>0",
+    "unrest": {
+      "operator": ">",
+      "threshold": 90,
+      "snapshot": "EP11_FINAL",
+      "precedence": "proposed after terminal before zeros/canon/PS; author approval required"
+    },
+    "multi_zero": {
+      "result": "BAD_UNRESOLVED",
+      "priority": null
+    },
+    "canon": {
+      "id": "S08",
+      "route": "STAR",
+      "requirements": null,
+      "priority": null,
+      "status": "TBD_DO_NOT_GUESS"
+    }
+  },
+  "tower": {
+    "resolve_only_completed_ep11_branch": true,
+    "OTTERDAM": {
+      "SACRED": "T02",
+      "WORLD": "T03"
+    },
+    "KABAGANGDE": "T05",
+    "KALADIN_DROG": "T04",
+    "FEIERSTONE": "T01",
+    "old_ep10_early_cards": "migrate actual EP11 paths; verify repository"
+  },
+  "writes": {
+    "choices": [],
+    "ps_delta": 0,
+    "clear_delta": {
+      "A": 0,
+      "S": 0,
+      "T": 0,
+      "F": 0
+    },
+    "unrest_delta": 0,
+    "unlock": "only on complete epilogue existing collection idempotently",
+    "no_new_gameplay_flags": true
+  },
+  "route_scope": "CHARIOT",
+  "endings": [
+    {
+      "ending_id": "C05",
+      "route": "CHARIOT",
+      "title_zh": "地脈之恩",
+      "quality": "SPECIAL_NORMAL",
+      "arcana_number": 1,
+      "arcana_roman": "I",
+      "arcana_name_zh": "魔術師",
+      "arcana_name_en": "The Magician",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; 0<PS<45; F>7",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "芬利提前逆轉政治危機",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_CHARIOT_C05_ACT01_SC01",
+      "final_scene": "EP12_CHARIOT_C05_ACT01_SC04",
+      "final_cg": "EP12_CHARIOT_C05_CG10"
+    },
+    {
+      "ending_id": "C06",
+      "route": "CHARIOT",
+      "title_zh": "黃金與魔法",
+      "quality": "NORMAL",
+      "arcana_number": 3,
+      "arcana_roman": "III",
+      "arcana_name_zh": "女皇",
+      "arcana_name_en": "The Empress",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; PS>=45; not GOOD",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "玫瑰與十字的新挑戰",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_CHARIOT_C06_ACT01_SC01",
+      "final_scene": "EP12_CHARIOT_C06_ACT01_SC04",
+      "final_cg": "EP12_CHARIOT_C06_CG10"
+    },
+    {
+      "ending_id": "C07",
+      "route": "CHARIOT",
+      "title_zh": "世界理論",
+      "quality": "GOOD",
+      "arcana_number": 21,
+      "arcana_roman": "XXI",
+      "arcana_name_zh": "世界",
+      "arcana_name_en": "The World",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "A,T,F>0; PS>45; A+S+T+F>10",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "文明繁榮與自願加入",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "AUTHOR_RULE_RUNTIME_BINDING_REQUIRED",
+      "entry_scene": "EP12_CHARIOT_C07_ACT01_SC01",
+      "final_scene": "EP12_CHARIOT_C07_ACT01_SC04",
+      "final_cg": "EP12_CHARIOT_C07_CG10"
+    },
+    {
+      "ending_id": "C08",
+      "route": "CHARIOT",
+      "title_zh": "無家可歸的女王",
+      "quality": "BAD",
+      "arcana_number": 10,
+      "arcana_roman": "X",
+      "arcana_name_zh": "命運之輪",
+      "arcana_name_en": "Wheel of Fortune",
+      "orientation": "UPRIGHT",
+      "stage": "EP12",
+      "condition_summary": "EP11 final UNREST>90; PS>0; proposed precedence",
+      "acts": 1,
+      "cg_uses": 10,
+      "theme": "赫碧莊園的流亡後日談",
+      "script_status": "DRAFT_AUTHOR_REVIEW",
+      "resolver_status": "DRAFT_PRIORITY",
+      "entry_scene": "EP12_CHARIOT_C08_ACT01_SC01",
+      "final_scene": "EP12_CHARIOT_C08_ACT01_SC04",
+      "final_cg": "EP12_CHARIOT_C08_CG10"
+    }
+  ],
+  "patch_scope": {
+    "replace_content_for": [
+      "C05",
+      "C06",
+      "C07",
+      "C08"
+    ],
+    "preserve_resolver": true,
+    "preserve_other_endings": true,
+    "do_not_install_as_full_route_contract": true
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.51.0-ep12-star",
+  "version": "0.55.0-alpha-balance",
   "start": "PRO-SC01",
   "chapters": [
     {
@@ -432,6 +432,13 @@
       "libraryOnly": true,
       "status": "DRAFT_AVAILABLE",
       "file": "episodes/random-acts/chapter.json"
+    },
+    {
+      "id": "POLITICAL_EVENTS",
+      "title": "隨機政治事件",
+      "libraryOnly": true,
+      "status": "DRAFT_AVAILABLE",
+      "file": "episodes/political-events/chapter.json"
     }
   ],
   "flags": {
@@ -3362,6 +3369,218 @@
           "success": false
         }
       ]
+    }
+  ],
+  "politicalEvents": [
+    {
+      "id": "RPE01",
+      "title": "昂貴的麵包",
+      "route": "COMMON",
+      "firstChapter": 4,
+      "lastChapter": 9,
+      "entry": "RPE01_SC01",
+      "decision": "RPE01_SC02",
+      "threshold": {
+        "resource": "unrest",
+        "comparison": "MINIMUM",
+        "value": 20
+      }
+    },
+    {
+      "id": "RPE02",
+      "title": "貴族的特權",
+      "route": "COMMON",
+      "firstChapter": 4,
+      "lastChapter": 9,
+      "entry": "RPE02_SC01",
+      "decision": "RPE02_SC02",
+      "threshold": {
+        "resource": "politicalPoints",
+        "comparison": "MINIMUM",
+        "value": 60
+      }
+    },
+    {
+      "id": "RPE03",
+      "title": "斷裂的石橋",
+      "route": "COMMON",
+      "firstChapter": 4,
+      "lastChapter": 7,
+      "entry": "RPE03_SC01",
+      "decision": "RPE03_SC02"
+    },
+    {
+      "id": "RPE04",
+      "title": "不熄的魔法燈",
+      "route": "COMMON",
+      "firstChapter": 5,
+      "lastChapter": 9,
+      "entry": "RPE04_SC01",
+      "decision": "RPE04_SC02",
+      "threshold": {
+        "resource": "politicalPoints",
+        "comparison": "MINIMUM",
+        "value": 80
+      }
+    },
+    {
+      "id": "RPE05",
+      "title": "王宮外的請願者",
+      "route": "COMMON",
+      "firstChapter": 5,
+      "lastChapter": 11,
+      "entry": "RPE05_SC01",
+      "decision": "RPE05_SC02",
+      "threshold": {
+        "resource": "unrest",
+        "comparison": "MINIMUM",
+        "value": 40
+      }
+    },
+    {
+      "id": "RPE06",
+      "title": "來路不明的王令",
+      "route": "COMMON",
+      "firstChapter": 6,
+      "lastChapter": 9,
+      "entry": "RPE06_SC01",
+      "decision": "RPE06_SC02"
+    },
+    {
+      "id": "RPE07",
+      "title": "城門外的人們",
+      "route": "COMMON",
+      "firstChapter": 7,
+      "lastChapter": 9,
+      "entry": "RPE07_SC01",
+      "decision": "RPE07_SC02",
+      "threshold": {
+        "resource": "unrest",
+        "comparison": "MINIMUM",
+        "value": 30
+      }
+    },
+    {
+      "id": "RPE08",
+      "title": "商會的善意",
+      "route": "COMMON",
+      "firstChapter": 6,
+      "lastChapter": 10,
+      "entry": "RPE08_SC01",
+      "decision": "RPE08_SC02",
+      "threshold": {
+        "resource": "politicalPoints",
+        "comparison": "MAXIMUM",
+        "value": 45
+      }
+    },
+    {
+      "id": "RPE09",
+      "title": "沒有開門的市場",
+      "route": "COMMON",
+      "firstChapter": 7,
+      "lastChapter": 11,
+      "entry": "RPE09_SC01",
+      "decision": "RPE09_SC02",
+      "threshold": {
+        "resource": "unrest",
+        "comparison": "MINIMUM",
+        "value": 60
+      }
+    },
+    {
+      "id": "RPE10",
+      "title": "暴風雨前夕",
+      "route": "COMMON",
+      "firstChapter": 9,
+      "lastChapter": 11,
+      "entry": "RPE10_SC01",
+      "decision": "RPE10_SC02",
+      "threshold": {
+        "resource": "unrest",
+        "comparison": "MINIMUM",
+        "value": 80
+      },
+      "crisis": true
+    },
+    {
+      "id": "RPE11",
+      "title": "阿洛尼斯事件",
+      "route": "WORLD",
+      "firstChapter": 7,
+      "lastChapter": 10,
+      "entry": "RPE11_SC01",
+      "decision": "RPE11_SC02",
+      "threshold": {
+        "resource": "politicalPoints",
+        "comparison": "MINIMUM",
+        "value": 60
+      }
+    },
+    {
+      "id": "RPE12",
+      "title": "薔薇十字會邪教事件",
+      "route": "WORLD",
+      "firstChapter": 7,
+      "lastChapter": 10,
+      "entry": "RPE12_SC01",
+      "decision": "RPE12_SC02",
+      "threshold": {
+        "resource": "unrest",
+        "comparison": "MINIMUM",
+        "value": 30
+      }
+    },
+    {
+      "id": "RPE13",
+      "title": "死靈之歌事件",
+      "route": "WORLD",
+      "firstChapter": 8,
+      "lastChapter": 10,
+      "entry": "RPE13_SC01",
+      "decision": "RPE13_SC02",
+      "threshold": {
+        "resource": "politicalPoints",
+        "comparison": "MINIMUM",
+        "value": 80
+      }
+    },
+    {
+      "id": "RPE14",
+      "title": "鳳凰事件",
+      "route": "SACRED",
+      "firstChapter": 7,
+      "lastChapter": 10,
+      "entry": "RPE14_SC01",
+      "decision": "RPE14_SC02",
+      "threshold": {
+        "resource": "politicalPoints",
+        "comparison": "MINIMUM",
+        "value": 60
+      }
+    },
+    {
+      "id": "RPE15",
+      "title": "密爾根軍報",
+      "route": "SACRED",
+      "firstChapter": 7,
+      "lastChapter": 10,
+      "entry": "RPE15_SC01",
+      "decision": "RPE15_SC02"
+    },
+    {
+      "id": "RPE16",
+      "title": "教會反叛者事件",
+      "route": "SACRED",
+      "firstChapter": 8,
+      "lastChapter": 10,
+      "entry": "RPE16_SC01",
+      "decision": "RPE16_SC02",
+      "threshold": {
+        "resource": "unrest",
+        "comparison": "MINIMUM",
+        "value": 45
+      }
     }
   ]
 }

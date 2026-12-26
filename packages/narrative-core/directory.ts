@@ -355,6 +355,8 @@ export function openDirectorySection(
 ): GameState {
   if (state.randomActs?.active || state.randomActs?.offered)
     throw Error('請先完成或延後角色事件。');
+  if (state.politicalEvents?.active && !state.politicalEvents.active.preview)
+    throw Error('請先完成政務事件。');
   if (state.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true) throw Error('這段歷史已經結束。');
   if (
     story.manifest.resourceExhaustionEnding &&

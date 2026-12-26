@@ -6,6 +6,7 @@ import {
   readingRouteLabel,
   usesTarotRouteNames,
   tarotRouteForReading,
+  tarotRouteLabels,
   sceneTarotRoute,
   type ReadingRoute,
   type ReadingSession,
@@ -33,6 +34,7 @@ export function ChapterDirectory({
   onExitReading,
   onRead,
   onRandomPreview,
+  onPoliticalPreview,
   onTowerPreview,
   onAct03Preview,
   onAct04Preview,
@@ -52,6 +54,7 @@ export function ChapterDirectory({
   onExitReading: () => void;
   onRead: (id: string, current: boolean, route?: ReadingRoute) => void;
   onRandomPreview?: (id: string) => void;
+  onPoliticalPreview?: (id: string) => void;
   onEp11TowerPreview?: (
     branch: 'A' | 'B' | 'C' | 'D',
     origin: 'SACRED' | 'WORLD',
@@ -258,21 +261,39 @@ export function ChapterDirectory({
           <button onClick={() => onEp11TowerPreview?.('D', 'SACRED')}>啡爾斯敦</button>
         </details>
       )}
-      {(['TOWER', 'STAR'] as const).map((route) => {
+      {(['TOWER', 'STAR', 'CHARIOT'] as const).map((route) => {
         const endings = epilogues.filter((ending) => ending.route === route);
         if (!endings.length) return null;
         return (
           <details className="directory-chapter" key={route}>
-            <summary>第十二章 · {route === 'TOWER' ? '高塔線' : '星星線'}尾聲試閱</summary>
+            <summary>第十二章 · {tarotRouteLabels[route]}尾聲試閱</summary>
             <p className="muted">結局收藏由正式流程解鎖。</p>
             {endings.map((ending) => (
               <button key={ending.id} onClick={() => onEpiloguePreview?.(ending.id)}>
                 {ending.title}
+                {route === 'CHARIOT' && !story.scenes[ending.entry].cg ? ' · 文字試閱' : ''}
               </button>
             ))}
           </details>
         );
       })}
+      {unlocked && !!story.manifest.politicalEvents?.length && (
+        <details className="directory-chapter">
+          <summary>隨機政治事件 · 試閱</summary>
+          {(['COMMON', 'WORLD', 'SACRED'] as const).map((route) => (
+            <details key={route}>
+              <summary>{{ COMMON: '共通', WORLD: '世界線', SACRED: '神聖線' }[route]}</summary>
+              {story.manifest
+                .politicalEvents!.filter((event) => event.route === route)
+                .map((event) => (
+                  <button key={event.id} onClick={() => onPoliticalPreview?.(event.id)}>
+                    {event.title}
+                  </button>
+                ))}
+            </details>
+          ))}
+        </details>
+      )}
       {unlocked && story.manifest.randomActs?.length ? (
         <details className="directory-chapter">
           <summary>角色隨機事件 · 試閱</summary>

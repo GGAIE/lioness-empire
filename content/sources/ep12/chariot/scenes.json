@@ -1,0 +1,802 @@
+[
+  {
+    "scene_id": "EP12_CHARIOT_C01_ACT01_SC01",
+    "ending_id": "C01",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C01_CG01",
+        "script_zh": "登基後，改革所需的資源始終不足。各地提出的需求愈來愈多，王室能承擔的卻愈來愈少。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C01_CG02",
+        "script_zh": "原本只想暫時集中資源的安排，逐漸成為維持秩序的常態。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C01_ACT01_SC02",
+    "ending_id": "C01",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C01_CG03",
+        "script_zh": "地方必須服從新的安排，無法推動原先想做的事。人們的耐心逐漸耗盡。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C01_CG04",
+        "script_zh": "曾經令人期待的公共工程仍在運作，但越來越多居民只能等待下一次供應。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C01_CG05",
+        "script_zh": "原本希望讓治理更有效率的技術，如今也被用來應付越來越嚴格的中央要求。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C01_ACT01_SC03",
+    "ending_id": "C01",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C01_CG06",
+        "script_zh": "奧莉維亞：「如果連這些事情都做不到，我們當時到底在改什麼？」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C01_CG07",
+        "script_zh": "不滿不再只是零星的陳情，街上開始出現要求改變的聲音。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C01_CG08",
+        "script_zh": "王都的秩序受到威脅。官員等待女王決定下一步。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C01_ACT01_SC04",
+    "ending_id": "C01",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C01_CG09",
+        "script_zh": "奧莉維亞望著窗外。她當初想要改變的制度，竟然成為自己最後能依靠的東西。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C01_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C01_CG10",
+        "script_zh": "外面的聲音越來越大。她沒有立刻簽字。歷史在此停下，留下尚未得到答案的明天。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C02_ACT01_SC01",
+    "ending_id": "C02",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C02_CG01",
+        "script_zh": "各地領主逐步掌握自身榮譽、財政及行政。原本需要中央協調的事情，如今多半只送來一封通知。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C02_CG02",
+        "script_zh": "地方開始按自身條件維持公共服務。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C02_ACT01_SC02",
+    "ending_id": "C02",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C02_CG03",
+        "script_zh": "魔法技術並沒有因此停止流通。領主開始自行向學派尋求合作。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C02_CG04",
+        "script_zh": "奧莉維亞：「我可以替大家協調，但總得知道誰願意承擔吧。」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C02_CG05",
+        "script_zh": "各方願意承認女王的名義，卻不再讓中央決定他們的權力。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C02_ACT01_SC03",
+    "ending_id": "C02",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C02_CG06",
+        "script_zh": "領地的行政網絡逐漸分離。王室很難再建立全境一致的制度。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C02_CG07",
+        "script_zh": "有些地方繁榮，有些困難。這些發展不再需要得到中央的同意。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C02_CG08",
+        "script_zh": "她原想讓整個王國共同進步，最後只能影響自己直接管理的部分。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C02_ACT01_SC04",
+    "ending_id": "C02",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C02_CG09",
+        "script_zh": "安度因成為一個諸侯彼此協商的世界。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C02_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C02_CG10",
+        "script_zh": "她仍然坐在最高的位置。只是那些真正的決定，早在各地做完了。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C03_ACT01_SC01",
+    "ending_id": "C03",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C03_CG01",
+        "script_zh": "登基數月後，奧莉維亞的行程日益繁忙。事情看似變多，真正由她決定的卻越來越少。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C03_CG02",
+        "script_zh": "預算、人事及政策逐步由王都權臣控制的議會決定。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C03_ACT01_SC02",
+    "ending_id": "C03",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C03_CG03",
+        "script_zh": "對外，她仍是國家的代表。使節也依然以最高的禮節接待她。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C03_CG04",
+        "script_zh": "她沒有失去財富與聲望。相反地，王室典禮比過去更為隆重。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C03_CG05",
+        "script_zh": "奧莉維亞：「這份文件已經決定好了？」文官：「是的，陛下。只差您的簽名。」",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C03_ACT01_SC03",
+    "ending_id": "C03",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C03_CG06",
+        "script_zh": "她偶爾提出不同意見，卻被提醒議會早已完成討論。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C03_CG07",
+        "script_zh": "她仍擁有令人羨慕的生活，只是這並非她當初想得到的權力。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C03_CG08",
+        "script_zh": "安度因在議會手中繼續運作。沒有人需要為女王的缺席停下會議。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C03_ACT01_SC04",
+    "ending_id": "C03",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C03_CG09",
+        "script_zh": "人們喜歡這位風光的女王。至於國家的政策，他們知道應該向議會尋求答案。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C03_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C03_CG10",
+        "script_zh": "她的王冠從未被奪走。但她用來治理國家的權力，已不再屬於她。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C04_ACT01_SC01",
+    "ending_id": "C04",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C04_CG01",
+        "script_zh": "奧莉維亞在 EP11 已經登基。往後的日子，魔法學派卻逐步成為議會中最有力量的群體。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C04_CG02",
+        "script_zh": "她原本仰賴的協調機制未能建立。王室愈來愈難約束學派自身的政治利益。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C04_ACT01_SC02",
+    "ending_id": "C04",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C04_CG03",
+        "script_zh": "學派取得技術與行政決策權，其意見逐漸成為議會的正式安排。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C04_CG04",
+        "script_zh": "奧莉維亞：「你們是否還記得，我們當初約定的是共同治理？」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C04_CG05",
+        "script_zh": "對方不否定她過往的貢獻，卻開始質疑王室是否仍有必要參與每一項政治決策。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C04_ACT01_SC03",
+    "ending_id": "C04",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C04_CG06",
+        "script_zh": "最終，由魔法學派主導的議會通過廢黜奧莉維亞的決議。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C04_CG07",
+        "script_zh": "奧莉維亞沒有再得到一次可以辯論的機會。那份文件不是請她簽署，而是通知她結果。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C04_CG08",
+        "script_zh": "她帶走自己的研究資料與私人用品。公務文書被留下。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C04_ACT01_SC04",
+    "ending_id": "C04",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C04_CG09",
+        "script_zh": "國家的運作沒有因她被廢而停止。至於王室制度此後如何變化，仍未可知。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C04_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C04_CG10",
+        "script_zh": "她曾以為自己能依靠知識改變國家。最後，掌握知識的人決定不再需要她當女王。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C05_ACT01_SC01",
+    "ending_id": "C05",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C05_CG01",
+        "script_zh": "政爭雖已結束，可供改革的資源卻所剩不多。民生的壓力逐漸變成國家的政治問題。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C05_CG02",
+        "script_zh": "就在各方討論如何處理短缺時，芬利的地脈研究終於完成了。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C05_ACT01_SC02",
+    "ending_id": "C05",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C05_CG03",
+        "script_zh": "芬利：「這次可以取得足夠的資源了。」奧莉維亞：「你確定不用再叫我去找預算？」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C05_CG04",
+        "script_zh": "供應的改善逐步反映到民眾生活，原本緊張的資源分配得到緩解。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C05_CG05",
+        "script_zh": "人們不必再為同樣一份物資爭得面紅耳赤。生活逐漸回到正常。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C05_ACT01_SC03",
+    "ending_id": "C05",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C05_CG06",
+        "script_zh": "奧莉維亞：「所以我們不用再強行把資源集中到中央了？」芬利：「既然有得用，何必逼大家搶同一份？」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C05_CG07",
+        "script_zh": "原本可能引發反抗的民生問題逐漸消退。這場政治危機並沒有演變成起義。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C05_CG08",
+        "script_zh": "她完成的是足以化解危機的地脈研究，並不是所有魔法研究的終點。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C05_ACT01_SC04",
+    "ending_id": "C05",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C05_CG09",
+        "script_zh": "奧莉維亞：「我開了那麼多會，結果是你的研究救了我。」芬利：「人民只是想好好過日子，陛下。」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C05_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C05_CG10",
+        "script_zh": "安度因沒有因短缺陷入反抗。奧莉維亞終於能回到她原本想走的道路上。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C06_ACT01_SC01",
+    "ending_id": "C06",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C06_CG01",
+        "script_zh": "數月後，魔法技術逐漸成為新的商業機會。王都的發展頗為明顯。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C06_CG02",
+        "script_zh": "新研究得到商人的支持，卻也必須計算成本、維護費與實際用途。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C06_ACT01_SC02",
+    "ending_id": "C06",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C06_CG03",
+        "script_zh": "第一批公共工程確實改善了居民生活。這些成果值得保存。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C06_CG04",
+        "script_zh": "然而其他領地尚不能同樣取得設備與維護人力。好的技術，不一定立即能讓每個人受益。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C06_CG05",
+        "script_zh": "王都進步得很快，許多地方卻必須等待下一階段的合作。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C06_ACT01_SC03",
+    "ending_id": "C06",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C06_CG06",
+        "script_zh": "芬利：「設備有了，還得有人會維修。」奧莉維亞：「這句話你已經講過好多次了。」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C06_CG07",
+        "script_zh": "她不打算放棄改革，只是發現要讓成果真正普及，還要解決很多不起眼的問題。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C06_CG08",
+        "script_zh": "下一批試辦工程仍須逐案決定，沒有一個能立即套用全境的答案。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C06_ACT01_SC04",
+    "ending_id": "C06",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C06_CG09",
+        "script_zh": "奧莉維亞：「看來我們還有很多事情要做。」芬利：「至少這次知道該往哪裡做。」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C06_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C06_CG10",
+        "script_zh": "改革不是一場已經完成的勝利。它是安度因接下來仍須努力的工作。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C07_ACT01_SC01",
+    "ending_id": "C07",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C07_CG01",
+        "script_zh": "數年後，人們逐漸不必因使用魔法而特地尋求學院協助。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C07_CG02",
+        "script_zh": "原本只在少數地點試辦的工程，逐漸成為有固定管理與維護責任的公共服務。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C07_ACT01_SC02",
+    "ending_id": "C07",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C07_CG03",
+        "script_zh": "地方不再只能等待王都分配資源。技術開始由各地依照自身需求使用。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C07_CG04",
+        "script_zh": "公共建設促使商業往來更加順暢。這些成果不單依靠某一名研究者維持。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C07_CG05",
+        "script_zh": "知識不再只留在少數研究室。更多地方有能力培養自己的技術人員。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C07_ACT01_SC03",
+    "ending_id": "C07",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C07_CG06",
+        "script_zh": "一項工程出了問題，不必等女王親自催促，相關人員便知道如何處理。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C07_CG07",
+        "script_zh": "各方逐步形成可以長期合作的治理方式。中央不必藉壟斷技術才能維持國家。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C07_CG08",
+        "script_zh": "奧莉維亞：「當初好像只覺得這個東西很有趣。」芬利：「沒錯。然後您就把它變成了一堆工作。」",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C07_ACT01_SC04",
+    "ending_id": "C07",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C07_CG09",
+        "script_zh": "魔法不再只是少數人的特權。它成為普通人不必特別提起的生活基礎。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C07_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C07_CG10",
+        "script_zh": "她們當年討論的理論，終於成為一個即使不必由自己親手維持，也能繼續運作的世界。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C08_ACT01_SC01",
+    "ending_id": "C08",
+    "act": 1,
+    "scene": 1,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC01_B01",
+        "cg_id": "EP12_CHARIOT_C08_CG01",
+        "script_zh": "累積已久的動亂終於超出王室能夠控制的範圍。民眾不再願意等待答覆。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC01_B02",
+        "cg_id": "EP12_CHARIOT_C08_CG02",
+        "script_zh": "原來的行政秩序迅速失去作用。奧莉維亞已沒有足夠的力量維持她的統治。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C08_ACT01_SC02",
+    "ending_id": "C08",
+    "act": 1,
+    "scene": 2,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC02_B03",
+        "cg_id": "EP12_CHARIOT_C08_CG03",
+        "script_zh": "她知道王室已遭推翻。繼續以女王的身分留在王都，再也沒有意義。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC02_B04",
+        "cg_id": "EP12_CHARIOT_C08_CG04",
+        "script_zh": "她沒有帶走王國的資源，只能從過去建立的人脈中尋找容身之處。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC02_B05",
+        "cg_id": "EP12_CHARIOT_C08_CG05",
+        "script_zh": "從此走過的每一段道路，都不再有王室儀仗。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C08_ACT01_SC03",
+    "ending_id": "C08",
+    "act": 1,
+    "scene": 3,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC03_B06",
+        "cg_id": "EP12_CHARIOT_C08_CG06",
+        "script_zh": "赫碧家族願意接納她。至於原本的王國，已不能靠一封信挽救。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC03_B07",
+        "cg_id": "EP12_CHARIOT_C08_CG07",
+        "script_zh": "赫碧家族提供了容身處。她不再需要為每一天能否安頓而擔心。",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC03_B08",
+        "cg_id": "EP12_CHARIOT_C08_CG08",
+        "script_zh": "她開始重新整理自己的生活。王宮裡那些未完成的改革，如今已經不由她決定。",
+        "player_choice": false
+      }
+    ]
+  },
+  {
+    "scene_id": "EP12_CHARIOT_C08_ACT01_SC04",
+    "ending_id": "C08",
+    "act": 1,
+    "scene": 4,
+    "choices": [],
+    "writes": [],
+    "beats": [
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC04_B09",
+        "cg_id": "EP12_CHARIOT_C08_CG09",
+        "script_zh": "赫碧：「先休息吧。」奧莉維亞：「謝謝……我大概真的需要一段時間。」",
+        "player_choice": false
+      },
+      {
+        "beat_id": "EP12_CHARIOT_C08_ACT01_SC04_B10",
+        "cg_id": "EP12_CHARIOT_C08_CG10",
+        "script_zh": "她有了可以暫住的地方，卻已經沒有一個能以女王身分回去的國家。",
+        "player_choice": false
+      }
+    ]
+  }
+]

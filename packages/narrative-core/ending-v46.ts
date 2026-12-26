@@ -156,15 +156,26 @@ export function previewEndingV46(stage: EndingPreviewStage, v: EndingPreviewInpu
       UNREST: v.UNREST,
     });
   }
-  // The Chariot precedence remains the original diagnostic rule.
-  if ((v.UNREST ?? 0) > 90) return 'C08';
-  const missing = [v.A === 0, v.T === 0, v.F === 0].filter(Boolean).length;
-  if (missing > 1) return 'BAD_UNRESOLVED';
+  return chariotEndingV46({ PS: v.PS, A: v.A, T: v.T, F: v.F, S: v.S, UNREST: v.UNREST });
+}
+
+function chariotEndingV46(v: {
+  PS: number;
+  A: number;
+  T: number;
+  F: number;
+  S?: number;
+  UNREST?: number;
+}): PreviewResult {
+  if (v.UNREST == null) return 'NEEDS_HISTORY';
+  if (v.UNREST > 90) return 'C08';
+  if (v.F === 0) return 'C04';
   if (v.A === 0) return 'C02';
   if (v.T === 0) return 'C03';
-  if (v.F === 0) return 'C04';
   if (v.PS < 45) return v.F > 7 ? 'C05' : 'C01';
-  return v.PS <= 100 ? 'C06' : 'C07';
+  if (v.PS === 45) return 'C06';
+  if (v.S == null) return 'NEEDS_HISTORY';
+  return v.A + v.S + v.T + v.F > 10 ? 'C07' : 'C06';
 }
 
 function starBadEndingV46(v: { PS: number; UNREST?: number; F: number; A: number; T: number }) {
@@ -220,21 +231,7 @@ export function assessFinalEndingV46(snapshot: EndingSnapshotV46 | undefined) {
     branch: snapshot.towerOutcome,
   });
   const pending: string[] = [];
-  if (
-    snapshot.route === 'CHARIOT' &&
-    [snapshot.A, snapshot.T, snapshot.F].filter((v) => v === 0).length > 1
-  )
-    pending.push('MULTI_ZERO_PRIORITY');
-  if (snapshot.route !== 'TOWER') {
-    if (snapshot.route === 'CHARIOT' && snapshot.UNREST > 90)
-      pending.push('UNREST_PRIORITY_APPROVAL');
-    if (
-      snapshot.route === 'CHARIOT' &&
-      [snapshot.A, snapshot.T, snapshot.F].every((v) => v > 0) &&
-      snapshot.PS >= 45
-    )
-      pending.push('PS_BOUNDARY_CONFIRMATION');
-  } else if (!snapshot.towerOutcome) pending.push('TOWER_EP11_OUTCOME');
+  if (snapshot.route === 'TOWER' && !snapshot.towerOutcome) pending.push('TOWER_EP11_OUTCOME');
   if (isEndingIdV46(result)) pending.push('APPROVED_ENDING_SCRIPT_AND_CG');
   else if (!pending.length) pending.push('UNRESOLVED');
   return { candidate: isEndingIdV46(result) ? result : null, ready: false as const, pending };
@@ -287,7 +284,6 @@ export function endingPerformanceV46(story: Story, state: GameState) {
   const snapshot = state.endingSnapshotV46;
   if (
     !snapshot ||
-    snapshot.route === 'CHARIOT' ||
     snapshot.route !== state.tarotRoute ||
     !state.campaign?.politicalPoints ||
     state.campaign.politicalPoints !== snapshot.PS ||
@@ -311,18 +307,16 @@ export function endingPerformanceV46(story: Story, state: GameState) {
     (snapshot.route === 'TOWER'
       ? source.endingV46TowerOutcome !== snapshot.towerOutcome ||
         !hasTowerOutcomeHistory(state, snapshot.towerOutcome)
-      : source.entryTarot !== 'STAR' || snapshot.origin !== 'SACRED')
+      : source.entryTarot !== snapshot.route ||
+        snapshot.origin !== (snapshot.route === 'STAR' ? 'SACRED' : 'WORLD'))
   )
     return;
 
-  let id =
-    snapshot.route === 'STAR'
-      ? starEndingV46(snapshot)
-      : previewEndingV46('EP12', {
-          ...snapshot,
-          ep11_completed: true,
-          branch: snapshot.towerOutcome,
-        });
+  let id = previewEndingV46('EP12', {
+    ...snapshot,
+    ep11_completed: true,
+    branch: snapshot.towerOutcome,
+  });
   if (snapshot.legacyStarS07) {
     if (id !== 'S08' || state.campaign.chapter !== 'EP12') return;
     id = 'S07';
@@ -330,7 +324,7 @@ export function endingPerformanceV46(story: Story, state: GameState) {
   if (!id || !isEndingIdV46(id)) return;
   const prefix = `EP12_${snapshot.route}_${id}_ACT01_SC`;
   const target =
-    snapshot.route === 'STAR'
+    snapshot.route !== 'TOWER'
       ? prefix + '01'
       : snapshot.origin === 'WORLD' && id === 'T03'
         ? source.completion.nextVariants?.find((variant) => variant.next === prefix + '01')?.next
@@ -341,6 +335,7 @@ export function endingPerformanceV46(story: Story, state: GameState) {
   if (!entry || (!legacy && entry.id !== prefix + '01')) return;
 
   const scenes = new Set<string>();
+  const chariotCgIds = new Set<string>();
   let current = entry;
   while (current) {
     if (
@@ -355,7 +350,21 @@ export function endingPerformanceV46(story: Story, state: GameState) {
     )
       return;
     scenes.add(current.id);
+    if (snapshot.route === 'CHARIOT') {
+      // An incomplete production can be read in the directory but cannot award a card.
+      if (!current.cg || current.segments.some((segment) => segment.visual === 'BLANK')) return;
+      chariotCgIds.add(current.cg);
+      for (const segment of current.segments) if (segment.cg) chariotCgIds.add(segment.cg);
+    }
     if (current.kind === 'end') {
+      if (
+        snapshot.route === 'CHARIOT' &&
+        (scenes.size !== 4 ||
+          chariotCgIds.size !== 10 ||
+          story.assets.filter((asset) => chariotCgIds.has(asset.id) && asset.status === 'APPROVED')
+            .length !== chariotCgIds.size)
+      )
+        return;
       if (!current.next && current.segments.length && !current.segments.at(-1)?.when)
         return { id, entry, finale: current, scenes };
       return;
@@ -452,6 +461,7 @@ export function captureEp11EndingSnapshot(
     state.flags.EP10_TOWER_ACT02_XIII_COMMITTED === true ||
     state.randomActs?.active ||
     state.randomActs?.offered ||
+    state.politicalEvents?.active ||
     !campaign.politicalPoints ||
     campaign.unrest === null ||
     state.tarotRoute === 'NONE' ||

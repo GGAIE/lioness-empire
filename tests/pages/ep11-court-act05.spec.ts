@@ -59,11 +59,7 @@ for (const entry of [
     await page.getByRole('button', { name: '推進對話' }).click();
     await expect(cg).toHaveCount(0);
     await expect(completion).toContainText('第十一章完');
-    await expect(completion).toContainText(
-      entry.route === 'STAR' ? '第十二章 · 尾聲' : '第十二章 · 敬請期待'
-    );
-    await expect(page.getByRole('button', { name: '進入尾聲 →', exact: true })).toHaveCount(
-      entry.route === 'STAR' ? 1 : 0
-    );
+    await expect(completion).toContainText('第十二章 · 尾聲');
+    await expect(page.getByRole('button', { name: '進入尾聲 →', exact: true })).toBeVisible();
   });
 }

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "RPE10",
+    "title": "暴風雨前夕",
+    "route": "Common",
+    "ep_min": 9,
+    "ep_max": 11,
+    "condition": "UR >= 80",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "緊急召集協商並作出讓步",
+        "ps_delta": -20,
+        "ur_delta": -20,
+        "result": "代表同意暫停爭議措施，官員恢復必要服務。",
+        "result_cg": "RPE10_CG07"
+      },
+      {
+        "id": "B",
+        "label": "宣布緊急管制",
+        "ps_delta": -10,
+        "ur_delta": 10,
+        "result": "管制維持部分秩序，公共信任進一步下降。",
+        "result_cg": "RPE10_CG08"
+      },
+      {
+        "id": "C",
+        "label": "認為只是暫時騷動",
+        "ps_delta": 0,
+        "ur_delta": 15,
+        "result": "行政停擺蔓延，既有動亂結局風險升高。",
+        "result_cg": "RPE10_CG09"
+      }
+    ]
+  }
+]

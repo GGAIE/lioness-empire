@@ -15,6 +15,7 @@ import {
   finalizePointSettlement,
 } from '../../../../packages/narrative-core/engine';
 import { createCampaign } from '../../../../packages/narrative-core/campaign';
+import { validatePoliticalEventSave } from '../../../../packages/narrative-core/political-events';
 import { validateRandomSave } from '../../../../packages/narrative-core/random-acts';
 import { sceneInCampaignEdition } from '../../../../packages/narrative-core/directory';
 import { reviewedHistoryText } from '../../../../packages/narrative-core/reader-text';
@@ -326,6 +327,7 @@ export function restoreSave(input: unknown, story: Story): { state: GameState; n
     notices.push('關門後已新增艾莉救援，此存檔可從黑畫面繼續第十一章。');
   }
   validateRandomSave(story, state);
+  validatePoliticalEventSave(story, state);
   if (
     restoredScene.towerAct02Branch &&
     (state.flags.EP10_TOWER_ACT02_BRANCH !== restoredScene.towerAct02Branch ||

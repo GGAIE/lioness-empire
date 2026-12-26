@@ -35,20 +35,25 @@ import {
 } from '../../packages/narrative-core/schema';
 import { navigableScenes } from '../../packages/narrative-core/directory';
 import vectors from '../../content/sources/endings/v4.6/resolver_test_vectors.json';
+import chariotVectors from '../../content/sources/ep12/chariot/resolver_test_vectors.json';
 let story: Awaited<ReturnType<typeof loadReaderContent>>;
 beforeAll(async () => {
   story = await loadReaderContent();
 });
-it('matches the source vectors with the later Star priority and Death timing', () => {
+it('matches the legacy vectors with the current ending rules', () => {
   expect(vectors.cases).toHaveLength(65);
   // The old vectors for PS above 45 do not always supply Shalia's CLEAR.
-  // Current S06/S07 vectors below cover the full snapshots.
   for (const x of vectors.cases) {
     const result = previewEndingV46(x.stage as EndingPreviewStage, x.input as EndingPreviewInput);
     const updated = {
       TOWER_DOUBLE_ZERO: 'CONTINUE',
       S_normal100: 'NEEDS_HISTORY',
       S_good101: 'NEEDS_HISTORY',
+      C_normal100: 'NEEDS_HISTORY',
+      C_good101: 'NEEDS_HISTORY',
+      C_UNREST_90: 'NEEDS_HISTORY',
+      C_multi: 'C02',
+      C_all_zero: 'C04',
       S_UNREST_90: 'NEEDS_HISTORY',
       CANON_UNDEFINED: 'NEEDS_HISTORY',
       S_missing_a_low: 'S05',
@@ -482,4 +487,94 @@ it('uses S08 for an unentered Star finale and preserves a legacy S07 already in 
   expect(() =>
     restoreSave({ ...migrated.state, currentSceneId: 'EP12_STAR_S08_ACT01_SC01' }, story)
   ).toThrow('終局快照');
+});
+
+it('matches the Chariot production vectors and never treats missing CLEAR as zero', () => {
+  for (const { case: name, input, expected } of chariotVectors.tests) {
+    expect(
+      previewEndingV46('EP12', { ...input, route: 'CHARIOT', A: input.A ?? undefined }),
+      name
+    ).toBe(
+      expected === 'SOURCE_REQUIRED'
+        ? 'NEEDS_HISTORY'
+        : expected === 'BAD_UNRESOLVED'
+          ? 'C02' // A and T both zero in the supplied case. A now has priority.
+          : expected
+    );
+  }
+});
+
+it('resumes old Chariot chapter-end saves and only awards fully illustrated endings', () => {
+  const cases = [
+    { id: 'C01', PS: 44, A: 1, T: 1, F: 7 },
+    { id: 'C02', PS: 44, A: 0, T: 1, F: 8 },
+    { id: 'C03', PS: 150, A: 1, T: 0, F: 1 },
+    { id: 'C04', PS: 150, A: 1, T: 1, F: 0 },
+    { id: 'C05', PS: 44, A: 1, T: 1, F: 8 },
+    { id: 'C06', PS: 45, A: 3, T: 3, F: 3 },
+    { id: 'C06', PS: 300, A: 2, T: 3, F: 3 },
+    { id: 'C07', PS: 46, A: 3, T: 3, F: 3 },
+    { id: 'C08', PS: 44, A: 0, T: 0, F: 0, UNREST: 91 },
+    { id: 'C08', PS: 44, A: 1, T: 1, F: 8, UNREST: 91 },
+    { id: 'C02', PS: 46, A: 0, T: 0, F: 1 },
+    { id: 'C04', PS: 46, A: 0, T: 0, F: 0 },
+  ];
+  for (const { id, PS, A, T, F, UNREST = 90 } of cases) {
+    const prior = seed('CHARIOT', 'WORLD');
+    prior.contentVersion = '0.52.0-ep12-chariot.reader-v1';
+    prior.currentSceneId = 'EP11_CHARIOT_ACT05_SC06';
+    prior.currentSegmentIndex = visibleSegments(story, prior).length - 1;
+    Object.assign(prior.campaign!, {
+      chapter: 'EP11',
+      act: 5,
+      politicalPoints: PS,
+      unrest: UNREST,
+    });
+    Object.assign(prior.clear, { alinda: A, tamara: T, finley: F, shalia: 2 });
+    const sealed = markRead(story, restoreSave(prior, story).state);
+    expect(sealed.endingSnapshotV46).toMatchObject({ route: 'CHARIOT', PS, A, T, F, UNREST });
+    expect(completedEndingV46(story, sealed)).toBeUndefined();
+    const restored = restoreSave({ ...sealed, contentVersion: prior.contentVersion }, story).state;
+    expect(restored).toEqual(sealed);
+    expect(completionTarget(story, restored)).toBe(`EP12_CHARIOT_${id}_ACT01_SC01`);
+    if (id === 'C08') {
+      const missingArt = {
+        ...story,
+        assets: story.assets.filter((asset) => asset.id !== 'EP12_CHARIOT_C08_CG10'),
+      };
+      expect(completionTarget(missingArt, restored)).toBeUndefined();
+    }
+
+    let state = continueChapter(story, restored);
+    expect(state.campaign).toEqual({ ...sealed.campaign, chapter: 'EP12', act: 1 });
+    const art = new Set<string>();
+    const scenes = new Set<string>();
+    for (let i = 0; i < 100; i++) {
+      const scene = story.scenes[state.currentSceneId];
+      scenes.add(scene.id);
+      expect(scene.id).toContain(`EP12_CHARIOT_${id}_`);
+      expect(completedEndingV46(story, state)).toBeUndefined();
+      const cg = currentCg(story, state);
+      if (cg) art.add(cg);
+      if (scene.kind === 'end' && state.currentSegmentIndex === scene.segments.length - 1) break;
+      state = advance(story, state, true);
+    }
+    expect(scenes.size).toBe(4);
+    expect(art).toEqual(
+      new Set(
+        Array.from(
+          { length: 10 },
+          (_, i) => `EP12_CHARIOT_${id}_CG${String(i + 1).padStart(2, '0')}`
+        )
+      )
+    );
+    const end = markRead(story, state);
+    expect(completedEndingV46(story, end)).toBe(id);
+    expect(end.campaign).toEqual({ ...sealed.campaign, chapter: 'EP12', act: 1 });
+    expect(end.clear).toEqual(sealed.clear);
+    expect(end.flags).toEqual(sealed.flags);
+    expect(restoreSave(end, story).state).toEqual(end);
+    const awarded = mergeMeta(emptyMeta, end, undefined, id);
+    expect(mergeMeta(awarded, end, undefined, id).endings).toEqual([id]);
+  }
 });

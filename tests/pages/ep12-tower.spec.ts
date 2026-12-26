@@ -66,7 +66,10 @@ test('resumes an old Tower ACT04 save and collects only the matching formal epil
   await page.getByRole('button', { name: '推進對話', exact: true }).click();
   await expect(page.getByRole('region', { name: '結局', exact: true })).toContainText('VI · 戀人');
   await page.getByRole('button', { name: '返回主畫面 →', exact: true }).click();
-  await page.getByRole('button', { name: '結局', exact: true }).click();
+  await page
+    .getByRole('navigation', { name: '主選單' })
+    .getByRole('button', { name: '結局', exact: true })
+    .click();
   await expect(page.locator('[data-ending-id="T03"]')).toHaveAttribute('data-unlocked', 'true');
   await expect(page.locator('[data-ending-id="T02"]')).toHaveAttribute('data-unlocked', 'false');
 });

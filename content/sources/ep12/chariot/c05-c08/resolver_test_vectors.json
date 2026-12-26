@@ -1,0 +1,231 @@
+{
+  "status": "static expected results; runtime not executed; noncanon samples assume no canon predicate match; unchanged expected values reference; do not redeploy resolver",
+  "tests": [
+    {
+      "case": "PS=0",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 0,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "MAIN_MENU"
+    },
+    {
+      "case": "PS=45 total 12",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 45,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "C06"
+    },
+    {
+      "case": "PS=46 total 10",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 1,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "C06"
+    },
+    {
+      "case": "PS=46 total 11",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 2,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "C07"
+    },
+    {
+      "case": "PS=300 total 10",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 300,
+        "A": 1,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "C06"
+    },
+    {
+      "case": "PS=44 F=7",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 44,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 7,
+        "UNREST": 0
+      },
+      "expected": "C01"
+    },
+    {
+      "case": "PS=44 F=8",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 44,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "C05"
+    },
+    {
+      "case": "PS=1 F=8",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 1,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "C05"
+    },
+    {
+      "case": "A zero despite high PS and F",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 0,
+        "S": 3,
+        "T": 3,
+        "F": 8,
+        "UNREST": 0
+      },
+      "expected": "C02"
+    },
+    {
+      "case": "T zero",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 3,
+        "S": 3,
+        "T": 0,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "C03"
+    },
+    {
+      "case": "F zero",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 0,
+        "UNREST": 0
+      },
+      "expected": "C04"
+    },
+    {
+      "case": "Multiple zero",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 0,
+        "S": 3,
+        "T": 0,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "BAD_UNRESOLVED"
+    },
+    {
+      "case": "UNREST=90",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 90
+      },
+      "expected": "C07"
+    },
+    {
+      "case": "UNREST=91 high PS",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 150,
+        "A": 3,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 91
+      },
+      "expected": "C08",
+      "status": "PROPOSED_PRIORITY_NEEDS_APPROVAL"
+    },
+    {
+      "case": "UNREST=91 A=0",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": 0,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 91
+      },
+      "expected": "C08",
+      "status": "PROPOSED_PRIORITY_NEEDS_APPROVAL"
+    },
+    {
+      "case": "Missing A",
+      "input": {
+        "route": "CHARIOT",
+        "ep11_complete": true,
+        "PS": 46,
+        "A": null,
+        "S": 3,
+        "T": 3,
+        "F": 3,
+        "UNREST": 0
+      },
+      "expected": "SOURCE_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,4929 @@
+{
+  "schemaVersion": 1,
+  "id": "POLITICAL_EVENTS",
+  "status": "DRAFT",
+  "version": "1.0.0",
+  "source": "依作者核准大綱改寫的十六篇政務事件。",
+  "scenes": [
+    {
+      "id": "RPE01_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE01",
+      "sceneNumber": 1,
+      "title": "昂貴的麵包",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE01",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "天剛亮，麵包攤的隊伍已排過街角。住得最遠的人，天未亮就出了門。",
+          "cg": "RPE01_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "一名店員把麵糰重新分過。木盤上，每一塊都比昨天薄了一圈。",
+          "cg": "RPE01_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「商戶說缺糧，但糧庫的帳和市集的價格對不上。我們得親眼看看。」",
+          "cg": "RPE01_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE01_SC02",
+      "cg": "RPE01_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE01_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE01",
+      "sceneNumber": 2,
+      "title": "昂貴的麵包",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "RPE_BAKER_DELEGATE"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE01",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "庫門打開，裡面還堆著麥袋。奧莉薇雅沿著通道走了一圈，叫人核清可動用的存糧。",
+          "cg": "RPE01_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "RPE_BAKER_DELEGATE",
+          "speakerLabel": "麵包商代表",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「車夫要現錢，路上耽擱一天也是成本。再往下壓價，有幾家明早就開不了門。」",
+          "cg": "RPE01_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先把各區能收到多少糧列出來。今天的決定，明早就會有人排隊等。」",
+          "cg": "RPE01_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "釋出王室儲備糧",
+          "next": "RPE01_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": -8,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "強制降低價格",
+          "next": "RPE01_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "不干涉市場",
+          "next": "RPE01_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 12,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE01_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE01_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE01",
+      "sceneNumber": 3,
+      "title": "昂貴的麵包",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE01",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "公開配額貼到各處糧站後，平價糧陸續送到。幾天內，麵包的價格慢慢降了下來。",
+          "cg": "RPE01_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE01_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE01_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE01",
+      "sceneNumber": 3,
+      "title": "昂貴的麵包",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE01",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "價格降了，出爐的麵包也少了。第二天，有人排到午後才知道櫃裡已經空了。",
+          "cg": "RPE01_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE01_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE01_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE01",
+      "sceneNumber": 3,
+      "title": "昂貴的麵包",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE01",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "商戶按原價營業。入夜時，一家人數完掌心的錢，把剛拿起的麵包放了回去。",
+          "cg": "RPE01_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE01_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE02_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE02",
+      "sceneNumber": 1,
+      "title": "貴族的特權",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE02",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方使者帶著過往軍需的清冊來到王都，請王室讓他的領地永久免稅。",
+          "cg": "RPE02_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "使者把數年的車馬與糧秣一筆筆指出來，等奧莉薇雅看完才提起豁免。",
+          "cg": "RPE02_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這些東西確實送到過。要我們永遠免除同一筆稅，還得看往後由誰承擔。」",
+          "cg": "RPE02_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE02_SC02",
+      "cg": "RPE02_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE02_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE02",
+      "sceneNumber": 2,
+      "title": "貴族的特權",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "RPE_NOBLE_ENVOY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE02",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利把豁免的部分移到其他領地的帳上。幾個本來就捉襟見肘的地方立刻出現缺口。",
+          "cg": "RPE02_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "RPE_NOBLE_ENVOY",
+          "speakerLabel": "貴族使者",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「若各地看不到結果，下次王室徵調的時候，只怕沒有人肯搶著答應。」",
+          "cg": "RPE02_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「過去的援助該列明白。這次決定也去算算看，別處的居民明年會收到什麼帳單。」",
+          "cg": "RPE02_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "拒絕申請",
+          "next": "RPE02_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "同意免稅",
+          "next": "RPE02_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 10,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "有期限減稅",
+          "next": "RPE02_SC03_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -2
+            },
+            {
+              "type": "unrest",
+              "delta": 2,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE02_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE02_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE02",
+      "sceneNumber": 3,
+      "title": "貴族的特權",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE02",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "使者把原本許諾的支持收了回去。稅冊照舊，王室得自行填補他撤走的資源。",
+          "cg": "RPE02_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE02_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE02_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE02",
+      "sceneNumber": 3,
+      "title": "貴族的特權",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE02",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "領地收到了豁免。消息傳開之後，幾封要求同等對待的請願很快送進王都。",
+          "cg": "RPE02_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE02_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE02_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE02",
+      "sceneNumber": 3,
+      "title": "貴族的特權",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE02",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "官署依實際貢獻核准限期減免。期限到來以前，審查權仍握在王室手裡。",
+          "cg": "RPE02_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE02_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE03_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE03",
+      "sceneNumber": 1,
+      "title": "斷裂的石橋",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "RPE_LOCAL_OFFICIAL"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE03",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "近郊的石橋一夜之間垮了半截。兩岸的商隊停在河邊，誰也過不去。",
+          "cg": "RPE03_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "繞路的馬車擠在狹窄岔道。有人把載來的貨卸在路旁，準備等下一趟。",
+          "cg": "RPE03_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "RPE_LOCAL_OFFICIAL",
+          "speakerLabel": "地方官",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「往返一次，現在要多花大半天。村裡有些貨，撐不到另一頭的市集。」",
+          "cg": "RPE03_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE03_SC02",
+      "cg": "RPE03_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE03_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE03",
+      "sceneNumber": 2,
+      "title": "斷裂的石橋",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE03",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "工匠代表沿斷面查了一圈，指出哪一段需要重建，以及臨時便橋能放在哪裡。",
+          "cg": "RPE03_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「地方能出人手。若今天就要動工，還得從王都送一批材料過去。」",
+          "cg": "RPE03_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「告訴我兩岸今天能怎麼走，然後再談誰來修橋。」",
+          "cg": "RPE03_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "緊急修繕",
+          "next": "RPE03_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": -3,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "地方自行負責",
+          "next": "RPE03_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 8,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "暫時封閉道路",
+          "next": "RPE03_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 5,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE03_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE03_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE03",
+      "sceneNumber": 3,
+      "title": "斷裂的石橋",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE03",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "材料很快送到河邊。臨時便橋先讓行人通過，後續再由工匠重建橋身。",
+          "cg": "RPE03_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE03_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE03_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE03",
+      "sceneNumber": 3,
+      "title": "斷裂的石橋",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE03",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方接下工程，卻得等下一輪預算。長途商旅只好把繞路的代價算進運費。",
+          "cg": "RPE03_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE03_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE03_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE03",
+      "sceneNumber": 3,
+      "title": "斷裂的石橋",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE03",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "衛兵封鎖了危險路段，指引行人繞行。每天依舊有馬車在岔道排到天黑。",
+          "cg": "RPE03_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE03_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE04_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE04",
+      "sceneNumber": 1,
+      "title": "不熄的魔法燈",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE04",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "入夜後，試點街區的魔法燈一盞盞亮了起來。隔著一條巷，其他人家仍用著油燈。",
+          "cg": "RPE04_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "商人提出一筆資助，希望以此換下整片街區的照明經營權。",
+          "cg": "RPE04_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「燈能一直點著。之後誰負責維修，誰來決定收多少費，得在合約裡寫清楚。」",
+          "cg": "RPE04_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE04_SC02",
+      "cg": "RPE04_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE04_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE04",
+      "sceneNumber": 2,
+      "title": "不熄的魔法燈",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "EP11_TOWER_MERCHANT"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE04",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "技師拆開一盞試用的燈，向官署指出幾處需要定期更換的部件。",
+          "cg": "RPE04_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "EP11_TOWER_MERCHANT",
+          "speakerLabel": "商人",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「只交給一家，我們就能一次派出足夠的人手。要我們接下後續維修，收費也要由我們安排。」",
+          "cg": "RPE04_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅想起試點外那些暗著的巷子，請對方說明一戶人家保住一整季燈火要付多少錢。",
+          "cg": "RPE04_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "接受獨家經營",
+          "next": "RPE04_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": 15
+            },
+            {
+              "type": "unrest",
+              "delta": 10,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "公開招標並限制收費",
+          "next": "RPE04_SC03_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": 5
+            },
+            {
+              "type": "unrest",
+              "delta": 2,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "拒絕民營化",
+          "next": "RPE04_SC03_C",
+          "effects": []
+        }
+      ],
+      "cg": "RPE04_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE04_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE04",
+      "sceneNumber": 3,
+      "title": "不熄的魔法燈",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE04",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "資助如期送到。新燈也亮了起來，偏遠街區卻很快為收費起了爭執。",
+          "cg": "RPE04_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE04_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE04_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE04",
+      "sceneNumber": 3,
+      "title": "不熄的魔法燈",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE04",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "幾家商戶分區承作，學院留下驗收標準與費率上限。王室拿到的資助比最初報價少了一截。",
+          "cg": "RPE04_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE04_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE04_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE04",
+      "sceneNumber": 3,
+      "title": "不熄的魔法燈",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE04",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "官署留下原先的公共試點。油燈旁仍看得見幾點新光，其他街區得再等下一輪撥款。",
+          "cg": "RPE04_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE04_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE05_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE05",
+      "sceneNumber": 1,
+      "title": "王宮外的請願者",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE05",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "清早，請願者就站在王宮門外。有人帶著稅單，有人把本月的採買記在一張小紙上。",
+          "cg": "RPE05_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "衛隊留出一道通路。來的人越多，站到最前面的幾位反而更安靜。",
+          "cg": "RPE05_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「他們已經推了幾個代表。只要先說好在哪裡見，衛隊能維持秩序。」",
+          "cg": "RPE05_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE05_SC02",
+      "cg": "RPE05_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE05_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE05",
+      "sceneNumber": 2,
+      "title": "王宮外的請願者",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE05",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "居民代表攤開帳目，指出同一戶人家如何在糧價和稅款之間省去一頓飯。",
+          "cg": "RPE05_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有幾筆款項查得出來。救濟也能安排，但要有人負責接下每一件事。」",
+          "cg": "RPE05_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「他們已經等了一早上。回覆送出去之前，先說清楚下一次該去哪裡找人。」",
+          "cg": "RPE05_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "親自接見代表並承諾改善",
+          "next": "RPE05_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -8
+            },
+            {
+              "type": "unrest",
+              "delta": -12,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "派遣官員敷衍處理",
+          "next": "RPE05_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 8,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "命令衛兵驅散",
+          "next": "RPE05_SC03_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE05_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE05_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE05",
+      "sceneNumber": 3,
+      "title": "王宮外的請願者",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE05",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "代表帶走了具體的複查時間。救濟官署開始接件，王室撥出一筆資源補上缺口。",
+          "cg": "RPE05_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE05_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE05_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE05",
+      "sceneNumber": 3,
+      "title": "王宮外的請願者",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE05",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "官員收走了請願表。隔了幾日，同一群人又聚在門外，問哪些事已經有人接手。",
+          "cg": "RPE05_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE05_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE05_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE05",
+      "sceneNumber": 3,
+      "title": "王宮外的請願者",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE05",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "門前的路很快清空。請願者各自散去，後來有些人連複查所需的帳本也不肯交了。",
+          "cg": "RPE05_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE05_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE06_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE06",
+      "sceneNumber": 1,
+      "title": "來路不明的王令",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE06",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方送來一份徵收命令。文書上的印記看似熟悉，列出的款額卻沒人能說明。",
+          "cg": "RPE06_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "官員已按命令向部分住戶收款。收到副本的人又抄送了一份，請王都核對。",
+          "cg": "RPE06_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「公文署沒有這筆發文紀錄。那幾天送往當地的文書，也沒有這一道命令。」",
+          "cg": "RPE06_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE06_SC02",
+      "cg": "RPE06_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE06_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE06",
+      "sceneNumber": 2,
+      "title": "來路不明的王令",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE06",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "文書官把印記、送達時間和存查的副本並排放好。有幾處關鍵的日期完全對不上。",
+          "cg": "RPE06_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「下一批錢今天就要收。無論打算怎麼說明，先決定那批人該不該出門。」",
+          "cg": "RPE06_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅把兩份公文推到一起，交代文書官把已收和未收的款項分開記下。",
+          "cg": "RPE06_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "公開澄清並追查責任",
+          "next": "RPE06_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -3
+            },
+            {
+              "type": "unrest",
+              "delta": -5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "承認命令以維護威信",
+          "next": "RPE06_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 12,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "私下撤銷命令",
+          "next": "RPE06_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 4,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE06_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE06_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE06",
+      "sceneNumber": 3,
+      "title": "來路不明的王令",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE06",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "官署公開撤銷命令並開始核實收款。已繳款的住戶知道了申訴渠道，文書則另行交查。",
+          "cg": "RPE06_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE06_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE06_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE06",
+      "sceneNumber": 3,
+      "title": "來路不明的王令",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE06",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "徵收照常進行。等到有人拿著核對過的日期上門，官署已經很難再解釋那道命令。",
+          "cg": "RPE06_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE06_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE06_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE06",
+      "sceneNumber": 3,
+      "title": "來路不明的王令",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE06",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方文書換下了命令，徵收就此停住。先前繳過錢的人彼此打聽，誰也不知道該到哪裡申請退回。",
+          "cg": "RPE06_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE06_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE07_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE07",
+      "sceneNumber": 1,
+      "title": "城門外的人們",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE07",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "東線來的人在城門外越聚越多。傍晚風起，幾戶人家把行囊圍成一圈避寒。",
+          "cg": "RPE07_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "安置官帶人核過城內空位。能過夜的地方很快就滿了，傷病者還在等照護。",
+          "cg": "RPE07_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「附近領地有幾處能接手。但他們要知道接多少人、糧食從哪裡來。」",
+          "cg": "RPE07_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE07_SC02",
+      "cg": "RPE07_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE07_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE07",
+      "sceneNumber": 2,
+      "title": "城門外的人們",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "RPE_RELIEF_OFFICIAL"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE07",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "塔瑪拉沿著隊伍走了一趟，把需要先就醫和無法再遠行的人數報給官署。",
+          "cg": "RPE07_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "RPE_RELIEF_OFFICIAL",
+          "speakerLabel": "安置官",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「若在城外就地搭建，今晚可以先安頓一批。要往各地分流，就得先有人答應接待。」",
+          "cg": "RPE07_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先算今晚。不管最後安排在哪裡，我要知道有多少人能有屋頂和熱水。」",
+          "cg": "RPE07_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "建立臨時安置區",
+          "next": "RPE07_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": -5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "限制難民進城",
+          "next": "RPE07_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 8,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "協調周邊領地共同安置",
+          "next": "RPE07_SC03_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": -2,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE07_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE07_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE07",
+      "sceneNumber": 3,
+      "title": "城門外的人們",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE07",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "臨時安置區開了第一排帳篷，照護人員開始分診。官署調來的物資當晚就用掉不少。",
+          "cg": "RPE07_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE07_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE07_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE07",
+      "sceneNumber": 3,
+      "title": "城門外的人們",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE07",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "入城名額收緊後，城門外的隊伍越排越長。少數救濟站接下了原本分散的需求。",
+          "cg": "RPE07_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE07_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE07_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE07",
+      "sceneNumber": 3,
+      "title": "城門外的人們",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE07",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "各地確認能接待的人數後，安置官開始分流。等候比預計的久，終於陸續有人抵達可過夜的地方。",
+          "cg": "RPE07_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE07_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE08_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE08",
+      "sceneNumber": 1,
+      "title": "商會的善意",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE08",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "商會帶來一筆可立即到位的資助。幾項缺款的公共工程，眼看就能重新開工。",
+          "cg": "RPE08_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "提議連同承包條件一併放在桌上。商會代表把手指停在要求優先的那一頁。",
+          "cg": "RPE08_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有了這筆錢，有些工地明天就能動。優先條款也會決定接下來誰能投標。」",
+          "cg": "RPE08_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE08_SC02",
+      "cg": "RPE08_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE08_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE08",
+      "sceneNumber": 2,
+      "title": "商會的善意",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "MERCHANT_DELEGATE"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE08",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "工程官搬來尚未決標的清冊。若把草案原樣採用，其中幾項工程已幾乎沒有重新競爭的空間。",
+          "cg": "RPE08_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "MERCHANT_DELEGATE",
+          "speakerLabel": "商會代表",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們願意先交錢，但總要知道旗下的工坊能承接哪些工作。」",
+          "cg": "RPE08_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅逐項核對停工的工程，請代表把資助與承包的期限各報一次。",
+          "cg": "RPE08_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "接受全部條件",
+          "next": "RPE08_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": 20
+            },
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "限制承包範圍並接受資助",
+          "next": "RPE08_SC03_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": 8
+            },
+            {
+              "type": "unrest",
+              "delta": 5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "拒絕商會的提議",
+          "next": "RPE08_SC03_C",
+          "effects": []
+        }
+      ],
+      "cg": "RPE08_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE08_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE08",
+      "sceneNumber": 3,
+      "title": "商會的善意",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE08",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "工地開始有了人手，商會也拿到優先承包權。未能參加的工坊聯名要求重新審查。",
+          "cg": "RPE08_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE08_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE08_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE08",
+      "sceneNumber": 3,
+      "title": "商會的善意",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE08",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "官署限期接受資助，並公告可承包的範圍。剩下的工程照常公開審核。",
+          "cg": "RPE08_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE08_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE08_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE08",
+      "sceneNumber": 3,
+      "title": "商會的善意",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE08",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "商會帶走了提案。採購程序得以繼續，缺款的工地還得另等一筆經費。",
+          "cg": "RPE08_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE08_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE09_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE09",
+      "sceneNumber": 1,
+      "title": "沒有開門的市場",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE09",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "往常天亮就開門的市場，今天一排攤門都掛著鎖。",
+          "cg": "RPE09_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "運來的貨在後巷積著。商人不接單，店員也不知道接到下一班車時該往哪裡送。",
+          "cg": "RPE09_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「他們要求先談徵收，才肯恢復營業。再等兩天，受影響的人就不只商戶了。」",
+          "cg": "RPE09_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE09_SC02",
+      "cg": "RPE09_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE09_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE09",
+      "sceneNumber": 2,
+      "title": "沒有開門的市場",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "MERCHANT_DELEGATE"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE09",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利算過運輸的帳，將商會的要求與仍能維持的供應排在同一張表上。",
+          "cg": "RPE09_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "MERCHANT_DELEGATE",
+          "speakerLabel": "商會代表",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們也不願一直關門。倘若要恢復供應，當初答應分攤的運費就要有人認。」",
+          "cg": "RPE09_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅叫人把各街區剩下的庫存送過來，留出今夜能談定的時間。",
+          "cg": "RPE09_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "與商會重新協商",
+          "next": "RPE09_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": -15,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "強制市場恢復營業",
+          "next": "RPE09_SC03_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": 10,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "等待商人自行妥協",
+          "next": "RPE09_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE09_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE09_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE09",
+      "sceneNumber": 3,
+      "title": "沒有開門的市場",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE09",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "王室接下一部分運輸開支。最早一批貨重回市場時，攤主依約把門打開。",
+          "cg": "RPE09_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE09_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE09_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE09",
+      "sceneNumber": 3,
+      "title": "沒有開門的市場",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE09",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "衛隊護著幾個攤位重新開門。市面勉強出現貨物，商人卻越來越不願提供實際庫存。",
+          "cg": "RPE09_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE09_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE09_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE09",
+      "sceneNumber": 3,
+      "title": "沒有開門的市場",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE09",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "市場依然緊閉。附近幾條街改往更遠的地方採買，等候和平日互助的人家也逐漸增多。",
+          "cg": "RPE09_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE09_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE10_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE10",
+      "sceneNumber": 1,
+      "title": "暴風雨前夕",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE10",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "暮色之中，王都好幾處廣場聚集了抗議的人群，等待各署答覆。",
+          "cg": "RPE10_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "公文已堆到官署門外。幾道相互牴觸的命令發下去，承辦人暫時都停了手。",
+          "cg": "RPE10_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「幾個區的日常服務已經中斷。能把人請到桌前的時間，恐怕只剩今晚。」",
+          "cg": "RPE10_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE10_SC02",
+      "cg": "RPE10_CG01",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE10_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE10",
+      "sceneNumber": 2,
+      "title": "暴風雨前夕",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "politicalEventId": "RPE10",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利把仍能運作的官署逐一標出，留下維持必要服務還來得及的辦法。",
+          "cg": "RPE10_CG04"
+        },
+        {
+          "id": "L05",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "幾位代表各帶著底線入座。很快有人提議先停止最有爭議的措施，讓承辦人回到原位。",
+          "cg": "RPE10_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅看過官署壓著的公文。她請所有人先說明，今晚回去能讓哪一扇門重新打開。",
+          "cg": "RPE10_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "緊急召集協商並作出讓步",
+          "next": "RPE10_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -20
+            },
+            {
+              "type": "unrest",
+              "delta": -20,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "宣布緊急管制",
+          "next": "RPE10_SC03_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": 10,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "認為只是暫時騷動",
+          "next": "RPE10_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE10_CG04",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE10_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE10",
+      "sceneNumber": 3,
+      "title": "暴風雨前夕",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE10",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "各方同意暫停爭議措施，並派人共同確認執行情況。必要的服務逐處開始恢復。",
+          "cg": "RPE10_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE10_CG07",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE10_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE10",
+      "sceneNumber": 3,
+      "title": "暴風雨前夕",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE10",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "管制讓幾條主要街道恢復通行。官署外的人散了，原先願意留下來協商的代表也有人離開。",
+          "cg": "RPE10_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE10_CG08",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE10_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE10",
+      "sceneNumber": 3,
+      "title": "暴風雨前夕",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "politicalEventId": "RPE10",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "一扇又一扇窗口停止受理。次日，來等答覆的人站在門外，裡面連一名值班文書都找不到。",
+          "cg": "RPE10_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE10_CG09",
+      "bgm": "BGM_UNCLAIMED",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE11_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE11",
+      "sceneNumber": 1,
+      "title": "阿洛尼斯事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE11",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "阿洛尼斯家族派代表來到王都，要求官署重新確認地方設施的管理權。",
+          "cg": "RPE11_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "使者帶來先前的協議，聲稱學派後續接下的幾項工作，越過了原先承諾的分工。",
+          "cg": "RPE11_CG02"
+        },
+        {
+          "id": "L03",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利和學院代表把契約攤平，逐頁圈出能核對的職責。",
+          "cg": "RPE11_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE11_SC02",
+      "cg": "RPE11_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE11_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE11",
+      "sceneNumber": 2,
+      "title": "阿洛尼斯事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "RPE_ALONIS_ENVOY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE11",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地圖上幾處設施彼此相連。任何一方退出，都有工程等著重新安排。",
+          "cg": "RPE11_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "RPE_ALONIS_ENVOY",
+          "speakerLabel": "家族使者",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「地方若要按新安排辦事，至少得知道原本答應給我們的權責還有多少。」",
+          "cg": "RPE11_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「簽過的責任和今天提出的條件，分開列。接著我們一項項談誰去做。」",
+          "cg": "RPE11_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "召集雙方協商",
+          "next": "RPE11_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": -5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "支持阿洛尼斯家族",
+          "next": "RPE11_SC03_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": 5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "無視貴族抗議",
+          "next": "RPE11_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE11_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE11_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE11",
+      "sceneNumber": 3,
+      "title": "阿洛尼斯事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE11",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "雙方對照可核實的條款，在同一份時程上確認各自的工作，地方官署終於有了可用的交接表。",
+          "cg": "RPE11_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE11_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE11_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE11",
+      "sceneNumber": 3,
+      "title": "阿洛尼斯事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE11",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "家族保留了部分管理權。學院接受交接，也正式提出對審查標準的疑問。",
+          "cg": "RPE11_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE11_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE11_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE11",
+      "sceneNumber": 3,
+      "title": "阿洛尼斯事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE11",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "使者帶著未獲答覆的公文回去。後續幾次交接都得等待，地方的待辦文書越積越多。",
+          "cg": "RPE11_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE11_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE12_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE12",
+      "sceneNumber": 1,
+      "title": "薔薇十字會邪教事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE12",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方官帶來一疊申訴。有人自稱薔薇十字會，以此名義向居民募集錢財。",
+          "cg": "RPE12_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "幾戶人家各自說出交款經過。官署逐筆核對，發現口頭承諾和實際交付差了許多。",
+          "cg": "RPE12_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「我們有受害者的證詞。這些人究竟和什麼團體有關，不能只聽他們自稱。」",
+          "cg": "RPE12_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE12_SC02",
+      "cg": "RPE12_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE12_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE12",
+      "sceneNumber": 2,
+      "title": "薔薇十字會邪教事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "RPE_LOCAL_OFFICIAL"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE12",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利把收據交給地方官封存。能辨認的具體去向另抄一份，方便後續查證。",
+          "cg": "RPE12_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "RPE_LOCAL_OFFICIAL",
+          "speakerLabel": "地方官",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「有幾筆帳已經找得到對應的人。再晚一點，恐怕有些證人會搬離這裡。」",
+          "cg": "RPE12_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「把能查證的事列清楚。居民來問進度時，也要能找到一個承辦的人。」",
+          "cg": "RPE12_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "調查並依法取締涉案活動",
+          "next": "RPE12_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -8
+            },
+            {
+              "type": "unrest",
+              "delta": -5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "交由魔法學派自行處理",
+          "next": "RPE12_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 10,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "暫時不予理會",
+          "next": "RPE12_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE12_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE12_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE12",
+      "sceneNumber": 3,
+      "title": "薔薇十字會邪教事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE12",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方官保存證據、聽取證詞，只就查實的違法行為處置。幾戶居民拿到了可追蹤的申訴回條。",
+          "cg": "RPE12_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE12_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE12_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE12",
+      "sceneNumber": 3,
+      "title": "薔薇十字會邪教事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE12",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "學派接下文件，地方官署卻無法說清楚查到哪一步。居民開始追問由誰監督整個過程。",
+          "cg": "RPE12_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE12_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE12_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE12",
+      "sceneNumber": 3,
+      "title": "薔薇十字會邪教事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE12",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "檔案暫時留在原處。接下來又有人交出錢財，官署收到的類似申訴越來越多。",
+          "cg": "RPE12_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE12_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE13_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE13",
+      "sceneNumber": 1,
+      "title": "死靈之歌事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "FINLEY"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE13",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "有研究人員試圖探查與死者意識有關的現象。消息傳得很快，研究到底做出了什麼卻無人能確認。",
+          "cg": "RPE13_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "幾名居民在學院外等候說明。學院派出的文書把來訪的人數記下，沒有當場回覆。",
+          "cg": "RPE13_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "FINLEY",
+          "speakerLabel": "芬利",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「正式紀錄裡找不到足以證實傳聞的證據。幾項試驗由誰批准，帳冊也說不完整。」",
+          "cg": "RPE13_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE13_SC02",
+      "cg": "RPE13_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE13_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE13",
+      "sceneNumber": 2,
+      "title": "死靈之歌事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "LOCAL_DELEGATE"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE13",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "研究員找出保存的紀錄。審查人員標出缺少監督與簽核的部分，準備追問經手人。",
+          "cg": "RPE13_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "LOCAL_DELEGATE",
+          "speakerLabel": "地方代表",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「若有人風聞要受影響，我們應該叫他去找學院，還是來找王室？」",
+          "cg": "RPE13_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅把可核實的資料與傳聞分放兩邊，請研究團隊再回答一次監管問題。",
+          "cg": "RPE13_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "暫停研究並進行審查",
+          "next": "RPE13_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": -5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "允許研究但加強監管",
+          "next": "RPE13_SC03_B",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": 3,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "全面支持研究自由",
+          "next": "RPE13_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 20,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE13_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE13_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE13",
+      "sceneNumber": 3,
+      "title": "死靈之歌事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE13",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "學院暫停試驗、封存資料。外部審查人員先從紀錄和簽核查起。",
+          "cg": "RPE13_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE13_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE13_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE13",
+      "sceneNumber": 3,
+      "title": "死靈之歌事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE13",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "研究限於指定範圍，並須有人到場監督。居民得到申訴窗口，疑慮沒有立刻散去。",
+          "cg": "RPE13_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE13_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE13_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE13",
+      "sceneNumber": 3,
+      "title": "死靈之歌事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "WORLD"
+      },
+      "politicalEventId": "RPE13",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "原有研究按原方式繼續。外頭每傳出一個新說法，學院就多收到一封追問責任的信。",
+          "cg": "RPE13_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE13_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE14_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE14",
+      "sceneNumber": 1,
+      "title": "鳳凰事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "MIYER"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE14",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "遠方的天邊忽然泛起金紅色。有人說火光像一對振開的翅膀。",
+          "cg": "RPE14_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "幾位地方教士和居民站在高處看完了整道異光。過後，每個人記下的細節都有些不同。",
+          "cg": "RPE14_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "MIYER",
+          "speakerLabel": "米椰爾",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「這些人都見到了光。若要解釋那代表什麼，還得知道他們分別站在哪裡。」",
+          "cg": "RPE14_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE14_SC02",
+      "cg": "RPE14_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE14_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE14",
+      "sceneNumber": 2,
+      "title": "鳳凰事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE14",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利查看了現場留下的微弱痕跡。調查人員依舊無法從這些痕跡確定火光的起因。",
+          "cg": "RPE14_CG04"
+        },
+        {
+          "id": "L05",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "教士和學院各拿出一份報告。奧莉薇雅請雙方先指出可以互相核對的觀察。",
+          "cg": "RPE14_CG05"
+        },
+        {
+          "id": "L06",
+          "speaker": "OLIVIA",
+          "speakerLabel": "奧莉薇雅",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「鄉里正等我們回信。把每個人實際看到的事情說明白，再說我們打算如何查。」",
+          "cg": "RPE14_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "組織聯合調查",
+          "next": "RPE14_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -5
+            },
+            {
+              "type": "unrest",
+              "delta": -5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "承認其為神蹟",
+          "next": "RPE14_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 8,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "公開否定神蹟",
+          "next": "RPE14_SC03_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": 10,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE14_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE14_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE14",
+      "sceneNumber": 3,
+      "title": "鳳凰事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE14",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "教士與學院技師一起回到現場，公布了能核對的目擊紀錄，將異象的起因留待調查。",
+          "cg": "RPE14_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE14_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE14_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE14",
+      "sceneNumber": 3,
+      "title": "鳳凰事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE14",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "認定神蹟的消息送抵地方。有人歡呼，也有人回到教堂追問認定依據。",
+          "cg": "RPE14_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE14_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE14_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE14",
+      "sceneNumber": 3,
+      "title": "鳳凰事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE14",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "王室很快公布否定的答覆。一些居民堅持自己所見，官員只得再次前去調停。",
+          "cg": "RPE14_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE14_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE15_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE15",
+      "sceneNumber": 1,
+      "title": "密爾根軍報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "ALINDA"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE15",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "密爾根的軍報送到王都。儲備軍團請求補足人員，也附上近期短缺的物資清單。",
+          "cg": "RPE15_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "使者把幾份清冊放到同一張桌上。到任的人數、營地的耗用和糧秣的餘額，都各有缺口。",
+          "cg": "RPE15_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "ALINDA",
+          "speakerLabel": "艾琳達",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「地方眼下也要維持照護和運輸。若要他們獨自補這個缺口，發文之前先核一下各地的負擔。」",
+          "cg": "RPE15_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE15_SC02",
+      "cg": "RPE15_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE15_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE15",
+      "sceneNumber": 2,
+      "title": "密爾根軍報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "RPE_MILITARY_ENVOY"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE15",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "芬利逐筆核對領用紀錄。要維持現有的訓練班次，需要先知道新物資何時能送到。",
+          "cg": "RPE15_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "RPE_MILITARY_ENVOY",
+          "speakerLabel": "軍務使者",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「若這次沒有回覆，我們下一批補員也得先延後。可否告訴我回去該怎麼交代？」",
+          "cg": "RPE15_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅請文書分開列出人員和物資的需求，給她一份當天能發回密爾根的答覆。",
+          "cg": "RPE15_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "批准補員與物資申請",
+          "next": "RPE15_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": -5,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "要求地方自行籌措",
+          "next": "RPE15_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 10,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "暫緩處理軍報",
+          "next": "RPE15_SC03_C",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE15_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE15_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE15",
+      "sceneNumber": 3,
+      "title": "密爾根軍報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE15",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "軍務官依核准清單調補，營地重排了訓練和照護人手，原訂班次得以繼續。",
+          "cg": "RPE15_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE15_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE15_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE15",
+      "sceneNumber": 3,
+      "title": "密爾根軍報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE15",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方開始自行籌措。物資分批到達，補員的時程因此延後。",
+          "cg": "RPE15_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE15_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE15_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE15",
+      "sceneNumber": 3,
+      "title": "密爾根軍報",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE15",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "軍報留在待辦桌上。營地只能縮減訓練，照護和補給的缺口繼續累積。",
+          "cg": "RPE15_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE15_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE16_SC01",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE16",
+      "sceneNumber": 1,
+      "title": "教會反叛者事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "MIYER"
+      ],
+      "kind": "narrative",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE16",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L01",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "幾名地方教士拒絕執行聖光會高層的一道政治命令，要求保留地方事務的處理權。",
+          "cg": "RPE16_CG01"
+        },
+        {
+          "id": "L02",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "他們把寫給高層的申訴帶到王都。另一方也派人帶著原命令來，要求王室回覆。",
+          "cg": "RPE16_CG02"
+        },
+        {
+          "id": "L03",
+          "speaker": "MIYER",
+          "speakerLabel": "米椰爾",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「先分清是誰拒絕了哪一項命令。只有把信和命令對在一起，才談得下去。」",
+          "cg": "RPE16_CG03"
+        }
+      ],
+      "choices": [],
+      "next": "RPE16_SC02",
+      "cg": "RPE16_CG01",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE16_SC02",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE16",
+      "sceneNumber": 2,
+      "title": "教會反叛者事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA",
+        "TAMARA"
+      ],
+      "kind": "choice",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "STORY_EFFECTS",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE16",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L04",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方官把救濟的工作逐一列出，請雙方說明哪些事眼下仍有人負責。",
+          "cg": "RPE16_CG04"
+        },
+        {
+          "id": "L05",
+          "speaker": "TAMARA",
+          "speakerLabel": "塔瑪拉",
+          "kind": "dialogue",
+          "visual": "SCENE",
+          "text": "「無論最後站在哪一邊，明早去領救濟的人不能只看到門鎖著。」",
+          "cg": "RPE16_CG05"
+        },
+        {
+          "id": "L06",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "奧莉薇雅把兩份陳述留在桌上，請雙方代表說明有爭議時該由誰接手申訴。",
+          "cg": "RPE16_CG06"
+        }
+      ],
+      "choices": [
+        {
+          "id": "A",
+          "text": "由王室主持調解",
+          "next": "RPE16_SC03_A",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -10
+            },
+            {
+              "type": "unrest",
+              "delta": -8,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "text": "支持聖光會取締反叛者",
+          "next": "RPE16_SC03_B",
+          "effects": [
+            {
+              "type": "unrest",
+              "delta": 15,
+              "clamp": true
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "text": "支持反叛神職人員",
+          "next": "RPE16_SC03_C",
+          "effects": [
+            {
+              "type": "points",
+              "delta": -15
+            },
+            {
+              "type": "unrest",
+              "delta": 5,
+              "clamp": true
+            }
+          ]
+        }
+      ],
+      "cg": "RPE16_CG04",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE16_SC03_A",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE16",
+      "sceneNumber": 3,
+      "title": "教會反叛者事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE16",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L07",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "雙方同意先釐清地方救濟的權責，留出可用的申訴渠道。王室派員承擔協調。",
+          "cg": "RPE16_CG07"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE16_CG07",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE16_SC03_B",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE16",
+      "sceneNumber": 3,
+      "title": "教會反叛者事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE16",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L08",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "高層取得王室支持，地方教士被勒令接受處置。爭執從官署移到教堂外，新的請願又送了進來。",
+          "cg": "RPE16_CG08"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE16_CG08",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    },
+    {
+      "id": "RPE16_SC03_C",
+      "chapter": "POLITICAL_EVENTS",
+      "act": "RPE16",
+      "sceneNumber": 3,
+      "title": "教會反叛者事件",
+      "pov": "OLIVIA",
+      "cast": [
+        "OLIVIA"
+      ],
+      "kind": "end",
+      "status": "DRAFT",
+      "playback": "READER",
+      "scoring": "NONE",
+      "availableWhen": {
+        "path": "politicalRoute",
+        "op": "eq",
+        "value": "SACRED"
+      },
+      "politicalEventId": "RPE16",
+      "source": "sources/political-events/reader-script.txt",
+      "version": "1.0.0",
+      "knowledge": {
+        "knows": [
+          "本次呈報及現場已可查證的情況。"
+        ],
+        "withheld": []
+      },
+      "segments": [
+        {
+          "id": "L09",
+          "kind": "narration",
+          "visual": "SCENE",
+          "text": "地方神職人員得到王室支持，部分事務得以繼續辦理。與高層的往來愈加緊張，幾項工作得另找協調人。",
+          "cg": "RPE16_CG09"
+        }
+      ],
+      "choices": [],
+      "cg": "RPE16_CG09",
+      "bgm": "BGM_LEDGER",
+      "presentation": {
+        "fit": "contain",
+        "focusX": 50,
+        "focusY": 50,
+        "zoom": 1,
+        "panX": 0,
+        "fadeMs": 450
+      }
+    }
+  ]
+}

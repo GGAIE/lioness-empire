@@ -1,0 +1,908 @@
+[
+  {
+    "scene": "EP04_ACT02_SC06",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "降低早期行政支出，保留實際成本"
+  },
+  {
+    "scene": "EP06_ACT03_SC05_FLAVOR_08_COMMON",
+    "path": [
+      "settlements",
+      0,
+      "effects",
+      7
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP06_ACT03_SC05_FLAVOR_08_COMMON",
+    "path": [
+      "settlements",
+      1,
+      "effects",
+      7
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP07_ACT01_SC03_S",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -6,
+    "reason": "降低必付救濟的資金門檻，保留派系承諾與治安效果"
+  },
+  {
+    "scene": "EP07_ACT01_SC03_S",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -6,
+    "reason": "降低必付救濟的資金門檻，保留派系承諾與治安效果"
+  },
+  {
+    "scene": "EP07_ACT01_SC03_S",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -6,
+    "reason": "降低必付救濟的資金門檻，保留派系承諾與治安效果"
+  },
+  {
+    "scene": "EP07_ACT03_SC08_S_C11_A",
+    "path": [
+      "settlements",
+      12,
+      "effects",
+      1
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定軍務合作或大成功的份量",
+    "key": "alinda"
+  },
+  {
+    "scene": "EP07_ACT03_SC08_S_C11_B",
+    "path": [
+      "settlements",
+      0,
+      "effects",
+      1
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定軍務合作或大成功的份量",
+    "key": "alinda"
+  },
+  {
+    "scene": "EP07_ACT03_SC08_S_C11_C",
+    "path": [
+      "settlements",
+      0,
+      "effects",
+      1
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定軍務合作或大成功的份量",
+    "key": "alinda"
+  },
+  {
+    "scene": "EP07_ACT05_SC04_S_DISPOSAL_C",
+    "path": [
+      "settlements",
+      0,
+      "effects",
+      0
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定行政合作里程碑的份量",
+    "key": "tamara"
+  },
+  {
+    "scene": "EP07_ACT05_SC04_W_N04B_COMMON",
+    "path": [
+      "settlements",
+      1,
+      "effects",
+      0
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 3,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP08_ACT03_SC05_S_RESULT_BIG_SUCCESS",
+    "path": [
+      "completionEffects",
+      "effects",
+      1
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 3,
+    "reason": "提高固定軍務合作或大成功的份量",
+    "key": "alinda"
+  },
+  {
+    "scene": "EP08_ACT04_SC05_S_RESULT_BIG_SUCCESS",
+    "path": [
+      "completionEffects",
+      "effects",
+      2
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "讓軍務大成功多提供一級支柱進度",
+    "key": "shalia"
+  },
+  {
+    "scene": "EP08_ACT05_SC01_S_F5_A",
+    "path": [
+      "completionEffects",
+      "effects",
+      0
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP08_ACT05_SC01_S_F5_B",
+    "path": [
+      "completionEffects",
+      "effects",
+      0
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP10_STAR_ACT03_SC03A",
+    "path": [
+      "settlements",
+      0,
+      "effects",
+      0
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP10_STAR_ACT03_SC03A",
+    "path": [
+      "settlements",
+      1,
+      "effects",
+      0
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP10_STAR_ACT03_SC07B",
+    "path": [
+      "settlements",
+      0,
+      "effects",
+      0
+    ],
+    "type": "clear",
+    "before": 1,
+    "after": 2,
+    "reason": "提高固定合作里程碑份量，使逆轉不必全靠隨機委託",
+    "key": "finley"
+  },
+  {
+    "scene": "EP10_CHARIOT_ACT05_SC06",
+    "path": [
+      "completionEffects",
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": 160,
+    "after": 40,
+    "reason": "限制一次性教會補點，使原有低點結局與長期議會選擇有意義"
+  },
+  {
+    "scene": "RPE01_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE01_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 12,
+    "after": 9,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE02_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE02_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 10,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE03_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE03_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 8,
+    "after": 6,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE04_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": 15,
+    "after": 10,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE04_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": 10,
+    "after": 7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE04_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": 5,
+    "after": 4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE05_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -8,
+    "after": -6,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE05_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": -12,
+    "after": -10,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE05_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 8,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE05_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE05_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": 15,
+    "after": 11,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE06_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 12,
+    "after": 9,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE07_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE07_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 8,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE07_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE08_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": 20,
+    "after": 14,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE08_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": 15,
+    "after": 11,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE08_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": 8,
+    "after": 6,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE09_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE09_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": -15,
+    "after": -12,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE09_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE09_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": 10,
+    "after": 7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE09_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 15,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE11_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE11_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE11_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 15,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE12_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -8,
+    "after": -6,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE12_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 10,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE12_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 15,
+    "after": 11,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE13_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE13_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE13_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 20,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE14_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -5,
+    "after": -4,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE14_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 8,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE14_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE14_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": 10,
+    "after": 7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE15_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE15_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 10,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE15_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 15,
+    "after": 11,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE16_SC02",
+    "path": [
+      "choices",
+      0,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": -7,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE16_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 15,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE16_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -15,
+    "after": -10,
+    "reason": "保留選項得失方向，一般政務比主線事件與危機的幅度小"
+  },
+  {
+    "scene": "RPE01_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 5,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE03_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 5,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE06_SC02",
+    "path": [
+      "choices",
+      2,
+      "effects",
+      0
+    ],
+    "type": "unrest",
+    "before": 4,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE10_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      0
+    ],
+    "type": "points",
+    "before": -10,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  },
+  {
+    "scene": "RPE10_SC02",
+    "path": [
+      "choices",
+      1,
+      "effects",
+      1
+    ],
+    "type": "unrest",
+    "before": 10,
+    "after": 0,
+    "reason": "保留零成本的止損選項；高動亂且點數不足時，玩家仍可維持現況"
+  }
+]

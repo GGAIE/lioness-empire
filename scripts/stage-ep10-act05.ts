@@ -4,7 +4,8 @@ import { loadContent, root, readJson } from './load-content';
 import { prepareReaderStory } from '../packages/narrative-core/reader-text';
 import { validateStory } from '../packages/narrative-core/validate';
 import { auditSpeakers } from './speaker-annotations';
-const cgRoots = process.argv.length > 2 ? process.argv.slice(2) : ['ep10/act05'];
+const args = process.argv.slice(2);
+const cgRoots = args.includes('--data-only') ? [] : args.length ? args : ['ep10/act05'];
 const story = await loadContent(),
   report = validateStory(story),
   audit = auditSpeakers(story),
@@ -42,4 +43,8 @@ await writeFile(
   resolve(root, 'docs/speaker-audit-report.json'),
   JSON.stringify(audit, null, 2) + '\n'
 );
-console.log('Staged reader content and original CGs for ' + cgRoots.join(', ') + '.');
+console.log(
+  cgRoots.length
+    ? 'Staged reader content and original CGs for ' + cgRoots.join(', ') + '.'
+    : 'Staged reader data only.'
+);

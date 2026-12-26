@@ -1,9 +1,9 @@
 {
   "errors": [],
   "counts": {
-    "dialogue": 16877,
+    "dialogue": 16990,
     "thoughts": 84,
-    "narration": 6039,
+    "narration": 6233,
     "fixed": 137
   },
   "retainedQuotes": [
@@ -341,6 +341,12 @@
       "sceneId": "EP11_TOWER_A_ACT02_SC05",
       "segmentId": "L009",
       "text": "她站在桌前，等著有人像以前一樣回覆「遵命」。這次沒有。",
+      "reason": "NARRATIVE_REFERENCE"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C06_ACT01_SC02",
+      "segmentId": "L001",
+      "text": "文官送來一項出乎意料的消息：另一個魔法集會正召集其支持者，準備發動名為「玫瑰與十字」的集會。對方已把安度因王國的魔法學派視作必須對抗的力量。",
       "reason": "NARRATIVE_REFERENCE"
     }
   ]

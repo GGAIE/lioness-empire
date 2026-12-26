@@ -282,6 +282,35 @@ export function validateStory(story: Story) {
     )
       errors.push('Invalid random event decision matrix ' + e.id);
   }
+  const politicalIds = new Set<string>();
+  for (const event of story.manifest.politicalEvents ?? []) {
+    const entry = story.scenes[event.entry];
+    const decision = story.scenes[event.decision];
+    const resultScenes = decision?.choices.map((choice) => story.scenes[choice.next]) ?? [];
+    if (politicalIds.has(event.id)) errors.push('Duplicate political event ' + event.id);
+    politicalIds.add(event.id);
+    if (
+      event.firstChapter > event.lastChapter ||
+      !!event.crisis !== (event.id === 'RPE10') ||
+      entry?.politicalEventId !== event.id ||
+      entry.kind !== 'narrative' ||
+      entry.next !== event.decision ||
+      decision?.politicalEventId !== event.id ||
+      decision.kind !== 'choice' ||
+      resultScenes.length !== 3 ||
+      new Set(resultScenes.map((scene) => scene?.id)).size !== 3 ||
+      resultScenes.some((scene) => scene?.politicalEventId !== event.id || scene.kind !== 'end') ||
+      decision.choices.some((choice) =>
+        choice.effects.some(
+          (effect) => effect.type !== 'points' && (effect.type !== 'unrest' || !effect.clamp)
+        )
+      ) ||
+      !decision.choices.some((choice) =>
+        choice.effects.every((effect) => effect.type !== 'points' || effect.delta >= 0)
+      )
+    )
+      errors.push('Invalid political event flow ' + event.id);
+  }
   const priorities = new Set<number>();
   for (const r of story.endings) {
     if (ids.has(r.id) || priorities.has(r.priority))
@@ -348,6 +377,7 @@ export function validateStory(story: Story) {
   });
   if (story.manifest.resourceExhaustionEnding) visit(story.manifest.resourceExhaustionEnding.scene);
   for (const e of story.manifest.randomActs ?? []) visit(e.entry);
+  for (const e of story.manifest.politicalEvents ?? []) visit(e.entry);
   for (const id of Object.keys(story.scenes))
     if (!reached.has(id)) warnings.push(`Unreachable scene ${id}`);
   // Detect scenes with no structural path to an end. Conditional feasibility is checked separately by exploration.

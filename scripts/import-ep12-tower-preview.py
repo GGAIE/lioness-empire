@@ -61,7 +61,9 @@ def csv_rows(data):
 
 def copy_verified(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    assert not path.exists() or data == path.read_bytes(), path
+    if path.exists():
+        assert data == path.read_bytes(), path
+        return
     path.write_bytes(data)
 
 
@@ -137,12 +139,14 @@ def render_scenes(scenes, planned, images, expected, source, *, route, speakers,
         assert not scene['choices'] and not scene['writes']
         first_cg = scene['beats'][0]['cg_id']
         node = dict(id=id, chapter='EP12', act='ACT01', sceneNumber=position + 1,
-                    title=scene.get('title', images[first_cg]['label']), kind='narrative' if position < 3 else 'end',
+                    title=scene.get('title', expected[first_cg]['title_zh']), kind='narrative' if position < 3 else 'end',
                     pov='OLIVIA', cast=['OLIVIA'], status='DRAFT', version='1.0.0',
                     playback='READER', scoring='NONE', source=source, entryTarot=route, planNodeId='EP12_ACT01',
                     knowledge=dict(knows=['本尾聲的已發生前情。'], withheld=[]),
-                    cg=first_cg, bgm=music[ending], choices=[], segments=[],
+                    bgm=music[ending], choices=[], segments=[],
                     presentation=dict(fit='contain', focusX=50, focusY=50, zoom=1, panX=0, fadeMs=650))
+        if first_cg in images:
+            node['cg'] = first_cg
         if position < 3:
             node['next'] = planned[ending][position + 1]
         for beat in scene['beats']:
@@ -151,7 +155,7 @@ def render_scenes(scenes, planned, images, expected, source, *, route, speakers,
             used.add(cg)
             for i, paragraph in enumerate(p.strip() for p in beat['script_zh'].splitlines() if p.strip()):
                 segment = dict(id=f'L{len(node["segments"]) + 1:03}', kind='narration',
-                               text=paragraph, visual='SCENE')
+                               text=paragraph, visual='SCENE' if cg in images else 'BLANK')
                 dialogue = re.fullmatch(r'([^：]+)：(「.+」)', paragraph)
                 if dialogue:
                     label, text = dialogue.groups()
@@ -159,7 +163,7 @@ def render_scenes(scenes, planned, images, expected, source, *, route, speakers,
                     segment.update(kind='dialogue', speaker=role, speakerLabel=label, text=text)
                     if role not in node['cast']:
                         node['cast'].append(role)
-                if not i:
+                if not i and cg in images:
                     segment['cg'] = cg
                 node['segments'].append(segment)
         if scene.get('fade_out'):

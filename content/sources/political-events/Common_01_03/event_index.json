@@ -1,0 +1,116 @@
+[
+  {
+    "id": "RPE01",
+    "title": "昂貴的麵包",
+    "route": "Common",
+    "ep_min": 4,
+    "ep_max": 9,
+    "condition": "UR >= 20",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "釋出王室儲備糧",
+        "ps_delta": -5,
+        "ur_delta": -8,
+        "result": "糧政官按公開配額放糧，王室承擔儲備消耗；價格回落。",
+        "result_cg": "RPE01_CG07"
+      },
+      {
+        "id": "B",
+        "label": "強制降低價格",
+        "ps_delta": 0,
+        "ur_delta": 5,
+        "result": "商戶縮減供應，排隊時間增加。",
+        "result_cg": "RPE01_CG08"
+      },
+      {
+        "id": "C",
+        "label": "不干涉市場",
+        "ps_delta": 0,
+        "ur_delta": 12,
+        "result": "購買力下降，民怨擴大。",
+        "result_cg": "RPE01_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE02",
+    "title": "貴族的特權",
+    "route": "Common",
+    "ep_min": 4,
+    "ep_max": 9,
+    "condition": "PS >= 60",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "拒絕申請",
+        "ps_delta": -5,
+        "ur_delta": 0,
+        "result": "使者撤回支持，王室維持現行稅制。",
+        "result_cg": "RPE02_CG07"
+      },
+      {
+        "id": "B",
+        "label": "同意免稅",
+        "ps_delta": 0,
+        "ur_delta": 10,
+        "result": "貴族取得豁免，其他納稅者抗議。",
+        "result_cg": "RPE02_CG08"
+      },
+      {
+        "id": "C",
+        "label": "有期限減稅",
+        "ps_delta": -2,
+        "ur_delta": 2,
+        "result": "官署依貢獻核定限期減免，保留審查權。",
+        "result_cg": "RPE02_CG09"
+      }
+    ]
+  },
+  {
+    "id": "RPE03",
+    "title": "斷裂的石橋",
+    "route": "Common",
+    "ep_min": 4,
+    "ep_max": 7,
+    "condition": "無數值門檻",
+    "sc_count": 3,
+    "cg_count": 9,
+    "repeat": false,
+    "clear_delta": 0,
+    "choices": [
+      {
+        "id": "A",
+        "label": "緊急修繕",
+        "ps_delta": -5,
+        "ur_delta": -3,
+        "result": "官署撥用資源，工匠搭設臨時便橋並重建。",
+        "result_cg": "RPE03_CG07"
+      },
+      {
+        "id": "B",
+        "label": "地方自行負責",
+        "ps_delta": 0,
+        "ur_delta": 8,
+        "result": "地方工程排程延後，商旅成本上升。",
+        "result_cg": "RPE03_CG08"
+      },
+      {
+        "id": "C",
+        "label": "暫時封閉道路",
+        "ps_delta": 0,
+        "ur_delta": 5,
+        "result": "衛兵引導繞路，避免事故卻未解決阻塞。",
+        "result_cg": "RPE03_CG09"
+      }
+    ]
+  }
+]

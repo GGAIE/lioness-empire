@@ -23,6 +23,11 @@ import {
   isResourceGameOver,
 } from '../../../packages/narrative-core/ending-v46';
 import {
+  returnFromPoliticalEvent,
+  schedulePoliticalEvent,
+  startPoliticalEventPreview,
+} from '../../../packages/narrative-core/political-events';
+import {
   resolveRandomInvitation,
   returnFromRandomAct,
   startRandomPreview,
@@ -286,11 +291,17 @@ function Game({
     segment = segments[state.currentSegmentIndex],
     key = `${nonce}:${segmentKey(story, state)}`,
     last = state.currentSegmentIndex === segments.length - 1;
-  const actLabel = scene.randomActId
-    ? '角色事件'
-    : scene.interlude
-      ? '幕間'
-      : actName(Number(scene.act.replace('ACT', '')));
+  const politicalEvent = story.manifest.politicalEvents?.find(
+    (event) => event.id === scene.politicalEventId
+  );
+  const politicalEnd = !!politicalEvent && scene.kind === 'end' && last;
+  const actLabel = politicalEvent
+    ? '政務事件'
+    : scene.randomActId
+      ? '角色事件'
+      : scene.interlude
+        ? '幕間'
+        : actName(Number(scene.act.replace('ACT', '')));
   const characterEvent = showsCharacterEventCue(scene, segment);
   const performance =
     scene.chapter === 'EP12' && !readingSession ? endingPerformanceV46(story, state) : undefined;
@@ -311,7 +322,8 @@ function Game({
         ? sceneOnReadingRoute(s, readingRoute)
         : sceneInCampaignEdition(story, state, s))
   );
-  const currentActTitle = epilogue?.title ?? sceneActTitle(scene, state.politicalRoute);
+  const currentActTitle =
+    politicalEvent?.title ?? epilogue?.title ?? sceneActTitle(scene, state.politicalRoute);
   const currentTarotRoute = sceneTarotRoute(scene, state.tarotRoute);
   const scripture = sceneScripture(scene);
   const sceneNumber = scene.sceneNumber ?? actScenes.findIndex((s) => s.id === scene.id) + 1;
@@ -336,13 +348,17 @@ function Game({
   );
   const completion = scene.completion;
   const chapter = story.manifest.chapters.find((entry) => entry.id === scene.chapter);
-  const chapterLabel = scene.randomActId
-    ? state.randomActs?.active?.preview
-      ? '角色委託試閱'
-      : (state.randomActs?.active?.chapter ?? '') + ' · 角色委託'
-    : chapter?.interludeAfter
-      ? chapter.title
-      : scene.chapter;
+  const chapterLabel = politicalEvent
+    ? state.politicalEvents?.active?.preview
+      ? '政治事件試閱'
+      : state.campaign?.chapter
+    : scene.randomActId
+      ? state.randomActs?.active?.preview
+        ? '角色委託試閱'
+        : (state.randomActs?.active?.chapter ?? '') + ' · 角色委託'
+      : chapter?.interludeAfter
+        ? chapter.title
+        : scene.chapter;
   const nextChapter = story.manifest.chapters.find(
     (entry) => entry.id === completion?.nextChapterId
   );
@@ -406,6 +422,7 @@ function Game({
       terminalEnding ||
       previewEpilogueEnd ||
       randomEnd ||
+      politicalEnd ||
       chapterContinue ||
       (!(last && (scene.kind === 'end' || scene.kind === 'choice')) &&
         (last
@@ -489,7 +506,7 @@ function Game({
   }, [meta, notify]);
   const collect = useCallback(
     (id: string) => {
-      if (readingSession && id.startsWith('EP12_')) return;
+      if (readingSession && (id.startsWith('EP12_') || /^RPE\d{2}_/.test(id))) return;
       if (story.assets.find((a) => a.id === id)?.status !== 'APPROVED') return;
       setMeta((m) => (m.cg.includes(id) ? m : { ...m, cg: [...m.cg, id] }));
     },
@@ -664,7 +681,10 @@ function Game({
     try {
       setAuto(false);
       setSkip(false);
-      const next = resolveRandomInvitation(story, stateRef.current, accept);
+      const next = schedulePoliticalEvent(
+        story,
+        resolveRandomInvitation(story, stateRef.current, accept)
+      );
       setState(next);
       notify('');
     } catch (e) {
@@ -697,9 +717,28 @@ function Game({
           endRouteReading();
           return;
         }
-        setState(returnFromRandomAct(story, current));
+        const next = schedulePoliticalEvent(story, returnFromRandomAct(story, current));
+        setState(next);
+        if (next.politicalEvents?.active) void store('auto', next);
       } catch (e) {
         notify(String(e));
+      }
+      return;
+    }
+    if (politicalEnd) {
+      setAuto(false);
+      setSkip(false);
+      if (readingSession) {
+        endRouteReading();
+        setPanel('chapters');
+      } else {
+        try {
+          const next = returnFromPoliticalEvent(story, markRead(story, stateRef.current));
+          setState(next);
+          void store('auto', next);
+        } catch (error) {
+          notify(String(error));
+        }
       }
       return;
     }
@@ -731,9 +770,17 @@ function Game({
       return;
     }
     if ((scene.kind === 'end' || scene.kind === 'choice') && last) return;
-    const next = advance(story, stateRef.current, !readingSession && !settings.storyUnlocked);
+    const before = stateRef.current;
+    const next = advance(story, before, !readingSession && !settings.storyUnlocked);
     setState(next);
-    if (next.randomActs?.offered && !readingSession) void store('auto', next);
+    if (
+      !readingSession &&
+      (next.randomActs?.offered ||
+        next.politicalEvents?.active?.id !== before.politicalEvents?.active?.id ||
+        Object.keys(next.politicalEvents?.regularDraws ?? {}).length !==
+          Object.keys(before.politicalEvents?.regularDraws ?? {}).length)
+    )
+      void store('auto', next);
   }, [
     panel,
     pending,
@@ -747,6 +794,7 @@ function Game({
     terminalEnding,
     previewEpilogueEnd,
     randomEnd,
+    politicalEnd,
     readingSession,
     store,
     scene.kind,
@@ -759,7 +807,7 @@ function Game({
   const select = (id: string) => {
     try {
       const before = stateRef.current;
-      const next = choose(story, before, id);
+      const next = choose(story, before, id, !readingSession && !settings.storyUnlocked);
       const startedTransient = story.scenes[next.currentSceneId].transient && !scene.transient;
       if (settings.storyUnlocked) {
         // Game engine effects return a new state. Retain the complete pre-choice
@@ -790,6 +838,14 @@ function Game({
         specialReturnRef.current = null;
       }
       setState(next);
+      if (
+        !readingSession &&
+        (scene.politicalEventId ||
+          next.politicalEvents?.active ||
+          Object.keys(next.politicalEvents?.regularDraws ?? {}).length !==
+            Object.keys(before.politicalEvents?.regularDraws ?? {}).length)
+      )
+        void store('auto', next);
       setSkip(false);
     } catch (e) {
       notify(String(e));
@@ -1220,6 +1276,21 @@ function Game({
                       >
                         <span>{String(i + 1).padStart(2, '0')}</span>
                         {c.text}
+                        {politicalEvent && (
+                          <small>
+                            {(['points', 'unrest'] as const)
+                              .map((type) => {
+                                const effect = c.effects.find((effect) => effect.type === type);
+                                const value = effect && 'delta' in effect ? effect.delta : 0;
+                                return (
+                                  (type === 'points' ? '政治 ' : '動盪 ') +
+                                  (value > 0 ? '+' : '') +
+                                  value
+                                );
+                              })
+                              .join(' · ')}
+                          </small>
+                        )}
                         {choiceUnavailableReason(state, c) && (
                           <small>{choiceUnavailableReason(state, c)}</small>
                         )}
@@ -1328,6 +1399,12 @@ function Game({
                     </span>
                   )}
                 </button>
+                {politicalEvent && (
+                  <div className="dialogue-character-event">
+                    <span aria-hidden="true">◆</span>
+                    <span>政務事件</span>
+                  </div>
+                )}
                 {characterEvent && (
                   <div className="dialogue-character-event" id="dialogue-character-event">
                     <span aria-hidden="true">✦</span>
@@ -1337,11 +1414,11 @@ function Game({
                 <div className={`dialogue-bottom${storyContinue ? ' has-story-continue' : ''}`}>
                   {storyContinue ? (
                     <button ref={continueRef} className="primary story-continue" onClick={move}>
-                      {previewEpilogueEnd
+                      {previewEpilogueEnd || (politicalEnd && readingSession)
                         ? '返回章節目錄'
                         : terminalEnding || (scene.specialEnding === 'ARCANA_06' && last)
                           ? '返回主畫面'
-                          : randomEnd
+                          : randomEnd || politicalEnd
                             ? '返回主線'
                             : chapterContinue
                               ? continueLabel
@@ -1774,6 +1851,12 @@ function Game({
                 const id = 'EP11_TOWER_' + branch + '_ACT01_SC01';
                 choiceCheckpoints.current.TOWER = [];
                 applyLoaded(openDirectorySection(story, seed, id, true, 'TOWER'), 'TOWER');
+                setPanel(null);
+              }}
+              onPoliticalPreview={(id) => {
+                if (!settings.storyUnlocked) return;
+                choiceCheckpoints.current.SHARED = [];
+                applyLoaded(startPoliticalEventPreview(story, initialState(story), id), 'SHARED');
                 setPanel(null);
               }}
               onRandomPreview={(id) => {

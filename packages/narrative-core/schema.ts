@@ -150,6 +150,10 @@ export const SceneSchema = z
     nextBlockedLabel: z.string().min(1).optional(),
     randomActId: z.string().optional(),
     randomActEnd: z.literal(true).optional(),
+    politicalEventId: z
+      .string()
+      .regex(/^RPE(?:0[1-9]|1[0-6])$/)
+      .optional(),
     towerAct02Branch: z.enum(['A', 'B', 'C']).optional(),
     directoryVisibleWhenLocked: z.boolean().optional(),
     interlude: z.boolean().optional(),
@@ -368,6 +372,42 @@ export const RandomActSchema = z
       .length(9),
   })
   .strict();
+const PoliticalEventId = z.string().regex(/^RPE(?:0[1-9]|1[0-6])$/);
+const PoliticalEventWindow = z.string().regex(/^EP(?:0[4-9]|1[01])$/);
+const PoliticalEventsStateSchema = z
+  .object({
+    regularDraws: z.record(PoliticalEventWindow, PoliticalEventId.nullable()),
+    active: z
+      .object({
+        id: PoliticalEventId,
+        resume: z.string().min(1),
+        preview: z.literal(true).optional(),
+      })
+      .strict()
+      .optional(),
+  })
+  .strict();
+const PoliticalEventSchema = z
+  .object({
+    id: PoliticalEventId,
+    title: z.string().min(1),
+    route: z.enum(['COMMON', 'WORLD', 'SACRED']),
+    firstChapter: z.number().int().min(4).max(11),
+    lastChapter: z.number().int().min(4).max(11),
+    threshold: z
+      .object({
+        resource: z.enum(['politicalPoints', 'unrest']),
+        comparison: z.enum(['MINIMUM', 'MAXIMUM']),
+        value: z.number().int().nonnegative(),
+      })
+      .strict()
+      .optional(),
+    crisis: z.literal(true).optional(),
+    entry: z.string().min(1),
+    decision: z.string().min(1),
+  })
+  .strict();
+
 export const StateSchema = z
   .object({
     campaign: CampaignStateSchema.optional(),
@@ -390,6 +430,7 @@ export const StateSchema = z
     // Read-only legacy provenance, not an additional story flag or score.
     unverifiedHistoryFlags: z.array(z.string()).optional(),
     randomActs: RandomStateSchema.optional(),
+    politicalEvents: PoliticalEventsStateSchema.optional(),
     endingSnapshotV46: EndingSnapshotV46Schema.optional(),
     decisionLog: z.array(z.string()),
     readSegments: z.array(z.string()),
@@ -466,6 +507,7 @@ export const ManifestSchema = z
     flags: z.record(z.string(), z.object({ initial: Scalar, description: z.string() }).strict()),
     migrations: z.record(z.string(), z.string()),
     randomActs: z.array(RandomActSchema).optional(),
+    politicalEvents: z.array(PoliticalEventSchema).optional(),
     resourceExhaustionEnding: z
       .object({ scene: z.string(), ending: z.string(), flag: z.string() })
       .strict()
@@ -488,6 +530,7 @@ export const ChapterFileSchema = z
   .strict();
 export type GameState = z.infer<typeof StateSchema>;
 export type Scene = z.infer<typeof SceneSchema>;
+export type PoliticalEvent = z.infer<typeof PoliticalEventSchema>;
 export type Effect = z.infer<typeof EffectSchema>;
 export type EndingRule = z.infer<typeof EndingRuleSchema>;
 export type Asset = z.infer<typeof AssetSchema>;
