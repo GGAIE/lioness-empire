@@ -6,6 +6,8 @@ import {
   readerSpeakerLabel,
   readerTextEdits,
   dialoguePolishEdits,
+  profileDialogueEdits,
+  reviewedHistoryText,
   readerText,
 } from '../../packages/narrative-core/reader-text';
 import { initialState, choose } from '../../packages/narrative-core/engine';
@@ -23,6 +25,13 @@ it('preserves the story graph and applies only reviewed text and character name 
   expect(readerTextEdits).toHaveLength(314);
   expect(readerTextEdits.filter((e) => e.choiceId)).toHaveLength(70);
   const reconstructed = structuredClone(reader.scenes);
+  expect(profileDialogueEdits.length).toBeGreaterThan(0);
+  for (const edit of profileDialogueEdits) {
+    const item = reconstructed[edit.sceneId].segments.find((s) => s.id === edit.segmentId)!;
+    expect(item.speaker).toBe(edit.speaker);
+    expect(item.text).toBe(edit.to);
+    item.text = edit.from;
+  }
   expect(dialoguePolishEdits).toHaveLength(634);
   for (const edit of dialoguePolishEdits) {
     const item = reconstructed[edit.sceneId].segments.find((s) => s.id === edit.segmentId)!;
@@ -117,3 +126,10 @@ it('refreshes exact old history wording while preserving position, speakers, cho
   );
 });
 
+it('refreshes a matched character line in save history and protects a revised source', () => {
+  const edit = profileDialogueEdits[0];
+  expect(reviewedHistoryText(edit.sceneId, edit.segmentId, edit.from)).toBe(edit.to);
+  expect(reviewedHistoryText(edit.sceneId, edit.segmentId, edit.to)).toBe(edit.to);
+  expect(reviewedHistoryText(edit.sceneId, edit.segmentId, '自訂回顧')).toBe('自訂回顧');
+  expect(() => readerText(edit.sceneId, edit.segmentId, '待審稿')).toThrow('needs review');
+});

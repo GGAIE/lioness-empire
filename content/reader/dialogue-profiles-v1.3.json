@@ -1,0 +1,1944 @@
+{
+  "revision": "dialogue13",
+  "edits": [
+    {
+      "sceneId": "PRO-SC01",
+      "segmentId": "L009",
+      "speaker": "PRO_ESCORT",
+      "to": "「大人，典禮還在管制通行。」",
+      "from": "「大人，前方正在進行典禮管制。」"
+    },
+    {
+      "sceneId": "PRO-SC01",
+      "segmentId": "L011",
+      "speaker": "PRO_ESCORT",
+      "to": "「還有幾輛運物資的馬車沒過去，衛兵正在清大道。」",
+      "from": "「幾輛運送物資的馬車還沒通過。衛兵正在清空大道。」"
+    },
+    {
+      "sceneId": "PRO-SC04",
+      "segmentId": "L005",
+      "speaker": "SHALIA",
+      "to": "「妳竟然比我晚。我還以為得讓妳等呢。」",
+      "from": "「我還以為妳會比我更早到。」"
+    },
+    {
+      "sceneId": "PRO-SC04",
+      "segmentId": "L006",
+      "speaker": "ALINDA",
+      "to": "「路上管制，耽擱了一會兒。」",
+      "from": "「路上有些交通管制。」"
+    },
+    {
+      "sceneId": "PRO-SC05",
+      "segmentId": "L019",
+      "speaker": "ALINDA",
+      "to": "「平日走到一半就有人找她。今天倒能安安穩穩走完全程。」",
+      "from": "「平常總是在忙的人，今天倒是終於有機會好好走完一條路了。」"
+    },
+    {
+      "sceneId": "PRO-SC08",
+      "segmentId": "L020",
+      "speaker": "ALINDA",
+      "to": "「我大概會請他再看清楚，別是認錯了人。」",
+      "from": "「我大概會先問，他是不是把人認錯了吧。」"
+    },
+    {
+      "sceneId": "PRO-SC08",
+      "segmentId": "L033",
+      "speaker": "ALINDA",
+      "to": "「是從哪一天起，事情走到了這一步？」",
+      "from": "「究竟是從什麼時候開始的呢？」"
+    },
+    {
+      "sceneId": "EP01_ACT01_SC01",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「早。你這副模樣，至少讓三份表格圍攻過吧？」",
+      "from": "「早。你看起來像是已經和三份表格打過仗了。」"
+    },
+    {
+      "sceneId": "EP01_ACT01_SC01",
+      "segmentId": "L006",
+      "speaker": "ACADEMY_ASSISTANT",
+      "to": "「四份。沒一份打得過。」",
+      "from": "「是四份。而且我輸得很徹底。」"
+    },
+    {
+      "sceneId": "EP01_ACT03_SC02_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「我現在只問一件事。父王還好嗎？」",
+      "from": "「我只是想知道，父王現在好不好。」"
+    },
+    {
+      "sceneId": "EP01_ACT03_SC02_A",
+      "segmentId": "L003",
+      "speaker": "PALACE_RECEPTION",
+      "to": "「陛下有人悉心照護。我會轉達殿下的關切，安排一獲准就通知您。」",
+      "from": "「陛下受到妥善照護。王女殿下的關心，我會如實轉達。只要安排獲准，我們便立即通知您。」"
+    },
+    {
+      "sceneId": "EP01_ACT04_SC01_A",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「那就有勞內廷替妳重排禮程了。」",
+      "from": "「那內廷恐怕要先準備新的禮儀安排。」"
+    },
+    {
+      "sceneId": "EP01_ACT04_SC04_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「我們先辦手上能辦的。其餘退回各自的主管機關。」",
+      "from": "「能處理的先處理，其他交還主管機關。」"
+    },
+    {
+      "sceneId": "EP01_ACT04_SC04_B",
+      "segmentId": "L002",
+      "speaker": "AIVIS",
+      "to": "「就照妳劃的權責辦。該誰接手，已經清楚了。」",
+      "from": "「正合我意。妳把事情整理得很清楚。」"
+    },
+    {
+      "sceneId": "EP01_ACT05_SC02_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「公文可以退。現在站在這裡等答覆的，是國王的女兒。」",
+      "from": "「你們擋著的不是一份公文，是國王的女兒。」"
+    },
+    {
+      "sceneId": "EP01_ACT05_SC05_COMMON",
+      "segmentId": "L007",
+      "speaker": "FINLEY",
+      "to": "「今天還有哪件事沒辦完？」",
+      "from": "「今天還有什麼要做的嗎？」"
+    },
+    {
+      "sceneId": "EP02_ACT01_SC01",
+      "segmentId": "L011",
+      "speaker": "FINLEY",
+      "to": "「昨晚妳要我挑個好聽些的說法，還記得嗎？」",
+      "from": "「妳昨晚不是說，要換個比較好聽的說法？」"
+    },
+    {
+      "sceneId": "EP02_ACT01_SC01",
+      "segmentId": "L012",
+      "speaker": "OLIVIA",
+      "to": "「……那我有幸聽聽嗎？」",
+      "from": "「……所以你換了嗎？」"
+    },
+    {
+      "sceneId": "EP02_ACT02_SC05_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「……我從前真有那麼熱衷？」",
+      "from": "「……我以前真的那麼熱衷那些事情嗎？」"
+    },
+    {
+      "sceneId": "EP02_ACT02_SC05_C",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「我記得一心想做研究。至於其他事，我倒記不真切了。」",
+      "from": "「我記得自己很想做研究。其他部分，好像沒有那麼清楚了。」"
+    },
+    {
+      "sceneId": "EP02_ACT03_SC05_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「父王的身子既然好些了，我也能放下心了。」",
+      "from": "「父王身體好了，我也就放心了。」"
+    },
+    {
+      "sceneId": "EP02_ACT03_SC05_C",
+      "segmentId": "L002",
+      "speaker": "AIVIS",
+      "to": "「是啊，能再主持朝會，總算教人安心一些。」",
+      "from": "「父王能重新主持朝會，我也放心不少。」"
+    },
+    {
+      "sceneId": "EP02_ACT04_SC05_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「抱歉，辦事流程還沒調順。」",
+      "from": "「抱歉，系統還在調整。」"
+    },
+    {
+      "sceneId": "EP02_ACT04_SC05_B",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「勞妳在門外等了這麼久。」",
+      "from": "「讓妳在門外等了一會兒，抱歉。」"
+    },
+    {
+      "sceneId": "EP02_ACT05_SC05_A",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「命令我倒是下了。要經幾雙手，底下的人才辦得成？」",
+      "from": "「一道命令，究竟要經過多少人的手才會成真？」"
+    },
+    {
+      "sceneId": "EP03_ACT01_SC01",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「奧莉薇雅，有件事恐怕得先處理。」",
+      "from": "「奧莉薇雅，我們可能有個問題。」"
+    },
+    {
+      "sceneId": "EP03_ACT01_SC01",
+      "segmentId": "L004",
+      "speaker": "FINLEY",
+      "to": "「研究先放一放。我們快沒東西吃了。」",
+      "from": "「不是研究，是我們快沒東西吃了。」"
+    },
+    {
+      "sceneId": "EP03_ACT01_SC05_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「先問清楚禮程。要是父王最後派我代他出席，我可不能把失禮的把柄送到別人手上。」",
+      "from": "「先問清楚儀式的程序吧。若父王最後要我代表出席，至少不能讓人抓到失禮的地方。」"
+    },
+    {
+      "sceneId": "EP03_ACT01_SC05_A",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「這回桌上總算能換點別的。補給單看夠了。」",
+      "from": "「這回要處理的文件，總算不是補給單了。」"
+    },
+    {
+      "sceneId": "EP03_ACT02_SC04_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「等妳把手上的事交出去，第一件想做什麼？」",
+      "from": "「交接結束後，妳最想做什麼？」"
+    },
+    {
+      "sceneId": "EP03_ACT02_SC04_B",
+      "segmentId": "L002",
+      "speaker": "TAMARA",
+      "to": "「先脫鞋。再找個誰也找不到我的角落坐一會兒。」",
+      "from": "「換掉這雙鞋，再找個沒人找得到我的角落坐一下。」"
+    },
+    {
+      "sceneId": "EP03_ACT04_SC02_CH01_COMMON_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「今天倒開了眼界。一件簡單的差事，餵久了也能長成怪物。」",
+      "from": "「我今天總算知道，什麼叫把一件簡單的事養成一整個怪物。」"
+    },
+    {
+      "sceneId": "EP03_ACT04_SC02_CH01_COMMON_C",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「只說誰失職，事情還在那裡。從今天起把這一攤拆開，一件件恢復它本來該有的樣子。」",
+      "from": "「不是一句失職就結束。從今天開始把它拆回原來該有的樣子。」"
+    },
+    {
+      "sceneId": "EP03_ACT05_SC02_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「但願等會兒大家肯談怎麼辦。我今天聽夠了為什麼辦不了。」",
+      "from": "「我現在只希望，等一下大家真的是來解決問題，不是來研究為什麼不能解決。」"
+    },
+    {
+      "sceneId": "EP03_ACT05_SC02_C",
+      "segmentId": "L002",
+      "speaker": "FAID",
+      "to": "「殿下近來想必替王宮的行政費了不少心。」",
+      "from": "「聽來殿下最近對王宮行政很有心得。」"
+    },
+    {
+      "sceneId": "EP04_ACT01_SC01",
+      "segmentId": "L005",
+      "speaker": "TAMARA",
+      "to": "「王室的席位都安排好了。第一團守儀式內場，第二團守廳外通道。」",
+      "from": "「殿下，王室席位已經安排妥當。第一騎士團負責儀式內側警戒，第二騎士團負責廳外通道。」"
+    },
+    {
+      "sceneId": "EP04_ACT01_SC05",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「起初只是臨時補個缺。後來有了專職，如今還得再找一個人看著這個職位。」",
+      "from": "「原本只是臨時的工作。後來變成一個職務。再後來，又需要另外的人監督這個職務。」"
+    },
+    {
+      "sceneId": "EP04_ACT02_SC04",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「說起來，今天倒有幾張笑臉，格外捨不得收。」",
+      "from": "「說起來，今天倒有幾個人特別高興。」"
+    },
+    {
+      "sceneId": "EP04_ACT02_SC04",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「攝政典禮上那幾位？」",
+      "from": "「攝政典禮上的那幾位？」"
+    },
+    {
+      "sceneId": "EP04_ACT03_SC02_2",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「先查一件事吧。他們憑什麼能一直活動？」",
+      "from": "「或許我們該先查清楚，他們為什麼能持續活動。」"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC02_1",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「他們懂得怎麼把命令辦成。肯做事的人，我不打算只憑舊職就擋在門外。」",
+      "from": "「他們知道怎麼讓命令落地。如果有些人真願意做事，我不想只因過去任職就排除他們。」"
+    },
+    {
+      "sceneId": "EP04_ACT05_SC02_1",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「也請他們說明，為什麼非得用回原來那批人。」",
+      "from": "「也得小心他們把舊人事安排包裝成唯一可行的答案。」"
+    },
+    {
+      "sceneId": "EP05_ACT01_SC01",
+      "segmentId": "L004",
+      "speaker": "FINLEY",
+      "to": "「殿下，今早頭一位既非領主，也不來討軍費。」",
+      "from": "「殿下，今日第一位不是地方領主，也不是來請您追加軍費的。」"
+    },
+    {
+      "sceneId": "EP05_ACT01_SC01",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「這倒是今天第一個好兆頭。」",
+      "from": "「這聽起來是好消息。」"
+    },
+    {
+      "sceneId": "EP05_ACT02_SC02_C1_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「七艘我聽見了。逐艘告訴我，現在還能裝多少？」",
+      "from": "「我需要知道每艘船現在能裝多少，不是只聽見『七艘』這個數字。」"
+    },
+    {
+      "sceneId": "EP05_ACT02_SC02_C1_A",
+      "segmentId": "L002",
+      "speaker": "YURIS",
+      "to": "「殿下，載重和已答應承運的貨量，都逐艘列在附表。」",
+      "from": "「載重及已承諾貨量均在附表，殿下。」"
+    },
+    {
+      "sceneId": "EP05_ACT02_SC05_C1_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「貨收到了，接下來得讓他們按原定進度把研究接上。」",
+      "from": "「收貨只是第一步，我希望他們能照預定進度恢復研究。」"
+    },
+    {
+      "sceneId": "EP05_ACT02_SC05_C1_A",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「我們的交接已經辦完了。怎麼用，由奧特丹自己核定。」",
+      "from": "「用途交由奧特丹自行確認；交接責任已完成。」"
+    },
+    {
+      "sceneId": "EP05_ACT04_SC01_C1_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「做成這樣，帳單想必也很講究？」",
+      "from": "「這麼靈巧，應該不便宜吧？」"
+    },
+    {
+      "sceneId": "EP05_ACT04_SC01_C1_B",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「頭一筆不小。若壞了能修、修好能再用，就值得算一算長期的帳。」",
+      "from": "「初期不便宜。可是若能維修、重用，長期成本就能慢慢比較。」"
+    },
+    {
+      "sceneId": "EP05_ACT05_SC04_ACCEPT_DIRECT",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「你們既然談得攏，我就不在中間多添一道手續。期限、費用，連同人員願不願意移交，都寫清楚。」",
+      "from": "「既然你們都談得來，我沒有必要擋在中間。把移交的期限、費用和人員意願寫清楚。」"
+    },
+    {
+      "sceneId": "EP05_ACT05_SC04_ACCEPT_DIRECT",
+      "segmentId": "L003",
+      "speaker": "TAMARA",
+      "to": "「好，今天總算像個好日子了。」",
+      "from": "「我現在開始相信，今天真的是好日子。」"
+    },
+    {
+      "sceneId": "EP06_ACT01_SC01",
+      "segmentId": "L009",
+      "speaker": "TAMARA",
+      "to": "「稀奇了，大公主今天起得真早。」",
+      "from": "「喔，今天大公主起的很早。」"
+    },
+    {
+      "sceneId": "EP06_ACT01_SC01",
+      "segmentId": "L010",
+      "speaker": "OLIVIA",
+      "to": "「可不是。託你們的福。」",
+      "from": "「對，還不是你們害的。」"
+    },
+    {
+      "sceneId": "EP06_ACT03_SC03",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「殿下，今天查到的還不能送去追訴。我能接著查經手的人和款項。要向別的機構調資料，得先有合法身分。」",
+      "from": "「殿下，光靠今日查到的還不足以送交追訴。我可以沿著承辦與付款線再查，但跨機構請求需要合法身分。」"
+    },
+    {
+      "sceneId": "EP06_ACT03_SC03",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「缺的是替你跑腿的人，還是讓人開門的印？」",
+      "from": "「你缺的是人手，還是印章？」"
+    },
+    {
+      "sceneId": "EP06_ACT04_SC02_T",
+      "segmentId": "L002",
+      "speaker": "SHALIA",
+      "to": "「上次交給第三團那批路恩貴族，除了嫌床不好睡，倒真有幾個幫得上忙。有人認得南邊的村鎮，有人知道哪幾條路斷了，還有人能聯絡肯捎上老弱的商隊。」",
+      "from": "「上次您交到第三團手上的路恩貴族，至少沒有只會抱怨旅館的床。有人能替我們辨識南方村鎮，有人知道哪些道路已經斷了。還有人認得願意接送老弱的商隊。」"
+    },
+    {
+      "sceneId": "EP06_ACT04_SC02_T",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「妳倒從那批人裡挑出了幾個有用的。」",
+      "from": "「聽起來妳撿到了幾個有用的人。」"
+    },
+    {
+      "sceneId": "EP06_ACT04_SC05",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「……米椰爾？卡巴岡德那邊又出事了？」",
+      "from": "「……米椰爾？卡巴岡德又出什麼問題了？」"
+    },
+    {
+      "sceneId": "EP06_ACT05_SC05_FLAVOR_09_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「說好了，下回真能先喝口茶？」",
+      "from": "「那下次真的可以先喝茶嗎？」"
+    },
+    {
+      "sceneId": "EP06_ACT05_SC05_FLAVOR_09_B",
+      "segmentId": "L003",
+      "speaker": "SERAPHINIA",
+      "to": "「若殿下願意，下回我先備好茶。」",
+      "from": "「如果殿下願意，我會先替您把茶準備好。」"
+    },
+    {
+      "sceneId": "EP07_ACT02_SC02_S_SC02_S1_FAIL_02_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「我會要求他們白紙黑字回覆。第三團的報告送到了，就得有人接。」",
+      "from": "「我會要求書面確認，不再讓三團的報告無人答覆。」"
+    },
+    {
+      "sceneId": "EP07_ACT02_SC02_S_SC02_S1_FAIL_02_A",
+      "segmentId": "L002",
+      "speaker": "SHALIA",
+      "to": "「下次我至少知道去哪扇門討答覆。」",
+      "from": "「至少下一次，我知道該去找誰。」"
+    },
+    {
+      "sceneId": "EP07_ACT03_SC01_S_C01_COMMON",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「觀測站最後一次正常運作是什麼時候？記錄裡沒有。」",
+      "from": "「這裡沒有觀測站最後一次正常運作的時間。」"
+    },
+    {
+      "sceneId": "EP07_ACT03_SC01_S_C01_COMMON",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「缺在哪裡就列在哪裡。還沒查明的，一律留白。」",
+      "from": "「把缺的列出來。現在還不知道的，就別寫成已經知道。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC07_W",
+      "segmentId": "L002",
+      "speaker": "LOCAL_DELEGATE",
+      "to": "「殿下，大家想回去收拾自己的家。這條路總得有一天能走吧？」",
+      "from": "「殿下，居民想回去收拾家園。總不能讓這條路永遠封著。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC07_W",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「龍骸附近短期內還不能排除殘留反應。安全的地段可以查完一段、開一段。」",
+      "from": "「短時間內不能保證龍骸附近沒有殘留反應，但安全區可以逐段核查後開放。」"
+    },
+    {
+      "sceneId": "EP08_ACT01_SC01_S",
+      "segmentId": "L004",
+      "speaker": "FINLEY",
+      "to": "「這已經是第三份了，殿下。」",
+      "from": "「您已經讀到第三份了。」"
+    },
+    {
+      "sceneId": "EP08_ACT03_SC02_S_M01_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「事在瓦肯領地，先請瓦肯家族和聖光會把話說清楚。」",
+      "from": "「既然事情發生在瓦肯領地，那就先由瓦肯家族與聖光會談清楚。」"
+    },
+    {
+      "sceneId": "EP08_ACT03_SC02_S_M01_A",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「地方領主還沒談妥之前，一律不准以『感化』為由直接進部族聚落。」",
+      "from": "「在沒有與地方領主協調完成之前，任何『感化』都不准直接進部族聚落。」"
+    },
+    {
+      "sceneId": "EP08_ACT03_SC05_W_F10_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「下回再來，我想走走妳提過的那條山路。」",
+      "from": "「下次來，希望能走妳說的那條山路。」"
+    },
+    {
+      "sceneId": "EP08_ACT03_SC05_W_F10_A",
+      "segmentId": "L002",
+      "speaker": "AUREA",
+      "to": "「好，等路修通，我親自帶你們走。」",
+      "from": "「等路修好了，我帶你們走。」"
+    },
+    {
+      "sceneId": "EP08_ACT04_SC02_W_RECEPTION_N_F03_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「那至少先讓車隊過橋。我們能辦到嗎？」",
+      "from": "「那我希望車隊至少能先過橋。」"
+    },
+    {
+      "sceneId": "EP08_ACT04_SC02_W_RECEPTION_N_F03_B",
+      "segmentId": "L002",
+      "speaker": "SHALIA",
+      "to": "「手續辦齊就能走。我派人領你們過去。」",
+      "from": "「按流程辦好，自然能過。我派人帶你們去。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC04_S",
+      "segmentId": "L003",
+      "speaker": "MIEL",
+      "to": "「這兩件事，我們都想做得好些。」",
+      "from": "「我們希望兩者都能改善。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC04_S",
+      "segmentId": "L004",
+      "speaker": "ALYSSIA",
+      "to": "「先從用過的辦法談起吧。寒冰之眼被召喚時，教會的術式是在哪一步沒能把儀式截住？」",
+      "from": "「那就先說已有的方法。寒冰之眼被召喚時，教會的術式為什麼沒能中斷儀式？」"
+    },
+    {
+      "sceneId": "EP09_ACT01_SC01_S",
+      "segmentId": "L004",
+      "speaker": "FINLEY",
+      "to": "「殿下，裂谷七位領主的回函到了。」",
+      "from": "「殿下，裂谷那七位領主，回覆了。」"
+    },
+    {
+      "sceneId": "EP09_ACT01_SC01_S",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「哦？運軍糧的車這回能過了？」",
+      "from": "「喔？這次總算願意讓軍糧通過了？」"
+    },
+    {
+      "sceneId": "EP09_ACT03_SC02_S_A_F02_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「看清楚收件處再送。這幾份文件別再走錯門了。」",
+      "from": "「這些文件別再送錯辦公室了。」"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC08_S_F13_COMMON",
+      "segmentId": "L001",
+      "speaker": "KARA",
+      "to": "「還有個麻煩。第九團和第六團一道查案，外頭恐怕又會猜，是不是兩家聯手找舊人的帳。」",
+      "from": "「還有一件事。讓第九團與第六團直接共同查案，外面可能又要猜兩家是不是打算一起清算舊人。」"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC08_S_F13_COMMON",
+      "segmentId": "L002",
+      "speaker": "ALINDA",
+      "to": "「我不願有人一聽見我們的姓氏，就以為自己受了威脅。」",
+      "from": "「我不希望有人因為我們的姓氏就受到威脅。」"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_W_N01_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「赫碧，妳是不是有什麼話正找不到開頭？」",
+      "from": "「赫碧，妳看起來怎麼有點心虛？」"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_W_N01_C",
+      "segmentId": "L002",
+      "speaker": "HEBE",
+      "to": "「沒有啦！只是有幾處……得從頭說才說得清。」",
+      "from": "「哪有！只是有幾個細節比較難解釋。」"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC06_W_N31_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「芬利，給我一句勝過濃茶的話。」",
+      "from": "「芬利，你說句讓人有精神的話啦。」"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC06_W_N31_B",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「往好處想，軍報還沒把您叫醒第二次。」",
+      "from": "「至少軍報還沒把您叫醒第二次。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_S",
+      "segmentId": "L002",
+      "speaker": "PALACE_MESSENGER",
+      "to": "「殿下，前線已經換了兩匹接力馬。這封還是最先送到的。」",
+      "from": "「殿下，前線已經換了兩匹接力馬，這封信仍是最快送達的一份。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_S",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「……跑得這樣急，怕是沒什麼好消息。」",
+      "from": "「……怎麼聽起來一點都不像好消息。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT03_SC02_S",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「所以，能點得到人？」",
+      "from": "「所以，人是有的嘛？」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT03_SC02_S",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「名冊上點得出來。要湊成一支能出發的部隊，今晚來不及。」",
+      "from": "「名冊上有。但不是今晚就能出發的完整部隊。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT05_SC01_S_F14_T_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「先把難民和醫療要走的路理順。」",
+      "from": "「難民和醫療路線先整理好。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT05_SC01_S_F14_T_B",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「那就讓原來接手救濟的人繼續做，照救濟的程序走，不另發軍令。」",
+      "from": "「會沿用既有救濟窗口，不把它們改寫成軍事派令。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT02_SC01_W_N06_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「戰事拿來同做生意的人談，倒真談出了用處。」",
+      "from": "「果然找商業家族談戰爭很有用。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT02_SC01_W_N06_B",
+      "segmentId": "L002",
+      "speaker": "HEBE",
+      "to": "「補給和帳我還能幫上忙啦。真要打，得靠騎士團。」",
+      "from": "「也只有在補給跟帳目上有用啦，真的打仗還是得靠騎士團。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W_TOWER",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「第三團還有地方的差事，目前沒有出征計畫。」",
+      "from": "「第三團仍有地方上的職責，沒有出征的安排。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT01_SC01_W_TOWER",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「先把王都、難民兩邊的接應都備好。」",
+      "from": "「先把王都與難民的接應工作準備好。」"
+    },
+    {
+      "sceneId": "RANDOM_A_R01_SC01",
+      "segmentId": "L002",
+      "speaker": "ALINDA",
+      "to": "「兩份都報了辛薩爾。頭一份說貨被搶了，另一份說我們一封路，貨就沒送到。」",
+      "from": "「兩份報案都寫辛薩爾。第一份說他們搶了貨，第二份說我們封路以後，貨根本沒到。」"
+    },
+    {
+      "sceneId": "RANDOM_A_R01_SC01",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「這麼說，兩個人都想找妳算帳，只有一個還沒找到車？」",
+      "from": "「所以今天有兩個人想罵妳，只差其中一個還沒找到馬車？」"
+    },
+    {
+      "sceneId": "RANDOM_A_R03_SC02_C01_N",
+      "segmentId": "L003",
+      "speaker": "RANDOM_A_R03_ROLE_01",
+      "to": "「他肯跑這一趟，就是想親口說一句。」",
+      "from": "「他願意來這裡，就是想自己講一句。」"
+    },
+    {
+      "sceneId": "RANDOM_F_R02_SC03_C02_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「塔裡搬得動的東西，先全數搬出來。」",
+      "from": "「先把塔裡能搬的東西全搬出來。」"
+    },
+    {
+      "sceneId": "RANDOM_T_R03_SC03_C02_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「只准一車，限時通過。在哪一倉驗樣、憑證怎麼交還，都指定清楚。」",
+      "from": "「一車限時通行，指定驗樣倉與交還憑證。」"
+    },
+    {
+      "sceneId": "RANDOM_S_R02_SC04",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「說到那支筆，最後還妳沒有？」",
+      "from": "「那支筆最後有還妳嗎？」"
+    },
+    {
+      "sceneId": "RANDOM_S_R02_SC04",
+      "segmentId": "L005",
+      "speaker": "SHALIA",
+      "to": "「問得好。就在妳手上。」",
+      "from": "「妳問得很好。妳現在手上那支就是。」"
+    },
+    {
+      "sceneId": "RPE01_SC01",
+      "segmentId": "L03",
+      "speaker": "FINLEY",
+      "to": "「商戶說缺糧。糧庫的帳和市價卻對不上，得去看一眼才知道。」",
+      "from": "「商戶說缺糧，但糧庫的帳和市集的價格對不上。我們得親眼看看。」"
+    },
+    {
+      "sceneId": "RPE04_SC02",
+      "segmentId": "L05",
+      "speaker": "EP11_TOWER_MERCHANT",
+      "to": "「只交一家，人手就能一次派齊。要我們往後也管修繕，怎麼收費得由我們定。」",
+      "from": "「只交給一家，我們就能一次派出足夠的人手。要我們接下後續維修，收費也要由我們安排。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT01_SC01",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「哇……王都上回能高興成這樣，我都快想不起是哪一天了。」",
+      "from": "「哇……還真熱鬧啊。上一次王都這麼開心，是什麼時候的事了？」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT02_SC02_F02_A",
+      "segmentId": "L002",
+      "speaker": "ELLA",
+      "to": "「等等，我連人都還沒介紹呢。」",
+      "from": "「我甚至還沒有開始介紹耶。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT03_SC01_F01_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「要不先填飽肚子，再談？」",
+      "from": "「要不然先吃點東西？」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT04_SC07_M04_02_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「我替妳牽線。商行和倉庫的事，妳可以直接跟赫碧家裡的人談妥。」",
+      "from": "「我幫妳把門打開，讓妳去跟赫碧家裡的人談妥商行跟倉庫的事情。」"
+    },
+    {
+      "sceneId": "EP10_CHARIOT_ACT05_SC06_F03_B",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「這個國家連談妥一件事，都得花上好大一筆啊。」",
+      "from": "「這個國家的政治還真貴呢。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT01_SC01",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「你聽。今天的鐘聲，倒是讓人想多聽一會兒。」",
+      "from": "「你聽，今天的鐘聲還挺好聽的。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT02_SC01_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「至少今晚，辦公桌可以自己待著。」",
+      "from": "「至少今晚不用坐在辦公桌前。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT02_SC06_COMMON",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「好啦，那幾把椅子究竟怎麼排才行，明天再傷腦筋。」",
+      "from": "「好啦，明天再來看看，那些椅子到底有多難安排。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT04_SC05_D04_04_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「我看芬利也坐得住王位。」",
+      "from": "「我覺得芬利應該也很適合當國王。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT02_A_SC01",
+      "segmentId": "L002",
+      "speaker": "SHALIA",
+      "to": "「傷兵先上車。走得動的跟緊車隊，別留在這裡等部隊。」",
+      "from": "「先讓傷兵上車。能走的人跟著車隊，不要在這裡等你們的部隊了。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT02_B_SC03_A",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「先坐。歇好了再說。」",
+      "from": "「妳先坐著休息一下。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT01_SC01",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「芬利，昨天提的退休方案，今天還算數嗎？」",
+      "from": "「芬利，妳昨天說的退休方案，還有效嗎？」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT01_SC01",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「當然。剩下的差事只需勞駕下一任攝政。」",
+      "from": "「當然。只要您願意把剩下的工作留給下一任攝政。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT01_SC08",
+      "segmentId": "L001",
+      "speaker": "ALINDA",
+      "to": "「有勞兩位。第六團還有事等我回去辦，我先告辭了。」",
+      "from": "「今天麻煩兩位了。第六團那邊還有工作，我差不多該回去了。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT01_SC08",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「辛苦妳了。妳還撐得住嗎？」",
+      "from": "「嗯，也辛苦妳了。妳還好嗎？」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT02_SC04",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「殿下回來了。陛下找您談了什麼？」",
+      "from": "「歡迎回來，殿下。陛下找您有什麼事嗎？」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT02_SC04",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「……父王退休了。」",
+      "from": "「嗯……父王退休了。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT03_SC02",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「要把這些臉和名字全對上，半個上午就沒了吧。」",
+      "from": "「光是認人，大概就得花掉半個上午吧。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT03_SC02",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「至少用不著認一個，就談一回條件。」",
+      "from": "「至少這次不需要您逐一談條件。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT03_SC06_F03_C",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「坐嘛，陪我吃兩口。」",
+      "from": "「妳也坐下來吃一點嘛。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT03_SC06_F03_C",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「呵，那我就不客氣了。」",
+      "from": "「呵呵，那就恭敬不如從命了。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT05_SC05",
+      "segmentId": "L006",
+      "speaker": "OLIVIA",
+      "to": "「有什麼事，是我們坐在議事廳裡看不見的？」",
+      "from": "「有沒有什麼是我們坐在議事廳裡看不到的？」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT05_SC05",
+      "segmentId": "L008",
+      "speaker": "FINLEY",
+      "to": "「取水站附近已經有人幫鄰居代取水了。別處來請求建設的人，除了問何時開工，也肯先問往後要多少人維護。」",
+      "from": "「取水站附近有人開始互相幫忙代取。別處提出建設需求的人，也開始問維護需要的人力，而不只是問何時開工。」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT01_SC01",
+      "segmentId": "L003",
+      "speaker": "ALINDA",
+      "to": "「我知道。先把對方有異議的地方都留著。」",
+      "from": "「我知道。先把有異議的地方留下來。」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT02_SC02",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「看來沒耽誤。」",
+      "from": "「看來我們回來得正好。」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT02_SC02",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「你看，我說趕得上吧。」",
+      "from": "「你看，我就說來得及嘛。」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT03_SC01",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「我才踏進門，能讓這些公文晚點再來嗎？」",
+      "from": "「我才回來耶，這些不能晚一點再送嗎？」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT03_SC01",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「送來的已經是能等的那批了。」",
+      "from": "「這已經是比較不急的那一批了。」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT04_SC01",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「先告訴我，這回沒有人來相親吧？」",
+      "from": "「這次沒有相親信了吧？」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT04_SC01",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「沒有。請願的倒有一封。」",
+      "from": "「沒有。倒是有一封請願書。」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT05_SC01",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「陛下，您登基以來的政務，都記在這裡。」",
+      "from": "「陛下，這是登基以來的政務紀錄。」"
+    },
+    {
+      "sceneId": "EP11_STAR_ACT05_SC01",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「這些全都是我登基後辦過的事？」",
+      "from": "「這些都是我登基之後處理的？」"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT01_SC01",
+      "segmentId": "L002",
+      "speaker": "ALYSSIA",
+      "to": "「坐吧。茶是熱的，門也鎖好了。」",
+      "from": "「先坐一下。茶還熱，門也鎖好了。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT02_SC05",
+      "segmentId": "L001",
+      "speaker": "EP11_TOWER_LORD",
+      "to": "「龍女帝只要一天握著王都，我們就得多防她一天往外擴張。」",
+      "from": "「如果王都一直在龍女帝手裡，我們就得一直防著她從那裡往外擴張。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT02_SC05",
+      "segmentId": "L002",
+      "speaker": "KARA",
+      "to": "「可我們現在合在一起的兵力，也沒把握拿回王都。」",
+      "from": "「問題是，現在沒有足夠的共同兵力可以保證收復王都。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT03_SC02_PLAN_COMMON",
+      "segmentId": "L001",
+      "speaker": "FINLEY",
+      "to": "「好。您的決定，我記下了。」",
+      "from": "「好，我把您的決定記下來。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT04_SC01",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「總算等到有人肯落筆了。」",
+      "from": "「這一次，總算有人肯把話寫在紙上了。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT04_SC01",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「嗯，信送沒送到，這回不用猜。」",
+      "from": "「嗯。至少我們不必再猜他們是否收到信。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_D_ACT04_SC05_SACRED",
+      "segmentId": "L002",
+      "speaker": "MIYER",
+      "to": "「我得請您幫個忙。王都損毀得太重，好些原能住人的地方，現在已經不能待了。」",
+      "from": "「我想請您幫忙。王都受損太重了，原來能待的地方，許多都已經待不下去。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_D_ACT04_SC05_SACRED",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「喝口水，慢慢說。眼下最等著有人去照顧的是哪裡？」",
+      "from": "「先喝口水。現在最需要照顧的人在哪裡？」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T01_ACT01_SC01",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「屋頂、窗框，還有院子排水……我從前是不是也常把維修費估低了？」",
+      "from": "「屋頂、窗框、庭院的排水……我以前是不是不太擅長估維修費？」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T01_ACT01_SC01",
+      "segmentId": "L006",
+      "speaker": "FINLEY",
+      "to": "「從前低估的那部分，國庫會替您付。」",
+      "from": "「您以前是有國庫替您承擔估錯的部分。」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T02_ACT01_SC01",
+      "segmentId": "L006",
+      "speaker": "FINLEY",
+      "to": "「這本記生活費，那本記募款。別混帳。」",
+      "from": "「這本是生活費。這本是募款。兩本不能混在一起。」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T02_ACT01_SC01",
+      "segmentId": "L007",
+      "speaker": "OLIVIA",
+      "to": "「記得啦。你提醒過我好多回了。」",
+      "from": "「妳已經提醒過我很多次了。」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T03_ACT01_SC01",
+      "segmentId": "L007",
+      "speaker": "FINLEY",
+      "to": "「家用歸這一本。復國的募款，另記那一本。」",
+      "from": "「家用的帳記在這裡，復國的募款記在另一邊。」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T03_ACT01_SC01",
+      "segmentId": "L008",
+      "speaker": "OLIVIA",
+      "to": "「我知道。現在就差一份能讓人肯拿真金白銀出來的計畫。」",
+      "from": "「我知道。現在只欠一份會讓投資人願意掏錢的計畫。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S01_ACT01_SC01",
+      "segmentId": "L007",
+      "speaker": "OLIVIA",
+      "to": "「學院裡蓋教堂，我沒意見。只拜託動土的人，別順手把研究材料也埋進地基。」",
+      "from": "「把教堂蓋進學院倒不是什麼問題。問題是，他們可千萬別把人家的研究材料一起埋進地基裡。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S02_ACT01_SC04",
+      "segmentId": "L003",
+      "speaker": "TAMARA",
+      "to": "「上次妳叫人先通這段水溝，果然有用。前幾天那場雨，連攤位都沒淹著。」",
+      "from": "「妳上次叫人先把這段排水溝清掉，現在好多了。前幾天那場雨也沒淹到攤位。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S02_ACT01_SC04",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「這麼快？我還當得再等幾天呢。」",
+      "from": "「是喔？我還以為要再等幾天。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S04_ACT01_SC03",
+      "segmentId": "L002",
+      "speaker": "ELI_SCHAT_IMMANUEL",
+      "to": "「那人究竟說了什麼，讓妳決定退位？」",
+      "from": "「那個讓妳決定退位的人，究竟跟妳說了什麼？」"
+    },
+    {
+      "sceneId": "EP12_STAR_S04_ACT01_SC03",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「來的人不只一個。他們說，王國裡讓我退位的聲音已經壓不下去了。我再坐下去，局面只會更壞。」",
+      "from": "「不是只有一個人。來找我的那些人說，現在王國裡要求我退位的聲音已經太多了，繼續讓我留在王位上，情況只會更加嚴重。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S06_ACT01_SC02",
+      "segmentId": "L002",
+      "speaker": "MIYER",
+      "to": "「這批糧的去處早就登記好了，都是受災的村子。那邊連收糧的地方也騰出來了。再等下去，辦救濟的人就得另想辦法。」",
+      "from": "「這批糧食本來就已經登記了受災的村落。當地負責救濟的人也準備好了接收的場所。如果繼續拖下去，他們恐怕得另想辦法。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S06_ACT01_SC02",
+      "segmentId": "L003",
+      "speaker": "SHALIA",
+      "to": "「他扣了別人的糧，還要妳親自去領？」",
+      "from": "「這傢伙扣下別人的糧食，還叫妳自己去拿？」"
+    },
+    {
+      "sceneId": "EP12_STAR_S08_ACT01_SC01",
+      "segmentId": "L005",
+      "speaker": "FINLEY",
+      "to": "「西邊的商人已經不大提邦聯各國的名字了。現在走到哪裡，認同一面旗就夠了。」",
+      "from": "「西邊的商人已經很少再用邦聯各國的名字了。無論要去哪裡，都只需要認得一面旗。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S08_ACT01_SC01",
+      "segmentId": "L006",
+      "speaker": "OLIVIA",
+      "to": "「我還盼著仗打完了，他們能安靜一陣。」",
+      "from": "「我原本還期待他們打完仗以後，能夠稍微消停一下。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S09_ACT01_SC04",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「教堂關門那一刻，我還以為等一等，他們就會再開門。」",
+      "from": "「教堂的門關上的時候，我本來還以為他們會再打開。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S09_ACT01_SC04",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「後來街上的人慢慢散了。我知道王都留不得，只能跟著出城的人一起走。」",
+      "from": "「後來街上的人漸漸散了。我知道自己不能再待在王都，只好跟著往外地去的人一起離開。」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C05_ACT01_SC03",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「昨天就辦好了。傳到你們手上時，還是他們改口以前的消息。」",
+      "from": "「我昨天就處理好了。你們收到的，是他們還沒改口之前的消息。」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C05_ACT01_SC03",
+      "segmentId": "L005",
+      "speaker": "FINLEY",
+      "to": "「他們答應把共同要求撤回了。」",
+      "from": "「他們已經同意撤回共同要求。」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C08_ACT01_SC03",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「以前出一趟門，要先安排不知多少人。那次省事，連送行的人都免了。」",
+      "from": "「以前出門還要先安排一堆人。那次倒是簡單，連歡送的人也省了。」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C08_ACT01_SC03",
+      "segmentId": "L004",
+      "speaker": "HEBE",
+      "to": "「當時我們只想先給妳找個能住的地方。王國的事，總不能靠一封信辦完。」",
+      "from": "「我們當時想的是，先讓妳有地方住再說。至於王國那邊的事情，總不能指望一封信解決。」"
+    },
+    {
+      "sceneId": "EP04_ACT04_SC01",
+      "segmentId": "L004",
+      "speaker": "FINLEY",
+      "to": "「殿下，現在就五位議員，您不是已經數過了嗎？」",
+      "from": "「殿下，您不是早知道現在只有五位議員？」"
+    },
+    {
+      "sceneId": "EP04_ACT04_SC01",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「是啊。只不過到了今天，才覺得這個『五』值得再數一遍。」",
+      "from": "「知道。但我今天才覺得，這個數字似乎很有意思。」"
+    },
+    {
+      "sceneId": "EP06_ACT02_SC01",
+      "segmentId": "L003",
+      "speaker": "ALINDA",
+      "to": "「說起來，你比第六團好些新人都早認識我。」",
+      "from": "「你知道嗎？我認識你，比認識第六團裡不少新人還久。」"
+    },
+    {
+      "sceneId": "EP06_ACT02_SC01",
+      "segmentId": "L005",
+      "speaker": "ALINDA",
+      "to": "「是啊，我也想念你。尤其想念你每年替我們拆掉的那幾條路。」",
+      "from": "「嗯，我也很想念你。尤其是你每年替我們拆的那幾條路。」"
+    },
+    {
+      "sceneId": "EP06_ACT06_SC01",
+      "segmentId": "L007",
+      "speaker": "OLIVIA",
+      "to": "「你那張臉，看來一點也沒打算讓我好好睡覺。」",
+      "from": "「你現在的表情，跟『讓我好好睡一覺』沒有半點關係。」"
+    },
+    {
+      "sceneId": "EP06_ACT06_SC01",
+      "segmentId": "L008",
+      "speaker": "FINLEY",
+      "to": "「我本想留到明早送來。」",
+      "from": "「我原本打算明早再送過來。」"
+    },
+    {
+      "sceneId": "EP06_ACT06_SC02",
+      "segmentId": "L009",
+      "speaker": "FINLEY",
+      "to": "「正式稱呼大概是『聖詠文書』。」",
+      "from": "「正式名稱大概是聖詠文書。」"
+    },
+    {
+      "sceneId": "EP06_ACT06_SC03",
+      "segmentId": "L003",
+      "speaker": "ELLA_RECORDING",
+      "to": "「哎呀，親愛的奧莉薇雅殿下！難得妳肯看完我專程為妳準備的提案，真好。」",
+      "from": "「哎呀，親愛的奧莉薇雅殿下！很高興妳願意看完我特地準備的合作提案！」"
+    },
+    {
+      "sceneId": "EP06_ACT06_SC03",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「我才剛打開，妳倒先替我看完了？」",
+      "from": "「我才剛打開，妳就說我看完？」"
+    },
+    {
+      "sceneId": "EP06_ACT06_SC03",
+      "segmentId": "L005",
+      "speaker": "FINLEY",
+      "to": "「開場白看來早就錄好了。」",
+      "from": "「看來是預先錄好的開場白。」"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC01_S_FLAVOR_01_S_B",
+      "segmentId": "L002",
+      "speaker": "MIEL",
+      "to": "「有些人能體諒。有些人得親眼看見安排真的辦成了。」",
+      "from": "「有人會理解。有些人要等到看到安排真的落地。」"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC01_W",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「所以，最後一批辦公室也可以正式裁撤了？」",
+      "from": "「妳的意思是，最後一批辦公室可以正式終止？」"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC01_W",
+      "segmentId": "L004",
+      "speaker": "ELLA",
+      "to": "「對。早就停辦了，該收尾啦。要辦的事有人接手，何必還留著桌子堵大堂？」",
+      "from": "「對。停止那件事早做過了；現在該替它畫上句點。必要業務有人承接，辦公桌沒有理由繼續擋住大堂。」"
+    },
+    {
+      "sceneId": "EP07_ACT01_SC01_W",
+      "segmentId": "L006",
+      "speaker": "ELLA",
+      "to": "「空白的地方，還有條件要談。我可沒替他們填上同意。」",
+      "from": "「空白是談判，不是同意。我沒有把它們塗成黑色。」"
+    },
+    {
+      "sceneId": "EP07_ACT05_SC01_S",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「我近來拆開哪份公文，裡面都有人等我付帳，是吧？」",
+      "from": "「我最近是不是只要一翻開公文，就一定有人要我付錢？」"
+    },
+    {
+      "sceneId": "EP07_ACT05_SC01_S",
+      "segmentId": "L010",
+      "speaker": "FINLEY",
+      "to": "「艾琳達送來的這份，並非新的救援申請。」",
+      "from": "「艾琳達送來的不是新的救援申請。」"
+    },
+    {
+      "sceneId": "EP07_ACT05_SC01_S_N02_B",
+      "segmentId": "L002",
+      "speaker": "ALINDA",
+      "to": "「殿下，我出發時就打定主意要活著回來。」",
+      "from": "「我本來就打算活著回來，殿下。」"
+    },
+    {
+      "sceneId": "EP07_ACT05_SC01_W",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "「大公主，卡巴岡德的主要道路已經能走了。臨時醫療點正在收整，第六團也快核完撤離名冊了。」",
+      "from": "「大公主，卡巴岡德的道路已恢復主要通行。臨時醫療點正在收整，第六團的撤離名冊也核對得差不多了。」"
+    },
+    {
+      "sceneId": "EP07_ACT05_SC01_W",
+      "segmentId": "L004",
+      "speaker": "FINLEY",
+      "to": "「學院同意照核實的項目賠付。艾琳達在收最後一批帳，善後用不著我們再派人指揮。」",
+      "from": "「學院已同意按核實的項目賠付，艾琳達正在整理最後一批帳目。她本人不需要我們再派人去指揮善後。」"
+    },
+    {
+      "sceneId": "EP07_ACT05_SC01_W",
+      "segmentId": "L005",
+      "speaker": "OLIVIA",
+      "to": "「……她這些天，恐怕沒睡過幾個好覺。」",
+      "from": "「……她這陣子大概沒怎麼休息。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC01",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「昨晚不是才說好，要讓王國歇一歇嗎？」",
+      "from": "「昨天晚上大家明明都說，要讓王國好好休息一下。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC01",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「答應歇息的是王國。您還有公文。」",
+      "from": "「他們的意思是讓王國休息，不是讓您休息。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT03_SC01",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「哦，原來我的名字沒寫在王國裡。」",
+      "from": "「啊，這兩件事原來是分開的喔。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT05_SC01",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「芬利，這一疊今天就得看？」",
+      "from": "「芬利，這疊是今天的？」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT05_SC01",
+      "segmentId": "L003",
+      "speaker": "FINLEY",
+      "to": "「這些是昨天剩的。今天的在妳右手邊。」",
+      "from": "「這疊是昨天沒看完的。今天的在妳右手邊。」"
+    },
+    {
+      "sceneId": "EP10_STAR_ACT05_SC01",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「……我真該管住自己的嘴。」",
+      "from": "「……我剛剛就不該問。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT03_SC01",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「您今天氣色倒好。」",
+      "from": "「您今天倒是挺有精神的。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT04_A_SC01",
+      "segmentId": "L004",
+      "speaker": "TAMARA",
+      "to": "「飛船快到了。敵人已經到了！」",
+      "from": "「快到了，但敵人比飛船還早到！」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT04_A_SC01",
+      "segmentId": "L007",
+      "speaker": "TAMARA",
+      "to": "「第二團的人還在下面拖時間。我的人把上塔頂的路清出來了。」",
+      "from": "「第二團還有人在下面替我們拖時間，我的人已經清出一條往塔頂的路。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT05_A_SC01",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「我們總算能喘口氣了吧？」",
+      "from": "「所以，我們現在算是安全了吧？」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT05_A_SC01",
+      "segmentId": "L005",
+      "speaker": "TAMARA",
+      "to": "「船不掉下去就行。」",
+      "from": "「只要這艘船不要掉下去。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT05_A_SC01",
+      "segmentId": "L006",
+      "speaker": "FINLEY",
+      "to": "「那件事就不用特意說出來了。」",
+      "from": "「妳可以不要提醒我這件事嗎？」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT05_B_SC01",
+      "segmentId": "L003",
+      "speaker": "ALYSSIA",
+      "to": "「先住這兒吧。房間有空，日常用的東西也都齊。」",
+      "from": "「總之，妳們先住在這裡吧。房間還有空，生活用品也都有。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT05_B_SC01",
+      "segmentId": "L005",
+      "speaker": "ALYSSIA",
+      "to": "「妳想，有幾個人敢上大魔導師家裡找麻煩？」",
+      "from": "「妳覺得有多少人敢跑到一個大魔導師家裡找麻煩？」"
+    },
+    {
+      "sceneId": "EP01_ACT02_SC04",
+      "segmentId": "L004",
+      "speaker": "FAID",
+      "to": "「讓我弄清楚，」他把視線從奧莉薇雅移到芬利身上，「你回來該交出差報告，交到我手上的卻成了外派申請？」",
+      "from": "「所以，」他把視線從奧莉薇雅移到芬利身上，「你一回來，就把原本要交的出差報告，變成了一份外派申請？」"
+    },
+    {
+      "sceneId": "EP03_ACT03_SC01",
+      "segmentId": "L005",
+      "speaker": "FINLEY",
+      "to": "「傳令官有提到國王現在怎麼樣嗎？」",
+      "from": "「傳令官有告訴妳國王的情況嗎？」"
+    },
+    {
+      "sceneId": "EP05_ACT03_SC02_C1_A",
+      "segmentId": "L001",
+      "speaker": "MIEL",
+      "to": "「是私下見面沒錯……我原以為還是會稍微講究一點禮數。」",
+      "from": "「是私人會面沒錯……但我以為至少會稍微正式一點。」"
+    },
+    {
+      "sceneId": "EP07_ACT02_SC02_W",
+      "segmentId": "L002",
+      "speaker": "SHALIA",
+      "to": "「殿下，聽說您這就要動身去路恩了？」",
+      "from": "「殿下，聽說妳很快就要去路恩了。」"
+    },
+    {
+      "sceneId": "EP07_ACT03_SC04_W",
+      "segmentId": "L003",
+      "speaker": "ALINDA",
+      "to": "「把備用箱送過去。傷患和補給車分開排，別再讓傷患乾等。」",
+      "from": "「把備用箱送去。不要再讓傷患跟補給車一起排隊。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC01_S",
+      "segmentId": "L014",
+      "speaker": "ELLA",
+      "to": "「我的人有兩個。一個在谷裡看見死龍站起來，已經到了。另一個還在接應點等車。」",
+      "from": "「我有一個人在山谷看見死龍站起來了。我有另一個人在接應點等車。第一個人已經到了。第二個還在等。」"
+    },
+    {
+      "sceneId": "EP08_ACT01_SC01_W",
+      "segmentId": "L007",
+      "speaker": "OLIVIA",
+      "to": "「芬利，有件事我恐怕得認了。」",
+      "from": "「芬利，我想我得承認一件事情。」"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC02_S",
+      "segmentId": "L007",
+      "speaker": "SERAPHINIA",
+      "to": "「殿下為王國多備了三十張椅子。如今，確實得先定下入席的辦法。」",
+      "from": "「殿下已經替整個王國多準備了三十張椅子。接下來，確實需要一套讓人能坐下來的方法。」"
+    },
+    {
+      "sceneId": "EP08_ACT02_SC01_W_F01_COMMON",
+      "segmentId": "L010",
+      "speaker": "ELLA",
+      "to": "「殿下今早心情很好呢。」",
+      "from": "「殿下，您今天帶了很好的心情。」"
+    },
+    {
+      "sceneId": "EP08_ACT04_SC01_S",
+      "segmentId": "L006",
+      "speaker": "SHALIA",
+      "to": "「先通知山口的村子撤離。糧倉排兩班守備，木工和道路官到我這兒來。」",
+      "from": "「山口的村子先通知撤離，糧倉安排兩班守備。請木工和道路官到我那裡。」"
+    },
+    {
+      "sceneId": "EP08_ACT05_SC01_W",
+      "segmentId": "L009",
+      "speaker": "ELLA",
+      "to": "「殿下！聽說今天總算肯休息了？」",
+      "from": "「殿下！我聽說今天終於有人願意好好休息了？」"
+    },
+    {
+      "sceneId": "EP09_ACT01_SC01_W",
+      "segmentId": "L007",
+      "speaker": "ALINDA",
+      "to": "「他們最有辦法的，就是什麼都能往王都送。第六團的人也要睡覺，殿下。」",
+      "from": "「有創意的是他們還能把問題全塞給王都。第六團的人可不是不需要睡覺。」"
+    },
+    {
+      "sceneId": "EP09_ACT02_SC01_S",
+      "segmentId": "L003",
+      "speaker": "ALINDA",
+      "to": "「試了兩次。上個月一次，這個月一次，一次也沒成。」",
+      "from": "「試過。上個月和這個月各一次。都失敗了。」"
+    },
+    {
+      "sceneId": "EP09_ACT02_SC03_W",
+      "segmentId": "L006",
+      "speaker": "HEBE",
+      "to": "「可是船要沉了，誰還願意留下來陪那位贏家？」",
+      "from": "「但不代表他們願意陪勝利者一起沉船。」"
+    },
+    {
+      "sceneId": "EP09_ACT03_SC01_W",
+      "segmentId": "L006",
+      "speaker": "ALINDA",
+      "to": "「殿下，這話出了這裡，我就不能再說了。」",
+      "from": "「殿下，這件事只能在這裡說。」"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC01_W_F02_COMMON",
+      "segmentId": "L001",
+      "speaker": "HEBE",
+      "to": "「殿下，聽說您要搭飛船出門？」",
+      "from": "「殿下，我聽說您要搭飛船出去一趟？」"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC01_S_F06_COMMON",
+      "segmentId": "L005",
+      "speaker": "MIEL",
+      "to": "「殿下，三份陳情都能由我轉給地方教會。舊家族的安置，以及要怎麼聯絡合作，他們原先已有安排。」",
+      "from": "「殿下，三份陳情我都可以轉交地方教會。他們原先就準備了舊家族的安置和合作聯絡程序。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT02_SC01_S_F04_B",
+      "segmentId": "L002",
+      "speaker": "MIEL",
+      "to": "「怕說得含糊，殿下把我們做不到的事也當成了允諾。」",
+      "from": "「因為不說清楚，會讓您以為我們答應了無法履行的事。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT04_SC01_S",
+      "segmentId": "L002",
+      "speaker": "SHALIA",
+      "to": "「艾維斯那邊確實等不起。我的領地就在東線戰場東北面，東線一垮，下一個不安穩的就是那裡。」",
+      "from": "「艾維斯那邊確實很急。我領地就在東線戰場的東北方，東線要是崩了，我那裡也不會安穩。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT03_SC01_W",
+      "segmentId": "L005",
+      "speaker": "TAMARA",
+      "to": "「妳去問敵人吧。看他們肯不肯等自己人商量好了再打。」",
+      "from": "「妳去問問戰場上的敵人，看他們會不會因為我們都是自己人就等我們協調完。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT04_SC02_W_N18_COMMON",
+      "segmentId": "L002",
+      "speaker": "TAMARA",
+      "to": "「王都我來守。哪些人能調、哪條路不能斷，我都畫在圖上了。遠征軍一走，別臨時起意又把守軍調空。」",
+      "from": "「王都這邊我留守。誰能抽走、哪條路不能斷，我都畫好了。遠征軍出發後，別有人想到什麼就臨時把守軍調空。」"
+    },
+    {
+      "sceneId": "EP_INTERLUDE_EAST_ALARM_ACT05_SC01_W",
+      "segmentId": "L005",
+      "speaker": "HEBE",
+      "to": "「糧和醫療物資已經到了。下一批也走我們核過的商路。」",
+      "from": "「糧食跟醫療物資先到了。後續的補給會沿著我們確認過的商路送上去。」"
+    },
+    {
+      "sceneId": "EP10_TOWER_ACT01_COMMON_SC03",
+      "segmentId": "L005",
+      "speaker": "TAMARA",
+      "to": "「話先說在前頭，我今天可沒來討新的差事。」",
+      "from": "「先說好，我今天不是來要新工作的。」"
+    },
+    {
+      "sceneId": "EP11_CHARIOT_ACT04_SC01",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「昨晚吃得真不錯。今天要是也能那樣安穩吃頓飯就好了。」",
+      "from": "「嗯……昨天的餐點還真不錯耶。要是今天也能那麼悠閒就好了。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_A_ACT05_SC03",
+      "segmentId": "L001",
+      "speaker": "ELLA",
+      "to": "「生意我聽得多了。請我替倒閉的王國募款，妳還是頭一個。」",
+      "from": "「我聽說過不少生意。第一次有人找我替一個已經倒閉的王國募款。」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T04_ACT01_SC02",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「至少這回，紙上那座城真的開始有模有樣了。」",
+      "from": "「至少這一次，計畫書上的城市真的開始出現了。」"
+    },
+    {
+      "sceneId": "EP12_TOWER_T05_ACT01_SC02",
+      "segmentId": "L007",
+      "speaker": "ALINDA",
+      "to": "「陛下，有些事到這一步，已經補不回來了。」",
+      "from": "「陛下，有些事情已經沒有辦法再補上了。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S03_ACT01_SC01",
+      "segmentId": "L005",
+      "speaker": "KARA",
+      "to": "「昨天妳不是問我，上哪兒買紙和墨嗎？」",
+      "from": "「昨天妳不是問我，那家賣紙和墨水的店在哪裡？」"
+    },
+    {
+      "sceneId": "EP12_STAR_S05_ACT01_SC01",
+      "segmentId": "L011",
+      "speaker": "HEBE",
+      "to": "「以前有些話，我只能請旁人替我帶到。如今這事，得我自己出面。」",
+      "from": "「那是因為以前有一些事情，我只能請其他人代為轉達。現在則得由我自己出面。」"
+    },
+    {
+      "sceneId": "EP12_STAR_S07_ACT01_SC01",
+      "segmentId": "L016",
+      "speaker": "ALINDA",
+      "to": "「……您上回在外頭待上一整天，是幾時？」",
+      "from": "「……您最近一次在戶外待上一整天，是什麼時候？」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C01_ACT01_SC03",
+      "segmentId": "L001",
+      "speaker": "OLIVIA",
+      "to": "「連這幾件事都辦不成，我們當初究竟改了什麼？」",
+      "from": "「如果連這些事情都做不到，我們當時到底在改什麼？」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C02_ACT01_SC02",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「我可以居中協調。可最後要算在誰肩上，總得有人應聲吧？」",
+      "from": "「我可以替大家協調，但總得知道誰願意承擔吧。」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C03_ACT01_SC02",
+      "segmentId": "L004",
+      "speaker": "EP12_CHARIOT_CLERK",
+      "to": "「是，陛下。就等您簽名了。」",
+      "from": "「是的，陛下。只差您的簽名。」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C04_ACT01_SC02",
+      "segmentId": "L002",
+      "speaker": "OLIVIA",
+      "to": "「諸位還記得嗎？當初答應的，是大家一起治理。」",
+      "from": "「你們是否還記得，我們當初約定的是共同治理？」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C06_ACT01_SC03",
+      "segmentId": "L001",
+      "speaker": "ALINDA",
+      "to": "「先逐地查清楚。學派有學派的爭執，居民已經用得上的服務，不能因此斷掉。」",
+      "from": "「首先得確認各地的情況。學派之間的爭執不能讓居民失去已經取得的服務。」"
+    },
+    {
+      "sceneId": "EP12_CHARIOT_C07_ACT01_SC02",
+      "segmentId": "L003",
+      "speaker": "EP12_CHARIOT_ENVOY",
+      "to": "「除了採買魔法設備，我們也想長期與貴國共享地脈資源、技術和公共服務。」",
+      "from": "「我們希望不只是購買魔法設備，而是能與貴國長期分享地脈資源、技術與公共服務。」"
+    },
+    {
+      "sceneId": "ENDING-VI-TREATY",
+      "segmentId": "L002",
+      "speaker": "FINLEY",
+      "to": "我還以為你在等人幫忙。仔細一看，能幫的差不多都讓你得罪了。",
+      "from": "我還以為你在等誰來幫忙。後來一看，嗯，能幫的人你都快得罪完了。"
+    },
+    {
+      "sceneId": "RANDOM_A_R02_SC01",
+      "segmentId": "L001",
+      "speaker": "ALINDA",
+      "to": "「一張准出庫，一張說得等原來的經手人才能放行。蓋的都是阿洛尼斯的印。」",
+      "from": "「一張說可以出庫，一張說放行前要等原經手人。兩張都蓋阿洛尼斯的印。」"
+    },
+    {
+      "sceneId": "RANDOM_F_R01_SC01",
+      "segmentId": "L003",
+      "speaker": "RANDOM_F_R01_ROLE_03",
+      "to": "「門一直開著。哪一位先把該簽的簽了？」",
+      "from": "「我的門一直都開。你們誰先把該簽的地方簽了？」"
+    },
+    {
+      "sceneId": "RANDOM_F_R03_SC01",
+      "segmentId": "L001",
+      "speaker": "RANDOM_F_R03_ROLE_01",
+      "to": "「我們這兒兩天沒動靜。隔壁的表倒記了三次，全是昨天從這兒跳的。」",
+      "from": "「這邊兩天沒有波動。隔壁的表卻說，昨天我們這裡跳了三次。」"
+    },
+    {
+      "sceneId": "RANDOM_F_R04_SC01",
+      "segmentId": "L001",
+      "speaker": "FINLEY",
+      "to": "「有人管這一疊叫《墮落者綱要》，另一本借閱簿記的是『綱要殘頁』。封面的字比裡頭還新。」",
+      "from": "「有人把這一疊叫《墮落者綱要》。另一本借閱簿叫它「綱要殘頁」。封面上的字比內文還新。」"
+    },
+    {
+      "sceneId": "RANDOM_T_R01_SC01",
+      "segmentId": "L002",
+      "speaker": "TAMARA",
+      "to": "「能自己排，也得先問誰抽得出空。上回十七個人答應，到城門外簽到的只有九個半。」",
+      "from": "「能不能自己排，要先看你們誰有空。上次有十七個人答應，簽到那天城門外只來了九個半。」"
+    },
+    {
+      "sceneId": "RANDOM_T_R02_SC01",
+      "segmentId": "L002",
+      "speaker": "TAMARA",
+      "to": "「剛才還有人。先去看藥車，今晚得有人接貨。」",
+      "from": "「剛才有人在。先看藥車那邊，今晚不能沒人收。」"
+    },
+    {
+      "sceneId": "RANDOM_S_R01_SC01",
+      "segmentId": "L002",
+      "speaker": "SHALIA",
+      "to": "「他問的是有沒有地方待。妳帶來的三個人，全要他回家。」",
+      "from": "「他問的是有沒有地方。妳帶來的是三個要他回家的人。」"
+    },
+    {
+      "sceneId": "RPE02_SC01",
+      "segmentId": "L03",
+      "speaker": "TAMARA",
+      "to": "「東西確實送到了。要把這筆稅永久免掉，得先問往後誰來扛。」",
+      "from": "「這些東西確實送到過。要我們永遠免除同一筆稅，還得看往後由誰承擔。」"
+    },
+    {
+      "sceneId": "RPE03_SC02",
+      "segmentId": "L05",
+      "speaker": "TAMARA",
+      "to": "「地方出得了人。今天就要動工，材料還得從王都送一批去。」",
+      "from": "「地方能出人手。若今天就要動工，還得從王都送一批材料過去。」"
+    },
+    {
+      "sceneId": "RPE05_SC01",
+      "segmentId": "L03",
+      "speaker": "TAMARA",
+      "to": "「代表已經選出來了。把會面地點定好，維持秩序交給衛隊。」",
+      "from": "「他們已經推了幾個代表。只要先說好在哪裡見，衛隊能維持秩序。」"
+    },
+    {
+      "sceneId": "RPE06_SC02",
+      "segmentId": "L05",
+      "speaker": "TAMARA",
+      "to": "「今天就要收下一批款。說法可以慢慢想，收錢的人出不出門得先定。」",
+      "from": "「下一批錢今天就要收。無論打算怎麼說明，先決定那批人該不該出門。」"
+    },
+    {
+      "sceneId": "RPE07_SC01",
+      "segmentId": "L03",
+      "speaker": "ALINDA",
+      "to": "「附近有幾塊領地能接手。得先給他們人數，也得說清楚糧從哪裡來。」",
+      "from": "「附近領地有幾處能接手。但他們要知道接多少人、糧食從哪裡來。」"
+    },
+    {
+      "sceneId": "RPE08_SC01",
+      "segmentId": "L03",
+      "speaker": "FINLEY",
+      "to": "「款子一到，有些工地明天就能動。請也看一眼優先條款，往後誰投得了標，全在那裡。」",
+      "from": "「有了這筆錢，有些工地明天就能動。優先條款也會決定接下來誰能投標。」"
+    },
+    {
+      "sceneId": "RPE09_SC01",
+      "segmentId": "L03",
+      "speaker": "TAMARA",
+      "to": "「他們要先談徵收，談完才開門做生意。再拖兩天，受影響的就不只商戶了。」",
+      "from": "「他們要求先談徵收，才肯恢復營業。再等兩天，受影響的人就不只商戶了。」"
+    },
+    {
+      "sceneId": "RPE10_SC01",
+      "segmentId": "L03",
+      "speaker": "TAMARA",
+      "to": "「好幾個區的日常服務已經停了。要把人請來當面談，恐怕只剩今晚。」",
+      "from": "「幾個區的日常服務已經中斷。能把人請到桌前的時間，恐怕只剩今晚。」"
+    },
+    {
+      "sceneId": "RPE11_SC02",
+      "segmentId": "L05",
+      "speaker": "RPE_ALONIS_ENVOY",
+      "to": "「要地方照新辦法做，至少得先告訴我們，先前答應的權責還剩哪些。」",
+      "from": "「地方若要按新安排辦事，至少得知道原本答應給我們的權責還有多少。」"
+    },
+    {
+      "sceneId": "RPE12_SC01",
+      "segmentId": "L03",
+      "speaker": "TAMARA",
+      "to": "「受害者的證詞在這裡。至於這些人到底跟哪個團體有關，不能單靠他們自己說。」",
+      "from": "「我們有受害者的證詞。這些人究竟和什麼團體有關，不能只聽他們自稱。」"
+    },
+    {
+      "sceneId": "RPE13_SC01",
+      "segmentId": "L03",
+      "speaker": "FINLEY",
+      "to": "「正式紀錄證實不了傳聞。還有幾項試驗，帳冊也說不清是誰准的。」",
+      "from": "「正式紀錄裡找不到足以證實傳聞的證據。幾項試驗由誰批准，帳冊也說不完整。」"
+    },
+    {
+      "sceneId": "RPE14_SC01",
+      "segmentId": "L03",
+      "speaker": "MIYER",
+      "to": "「他們都看見了光。但要弄明白那意味著什麼，得先問清每個人當時站的位置。」",
+      "from": "「這些人都見到了光。若要解釋那代表什麼，還得知道他們分別站在哪裡。」"
+    },
+    {
+      "sceneId": "RPE15_SC01",
+      "segmentId": "L03",
+      "speaker": "ALINDA",
+      "to": "「地方也還在維持照護和運輸。若這缺口要他們自己補，發文前請先核過每一地能擔多少。」",
+      "from": "「地方眼下也要維持照護和運輸。若要他們獨自補這個缺口，發文之前先核一下各地的負擔。」"
+    },
+    {
+      "sceneId": "RPE16_SC01",
+      "segmentId": "L03",
+      "speaker": "MIYER",
+      "to": "「先弄清楚誰拒了哪一道命令。把來信和原命令對過，我們才能往下談。」",
+      "from": "「先分清是誰拒絕了哪一項命令。只有把信和命令對在一起，才談得下去。」"
+    },
+    {
+      "sceneId": "EP02_ACT03_SC02",
+      "segmentId": "L012",
+      "speaker": "SHALIA",
+      "to": "「舊軍官留下的空缺、領地的糧倉、家族的帳。再加上每人手上那件『非領主決定不可』的小事。」",
+      "from": "「舊軍官留下的缺、領地的糧倉、家族的帳，還有每個人都說『只有領主能決定』的那一件小事。」"
+    },
+    {
+      "sceneId": "EP05_ACT02_SC02",
+      "segmentId": "L003",
+      "speaker": "YURIS",
+      "to": "「尤里斯，奧辛姆航運工會會長。今天由我代表工會說明航次怎麼審、船員怎麼派。先釐清一件事：船還沒開，並不表示有人私扣船隻。」",
+      "from": "「尤里斯。奧辛姆航運工會會長，今日代表工會說明航次審核及船員安排。先更正一點：船未起航，不等於有人私自扣押船隻。」"
+    },
+    {
+      "sceneId": "EP06_ACT02_SC05",
+      "segmentId": "L046",
+      "speaker": "OLIVIA",
+      "to": "「至於權限留下多少、由誰怎麼盯，那得另外談。」",
+      "from": "「至於留下多少權限，該怎麼監督——那是另外一回事。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC05_S",
+      "segmentId": "L008",
+      "speaker": "ALYSSIA",
+      "to": "「魔法學院到哪個時候都一樣。事還沒辦成，先給人添了麻煩。」",
+      "from": "「不管啥時候的魔法學院都是這樣，成事不足，敗事有餘。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC05_S",
+      "segmentId": "L015",
+      "speaker": "ALYSSIA",
+      "to": "「奧塔莉雅早死了。有人在遺骸裡施術。看術式往哪裡走，他應該是想把那股力量引出來。」",
+      "from": "「奧塔莉雅早死了。這是有人往遺骸裡做的術。從走向看，他想把那股力量引出來。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC05_S",
+      "segmentId": "L017",
+      "speaker": "ALYSSIA",
+      "to": "「找塊離車隊遠點的空地。你們送人過去，我來堵牠。」",
+      "from": "「給我一塊離車隊遠些的空地。你們送人，我去堵牠。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC06_S",
+      "segmentId": "L002",
+      "speaker": "ALYSSIA",
+      "to": "「最後一車一過，我就在這兒動手。你們退到石脊另一頭。」",
+      "from": "「最後一車過去，我就在這裡動手。你們退過那道石脊。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC04_W_M01_COMMON",
+      "segmentId": "L007",
+      "speaker": "KALLIS",
+      "to": "「原始觀測給我。還在危險區的人，先撤出來。」",
+      "from": "「那就先讓我看原始觀測。還有，把仍在危險區的人撤走。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC05_W_M02_COMMON",
+      "segmentId": "L002",
+      "speaker": "KALLIS",
+      "to": "「給我一個能靠近查清楚的時機。別為了替我爭這點時間折人。」",
+      "from": "「我需要一個能靠近觀察的時機。不是要你們替我犧牲多少人。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC06_W",
+      "segmentId": "L005",
+      "speaker": "KALLIS",
+      "to": "「得先看到牠究竟依附在哪裡。我現在沒法給各位保證。」",
+      "from": "「我得看到它真正依附的部分。現在不能保證什麼。」"
+    },
+    {
+      "sceneId": "EP07_ACT04_SC09_S",
+      "segmentId": "L003",
+      "speaker": "OLIVIA",
+      "to": "「費用給領主核對，替代路今晚照走。舊路先等勘查，證詞的原件別丟。」",
+      "from": "「費用送去跟領主核對。替代路今晚照走，舊路等勘查。證詞留原件。」"
+    },
+    {
+      "sceneId": "EP09_ACT04_SC06_S",
+      "segmentId": "L005",
+      "speaker": "FINLEY",
+      "to": "「假如他不知道卡拉怎麼想，又怕新家主拿他去換兩家和解，確實可能搶先走。這是照時間推的，尼爾斯可沒親口這麼說。」",
+      "from": "「如果對方不知道卡拉的想法，怕新家主拿他換兩家和解，自然可能搶先離開。這是我們根據時間推導的動機，還不能冒充尼爾斯的親口證詞。」"
+    },
+    {
+      "sceneId": "EP09_ACT05_SC04_W",
+      "segmentId": "L004",
+      "speaker": "OLIVIA",
+      "to": "「主權、司法和依法監督的權力，仍在王國。分封可以今天辦，舊責不能跟著一筆勾銷。」",
+      "from": "「王國保留主權、司法與法定監督。今天這份分封，不會把以前沒有釐清的責任一起洗掉。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_D_ACT01_SC03",
+      "segmentId": "L002",
+      "speaker": "ELIA",
+      "to": "「到啡爾斯敦了。先買缺的東西吧，袋子我帶了。」",
+      "from": "「這裡是啡爾斯敦。妳們缺什麼就先買，我帶了袋子。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_D_ACT01_SC04",
+      "segmentId": "L004",
+      "speaker": "ELIA",
+      "to": "「今天沒公文。真閒不住，那兩個杯子正好沒洗。」",
+      "from": "「今天沒有公文。真想做點什麼，就把那兩個杯子洗了。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_D_ACT01_SC04",
+      "segmentId": "L006",
+      "speaker": "ELIA",
+      "to": "「現在可以歇了。不知道怎麼歇，就先坐。」",
+      "from": "「現在可以休息了。妳們要是不知道怎麼開始，就先坐著吧。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_D_ACT02_SC01",
+      "segmentId": "L002",
+      "speaker": "ELIA",
+      "to": "「大概知道。妳真想談，我帶妳去個地方。」",
+      "from": "「大概知道啦。妳要是想認真討論，我帶妳去個地方。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_C_ACT04_SC01",
+      "segmentId": "L009",
+      "speaker": "MIYER",
+      "to": "「路上又碰見幾批避難的人。能照應的，我都先請他們往南走了。」",
+      "from": "「沿途又遇到幾批來避難的人。我能安排的，都請他們先往南走了。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_D_ACT04_SC05_SACRED",
+      "segmentId": "L004",
+      "speaker": "MIYER",
+      "to": "「我知道的地方都記在這裡了。還有些人，一直沒能聯絡上。」",
+      "from": "「我把知道的地方都記下來了，還有一些人沒能聯絡上。」"
+    },
+    {
+      "sceneId": "EP11_TOWER_C_ACT05_SC03",
+      "segmentId": "L007",
+      "speaker": "MIYER",
+      "to": "「上回大家搭飛船來這裡，誰也不知道下一站能去哪兒。」",
+      "from": "「我們先前搭飛船來這裡時，大家都不知道以後要去哪裡。」"
+    }
+  ]
+}

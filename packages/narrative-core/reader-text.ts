@@ -1,7 +1,14 @@
 import review from '../../content/reader/immersive-text-v1.json' with { type: 'json' };
 import dialogueReview from '../../content/reader/dialogue-polish-v1.5.json' with { type: 'json' };
 import ep09DialogueReview from '../../content/reader/dialogue-polish-ep09-v1.json' with { type: 'json' };
+import profileReview from '../../content/reader/dialogue-profiles-v1.3.json' with { type: 'json' };
 import type { Scene, Story } from './schema';
+
+export const profileDialogueEdits = profileReview.edits;
+const profileEditKey = (sceneId: string, segmentId: string) => `${sceneId}/${segmentId}`;
+const profileEdits = new Map(
+  profileDialogueEdits.map((edit) => [profileEditKey(edit.sceneId, edit.segmentId), edit])
+);
 
 export const readerTextEdits = review.edits;
 export const dialoguePolishEdits = [...dialogueReview.edits, ...ep09DialogueReview.edits] as Array<{
@@ -10,8 +17,12 @@ export const dialoguePolishEdits = [...dialogueReview.edits, ...ep09DialogueRevi
   from: string;
   to: string;
 }>;
-export const readerContentVersion = (version: string) =>
-  version.endsWith('.' + review.revision) ? version : version + '.' + review.revision;
+export function readerContentVersion(version: string): string {
+  const readingRevision = `.${review.revision}.${profileReview.revision}`;
+  if (version.endsWith(readingRevision)) return version;
+  if (version.endsWith('.' + review.revision)) return version + '.' + profileReview.revision;
+  return version + readingRevision;
+}
 
 export function readerNames(text: string): string {
   return text
@@ -33,6 +44,16 @@ export function readerSpeakerLabel(speaker: string | undefined, label: string): 
 // Exact editorial replacements, rather than deleting words such as "故事" or
 // "演戲" that also have ordinary meanings inside the story.
 export function readerText(sceneId: string, id: string, text: string, choice = false): string {
+  const profile = choice ? undefined : profileEdits.get(profileEditKey(sceneId, id));
+  if (profile && text === profile.to) return text;
+  const reviewed = earlierReaderText(sceneId, id, text, choice);
+  if (!profile) return reviewed;
+  if (reviewed !== profile.from)
+    throw Error(`Character dialogue source needs review: ${sceneId}/${id}`);
+  return profile.to;
+}
+
+function earlierReaderText(sceneId: string, id: string, text: string, choice: boolean): string {
   const polish = !choice
     ? dialoguePolishEdits.find((e) => e.sceneId === sceneId && e.segmentId === id)
     : undefined;
@@ -67,6 +88,13 @@ export function readerScene(scene: Scene): Scene {
 }
 
 export function prepareReaderStory(story: Story): Story {
+  if (profileEdits.size !== profileDialogueEdits.length)
+    throw Error('Duplicate character dialogue edit');
+  for (const edit of profileDialogueEdits) {
+    const segment = story.scenes[edit.sceneId]?.segments.find((s) => s.id === edit.segmentId);
+    if (segment?.speaker !== edit.speaker || !['dialogue', 'thought'].includes(segment.kind ?? ''))
+      throw Error(`Character dialogue speaker needs review: ${edit.sceneId}/${edit.segmentId}`);
+  }
   for (const edit of dialoguePolishEdits) {
     const segment = story.scenes[edit.sceneId]?.segments.find((s) => s.id === edit.segmentId);
     if (!segment || !['dialogue', 'thought'].includes(segment.kind ?? '') || !segment.speaker)
@@ -106,5 +134,7 @@ export function reviewedHistoryText(sceneId: string, segmentId: string, text: st
       e.segmentId === segmentId &&
       readerNames(e.from) === readerNames(immersive)
   );
-  return readerNames(polished?.to ?? immersive);
+  const reviewed = readerNames(polished?.to ?? immersive);
+  const profile = profileEdits.get(profileEditKey(sceneId, segmentId));
+  return profile && reviewed === profile.from ? profile.to : reviewed;
 }
